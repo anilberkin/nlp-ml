@@ -145,3 +145,62 @@ def test_help_cites_the_2023_paper(capsys):
     with pytest.raises(SystemExit):
         main(["--help"])
     assert "(2023)" in capsys.readouterr().out
+
+
+PERF = "revenue profit sales increased"
+
+
+def test_label_typed_statement_prints_result(capsys, tiny_training):
+    assert main(["label", "--text", PERF, "--level", "1"]) == 0
+    assert "performance" in capsys.readouterr().out
+
+
+def test_label_csv_writes_new_file_and_keeps_user_columns(tiny_training, tmp_path):
+    src = tmp_path / "mine.csv"
+    pd.DataFrame({"text": [PERF, "headquarters located office"],
+                  "performance": ["mine", "mine"]}).to_csv(src, index=False)
+    before = src.read_bytes()
+    out = tmp_path / "labelled.csv"
+    assert main(["label", "--data", str(src), "--level", "1", "--out", str(out)]) == 0
+    assert src.read_bytes() == before
+    res = pd.read_csv(out)
+    assert list(res["performance"]) == ["mine", "mine"]
+    assert "pred_performance" in res.columns and "pred_performance_confidence" in res.columns
+
+
+def test_label_xlsx_roundtrip(tiny_training, tmp_path):
+    src = tmp_path / "mine.xlsx"
+    pd.DataFrame({"id": [1, 2, 3], "text": [PERF, 12, None]}).to_excel(src, index=False)
+    out = tmp_path / "o" / "mine_labelled.xlsx"
+    assert main(["label", "--data", str(src), "--out", str(out)]) == 0
+    res = pd.read_excel(out)
+    assert len(res) == 3 and "pred_locus_of_causality" in res.columns
+
+
+@pytest.mark.parametrize("extra", [[], ["--data", "x.csv", "--text", "Sales rose."]])
+def test_label_needs_exactly_one_input(capsys, tiny_training, extra):
+    _one_line_error(capsys, ["label", *extra], "either --data or --text")
+
+
+def test_label_missing_text_column_is_one_line_error(capsys, tiny_training, tmp_path):
+    src = tmp_path / "mine.csv"
+    pd.DataFrame({"sentence": [PERF]}).to_csv(src, index=False)
+    _one_line_error(capsys, ["label", "--data", str(src)], "column 'text'")
+
+
+def test_label_target_needs_level_3(capsys, tiny_training):
+    _one_line_error(capsys, ["label", "--text", PERF, "--level", "1", "--target", "B4"],
+                    "--target only applies")
+
+
+def test_label_with_own_training_data(tiny_training, tmp_path):
+    train = tmp_path / "coded.csv"
+    pd.DataFrame({"text": [f"sales revenue {i}" for i in range(8)]
+                  + [f"drug trial {i}" for i in range(8)],
+                  "code": ["a"] * 8 + ["b"] * 8}).to_csv(train, index=False)
+    src = tmp_path / "new.csv"
+    pd.DataFrame({"text": ["sales revenue grew", "drug trial began"]}).to_csv(src, index=False)
+    out = tmp_path / "out.csv"
+    assert main(["label", "--data", str(src), "--train-data", str(train), "--label-col", "code",
+                 "--out", str(out)]) == 0
+    assert list(pd.read_csv(out)["pred_code"]) == ["a", "b"]
