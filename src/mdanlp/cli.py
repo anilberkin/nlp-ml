@@ -87,13 +87,13 @@ def _check_classes(labels: list[str]) -> None:
                         " remove or merge those classes")
 
 
-def _target(args) -> list[str] | None:
+def _target(args, levels=("3",)) -> list[str] | None:
     from mdanlp.codebook import PAPER_TARGETS
 
     if args.target == "all":
         return None
-    if args.level != "3":
-        raise UserError("--target only applies to --level 3")
+    if args.level not in levels:
+        raise UserError(f"--target only applies to --level {' or '.join(levels)}")
     target = PAPER_TARGETS.get(args.target.upper(), args.target)
     if target not in PAPER_TARGETS.values():
         raise UserError(f"unknown target {args.target!r}; choose from "
@@ -197,6 +197,81 @@ def cmd_classify(args) -> None:
     print(f"results in {out}")
 
 
+def _read_table(path: Path):
+    import pandas as pd
+
+    if path.suffix.lower() in (".xlsx", ".xlsm", ".xls"):
+        return pd.read_excel(path, dtype=str)
+    return _read_user_csv(path)
+
+
+def _write_table(df, path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.suffix.lower() in (".xlsx", ".xlsm", ".xls"):
+        df.to_excel(path.with_suffix(".xlsx"), index=False)
+    else:
+        df.to_csv(path, index=False, encoding="utf-8-sig")
+
+
+def cmd_label(args) -> None:
+    import pandas as pd
+
+    from mdanlp import label
+
+    if bool(args.data) == bool(args.text):
+        raise UserError("give either --data or --text (not both): --data FILE for a file, "
+                        "--text \"...\" for a typed statement")
+    targets = _target(args, levels=("3", "all"))
+    if args.data:
+        table = _read_table(_exists(args.data))
+        if args.text_col not in table.columns:
+            raise UserError(f"column {args.text_col!r} not in {args.data} "
+                            f"(has {list(table.columns)}); use --text-col")
+        texts = table[args.text_col].tolist()
+    else:
+        table = pd.DataFrame({"statement": args.text})
+        texts = args.text
+
+    if args.train_data:
+        train = _read_table(_exists(args.train_data))
+        for col in (args.text_col, args.label_col):
+            if col not in train.columns:
+                raise UserError(f"column {col!r} not in {args.train_data}")
+        train = train[train[args.label_col].fillna("") != ""]
+        _check_classes(train[args.label_col].tolist())
+        print(f"training on {len(train)} statements from {args.train_data}...", flush=True)
+        model = label.train_custom(train[args.text_col].tolist(), train[args.label_col].tolist())
+        res = label.predict(model, texts)
+        preds = pd.DataFrame({f"pred_{args.label_col}": res["label"],
+                              f"pred_{args.label_col}_confidence": res["confidence"]})
+    else:
+        from mdanlp.paths import training_dir
+
+        _bundled(training_dir())
+        preds = label.label_statements(texts, level=args.level, targets=targets,
+                                       retrain=args.retrain,
+                                       progress=lambda m: print(m, flush=True))
+        known = {t: a for t, a in label.EXPECTED_ACCURACY.items()
+                 if a is not None and f"pred_{t}" in preds.columns}
+        if known:
+            print("expected accuracy (tested on the paper's data): "
+                  + ", ".join(f"{t} {a:.2f}" for t, a in known.items()))
+    result = pd.concat([table.reset_index(drop=True), preds], axis=1)
+
+    if args.data:
+        src = Path(args.data)
+        out = args.out or _out(args, "label") / f"{src.stem}_labelled{src.suffix}"
+        _write_table(result, Path(out))
+        print(f"wrote {len(result)} rows to {out}")
+    else:
+        shown = result.copy()
+        shown["statement"] = shown["statement"].str.slice(0, 60)
+        print(shown.T.to_string(header=False))
+        if args.out:
+            _write_table(result, Path(args.out))
+            print(f"wrote {args.out}")
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="mdanlp",
@@ -236,6 +311,23 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--quick", action="store_true", help="small grids and 3-fold CV (fast demo)")
     s.add_argument("--out", type=Path)
     s.set_defaults(func=cmd_classify)
+
+    s = sub.add_parser("label", help="code new statements with the ready-trained classifiers")
+    s.add_argument("--data", type=Path, help="your statements: .csv or .xlsx, one per row")
+    s.add_argument("--text", action="append",
+                   help="a statement typed directly (repeat for several)")
+    s.add_argument("--text-col", default="text", help="column with the statements (default: text)")
+    s.add_argument("--level", choices=["1", "2", "3", "all"], default="all",
+                   help="1 performance, 2 attribution, 3 the eight characteristics, "
+                        "all = the paper's chain (default)")
+    s.add_argument("--target", default="all",
+                   help="only one level-3 characteristic, e.g. locus_of_causality or B4")
+    s.add_argument("--train-data", type=Path,
+                   help="train on your own coded statements instead (.csv or .xlsx)")
+    s.add_argument("--label-col", default="label", help="label column of --train-data")
+    s.add_argument("--retrain", action="store_true", help="retrain the cached classifiers")
+    s.add_argument("--out", type=Path, help="output file (default: outputs/label-<time>/)")
+    s.set_defaults(func=cmd_label)
     return p
 
 
