@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mdanlp"
+version = "2.0.0"
+description = "Attribution and topic analysis of financial narratives (MD&A): data and code for Berkin, Aerts & Van Caneghem (2022)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anil Berkin" }]
+dependencies = [
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "openpyxl>=3.1",
+    "scikit-learn>=1.4",
+    "imbalanced-learn>=0.12",
+    "spacy>=3.7",
+    "nltk>=3.8",
+    "gensim>=4.3",
+    "pyLDAvis>=3.4.1",
+    "pdfminer.six>=20231228",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+modern = [
+    "torch>=2.2",
+    "transformers>=4.40",
+    "datasets>=2.18",
+    "accelerate>=0.30",
+    "bertopic>=0.16",
+    "sentence-transformers>=2.7",
+]
+dev = ["pytest>=8", "ruff>=0.4", "nbmake>=1.5"]
+
+[project.scripts]
+mdanlp = "mdanlp.cli:main"
+
+[project.urls]
+Paper = "https://doi.org/10.1016/j.accinf.2022.100597"
+Source = "https://github.com/anilberkin/nlp-ml"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mdanlp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: long-running tests on the full dataset",
+    "modern: needs the [modern] extra (transformers, bertopic)",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
