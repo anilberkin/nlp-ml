@@ -83,7 +83,7 @@ def test_predict_on_custom_model():
     texts = [f"sales revenue {i}" for i in range(10)] + [f"drug trial {i}" for i in range(10)]
     model = train_custom(texts, ["a"] * 10 + ["b"] * 10)
     out = label.predict(model, ["sales revenue grew", ""])
-    assert list(out.columns) == ["label", "confidence"]
+    assert list(out.columns) == ["label", "confidence", "probabilities"]
     assert out.loc[1, "label"] == ""
 
 
