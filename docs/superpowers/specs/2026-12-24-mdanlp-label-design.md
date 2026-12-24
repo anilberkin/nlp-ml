@@ -19,6 +19,8 @@ classifiers usable.
   performance; Level 3 only on rows Level 2 calls attributional.
 - Output = the user's own file plus, per task, a predicted label and a confidence (0–1).
 - Users with their own coded statements can train on those instead.
+- A quick way to try it: type one or more statements on the command line and see the
+  result on screen, without making a file (user's request).
 - Works for non-programmers (command line) and programmers (Python function).
 
 ## Non-goals
@@ -47,10 +49,13 @@ The user picked A.
 ## Design
 
 **Command.**
-`mdanlp label --data FILE [--text-col text] [--level 1|2|3|all] [--target SLUG|A1..B4]
+`mdanlp label (--data FILE | --text "STATEMENT" [--text ...]) [--text-col text] [--level 1|2|3|all] [--target SLUG|A1..B4]
 [--train-data FILE --label-col COL] [--retrain] [--out FILE]`
 
 - `--data`: `.csv` (any encoding, as in `classify`) or `.xlsx` (first sheet).
+- `--text`: one statement, repeatable; exactly one of `--data` / `--text`. Results are
+  printed as a small table (statement, then label and confidence per task) and not written
+  to a file unless `--out` is given.
 - `--level all` = chain mode (default). `--level 3` runs all eight characteristics unless
   `--target` picks one.
 - `--train-data`: train one classifier on the user's own labelled file (`--label-col`) and
