@@ -1,36 +1,7 @@
 import pandas as pd
 import pytest
 
-from mdanlp.io import load_corpus, load_raw_statements, load_training, read_text  # noqa: F401
-
-HEADER = ["Nr", "Name", "ComC", "CouC", "SecC", "A", "B", "A01", "A02", "A03", "A04", "A05",
-          "B10", "B11", "B12", "B13", "B14", "B15", "NoB", "SECT", "A's", "B's",
-          "Sentence level", "Performance w/o attributions", "Non-Performance", None,
-          "Whole sentence"]
-
-
-def _row(name, comc, cou, a, b, effect_text, antecedent, b13=2):
-    codes = [3, 2, 2, 1, 2, 1, 1, 2, b13, 1, 4]
-    return [1, name, comc, cou, "B", a, b, *codes, 2, "RO", effect_text, antecedent,
-            "sentence", None, None, None, None]
-
-
-@pytest.fixture
-def mini_xlsx(tmp_path):
-    rows = [
-        _row("Cellestis", "AUSB1", "AUS", "A1", "B1-1", "Net loss rose.", "Marketing costs."),
-        _row("Cellestis", "AUSB1", "AUS", "A1", "B1-2", None, "R&D costs.", b13=3),
-        _row("Biovail", "CANB1", "CAN ", "A1", "B1-1", "Revenue grew.", "New products."),
-        [None] * len(HEADER),
-        [None, "Lafarge North Am. Deleted"] + [None] * (len(HEADER) - 2),
-    ]
-    path = tmp_path / "mini.xlsx"
-    with pd.ExcelWriter(path) as w:
-        pd.DataFrame({"x": []}).to_excel(w, sheet_name="ReadMe", index=False)
-        pd.DataFrame(rows, columns=[h or "" for h in HEADER]).to_excel(
-            w, sheet_name="Raw Data", index=False)
-    return path
-
+from mdanlp.io import load_corpus, load_raw_statements, load_training
 
 def test_effect_text_is_filled_down_within_an_effect(mini_xlsx):
     df = load_raw_statements(mini_xlsx)
