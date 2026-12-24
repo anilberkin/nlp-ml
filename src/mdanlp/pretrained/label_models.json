@@ -1,0 +1,18 @@
+{
+  "scikit-learn": "1.10.0",
+  "imbalanced-learn": "0.14.2",
+  "numpy": "2",
+  "data_key": "8fddf7da994a22fdb86b4e0b41a393ddd208cd829229d5ad6e25149e8e62a0ba",
+  "tasks": [
+    "performance",
+    "attribution",
+    "effect_nature",
+    "effect_valence",
+    "effect_expression",
+    "effect_level",
+    "antecedent_direction",
+    "antecedent_expression",
+    "explanation_nature",
+    "locus_of_causality"
+  ]
+}

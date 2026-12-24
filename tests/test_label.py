@@ -1,5 +1,9 @@
+import json
+
+import imblearn
 import pandas as pd
 import pytest
+import sklearn
 
 from mdanlp import label
 from mdanlp.label import TASKS, cache_dir, get_models, label_statements, train_custom
@@ -137,3 +141,92 @@ def test_readable_values_use_codebook_wording():
     assert readable("non_performance") == "Non-performance"
     assert readable("accounting_technical") == "Accounting/technical"
     assert readable("something_new") == "Something new"
+
+
+def _no_training(*_args):
+    pytest.fail("trained a classifier instead of using the ready-trained one")
+
+
+def test_pretrained_models_are_used_without_training(tiny_training, tmp_path, monkeypatch):
+    folder = tmp_path / "pretrained"
+    label.save_pretrained(folder, tasks=["performance"], progress=label._silent)
+    monkeypatch.setattr(label, "PRETRAINED_DIR", folder)
+    monkeypatch.setenv("MDANLP_CACHE_DIR", str(tmp_path / "empty-cache"))
+    monkeypatch.setattr(label, "_fit", _no_training)
+    out = label_statements([PERF], level="1", progress=None)
+    assert out.loc[0, "predicted_performance"] in {"Performance", "Non-performance"}
+
+
+def test_pretrained_ignored_for_another_scikit_learn_version(tiny_training, tmp_path, monkeypatch):
+    folder = tmp_path / "pretrained"
+    label.save_pretrained(folder, tasks=["performance"], progress=label._silent)
+    info = json.loads((folder / "label_models.json").read_text())
+    (folder / "label_models.json").write_text(json.dumps({**info, "scikit-learn": "0.0.1"}))
+    monkeypatch.setattr(label, "PRETRAINED_DIR", folder)
+    monkeypatch.setenv("MDANLP_CACHE_DIR", str(tmp_path / "empty-cache"))
+    messages = []
+    label.get_models(["performance"], progress=messages.append)
+    assert any("training the performance classifier" in m for m in messages)
+
+
+def test_pretrained_ignored_when_training_data_changes(tiny_training, tmp_path, monkeypatch):
+    folder = tmp_path / "pretrained"
+    label.save_pretrained(folder, tasks=["performance"], progress=label._silent)
+    monkeypatch.setattr(label, "PRETRAINED_DIR", folder)
+    monkeypatch.setenv("MDANLP_CACHE_DIR", str(tmp_path / "empty-cache"))
+    l1 = tiny_training / "training_level1_performance.csv"
+    l1.write_text(l1.read_text(encoding="utf-8") + "L1-X,extra sales statement,performance\n",
+                  encoding="utf-8")
+    messages = []
+    label.get_models(["performance"], progress=messages.append)
+    assert any("training the performance classifier" in m for m in messages)
+
+
+def test_retrain_ignores_pretrained(tiny_training, tmp_path, monkeypatch):
+    folder = tmp_path / "pretrained"
+    label.save_pretrained(folder, tasks=["performance"], progress=label._silent)
+    monkeypatch.setattr(label, "PRETRAINED_DIR", folder)
+    messages = []
+    label.get_models(["performance"], retrain=True, progress=messages.append)
+    assert any("training the performance classifier" in m for m in messages)
+
+
+def test_save_pretrained_pins_library_versions(tiny_training, tmp_path):
+    folder = tmp_path / "pretrained"
+    label.save_pretrained(folder, tasks=["performance"], progress=label._silent)
+    req = (folder / "requirements.txt").read_text()
+    assert f"scikit-learn=={sklearn.__version__}" in req
+    assert f"imbalanced-learn=={imblearn.__version__}" in req
+
+
+def _row(**values):
+    row = {}
+    for task in TASKS:
+        row[f"predicted_{task}"] = values.get(task, "")
+        row[f"confidence_{task}"] = 0.9 if task in values else float("nan")
+    return pd.Series(row)
+
+
+def test_statement_table_reads_as_questions():
+    table = label.statement_table(_row(performance="Performance", attribution="With attribution",
+                                       **{t: "X" for t, lvl in TASKS.items() if lvl == 3}))
+    assert list(table.columns) == ["Code", "Question", "Answer", "Confidence", "Expected accuracy"]
+    assert len(table) == len(TASKS)
+    first = table.iloc[0]
+    assert first["Code"] == "Level 1"
+    assert first["Question"] == "Is this a statement about the company's performance?"
+    assert first["Answer"] == "Performance"
+    assert first["Confidence"] == 0.9
+    assert first["Expected accuracy"] == label.EXPECTED_ACCURACY["performance"]
+
+
+def test_statement_table_marks_levels_the_chain_skipped():
+    table = label.statement_table(_row(performance="Non-performance"))
+    assert table.iloc[0]["Answer"] == "Non-performance"
+    assert (table.iloc[1:]["Answer"] == "not asked").all()
+
+
+def test_statement_table_only_has_rows_that_were_run():
+    table = label.statement_table(pd.Series({"predicted_performance": "Performance",
+                                             "confidence_performance": 0.8}))
+    assert list(table["Code"]) == ["Level 1"]

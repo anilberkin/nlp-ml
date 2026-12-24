@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import math
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -240,6 +241,10 @@ def _label_out(args) -> Path:
     return out
 
 
+def _percent(value) -> str:
+    return "" if value is None or math.isnan(value) else f"{value:.0%}"
+
+
 def cmd_label(args) -> None:
     import pandas as pd
 
@@ -291,7 +296,7 @@ def cmd_label(args) -> None:
                                        progress=lambda m: print(m, flush=True))
         known = {t: a for t, a in label.EXPECTED_ACCURACY.items()
                  if a is not None and f"predicted_{t}" in preds.columns}
-        if known:
+        if known and args.data:
             print("expected accuracy (cross-validated on the training statements): "
                   + ", ".join(f"{t} {a:.2f}" for t, a in known.items()))
     result = pd.concat([table.reset_index(drop=True), preds], axis=1)
@@ -299,12 +304,17 @@ def cmd_label(args) -> None:
     if args.data:
         written = _write_table(result, out_path)
         print(f"wrote {len(result)} rows to {written}")
-    else:
+    elif args.train_data:
         shown = result.copy()
         shown["statement"] = shown["statement"].str.slice(0, 60)
         print(shown.T.to_string(header=False))
-        if args.out:
-            print(f"wrote {_write_table(result, Path(args.out))}")
+    else:
+        for _, row in result.iterrows():
+            print(f"\nStatement: {row['statement']}")
+            print(label.statement_table(row).to_string(index=False, na_rep="", formatters={
+                "Confidence": _percent, "Expected accuracy": _percent}))
+    if not args.data and args.out:
+        print(f"\nwrote {_write_table(result, Path(args.out))}")
 
 
 def build_parser() -> argparse.ArgumentParser:
