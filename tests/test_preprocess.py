@@ -24,3 +24,10 @@ def test_sentence_count_decides_intra_or_inter():
     assert count_sentences("Sales rose. This was due to price.") == 2
     assert setting_from_sentences("Sales rose because prices went up.") == "intra"
     assert setting_from_sentences("Sales rose. This was due to price.") == "inter"
+
+
+def test_paper_tokenize_many_matches_single_calls():
+    from mdanlp.preprocess import paper_tokenize_many
+
+    texts = ["Revenues increased significantly.", "Costs fell by 5%.", ""]
+    assert paper_tokenize_many(texts) == [paper_tokenize(t) for t in texts]
