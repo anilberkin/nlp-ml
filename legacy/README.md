@@ -4,6 +4,6 @@ These notebooks are the original exploratory code from the project. They are kep
 
 | File | What it was | Now in `mdanlp` |
 |---|---|---|
-| `../ML_Comparison.ipynb` (repo root, cited in the paper) | classifier comparison for the three levels | `mdanlp.classify`, `mdanlp classify` |
+| `ML_Comparison.ipynb` (an identical copy also stays in the repo root, because the paper links to it there) | classifier comparison for the three levels | `mdanlp.classify`, `mdanlp classify` |
 | `Pdf to Text Converter.ipynb`, `pdf_to_text.py` | batch PDF → text with pdfminer | `mdanlp.pdf`, `mdanlp pdf2text` |
 | `Topic Modelling.ipynb` (from the former `TopicModeling` repository) | exploratory LDA on the MD&A corpus (not published) | `mdanlp.topics`, `mdanlp topics` |
