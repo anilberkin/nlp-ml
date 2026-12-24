@@ -132,6 +132,6 @@ def run_bertopic(corpus: pd.DataFrame, out_dir: Path,
     try:
         topic_model.visualize_barchart(top_n_topics=min(12, max(1, len(words)))).write_html(
             str(paths["html"]))
-    except Exception:  # plotting can fail for degenerate fits; keep the tables
+    except Exception:  # noqa: BLE001 - plotting can fail for degenerate fits; keep the tables
         paths["html"].write_text("<p>No topics to plot.</p>", encoding="utf-8")
     return paths

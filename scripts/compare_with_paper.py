@@ -63,8 +63,8 @@ def main() -> None:
     lines = []
     for task in PAPER:
         lines += [f"\n### {task} — {NAMES[task]}\n",
-                  "| Model | Intra: paper acc / F1 | Intra: ours acc / F1 | Δ acc | "
-                  "Inter: paper acc / F1 | Inter: ours acc / F1 | Δ acc |",
+                  ("| Model | Intra: paper acc / F1 | Intra: ours acc / F1 | Δ acc | "
+                   "Inter: paper acc / F1 | Inter: ours acc / F1 | Δ acc |"),
                   "|---|---|---|---|---|---|---|"]
         for model in ["nb", "lr", "svm", "rf", "dt"]:
             cells = []

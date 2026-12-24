@@ -49,7 +49,7 @@ def test_level3_one_row_per_statement_with_label_per_dimension(tmp_path):
         "Training Data/Intra/A1/1/Sheet1.txt": '"Revenue rose due to the economy."',
         "Training Data/Intra/B5/2/Sheet1 (2).txt": "Revenue rose due to the economy.",
     })
-    data, manifest, issues = import_level3(z)
+    data, manifest, _issues = import_level3(z)
     assert len(data) == 1
     row = data.iloc[0]
     assert row["setting"] == "intra"
@@ -95,7 +95,7 @@ def test_level1_maps_folders_and_dedupes(tmp_path):
         d.mkdir(parents=True)
         for name, text in files.items():
             (d / name).write_text(text, encoding="utf-8")
-    data, manifest, issues = import_level12(1, tmp_path / "PNP")
+    data, manifest, _issues = import_level12(1, tmp_path / "PNP")
     assert sorted(data["label"]) == ["non_performance", "performance"]
     assert data["statement_id"].str.startswith("L1-").all()
     assert len(manifest) == 3

@@ -11,7 +11,7 @@ from mdanlp.importing import CONFLICT
 from mdanlp.paths import RAW_DIR, TRAINING_DIR
 from mdanlp.textio import read_text
 
-__all__ = ["read_text", "load_raw_statements", "load_corpus", "load_training", "TRAINING_FILES"]
+__all__ = ["TRAINING_FILES", "load_corpus", "load_raw_statements", "load_training", "read_text"]
 
 RAW_STATEMENTS = RAW_DIR / "Sentence Level Raw Data - MDA.xlsx"
 _RAW_COLUMNS = {
