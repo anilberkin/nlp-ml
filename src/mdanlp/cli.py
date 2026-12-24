@@ -44,17 +44,6 @@ def _bundled(path: Path) -> Path:
     return Path(path)
 
 
-def _k_grid(value: str) -> tuple[int, ...]:
-    try:
-        grid = tuple(int(k) for k in value.split(","))
-    except ValueError:
-        raise argparse.ArgumentTypeError(
-            f"--k-grid must be comma-separated whole numbers, e.g. 2,4,10 (got {value!r})") from None
-    if any(k < 2 for k in grid):
-        raise argparse.ArgumentTypeError("--k-grid values must be at least 2")
-    return grid
-
-
 def _read_user_csv(path: Path, dtype=str):
     """Read a CSV whatever its encoding (Excel on Windows saves cp1252 by default) and its
     separator (Excel in Belgium, the Netherlands, France, ... uses ';')."""
@@ -126,32 +115,6 @@ def cmd_build_data(args) -> None:
                       corpus_root=_bundled(raw / "mda_sections"),
                       company_map_path=_bundled(raw / "company_corpus_map.csv"))
     print("\n".join(f"{k}: {v}" for k, v in paths.items()))
-
-
-def cmd_topics(args) -> None:
-    from mdanlp.io import load_corpus
-    from mdanlp.paths import data_dir
-
-    corpus_dir = (_exists(args.corpus) if args.corpus
-                  else _bundled(data_dir() / "raw" / "mda_sections"))
-    if args.method == "bertopic":
-        _need_modern()
-    out = _out(args, "topics")
-    corpus = load_corpus(corpus_dir)
-    if corpus.empty:
-        raise UserError(f"no .txt files found under {corpus_dir}")
-    if args.method == "bertopic":
-        from mdanlp.modern import run_bertopic
-
-        paths = run_bertopic(corpus, out)
-    else:
-        from mdanlp.topics import NoVocabularyError, run_topics
-
-        try:
-            paths = run_topics(corpus, k=args.k, k_grid=args.k_grid, out_dir=out)
-        except NoVocabularyError as exc:
-            raise UserError(str(exc)) from None
-    print(f"results in {out}: " + ", ".join(p.name for p in paths.values()))
 
 
 def cmd_classify(args) -> None:
@@ -316,7 +279,7 @@ def cmd_label(args) -> None:
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="mdanlp",
-        description="Attribution and topic analysis of financial narratives (MD&A). "
+        description="Machine learning of performance explanations in annual reports (MD&A). "
                     "Data and methods of Berkin, Aerts & Van Caneghem (2023).")
     p.add_argument("--version", action="version", version=f"mdanlp {__version__}")
     sub = p.add_subparsers(dest="command", required=True)
@@ -329,15 +292,6 @@ def build_parser() -> argparse.ArgumentParser:
     s = sub.add_parser("build-data", help="regenerate data/processed (Excel + CSV)")
     s.add_argument("--out", type=Path)
     s.set_defaults(func=cmd_build_data)
-
-    s = sub.add_parser("topics", help="topic modeling of MD&A documents")
-    s.add_argument("--corpus", type=Path, help="folder of .txt files (default: bundled MD&A)")
-    s.add_argument("--k", type=int, help="number of topics (default: choose from --k-grid)")
-    s.add_argument("--k-grid", type=_k_grid, default=(2, 4, 6, 10, 20, 50),
-                   help="candidate numbers of topics (default: 2,4,6,10,20,50)")
-    s.add_argument("--method", choices=["lda", "bertopic"], default="lda")
-    s.add_argument("--out", type=Path)
-    s.set_defaults(func=cmd_topics)
 
     s = sub.add_parser("classify", help="train and evaluate classifiers (paper mode by default)")
     s.add_argument("--level", choices=["1", "2", "3", "all"], default="all")
