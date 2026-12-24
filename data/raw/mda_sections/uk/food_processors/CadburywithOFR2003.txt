@@ -1,0 +1,2122 @@
+Operating and Financial Review
+Overview
+14
+Operating Review
+20
+2003 Compared to 2002
+20
+2002 Compared to 2001
+30
+Capital Structure and Resources
+37
+Review of Accounting Policies
+44
+Contents
+Inside Front Cover
+Glossary
+174
+Cross reference to Form 20-F
+175
+Index
+178
+
+14 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Operating and Financial Review
+Overview 
+(a) Information used by management to make decisions
+The Group produces period management accounts for regular review by the Chief Executive’s
+Committee (CEC). These accounts are used by the CEC to make decisions and assess business
+performance.
+The key performance measures, which are monitored on a Group wide and regional basis by
+the CEC, are:
+• Turnover
+• Sales volumes
+• Underlying operating profit
+• Underlying operating margins
+• Cash flow from operating activities (a key component of free cash flow)
+• Free cash flow
+In the analysis that follows, each year under review starts with an overview that analyses
+Group turnover and underlying operating profit, including the impact of exchange rates, and
+acquisitions and disposals. 
+As part of the review of each year there is an analysis of marketing, exceptional restructuring
+costs, goodwill/intangibles amortisation, share of operating profit in associates, interest,
+taxation, minority interests, dividends, earnings per share, acquisitions and disposals, and the
+effect of exchange rates and inflation.
+Following the Group-wide overview, there is a review of the comparative results of each of
+the five business regions. In February 2003 the Group announced that it would reorganise the
+business from six to five regions, and each region is defined as a “segment” for reporting
+purposes. Each segment reviews turnover, underlying operating profit and exceptional
+restructuring charges. Underlying operating profit refers to each segment’s operating profit
+before exceptional items, and goodwill/intangibles amortisation and is the measure of profit
+or loss for each reportable segment used by the CEC and management.
+The meanings of certain terms used in this Operating and Financial Review are as follows:
+References to “constant exchange rates” refer to the method the Group uses to analyse the
+effect on turnover and underlying operating profit attributable to changes in exchange rates 
+by recomputing the current year results using the prior year exchange rates and presenting 
+the difference as exchange movements. 
+References to “excluding acquisitions and disposals” are to “base business” growth excluding
+the first 12 month’s impact of acquisitions and the last 12 month’s impact of disposals. This
+impact is referred to as growth from acquisitions and disposals. Once an acquisition has lapped
+its acquisition date then it is included within the base business results as there is a comparative
+period in the prior year results to compare the performance to. Acquisitions and disposals are
+excluded from the base business results as this provides comparisons of base business
+performance for users of the accounts.
+References to “base business” or “normal growth” refer to changes in turnover, underlying
+operating profit, underlying earnings per share and other financial measures from year to year
+not attributable to exchange rate movements, or acquisitions and disposals.
+The Group believes that removing the effect of exchange rates and acquisitions and disposals
+provides shareholders with a meaningful comparison of year on year performance of the base
+business. A reconciliation of the Group’s reported results is included on pages 20 and 30.
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 15
+The Group presents “underlying earnings per share”, along with a reconciliation to reported
+earnings per share in Note 9 to the financial statements. The Group calculates underlying
+earnings per share, which is a non-GAAP measurement, by adjusting basic earnings per share
+to exclude the effects of the following (net of related tax):
+• goodwill/intangibles amortisation;
+• exceptional restructuring costs;
+• profits/(losses) on disposal of fixed assets; and
+• profits/(losses) on sale of subsidiaries and investments. 
+The Group believes that “underlying operating profit”, “underlying earnings” and “underlying
+earnings per share” provide additional information on underlying earnings trends to
+shareholders. These measures are used by the Group for internal performance analysis (see
+page 14) and incentive compensation arrangements for employees (see page 65). The term
+“underlying” is not a defined term under UK or US Generally Accepted Accounting Principles
+(GAAP), and may not therefore be comparable with similarly titled profit measurements
+reported by other companies. It is not intended to be a substitute for, or superior to, GAAP
+measurements of profit. See Group Profit and Loss Account on page 88.
+References to “free cash flow” refer to the amount of cash generated by the business after
+meeting all its obligations for interest, tax and dividends and after all capital investment
+excluding share sales or purchases by the Employee Trust. A reconciliation of free cash flow to
+cash flow from operating activities and associates is provided on page 17.
+The Group believes that the use of free cash flow provides shareholders with a measure of
+cash generation that focuses on the post tax cash flows generated from the operating
+activities of the business after deducting the costs of servicing of finance, and on-going 
+capital investment. This free cash flow can then be used to repay sources of finance, or invest 
+in new acquisitions.
+(b) Executive Summary
+Analysis of Results
+Reported
+Constant Currency#
+2003
+2002
+Growth %
+Growth %
+Growth %
+Excl. Acqn’s 
+& Disposals
+Turnover
+£m
+6,441
+5,298
++22
++22
++2
+Underlying Operating Profit
+£m
+1,052
+983
++7
++10
+–1
+– Goodwill/intangibles amortisation
+£m
+(129)
+(64)
+– Operating exceptional items
+£m
+(224)
+(53)
+Group Operating Profit 
+£m
+699
+866
+–19
+–13
+–11
+Profit Before Tax
+£m
+564
+830
+–32
+Underlying Profit Before Tax*
+£m
+922
+935
+–1
+Basic EPS
+p
+18.2
+27.4
+–34
+Underlying EPS*
+p
+32.0
+32.0
+–
++2
++2
+*Both underlying profit before tax and underlying earnings per share (EPS) include associates,
+exclude goodwill/intangibles amortisation and exceptional items (see Group profit and loss
+account on page 88 and page 16 for reconciliation of basic EPS to underlying EPS).
+#Constant currency growth excludes the impact of exchange rate movements during the year.
+
+16 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+(b) Executive Summary continued 
+Turnover in 2003 was £6,441 million. This was £1,143 million, or 22%, higher than in 2002.
+The net effect of exchange movements during the year was to decrease reported turnover 
+by £18 million. 
+The impact of acquisitions, net of disposals, increased turnover by £1,050 million. The most
+significant contributors to growth from acquisitions were Adams, Dandy, Kent and Apollinaris
+& Schweppes. Base business turnover grew 2% driven by the EMEA region, especially Cadbury
+Trebor Bassett.
+Underlying operating profit (operating profit before goodwill/intangibles amortisation 
+and exceptional items) was £1,052 million. This was £69 million or 7% higher than in 2002. 
+At constant currency the growth was 10%. The base business declined by 1% and the full-year
+impact of acquisitions, net of disposals, contributed 11% (£108 million) primarily from Adams
+and Apollinaris & Schweppes. Currency movements had a £25 million (3%) adverse impact on
+underlying operating profit with the US dollar weakness more than offsetting strength in the
+Euro and Australian dollar. See business segment performance analysis starting on page 24 for
+further explanation of these movements.
+Group operating profit was down £167 million (19%) compared to 2002. This was driven by
+higher goodwill/intangibles amortisation and exceptional restructuring costs, both of which
+increased as a result of the Adams acquisition.
+Reported profit before tax fell by 32% to £564 million reflecting higher operating exceptional
+costs, and goodwill/intangibles amortisation, as well as higher interest charges resulting from
+the increased level of debt following the acquisition of Adams, and other 2002 acquisitions.
+Basic earnings per share fell by 34% to 18.2 pence principally reflecting the increase in
+exceptional items and goodwill/intangibles amortisation arising on acquisitions.
+Underlying earnings per share (earnings before goodwill/intangibles amortisation and
+exceptional items) remained constant at 32.0 pence in reported currency. At constant
+currency, the base business grew underlying earnings per share by 2%. Acquisitions, net of
+disposals, diluted full year earnings per share by 0.1p (0.3%). 
+Earnings per Ordinary Share
+2003
+2002
+pence
+pence
+Basic earnings per share
+18.2
+27.4
+Goodwill/intangibles amortisation
+6.4
+3.2
+Operating exceptional items
+11.1
+2.6
+Non operating exceptional items
+0.3
+(0.6)
+Effect of tax on above items
+(4.0)
+(0.6)
+Underlying earnings per share
+32.0
+32.0
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 17
+The Group generated free cash flow (after dividend payments) of £172 million, a decrease of
+£143 million compared to 2002, due to the cash impact of higher restructuring charges, the
+costs of financing Adams and an increase in year end working capital. The working capital
+movement largely related to movements in cocoa prices and up front marketing payments in
+Americas Beverages.
+This reduction of free cash flow was in line with the Group’s expectations, as 2003 was
+expected to be a transitional year as the Group commenced the integration of Adams and 
+started the first year of the four year Fuel for Growth programme.
+(c) Sources of turnover and expenses
+Turnover is generated from the sale of branded confectionery products such as chocolate,
+sugar confectionery, gum and mints, and the sale of branded carbonated and non carbonated
+beverage products. Cash is usually generated in line with turnover and there are no significant
+time lags. 
+Direct operating expenses consisted mainly of raw materials, which for confectionery products
+are mainly cocoa, milk, sugar, various types of nuts and fruit, and packaging. The raw materials
+included in beverages are mainly high fructose corn syrup, water, flavourings and packaging.
+The other major direct cost is labour. Indirect operating costs include marketing, distribution,
+indirect labour, warehousing, sales force, innovation, IT and administrative costs.
+Cash receipts and payments are generally received, and made, in line with the related profit
+and loss account recognition. The main exceptions to this are: 
+• Cocoa futures where the cash is utilised over the life of the future, but the profit and loss
+charge is recorded when cocoa is sold in finished goods as cocoa purchases are accounted for
+as a hedge under UK GAAP.
+• Up front contractual payments in Americas Beverages, which are charged to the profit and
+loss account over the period of the supply contract.
+• Depreciation charges for capital expenditure, where the cash is utilised when the capital
+expenditure is made, and the depreciation is charged to the profit and loss account to match
+utilisation of the asset.
+(d) Industry wide and economic factors
+For a review of the above factors see pages 7 to 12 in the Description of Business section.
+Free Cash Flow
+2003
+2002
+2001
+£m
+£m
+£m
+Cash flow from operating activities and associates
+1,063
+1,109
+1,139
+Net capital expenditure (a)
+(285)
+(251)
+(233)
+Taxation, returns on investments and servicing of finance
+(372)
+(320)
+(295)
+Ordinary dividends
+(234)
+(223)
+(214)
+172
+315
+397
+(a) excluding sale or purchase of shares by the Employee Trust.
+Refer to Group Cash Flow Statement on page 92 for a reconciliation of free cash flow to cash
+outflow before use of liquid resources and financing.
+
+18 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+(e) Integration of Adams 
+In March 2003 the Group acquired the Adams business from Pfizer Inc. for £2.7 billion. Adams
+is a branded global confectionery manufacturer of gum and medicated sweets. The 2003
+accounts included 39 weeks of trading during which the business had underlying operating
+profit (operating profit before goodwill/intangibles amortisation and exceptional items) of
+£95 million on turnover of £865 million.
+Key highlights in respect of Adams are as follows:
+• Adams was slightly dilutive to 2003 underlying earnings, which was ahead of the acquisition
+case projections partly due to lower financing costs.
+• The growth engines in Latin America continued to perform well.
+• The performance of the base business is beginning to improve, notably through more stable
+gum share performances in the US and Canadian markets.
+• The Group is beginning to capture revenue synergies, particularly as Adams’ products are
+distributed through the existing routes to market in EMEA. 
+• The Adams integration programme is on track and the Group expects to deliver broadly in
+line with expectations in 2004. 
+(f) The Fuel for Growth programme
+In mid-2003, the Group began to implement a major four-year cost reduction initiative with
+the aim of cutting direct and indirect costs by £400 million per annum by 2007. Significant
+activities in 2003 included the coming together of the beverage businesses in North America,
+commercial and back office savings arising from the integration of Adams and confectionery
+supply chain optimisation in Europe. The Group realised gross cost savings, before
+reinvestment in growth related activities of £25 million in 2003 and expects to realise an
+additional gross cost saving of £75 million in 2004.
+This programme was the main driver of the increase in the charge for exceptional
+restructuring costs from £53 million in 2002 to £224 million in 2003.
+(g) Future trends
+Future turnover and operating profit results may be affected by certain trends affecting the
+principal product markets in which the Group operate and this includes the global challenge of
+rapidly rising obesity levels. Changing consumer preferences may affect growth rates in
+carbonated soft drinks and certain confectionery products, particularly in developed markets
+where the risks of obesity have a higher profile. The Group has sought to address this through
+continuing product innovation and diversification, including expansion in still and fruit-based
+beverages, diet or light drinks and waters. In confectionery, the Group has sought to expand its
+product range in sugar and functional confectionery products and chewing gum. The Group
+continues to expand its business operations in developing markets, which are viewed as having
+the potential for significant volume growth.
+A significant part of the Group’s business is conducted through licensing arrangements,
+notably with bottlers of its beverages products in the USA. There is also a greater
+concentration of its customer base around the world, generally due to the consolidation of
+retail trade. Changes in bottling arrangements, such as the termination of certain 7 UP
+licences in 2002 in the US, or pricing pressures from customers in countries with concentrated
+retail trade, could adversely impact the Group’s turnover or operating profits in particular
+market segments for a period of time.
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 19
+(h) Performance measurement
+From 1997 to 2002 the Group had three external performance targets as follows:
+• underlying earnings per share growth of at least 10% per annum at constant currency;
+• free cash flow per annum of £300 million (£150 million from 1997 to 2000); and
+• top quartile shareowner return against a range of other FMCG companies.
+However at the start of 2003 the Group stated publicly that these targets would not be met
+in 2003, since the year would be one of transition as the Group acquired and integrated
+Adams, which was expected to be earnings dilutive in 2003. 
+Going forward the Group remains committed to generating superior shareowner returns and
+in pursuit of this goal has set three external financial performance goals for the 2004 – 2007
+period. These are: 
+• turnover growth of between 3% and 5% per annum at constant currency; 
+• underlying operating margin growth (prior to associates, exceptional items and goodwill/
+intangibles amortisation) of between 50 and 75 basis points per annum at constant
+currency; and
+• free cash flow totalling £1.5 billion over the four year period.
+
+20 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Operating Review
+(a) 2003 Compared to 2002
+(i) Executive Summary
+The key highlights of 2003 were as follows:
+• Reported Group operating profit fell by 19%, reflecting increased goodwill/intangibles
+amortisation and exceptional restructuring costs;
+• Underlying operating profit increased 10% in constant currency, driven by acquisitions;
+• Stronger US carbonates performance in second half, led by Dr Pepper, after a difficult first half;
+• Record market share and profits at Cadbury Trebor Bassett;
+• Acquisition of Adams, with performance during the year being in line with the acquisition case;
+• Major organisational change completed following senior management restructuring; and
+• Fuel for Growth programme beginning to deliver.
+(ii) Review of 2003 Group Profit and Loss Account 
+1 Turnover
+Turnover in 2003 was £6,441 million, an increase of £1,143 million (22%) over turnover 
+of £5,298 million in 2002. The net effect of exchange movements during the year was 
+a decrease in reported turnover of £18 million (0%); this was because the weakening of the 
+US dollar offset the strengthening Euro, Australian and Canadian dollars. 
+Acquisitions, net of disposals, increased turnover by £1,050 million. The most significant
+contributors to growth from acquisitions were Adams (mainly in the Americas), Dandy and
+Kent in the EMEA region and Apollinaris & Schweppes in Europe Beverages. 
+Analysis of Results
+Base 
+Exchange
+Acquisitions/
+business
+2002
+effects
+disposals (a)
+growth
+2003
+£m
+£m
+£m
+£m
+£m
+Turnover – Continuing Operations
+5,298
+(18)
+1,050
+111
+6,441
+Change %
+–
+20
+2
+22
+Underlying operating profit (b)
+Americas Beverages
+585
+(50)
+–
+(3)
+532
+Americas Confectionery
+15
+(1)
+83
+(2)
+95
+EMEA
+280
+6
+11
+11
+308
+Europe Beverages
+104
+11
+7
+(2)
+120
+Asia Pacific
+114
+9
+15
+(10)
+128
+Central 
+(115)
+–
+(8)
+(8)
+(131)
+Underlying operating profit 
+983
+(25)
+108
+(14)
+1,052
+Change %
+(3)
+11
+(1)
+7
+Goodwill/intangibles amortisation
+(64)
+2
+(67)
+–
+(129)
+Operating exceptional items
+(53)
+(1)
+(74)
+(96)
+(224)
+Group operating profit
+866
+(24)
+(33)
+(110)
+699
+Change %
+(2)
+(4)
+(13)
+(19)
+Underlying earnings per share (b)
+32.0
+(0.6)
+(0.1)
+0.7
+32.0
+(a) Includes impact of acquisitions in the first 12 months of ownership, and disposals in the last
+12 months of ownership.
+(b) Both underlying profit before tax and underlying earnings per share (EPS) include
+associates, but exclude goodwill/intangibles amortisation and exceptional items.
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 21
+Base business turnover grew 2% driven by the EMEA region, especially Cadbury Trebor Bassett.
+2 Group operating profit 
+Group operating profit excluding associates was down £167 million (19%) to £699 million
+compared to 2002. This was driven by higher goodwill/intangibles amortisation and
+exceptional restructuring costs, both of which increased as a result of the Adams acquisition.
+Underlying operating profit and underlying operating margin
+Underlying operating profit (operating profit before goodwill/intangibles amortisation and
+exceptional items) in 2003 was up £69 million or 7% to £1,052 million. Exchange rate
+movements had a £25 million (3%) adverse impact on underlying operating profits, with the
+US dollar weakness more than offsetting strength in the Euro and Australian dollar. There 
+was a greater impact of exchange on underlying operating profit than turnover as the Group
+generated higher profits in the currencies that have weakened during the year compared to
+those that have strengthened.
+At constant currency growth in underlying operating profit was 10%. The base business
+declined by 1% and acquisitions, net of disposals, contributed 11% (£108 million). The main
+contributions to the acquisition led growth were Adams and Apollinaris & Schweppes.
+The final quarter saw a broad based improvement in performance with all of the key
+businesses having a stronger finish to the year. The US carbonates business strengthened
+through the second half, led by the flagship brand Dr Pepper after a difficult first half. Despite
+the hot summer, Cadbury Trebor Bassett delivered record turnover, underlying operating profit
+and market share following a good Christmas and the confectionery and beverage operations
+in Australia recovered strongly in the second half after a slow start to the year.
+Underlying operating margins fell from 18.5% to 16.3% in part reflecting lower margins on
+newly acquired businesses, especially Adams for which the underlying operating margin was
+11% in the 9 months of ownership in 2003. Excluding acquisitions, underlying operating
+margins fell by one percentage point to 17.5%, with the decline due to higher employee and IT
+costs, weak first half results in Asia Pacific and Americas Confectionery and the impact of hot
+weather in Europe on confectionery sales.
+It is expected that growth in underlying operating profit in the business in 2004 is likely to be
+tempered by some above inflation cost increases in areas such as raw materials, pensions,
+healthcare and insurance and a higher depreciation charge relating to the installation of new IT
+systems. The Group expects it will deliver performance in 2004 within its financial goal ranges
+of turnover growth of 3% – 5% at constant currency, and underlying operating margin
+increases of 50 – 75 basis points at constant currency.
+Marketing
+Total marketing expenditure in 2003 was £702 million, an increase of 28% over 2002 
+(£547 million) and an increase of 30% at constant exchange rates. This represents a marketing
+to turnover ratio of 10.9% compared to 10.3% in 2002, with the increase being due to the
+acquisition of Adams, which had a higher marketing to turnover ratio. 
+Prior to acquisitions, the marketing to turnover ratio was 9.9%, with the year-on-year
+reduction reflecting the combination of exchange rate movements and lower spend during
+periods of unfavourable weather conditions in Americas Beverages and EMEA.
+
+22 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Operating exceptional items
+Summary
+In 2003 the Group undertook a significant reorganisation of the senior management and
+operational structure and commenced the execution of the Fuel for Growth programme, a key
+part of which is fully integrating Adams. These factors contributed to an increase in operating
+exceptional items relating to restructuring activities from £53 million in 2002 to £224 million
+in 2003. The 2003 charge was broken down as follows:
+Of this total charge of £224 million, £115 million was redundancy related and £49 million 
+was asset write offs. The remaining costs consisted of external consultants, site closure costs,
+provisions for onerous leases, relocation costs and contract termination payments.
+The Group expects that exceptional costs relating to restructuring are likely to fall by around
+one third in 2004. This will be below the charge for 2003 but significantly above prior years
+as the Group will continue to incur exceptional restructuring costs related to the integration
+of Adams, and the continuation of the four year Fuel for Growth programme.
+Regional analysis
+More detailed information on the exceptional restructuring activities in each region is provided
+in the business segments performance section from pages 24 to 29. The table below details
+the regional analysis of exceptional restructuring costs. 
+Goodwill/intangibles amortisation
+Goodwill/intangibles amortisation increased from £64 million to £129 million. This was driven
+by the charge for nine months of the non-brand element of the Adams intangibles, and the
+effect of a full year charge for the 2002 acquisitions of Kent, Nantucket Nectars, Dandy and
+Apollinaris & Schweppes.
+2003
+£m
+Integrating Adams 
+70
+Integration of other acquisitions from 2001 and 2002
+27
+Other Fuel for Growth projects in the base business
+65
+Total Fuel for Growth
+162
+Senior management reorganisation/other
+22
+Write down of IT assets
+40
+Total
+224
+Regional analysis
+2003
+2002
+£m
+£m
+Americas Beverages
+26
+6
+Americas Confectionery
+24
+–
+EMEA
+71
+17
+Europe Beverages
+19
+23
+Asia Pacific
+18
+5
+158
+51
+Central
+66
+2
+224
+53
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 23
+3 Share of Operating Profit in Associates
+In 2003 the share of operating profit in associates decreased by £7 million to £51 million. This
+was a result of the disposal of 25% of the Group’s share of Camelot Group plc, the acquisition
+of 100% ownership of Apollinaris & Schweppes (previously accounted for as a 28% owned
+associate), exchange losses related to the US dollar, and the weaker performance of DPSUBG
+in the US Beverages market. There was a strong performance from Cadbury Nigeria and other
+smaller associates. 
+4 Interest
+In 2003 the net interest expense arising in Group companies increased by £75 million to
+£181 million, principally as a result of the interest charges on the debt used for the Group’s
+acquisition of Adams in March 2003 and the full year effect of the increased debt related to
+the Group’s acquisitions in 2002.
+The Group’s share of associate interest fell £5 million from 2002 to £15 million, due to lower
+interest rates and the effects of a weaker US dollar on DPSUBG. Overall interest cover in
+2003 fell to 4.1 times from 8.7 times. 
+5 Taxation
+The Group’s reported tax rate in 2003 remained constant at 30.7%. 
+The tax rate on underlying profit before tax was 27.5% as compared to 28.7% in 2002. 
+The tax rate was impacted by the settlement of some prior year tax issues with the relevant tax
+authorities. The Group expects this rate to be broadly sustainable for 2004.
+6 Minority Interests
+Profit attributable to equity and non-equity minority interests in 2003 of £25 million was 
+£2 million lower than 2002. This reduction was as a result of exchange rate movements on the
+dividends attached to the Group’s preferred share securities, which were issued in US dollars. 
+7 Dividends
+The Board proposed a final dividend of 8.35 pence, up from 8.0 pence in 2002, bringing the
+total dividend for the year to 12.0 pence. This represents a 4% increase on 2002 and
+underlying dividend cover of 2.7 times. Further dividend information for shareholders is given
+in Additional Information for Shareowners on page 164.
+8 Earnings per share
+Basic earnings per share (after goodwill/intangibles amortisation and exceptional items) fell by
+34% to 18.2 pence principally reflecting the increase in exceptional restructuring costs,
+goodwill/intangibles amortisation arising on acquisitions and higher interest costs.
+Underlying earnings per share (before goodwill/intangibles and exceptional items) remained
+constant at 32.0 pence at reported exchange rates. At constant exchange rates the base
+business grew underlying earnings per share by 2%. Acquisitions net of disposals diluted full
+year earnings per share by 0.1p or 0.3%. 
+9 Acquisitions and Disposals
+On 30 March 2003 the Group acquired the Adams Confectionery business from Pfizer Inc. for
+total consideration of £2.7 billion. Adams is a branded global confectionery manufacturer of
+gum and medicated sweets.
+The Group also acquired The Natural Confectionery Company, an Australian confectionery
+business for £31 million, and completed two smaller acquisitions for £13 million.
+£2,468 million of goodwill and intangible assets arose on acquisitions during 2003.
+The only disposal during the year was the sale of Bouquet d’Or, a French confectionery business.
+
+24 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+10 Effect of exchange rates and inflation on reported results for 2003
+The Group’s reported results have been affected by changes in the exchange rates used to
+translate the results of non-UK operations. In 2003 compared with 2002, the biggest
+exchange rate impact on the Group’s results was the 9% weakening of the US dollar followed
+by the weakening Mexican Peso, which fell by 22%. The weakness in the US dollar was
+partially offset by the Euro (up 9%), the Canadian dollar (up 3%), the Australian dollar (up 8%),
+and the South African rand (up 21%). 
+Overall the impact of exchange rate movements on the Group was adverse and therefore
+turnover and underlying operating profit were £18 million, and £25 million lower,
+respectively, than would have been the case had the exchange rates prevailing during 2002
+been applied. There was a greater impact on underlying operating profit than turnover as the
+Group generated higher profits in the currencies that have weakened during the year
+compared to those that have strengthened.
+General price inflation in countries where the Group has its most significant operations
+remained at a low level throughout the year and in general terms was within the 1% to 
+3% range. In certain developing markets, notably Venezuela, Turkey, Brazil, Russia and
+Argentina, the rate of inflation was significantly higher than this range, but the impact was not
+material to the Group results.
+(iii) 2003 Compared to 2002 – Business segments performance
+Americas Beverages
+The results of Americas Beverages in 2003 were significantly impacted by:
+• a challenging US soft drinks market due to the combination of unseasonably cold, wet
+weather, difficult economic conditions and changing consumer demand;
+• the transfer of around 30% of 7 UP volumes into a new distribution system;
+• an 8% decline in Dr Pepper fountain and food service volumes in the first half due to
+contract issues with a major customer; and
+• a weak second half performance from the non-carbonates portfolio.
+After a number of years of strong performance, non-carbonates had a mixed year. Demand in
+the core categories was weak, particularly in the Northeast US, which is Snapple’s heartland,
+as turnover in the high margin convenience channel was adversely impacted by the cold
+summer. In addition a decision was taken to reduce stock levels in Snapple’s wholesale network
+in the third quarter. 
+The performance of the carbonated soft drinks portfolio improved steadily throughout the
+year. The improved performance was led by Dr Pepper and was the result of new marketing
+programmes, better bottler execution, greater focus on diet products and a turnaround in the
+important fountain business. Carbonates volumes were up 1% in the fourth quarter excluding
+the impact of the 7 UP transfers. There was also strong growth from the diet portfolio, which
+grew by 9% during the year. 
+Full Year Results (£m)
+Base 
+Acquisitions/
+Exchange
+2002
+Business
+Disposals
+Effects
+2003
+Turnover
+1,982
+(3)
+9
+(174)
+1,814
+–%
+–%
+(8%)
+(8%)
+Underlying Operating Profit
+585
+(3)
+–
+(50)
+532
+–%
+–%
+(9%)
+(9%)
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 25
+Underlying operating margins in the second half were impacted by adverse product mix in the
+non-carbonate business, the costs of preparing Americas Beverages for a major new IT system
+in 2004, and continued inflation in employee and raw material costs. 
+The coming together of the three businesses in North America – Dr Pepper/Seven Up, Mott’s
+and Snapple – into a cohesive refreshment beverage operation was significantly advanced by
+the year end with cost savings generated through the consolidation of commercial and back
+office activities. 
+Outside of underlying operating profit were operating exceptional costs of £26 million.
+These consisted of £18 million for projects under the Fuel for Growth programme related to
+the coming together of the three existing beverage companies, and £6 million associated with
+the senior management re-organisation. Included within the £26 million were £14 million of
+redundancy costs with the other costs consisting of asset write offs, warehouse relocation, and
+external consulting.
+Americas Confectionery
+The underlying operating profit (operating profit before goodwill/intangibles amortisation 
+and exceptional items) decline before acquisitions reflected a difficult first half in the Canadian
+business. Second half profits improved significantly as the business focused on the more
+profitable elements of its portfolio. Stani in Argentina continued to perform strongly.
+The initial integration of Adams into the region took place smoothly, and the major
+achievements during the year were: 
+• the creation of the new regional management structure and team;
+• the integration of commercial activities in the US, Canada, Argentina and Mexico;
+• the transfer of the Latin American operations onto new Cadbury IT systems. 
+The businesses overall performed in line with expectations with momentum improving in the
+second half. This was driven by: 
+• successful new product development and brand relaunches, notably Dentyne Fire in the US
+and Trident White in Canada;
+• Adams Mexico, which maintained strong turnover and profit momentum throughout the
+year; and
+• the Halls brand, which delivered strong results in nearly all markets.
+Outside of underlying operating profit were operating exceptional costs of £24 million. 
+These reflect the costs of integrating Adams into the Cadbury businesses especially in Canada
+(£8 million), USA (£5 million), and Brazil (£3 million) where the closures of the Avenida factory
+has been announced. The remaining costs related to Adams integration projects in Argentina,
+Colombia, and Mexico, and the senior management integration.
+Full Year Results (£m)
+Base 
+Acquisitions/
+Exchange
+2002
+Business
+Disposals
+Effects
+2003
+Turnover
+233
+3
+638
+(3)
+871
+1%
+274%
+(1%)
+274%
+Underlying Operating Profit
+15
+(2)
+83
+(1)
+95
+13%
+553%
+(7%)
+533%
+
+26 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Europe, Middle East and Africa (EMEA) 
+EMEA’s base business reported another good result in a year which saw some of the hottest
+summer temperatures on record in Western Europe. The hot weather adversely impacted
+volumes, particularly in the UK, Ireland and France reducing turnover by an estimated 
+£15 million at least.
+Underlying operating margins, particularly during the second half of the year were negatively
+impacted by higher costs relating to the major relaunch of Cadbury Dairy Milk in the UK and
+raw material inflation.
+There were some good performances in the region’s biggest businesses:
+Cadbury Trebor Bassett maintained the strong momentum seen in 2002 as it:
+• generated record turnover (up 7%), and underlying operating profits;
+• attained record market share with a year end confectionery market share of 30.1%, an
+increase of 40 basis points on 2002. 
+Key drivers of this strong performance by Cadbury Trebor Bassett were: 
+• strong Easter and Christmas turnover;
+• the successful relaunch of the Cadbury Dairy Milk chocolate range, which increased turnover
+by 13% against last year;
+• better than expected results from the Adams business driven by the Halls brand.
+In France, the business regained leadership in chewing gum, reflecting focus on the major
+Hollywood brand including the launch of new sugar-free products. Moulded chocolate share
+also grew, driven by the relaunch of Poulain.
+Elsewhere the businesses in Africa delivered strong profit performances, led by South Africa
+and Egypt with Cadbury ranges tailored to key local price points continuing to drive growth in
+the region.
+The Russian business was restructured in the first half with the integration of Dandy. While
+trading conditions remained challenging, performance improved significantly in the second half. 
+The Adams businesses in the region were integrated rapidly with full business consolidation
+taking place in the UK, Ireland, Poland, Greece, Portugal, Lebanon and South Africa. The
+Spanish business integration is expected to be fully complete by the end of the first quarter of
+2004. Adams products were being sold into new outlets and markets via Cadbury distribution
+networks in the UK, Ireland, Russia, Denmark and Nigeria. Overall, the profit contribution from
+the Adams’ operations exceeded the acquisition plan. 
+Full Year Results (£m)
+Base 
+Acquisitions/
+Exchange
+2002
+Business
+Disposals
+Effects
+2003
+Turnover
+1,787
+71
+205
+54
+2,117
+4%
+11%
+3%
+18%
+Underlying Operating Profit
+280
+11
+11
+6
+308
+4%
+4%
+2%
+10%
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 27
+Outside of underlying operating profit were operating exceptional costs of £71 million,
+which reflected a number of Fuel for Growth programmes.
+The largest of these was within Cadbury Trebor Basset in the UK (£36 million). These costs
+included the announced closure of factories in Manchester and Chesterfield, as well as the
+integration of the Adams sales force and a redundancy programme in the ongoing operations.
+£34 million of these costs were redundancy related.
+Other exceptional restructuring activities included: 
+• redundancies following Adams integration in Spain (£9 million);
+• redundancies and asset write offs as a result of manufacturing reconfiguration in Ireland 
+(£7 million);
+• factory closure, and Adams integration related redundancies, in France (£4 million);
+• Dandy integration redundancies and relocation costs in Denmark and Russia (£5 million);
+• Adams integration projects in Portugal, Italy, Switzerland, Greece, Russia, South Africa and
+Egypt with total costs of £8 million.
+Europe Beverages
+Europe Beverages had a slow start to the year in markets which were generally weak.
+Performance in the second half in all the key businesses was boosted by the hot summer,
+particularly in France, Spain and Germany. However, profit performance was impacted by the
+cost of contracting out production to meet demand in the peak summer months.
+There were strong performances from Schweppes across the region, particularly in France 
+and Spain where new packaging boosted sales growth in the hotel and restaurant trade. 
+In France, the diet carbonates portfolio outperformed a segment, which was growing at 30%
+in 2003, driven by Orangina, Schweppes Agrum and Schweppes Lemon.
+Apollinaris & Schweppes continued to progress well, outperforming a market which was
+severely affected by the German government’s introduction of mandatory deposits on 
+non-returnable packaging. Volumes were ahead of 2002 and the business is investing in 
+extra returnable capacity to satisfy strong demand.
+In France, the sales and administration functions of Schweppes and Orangina were merged
+and a factory in Fergesheim closed. In February 2004 the Group reached an agreement with
+San Benedetto to enlarge the manufacturing arrangement to include the principal production
+facilities acquired as part of the Orangina transaction. In Spain, the Logrono facility was closed
+with production transferring to Toledo. 
+Outside of underlying operating profit were operating exceptional costs of £19 million, which
+mainly included:
+• redundancies associated with the integration of Orangina into Schweppes France (£9 million);
+• costs associated with the Logroño factory closure and commercial integration projects in
+Spain (£8 million).
+Full Year Results (£m)
+Base 
+Acquisitions/
+Exchange
+2002
+Business
+Disposals
+Effects
+2003
+Turnover
+548
+14
+77
+53
+692
+3%
+14%
+9%
+26%
+Underlying Operating Profit
+104
+(2)
+7
+11
+120
+(2%)
+7%
+10%
+15%
+
+28 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Asia Pacific
+The fall in underlying operating profits (operating profit before goodwill/intangibles
+amortisation and exceptional items) before acquisitions reflected first half issues where a
+combination of factors adversely impacted results. These included: 
+• trade destocking in the first quarter;
+• the impact of raw material price increases on the Australian confectionery business;
+• disruption in the food and beverage business following a difficult IT implementation at the
+end of 2002.
+The business recovered strongly in the second half driven by improvements in Australian
+confectionery and the food and beverage operations. The Australian confectionery business
+extended market leadership position with record second half turnover, reflecting strong
+performances from core chocolate brands and new product development.
+The food and beverage business benefited from a steady recovery in its impulse account base
+and reinstated promotional activity in the grocery channel. This saw year-on-year soft drink
+share gains. 
+In Asia, the business in China had another difficult year recording losses of £6 million, a modest
+reduction on the losses incurred in 2002. In India, the business had a strong year until the
+fourth quarter when it was hit by the escalation of a minor in-store infestation problem. 
+The business is recovering well but some adverse impact is expected to continue into the first
+quarter of 2004. 
+The newly acquired Adams businesses in Thailand and Japan delivered strong results and steady
+market share increases, underpinned by new product launches in Japan and the continued
+success of Trident and Dentyne in Thailand. In Japan there was a healthy increase in underlying
+operating margins. 
+Outside of underlying operating profit were operating exceptional costs of £18 million. 
+These mainly included the following: 
+• Fuel for Growth redundancies programmes in Australia (£6 million);
+• integration of the Adams business in Japan, Thailand and India (£3 million);
+• integration of smaller acquisitions in the Australian business (£3 million);
+• write off of IT assets that are not expected to be used in the foreseeable future as a result 
+of the Group’s focus on Fuel for Growth and reducing the complexity of new systems 
+(£3 million). 
+Full Year Results (£m)
+Base 
+Acquisitions/
+Exchange
+2002
+Business
+Disposals
+Effects
+2003
+Turnover
+738
+26
+121
+52
+937
+4%
+16%
+7%
+27%
+Underlying Operating Profit
+114
+(10)
+15
+9
+128
+(9%)
+13%
+8%
+12%
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 29
+Central
+Central costs rose to £131 million, compared with £115 million in 2002, due to:
+• the costs of strengthening the global commercial and supply chain functions;
+• some increase in central resources to reflect the increased scale of the Group;
+• an element of one-time central Adams integration costs. 
+Outside of underlying operating profit were operating exceptional costs of £66 million. 
+Of this total £37 million related to the write off of IT assets, which are unlikely to be used in
+the foreseeable future. The write off reflects the Group’s decision to focus on Fuel for Growth
+initiatives and reducing the complexity of the new IT systems in light of the scale of the
+Group’s agenda going forward. Further exceptional restructuring costs included £24 million
+for consultants fees to advise on the integration of Adams, and the implementation of the 
+Fuel for Growth programme.
+
+30 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+(b) 2002 Compared to 2001
+(i) Executive summary
+The key highlights of 2002 were as follows:
+• reported Group operating profit increased by 4%;
+• underlying operating profit (before goodwill/intangibles amortisation and exceptional items)
+increased 4% in the base business in constant currency;
+• strong growth from confectionery operations with volumes up 3%;
+• excellent results from Cadbury Trebor Bassett with volumes up 6%;
+• solid beverage performance driven by efficiency improvements and acquisitions;
+• acquisitions continued to strengthen both business streams; and
+• free cash flow of £315 million. 
+(ii) Review of 2002 Group Profit and Loss Account 
+1 Turnover
+Turnover in 2002 was £5,298 million, an increase of £338 million (7%), from turnover of
+£4,960 million in 2001. The net effect of exchange movements during the year was a
+decrease in reported turnover by £179 million or 3%. The biggest contributor to this exchange
+movement was the weakening of the US dollar against sterling. 
+The full year impact of prior year and current year acquisitions, net of disposals, was 
+£364 million. This increase was driven mainly by Orangina, ReaLemon, Kent and Dandy.
+Base business turnover grew £153 million (3%) driven by Cadbury Trebor Bassett in the UK
+and some of the emerging markets in Africa.
+Analysis of Results
+Base
+Exchange
+Acquisitions/
+business
+2001
+effects
+disposals (a)
+growth
+2002
+£m
+£m
+£m
+£m
+£m
+Turnover – Continuing Operations
+4,960
+(179)
+364
+153
+5,298
+Change %
+(3)
+7
+3
+7
+Underlying operating profit (b)
+Americas Beverages
+566
+(26)
+18
+27
+585
+Americas Confectionery
+38
+(4)
+–
+(19)
+15
+EMEA 
+233
+(5)
+11
+41
+280
+Europe Beverages
+70
+1
+20
+13
+104
+Asia Pacific
+124
+–
+(1)
+(9)
+114
+Central
+(101)
+–
+–
+(14)
+(115)
+Underlying operating profit 
+930
+(34)
+48
+39
+983
+Change %
+(3)
+5
+4
+6
+Goodwill/intangibles amortisation
+(46)
+–
+(18)
+–
+(64)
+Operating exceptional items
+(53)
+–
+–
+–
+(53)
+Group operating profit
+831
+(34)
+30
+39
+866
+Change %
+(5)
+4
+5
+4
+Underlying earnings per share (b)
+30.0
+(1.2)
+0.6
+2.6
+32.0
+(a) Includes impact of acquisitions in the first 12 months of ownership, and disposals in the last
+12 months of ownership.
+(b) Both underlying profit before tax and underlying earnings per share (EPS) include
+associates, but exclude goodwill/intangibles amortisation and exceptional items.
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 31
+2 Group Operating Profit
+Group operating profit excluding associates was up £35 million (4%) to £866 million
+compared to 2001. This was driven by a £53 million increase in underlying operating profit
+offset by an £18 million increase in goodwill/intangibles amortisation, which was as a result of
+the Group’s acquisition programme in 2001 and 2002.
+Underlying operating profit and underlying operating margin
+Underlying operating profit (operating profit before goodwill/intangibles amortisation 
+and exceptional items) in 2002 was £983 million, an increase of £53 million (6%) from 
+£930 million in 2001. The net impact of exchange rate movements was a decrease of
+£34 million or 3%. Acquisitions, net of disposals, contributed £48 million or 5% against last year. 
+Underlying operating profit in the base business increased by £39 million (or 4%) against last
+year. This increase was driven by the solid performance in Americas Beverages and strong
+growth in EMEA (particularly Cadbury Trebor Bassett), Asia Pacific confectionery and several
+emerging markets.
+The Group’s overall underlying operating margin was 18.5% in 2002, which was below the
+2001 underlying operating margin of 18.8%, due to the increasing proportion of recently
+acquired non-franchise businesses. Excluding these recently acquired businesses the base
+business underlying operating margin would have been 19.0% (franchise businesses, such as 
+Dr Pepper/Seven Up, generally have higher underlying operating margins than non franchise
+businesses).
+Marketing
+Total marketing expenditure in 2002 was £547 million (2001: £505 million); at constant
+exchange rates this was an increase of 12% over total marketing spend in 2001. The Group’s
+marketing to turnover ratio increased to 10.3% (2001: 10.2%), the sixth consecutive year of
+increase in this key indicator of marketing investment, despite the continuing acquisition of
+lower marketing to turnover ratio businesses. 
+Operating exceptional items
+The 2002 results included £53 million (2001: £53 million) in expenditure on operating
+exceptionals relating to restructuring activities, £42 million of which related to integrating
+acquired businesses into the Group and £11 million of which related to the ongoing business.
+The main acquisition integration restructuring schemes during 2002 were: 
+• the integration of Orangina into Schweppes France (£13 million);
+• the integration of La Casera into Schweppes Spain (£10 million); and
+• the integration of Hollywood into Cadbury France (£10 million).
+The costs of these three restructuring schemes were mainly redundancy related. 
+The costs of the other acquisition restructuring schemes were:
+• the integration of Nantucket into Snapple which were a mixture of redundancy and
+production transfer costs (£5 million); and
+• acquisition related restructuring projects in respect of the Lion Nathan, Mother Earth, and
+Dandy acquisitions (£4 million).
+The £11 million of restructuring in the ongoing business related mainly to redundancy costs 
+in certain operations. Included within the total restructuring charge of £53 million were 
+£38 million of redundancy costs.
+
+32 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Goodwill/intangibles amortisation
+Goodwill/intangibles amortisation has increased from £46 million to £64 million. This was
+driven by the amortisation charge for the 2002 acquisitions of Cadbury India minority, Kent,
+Nantucket Nectars, Dandy and Apollinaris & Schweppes, as well as a full year effect of the
+2001 acquisitions of La Casera, ReaLemon/ReaLime and Orangina.
+3 Share of Operating Profit in Associates
+In 2002 the share of operating profit in associates increased by £1 million to £58 million. 
+This was the result of a good performance from Cadbury Nigeria, and consistent results from
+Camelot Group plc and DPSUBG.
+4 Interest
+The overall interest charge for the Group in 2002 remained the same as 2001 at £106
+million. This consisted of the interest charge arising in Group companies, and the Group’s share
+of interest in associates.
+In 2002 the net interest charge arising in Group companies increased slightly by £3 million to
+£86 million. This reflected the increased borrowings as a result of the Group’s ongoing
+acquisition programme, mitigated by falls in global interest rates. This increased Group charge
+was offset by a fall in the Group’s share of associate interest, which fell by £3 million to 
+£20 million as a result of exchange rate movements. Overall interest cover rose slightly from
+8.4 times in 2001 to 8.7 times in 2002.
+5 Taxation
+The Group’s reported tax rate increased from 29.6% in 2001 to 30.7% in 2002 due to the
+higher level of goodwill/intangibles amortisation and the higher tax rate on disposals.
+The tax rate on underlying profit before tax was consistent with 2001 at 28.7%. 
+6 Minority Interests
+Profit attributable to equity and non-equity minority interests in 2002 of £27 million was 
+£3 million lower than 2001. This was a result of the purchase of the major share of the
+Cadbury India minority, partially offset by the 35% minority interest in the Turkish business,
+Kent, acquired in 2002.
+7 Dividends
+The total dividend for 2002 was 11.5 pence, a 5% increase on 2001 and represented
+underlying dividend cover of 2.8 times. 
+8 Earnings per Share
+Basic earnings per share (after goodwill/intangibles amortisation and exceptional items)
+increased by 1% to 27.4 pence reflecting the increase in goodwill/intangibles amortisation
+being offset by improved underlying business performance.
+Underlying earnings per share (before goodwill/intangibles amortisation and exceptional
+items) increased by 7% to 32.0 pence at reported currency rates. At constant currency the 
+base business grew underlying earnings per share by 11%. Acquisitions net of disposals diluted
+full year earnings per share by 0.6p (2%). 
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 33
+9 Acquisitions and Disposals
+The Group continued to acquire businesses in 2002. The largest of these acquisitions was
+Dandy, a Danish chewing gum company with operations in Denmark, Scandinavia, the 
+Benelux Countries and Russia. The Group completed this acquisition in September 2002 for
+£222 million.
+There were four other large acquisitions during the year:
+Squirt, a Mexican soft drinks brand in February 2002; a 65% equity share in Kent, a Turkish
+sugar confectionery company for £70 million in May 2002; Nantucket Allserve, Inc, a US
+premium beverage company in May 2002; and the remaining 72% of Apollinaris & Schweppes,
+the Group’s German beverage associate, for £115 million in November 2002.
+The Group also increased its shareholding in two existing Group companies. The Group
+purchased 44% of the outstanding shares of Cadbury India throughout the year for 
+£111 million, which increased the Group’s ownership to over 94% at the end of 2002, this
+had increased to nearly 96% by the end of 2003. The Group also acquired a further 6% of its
+associate, Cadbury Nigeria. The Group now owns 46% of Cadbury Nigeria.
+Overall £518 million of goodwill and intangible assets arose on acquisitions during the year.
+The disposals during the year were beverage brands in Indonesia and 25% of the Group’s
+holding in Camelot Group plc, to reduce the overall Group ownership to 20%. The profit on
+disposals was £3 million.
+10 Effect of Exchange Rates and Inflation on Reported Results for 2002
+The Group’s reported results have been affected by changes in the exchange rates used to
+translate the results of non-UK operations. In 2002 compared with 2001, the biggest
+exchange rate impact on the Group’s results was the 4% weakening of the US dollar. The
+Canadian dollar also weakened 5%, the South African rand by 26%, and the Mexican peso by
+7%. These were very slightly offset by the 1% improvement in the value of the euro. Overall
+the impact of exchange rate movements on the Group was adverse and therefore turnover
+and underlying operating profit were £179 million, and £34 million lower respectively, than
+would have been the case had the exchange rates prevailing during 2001 been applied.
+(iii) 2002 Compared to 2001 – Business segments performance
+Americas Beverages
+Volumes within North America increased by 6% driven by growth in still drinks, innovation in
+carbonated soft drinks (primarily Red Fusion from Dr Pepper) and acquisitions. Base business
+volumes were flat with the second half seeing a modest increase following a 0.6% decline in
+the first half of the year. The base business volume performance was adversely impacted by the
+termination of certain of Dr Pepper/Seven Up’s distribution arrangements, which primarily
+affected 7 UP and Hawaiian Punch during the year. Excluding the impact of these
+terminations, it is estimated that like-for-like volume in North America would have been
+around 1% higher in 2002.
+Full Year Results (£m)
+Base 
+Acquisitions/
+Exchange
+2001
+Business
+Disposals
+Effects
+2002
+Turnover
+1,904
+48
+117
+(87)
+1,982
+3%
+6%
+(5%)
+4%
+Underlying Operating Profit
+566
+27
+18
+(26)
+585
+5%
+3%
+(5%)
+3%
+
+34 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Americas Beverages continued
+After a slow start to the year, Dr Pepper volumes improved as the year progressed, benefiting
+both from the implementation of the “volume impact programme” which drove incremental
+profit and volume through more focused and innovative brand marketing programmes and the
+launch of Red Fusion in the third quarter. Overall, Dr Pepper volumes for the year were flat. 
+7 UP volumes fell 7% due to continued weakness in the lemon-lime category, bottling
+transfers and intense competition. In the fourth quarter, dnL was launched with encouraging 
+initial results. The still drinks portfolio in North America continued to show growth (up 4.4%)
+with strong performances from Hawaiian Punch through Mott’s (up 26%) and from Clamato 
+(up 8%). Core brand Snapple improved through the year with full year volumes up 3.5%.
+In Mexico the acquisition of Squirt contributed to another excellent year with strong growth in
+volumes, turnover and profits.
+Americas Confectionery
+2002 was a challenging year for the Americas Confectionery region with significant shortfalls
+seen in the Canadian and Argentinean businesses.
+In the US, while Jaret’s turnover grew by 1%, underlying operating margins fell as result of
+higher trade investment and marketing investment. In Canada, Cadbury Trebor Allan’s (CTAI)
+volumes fell 7% as a result of significant destocking in the trade during the year, most notably
+in the last quarter. However, sales by retailers to consumers were ahead year-on-year and 
+CTAI gained share in both chocolate and sugar. Together, profits from Jaret and CTAI were 
+£12 million lower year-on-year.
+In Argentina, the economic crisis led to a 13% shortfall in volumes and a halving of underlying
+operating profits in local currency. However, the business performed ahead of expectation for
+the year as a whole and remained in profit.
+Full Year Results (£m)
+Base 
+Acquisitions/
+Exchange
+2001
+Business
+Disposals
+Effects
+2002
+Turnover
+292
+(1)
+–
+(58)
+233
+–%
+–%
+(20%)
+(20%)
+Underlying Operating Profit
+38
+(19)
+–
+(4)
+15
+(50%)
+–%
+(11%)
+(61%)
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 35
+EMEA
+Overall performance of the region benefited from the major investments made in growth and
+efficiency initiatives in recent years. The Group saw strong results from the key markets in the
+UK, France, Poland and Russia and recovery in the smaller markets, notably Spain.
+Cadbury Trebor Bassett in the UK had an excellent year with performance exceeding
+expectation. Branded volumes grew by 6% with strong growth in chocolate led by moulded
+and a recovery in sugar volumes in the second half. Marketing investment was 10% higher with
+spend focused on a fewer number of core lines and the highly successful sponsorship of the
+Commonwealth Games. The business ended the year with a strong Christmas.
+Elsewhere in Europe, France benefited from continued growth in gum, a recovery in its
+chocolate business and the integration of the previously separate gum, sugar and chocolate
+commercial functions. Cadbury Wedel in Poland produced good results in a difficult market
+through positive movements in price and mix and efficiency gains. Russia made a modest profit
+for the full year.
+In South Africa, the turnaround seen in the confectionery business continued, driven by
+recovery in the sugar business. The launch of a low cost range of moulded Cadbury count lines
+in Egypt contributed to double-digit turnover and underlying operating profit growth.
+In May the acquisition of a majority equity interest in Kent was completed for £70 million. Kent
+is the leading sugar confectionery business in Turkey and profits were in line with expectations.
+In September the acquisition was completed of Dandy in Denmark, the number two gum
+business in Europe. The integration of Dandy into the Group proceeded as planned.
+Europe Beverages
+Recent acquisitions were a significant contributor to the increase in overall turnover and 
+underlying operating profit, notably Orangina in France and La Casera in Spain.
+Base business turnover was flat. This resulted from unseasonably poor summer weather in
+Southern Europe, while efficiency gains in France led to a 19% increase in underlying
+operating profit (on the same basis).
+The integration of recent acquisitions continued in line with expectations, although Orangina’s
+performance in France was impacted by weak and competitive market conditions.
+Full Year Results (£m)
+Base 
+Acquisitions/
+Exchange
+2001
+Business
+Disposals
+Effects
+2002
+Turnover
+385
+(1)
+158
+6
+548
+–%
+41%
+1%
+42%
+Underlying Operating Profit
+70
+13
+20
+1
+104
+19%
+29%
+1%
+49%
+Full Year Results (£m)
+Base 
+Acquisitions/
+Exchange
+2001
+Business
+Disposals
+Effects
+2002
+Turnover
+1,650
+85
+89
+(37)
+1,787
+5%
+5%
+(2%)
+8%
+Underlying Operating Profit
+233
+41
+11
+(5)
+280
+18%
+5%
+(3%)
+20%
+
+36 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Asia Pacific
+Another record year for the Australian and New Zealand confectionery businesses was diluted
+by weaker performances in the chocolate business in China and the food and beverages
+business in Australia.
+The confectionery business in Australia and New Zealand continued to perform well with a
+double-digit increase in underlying operating profit driven by a 7% increase in volumes.
+Performance was driven by moulded chocolate with encouraging results in the sugar business
+following the launch of Trebor 24/7 and Pascall’s brand rejuvenation. 2002 was the third
+consecutive year of mid-single digit volume gains seen in ANZ confectionery as it continues to
+reap the benefits of sustained investment in brand development and increased availability.
+Cadbury China had a difficult year with a significant reversal in profits after a number of very
+successful years of growth. The shortfall was principally related to the combination of falling
+consumer demand for chocolate confectionery and the trade reducing levels of stock holding.
+The combination of these factors was estimated to have cost the business nearly £8 million.
+In October, the new business processes and systems programme (PROBE) was implemented in
+the food and beverage business in Australia, the first in a staged roll-out programme around
+the Group. While the majority of the system worked well, there were start-up problems with
+the logistics and distribution modules that severely impacted the ability of the business to
+deliver at the start of the key summer selling season. It was estimated that the combination of
+lost turnover and increased costs was around £10 million, all of which fell in the last quarter 
+of 2002. 
+In India, increased distribution and availability combined with the launch of Chocki – liquid
+chocolate in a tube – drove both category and market share.
+Central 
+Central costs increased to £115 million in 2002, compared with £101 million in 2001. This
+reflected the continued investment in a number of central initiatives including Project PROBE
+with the first business unit having already implemented the system in late 2002. In addition
+the Group continued to expand its global procurement team, which was created in 2001 to
+better leverage the Group’s purchasing power.
+Full Year Results (£m)
+Base 
+Acquisitions/
+Exchange
+2001
+Business
+Disposals
+Effects
+2002
+Turnover
+720
+21
+–
+(3)
+738
+3%
+–%
+–%
+3%
+Underlying Operating Profit
+124
+(9)
+(1)
+–
+114
+(7%)
+(1%)
+–%
+(8%)
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 37
+Capital Structure and Resources
+(a) Capital Structure
+During 2003 the Group’s market capitalisation increased by approximately £0.5 billion to 
+£8.4 billion, due to a 26.25 pence increase in the share price during the year to 408.25 pence at
+28 December 2003 (382 pence at 29 December 2002). Net borrowings rose during the year
+from £1,846 million at the end of 2002, to £4,211 million at the end of 2003, representing
+50% of total market capitalisation.
+The Group intends to manage its capital structure proactively to maximise shareowner value
+whilst maintaining flexibility to take advantage of opportunities, which arise to grow its
+business. One element of the Group’s strategy is to make targeted, value-enhancing
+acquisitions. It is intended that these will, where possible, be funded from cash flow and
+increased borrowings. The availability of suitable acquisitions, at acceptable prices is, however,
+unpredictable. Accordingly, in order to maintain flexibility to manage the capital structure, the
+Company has sought, and been given, shareholders approval to buy back shares as and if
+appropriate. This authority has only been used once, in 1999, when 24 million shares
+(representing approximately 1% of the Company’s equity) were purchased. Renewal of this
+authority will be sought at the Annual General Meeting in May 2004. Additionally, many of
+the obligations under the Group’s share plans described in Note 30 to the Financial
+Statements will be satisfied by existing shares purchased in the market by the Cadbury
+Schweppes Employee Trust (the “Employee Trust”) rather than by newly issued shares. The
+Employee Trust did not purchase any shares during 2003 or 2002 and held 49 million shares
+at the end of 2003, representing approximately 2.4% of the Company’s issued share capital.
+Borrowings
+At the end of 2003, the total of gross short-term and long-term borrowings was £4,644 million
+compared with £2,318 million at the end of 2002. Cash and liquid resources decreased to
+£433 million at the end of 2003 compared to £472 million at the end of 2002. The Group’s
+borrowings, net of cash and short-term investments, increased to £4,211 million at the end of
+2003, from £1,846 million at the end of 2002. This increase in net borrowings was a result of
+the debt raised to finance the acquisition of Adams. 77% of the gross debt of the Group at the
+end of 2003 was due after one year, but all debt due within one year was supported by
+undrawn committed facilities maturing after more than one year. 
+Gearing is calculated as follows:
+At the end of 2003, 71% of the Group’s net borrowings were either at fixed rates or
+converted to fixed rates through the use of interest rate swaps. It should be noted, however,
+that the year end is the low point in the Group’s seasonal borrowing cycle. Further
+information on the Group’s use of derivative financial instruments is given below. Interest
+cover was 4.1 times in 2003 compared with 8.7 times in 2002.
+2003
+2002
+£m
+£m
+Net borrowings
+4,211
+1,846
+Ordinary shareholders’ funds
+2,950
+3,020
+Equity minority interests
+18
+16
+2,968
+3,036
+Gearing ratio % 
+142
+61
+
+38 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Borrowings continued
+At 28 December 2003 the Group had undrawn committed borrowing facilities of £1.42 billion.
+£1.38 billion relates to a revolving credit facility, which has a maturity of up to five years. 
+The interest rates payable on these borrowing facilities are LIBOR plus 0.475% to 0.65% per
+annum. This facility is subject to customary covenants and events of default, none of which are
+currently anticipated to affect Group operations. In view of its committed facilities, liquid
+resources and cash flow from operations, the Group believes that there are sufficient funds
+available to meet its anticipated cash flow requirements for the foreseeable future.
+The Group’s long-term credit rating has remained unchanged during 2003 at BBB.
+For 2004 debt levels are expected to remain broadly in line with those in 2003. The Group
+will continue to monitor the financial market and take advantage of any financing
+opportunities that may arise during the year.
+Details of the currency and interest rate profile of the Group’s borrowings are disclosed in
+Notes 19 and 20 to the Financial Statements.
+Contractual Obligations
+The table below summarises the Group’s contractual obligations as at 28 December 2003.
+The Company has guaranteed borrowings and other liabilities of certain subsidiary
+undertakings, the amounts outstanding and recognised on the Group Balance Sheet at 
+28 December 2003 being £4,552 million (2002: £2,188 million). In addition certain of the
+Company’s subsidiaries have guaranteed borrowings of certain other subsidiaries. The amount
+covered by such arrangements as at 28 December 2003 was £3,008 million (2002: £nil).
+Subsidiary undertakings have guarantees and indemnities outstanding amounting to 
+£60 million (2002: £50 million).
+(b) Cash Flows
+Free cash flow 
+Free cash flow is defined as the amount of cash generated by the business after meeting all its
+obligations for interest, tax and dividends and after all capital investment excluding share sales
+or purchases by the Employee Trust.
+The Group generated free cash flow (after dividend payments) of £172 million, a decrease of
+£143 million compared to 2002 when free cash flow was £315 million (£397 million in 2001).
+This reduction of free cash flow was in line with the Group’s expectations as 2003 was expected
+to be a transitional year as Adams was integrated and the Group started the four year Fuel for
+Growth programme. The reduction of £143 million is due to the cash impact of £75 million 
+of higher restructuring payments, an increase of £82 million in net interest payments because
+of the costs of financing Adams and an increase in year end working capital. The working capital
+movement largely relates to movements in cocoa prices and up front marketing payments in
+Americas Beverages. 
+Payments due by Period
+Total
+<1 year
+1–3 years
+3–5 years
+5 years +
+Contractual Obligations
+£m
+£m
+£m
+£m
+£m
+Bank loans and overdrafts
+799
+80
+551
+168
+–
+Finance leases
+15
+4
+6
+4
+1
+Other borrowings
+3,830
+985
+931
+959
+955
+Operating leases
+288
+58
+76
+52
+102
+Purchase obligations
+216
+187
+27
+1
+1
+Total
+5,148
+1,314
+1,591
+1,184
+1,059
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 39
+Although free cash flow was lower than in the previous year, the Group remains strongly cash
+generative, reflecting the high margin and cash generative nature of the Group’s business. 
+On a constant currency basis free cash flow is expected to be in excess of £200m in 2004.
+Free cash flow is expected to recover towards the levels seen in previous years as the adverse
+working capital movement in 2003 is not expected to recur and the benefits arising from the
+restructuring will start to be visible.
+The businesses and the majority of the markets in which the Group operates are cash
+generative. The Adams businesses acquired in 2003 have similar cash flow characteristics to
+the underlying business (they operate in broadly the same businesses although the number of
+markets has increased particularly in Latin America). Generally, company operating profits are
+fully converted into cash. The principal difference will be the excess of capital expenditure over
+depreciation and timing differences on restructuring costs where costs charged to profit in
+2003 may not result in a cash outflow until the following year. Goodwill/intangibles
+amortisation and deferred taxation will also impact the conversion of profit into cash.
+Americas Beverages are the largest generator of cash, followed by EMEA.
+Net cash flow from operating activities as shown in the Cash Flow Statement on page 92 was
+£1,054 million in 2003 compared with £1,096 million in 2002 and £1,101 million in 2001.
+Note 26 to the Financial Statements contains further detail. These cash flows include a net
+working capital increase of £85 million in 2003, a decrease of £5 million in 2002 and a
+decrease of £88 million in 2001.
+Net cash flows before the use of liquid resources and financing were an outflow of £2,570
+million in 2003, £295 million in 2002 and £403 million in 2001. 
+Cash Outflows on Acquisitions and Disposals
+The cash outflow in 2003 on acquisitions was £2,770 million. This included the acquisition of
+the Adams Confectionery business from Pfizer Inc. for a total consideration of £2.7 billion.
+Adams is a branded global confectionery manufacturer of gum and medicated sweets. In
+addition The Natural Confectionery Company was acquired in Australia for £31 million. These
+acquisitions were funded by a combination of commercial paper issuance and bank debt which
+were refinanced by the issue of bonds during the year as described below. The only disposal
+during 2003 was Bouquet d’Or, a French confectionery operation for which the proceeds
+were £8 million. 
+The cash outflow in 2002 on acquisitions was £628 million. This included the acquisition of
+Dandy, a Danish chewing gum company, for £222 million; Squirt a Mexican beverage brand; 
+a 65% majority share in Kent; and Nantucket Allserve, Inc. as well as increasing the
+shareholdings in Cadbury India, Cadbury Nigeria and Apollinaris & Schweppes. These
+acquisitions were funded from a combination of commercial paper and medium-term note
+issuance. Disposal proceeds of £4 million arose principally from the disposal of brands in
+Indonesia and the reduction in the Camelot Group plc shareholding to 20%.
+The cash outflow in 2001 on acquisitions was £798 million. This included the acquisition of
+Orangina Pampryl, a division of Pernod Ricard, ReaLemon/ReaLime and La Casera as well as a
+payment of US$200 million (£139 million) to the vendor of Snapple for the benefit of a US
+tax election. This election is expected to generate annual cash tax savings over fifteen years
+with an estimated present value of US$250 million (£172 million). These acquisitions were
+funded by a combination of commercial paper and medium-term note issuance. Disposal
+proceeds of £84 million arose principally from the sale of the international brands of RC Cola
+and of the Group’s beverage business in Zimbabwe.
+
+40 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Financing Cash Flows
+The net cash inflow from the use of liquid resources and financing during 2003 was 
+£2,588 million. The most significant part of this was the issue during the year of £1.65 billion
+of fixed rate long-term bonds – USD 1 billion each of 3.875% 5 year and 5.125% 10 year
+notes in the US, a £400 million 7 year EMTN issue and a CAD 325 million 5 year domestic
+Canadian private placement. The proceeds of these bonds were used primarily to repay bank
+borrowings and commercial paper which had been issued to fund acquisitions in the short term.
+The net cash inflow from the use of liquid resources and financing during 2002 was 
+£324 million. The most significant part of this was the issue of new Medium Term Notes to
+the value of £437 million with a weighted average life to maturity of 4.2 years, extending 
+the repayment profile of the Group’s debt. The issue of these Medium Term Notes was used
+primarily to repay commercial paper which had been issued to fund acquisitions in the 
+short-term.
+The net cash inflow from the use of liquid resources and financing during 2001 was £402
+million. The most significant part of this was the issue of new Medium Term Notes to the value
+of £1,070 million, extending the repayment profile of the Group’s debt. The proceeds of these
+Medium Term Notes were used primarily to repay commercial paper which had been issued to
+fund acquisitions in the short-term.
+Net Cash
+Net cash increased during 2003 by £18 million, increased in 2002 by £29 million, and
+decreased in 2001 by £1 million. The Group invests its cash predominantly in instruments with
+investment grade credit ratings and the maximum exposure to any single counterparty is
+strictly limited.
+(c) Capital Expenditure
+Capital expenditure in 2003 was £302 million (2002: £279 million), an increase of 8% over
+the level of expenditure in 2002 with key areas of expenditure being acquisition related capital
+expenditure in Adams in the Americas, capital expenditure related to Fuel for Growth cost
+reduction programmes in the UK, Irish and French confectionery businesses and IT spend
+related to the continued roll out of project PROBE, a major project to standardise business
+systems and processes using an SAP platform, and the costs associated with transferring
+Adams businesses from Pfizer to Cadbury systems. All these projects were funded from
+internal resources.
+For 2004 the Group expects capital spend to be in the region of £360 million, driven by
+investments behind the Fuel for Growth initiatives. The Group expects to continue to fund this
+from internal resources.
+Capital expenditure in 2002 was £279 million (2001: £240 million), an increase of 16% over
+the level of expenditure in 2001. The Group continued to implement project PROBE. This
+project was a significant contributor to the increased level of capital expenditure in 2002. The
+Group also carried out specific projects to increase production capacity in Mott’s, Schweppes
+Spain and Cadbury Trebor Bassett. All these projects were funded from internal resources.
+At 28 December 2003 the Group had capital commitments of £9 million. It is anticipated that
+these commitments will be financed out of the Group’s operational free cash flow.
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 41
+(d) Treasury Risk Management
+The Group is exposed to market risks arising from its international business. Derivative
+financial instruments are utilised by the Group to lower funding costs, to diversify sources of
+funding, to alter interest rate exposures arising from mismatches between assets and liabilities
+or to achieve greater certainty of future costs. These instruments are entered into in
+accordance with policies approved by the Board of Directors and are subject to regular 
+review and audit.
+Substantially all financial instruments hedge (for UK GAAP purposes) specifically identified
+actual or anticipated transactions; movements in their fair value are highly negatively
+correlated with movements in the fair value of the transactions being hedged and the term 
+of such instruments is not greater than the term of such transactions or any anticipated
+refinancing or extension of them. Such anticipated transactions are all in the normal course 
+of business and the Group is of the opinion that it is highly probable that they will occur.
+(i) Liquidity Risk
+The Group seeks to achieve a balance between certainty of funding even at difficult times for
+the markets or the Group and a flexible, cost-effective borrowings structure. The policy,
+therefore, seeks to ensure that at a minimum all projected net borrowing needs are covered by
+committed facilities. Also, the objective for debt maturities is to ensure that the amount of
+debt maturing in any one year is not beyond the Group’s means to repay and refinance. To this
+end the policy provides that at least 75% of year end net debt should have a maturity of one
+year or more and at least 50%, three years or more. Committed but undrawn facilities are
+taken into account for this test.
+(ii) Interest Rate Risk
+The Group has an exposure to interest rate fluctuations on its borrowings and manages these
+by the use of interest rate swaps, cross currency interest rate swaps, forward rate agreements
+and interest rate caps. The objectives for the mix between fixed and floating rate borrowings
+are set to reduce the impact of an upward change in interest rates while enabling benefits to
+be enjoyed if interest rates fall. Thus the policy sets minimum and maximum levels of the total
+of net debt and preferred securities permitted to be at fixed rates in various time bands,
+ranging from 50% to 100% for the period up to six months, to 0% to 30% when over five
+years. 71% was at fixed rates of interest at the year end, but the year end level of total net
+debt is around £300 million lower than the annual average. Assuming no changes to the
+borrowings or hedges, it is estimated that a rise of 1 percentage point in interest rates in all
+currencies in which the Group has borrowings would have affected 2003 profit before tax by
+less than 2%.
+(iii) Currency Risk
+The Group operates internationally giving rise to exposure from changes in foreign exchange
+rates, particularly the US dollar. The Group does not hedge translation exposure and earnings
+because any benefit obtained from such hedging can only be temporary.
+The Group seeks to relate the structure of borrowings to the trading cash flows that service
+them and the Group’s policy is to maintain broadly similar fixed charge cover ratios for each
+currency bloc. Also, the ratio for any currency bloc may not fall below two times in any
+calendar year. This is achieved by raising funds in different currencies and through the use of
+hedging instruments such as swaps.
+The Group also has transactional currency exposures arising from its international trade. 
+The Group’s policy is to take forward cover for all forecasted receipts and payments for as far
+ahead as the pricing structures are committed, subject to a minimum of three months’ cover.
+The Group makes use of the forward foreign exchange markets to hedge its exposures.
+
+42 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+(iii) Currency Risk continued
+While there are exchange control restrictions which affect the ability of certain of the Group’s
+subsidiaries to transfer funds to the Group, the operations affected by such restrictions are not
+material to the Group as a whole and the Group does not believe such restrictions have had or
+will have any material adverse impact on the Group as a whole or the ability of the Group to
+meet its cash flow requirements.
+(iv) Fair Value Analysis
+The table below presents the changes in fair value of the Group’s financial instruments to
+hypothetical changes in market rates. The fair values are quoted market prices or, if not
+available, values estimated by discounting future cash flows to net present values.
+The change in fair values for interest rate movements assumes an instantaneous 1% (100 basis
+points) decrease in interest rates of all currencies, from their levels at 28 December 2003,
+with all other variables remaining constant. The change in fair values for exchange rate
+movements assumes an instantaneous 10% weakening in sterling against all other currencies,
+from their levels at 28 December 2003, with all other variables remaining constant. Further
+information on fair values is set out in Note 20(f) to the Financial Statements.
+The sensitivity analysis below shows forward-looking projections of market risk assuming
+certain adverse market conditions occur. This is a method of analysis used to assess and
+mitigate risk and should not be considered a projection of likely future events and losses.
+Actual results and market conditions in the future may be materially different from those
+projected and changes in the instruments held and in the financial markets in which the Group
+operates could cause losses to exceed the amounts projected.
+(v) Commodity Risk
+In respect of commodities the Group enters into forward and future contracts for cocoa and
+other commodities in order to provide a stable cost base for marketing finished products. 
+A significant proportion of these contracts is held in the form of cocoa futures, which
+subsequently can be converted into physical supply contracts with commercial suppliers. 
+The use of futures contracts enables the Group to obtain the benefit of guaranteed contract
+performance on firm priced contracts offered by the exchanges and their clearing houses.
+The sensitivity analysis in the table below reflects the market risk to the Group of an adverse
+price movement of 10%, based on the net commodity position of the Group at four dates
+equally spaced during the year. Net commodity positions consist of the excess of futures
+contracts held over unpriced contracts for the same commodities, principally cocoa. Stocks,
+priced forward contracts and estimated anticipated purchases are not included in the
+calculations of the sensitivity analysis. A loss is defined, for the purpose of defining market risk,
+as the potential decrease in fair value or the opportunity cost resulting from a 10% adverse
+Fair value changes arising from
+10% weakening
+1% decrease in
+in £ against
+interest rates
+other currencies
+favourable/
+favourable/
+Fair value
+(unfavourable)
+(unfavourable)
+£m
+£m
+£m
+Cash at bank and in hand
+191
+–
+16
+Liquid resources
+242
+–
+6
+Debt
+(4,669)
+(123)
+(351)
+Currency and interest rate swaps
+24
+7
+19
+Interest rate swaps
+(50)
+(20)
+(5)
+Currency exchange contracts
+(11)
+–
+46
+Quarterly Income Preferred Securities
+(231)
+(2)
+(23)
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 43
+price movement. The fair values of net commodity positions were based on official settlement
+prices on the LIFFE (London International Financial Futures and Options Exchange) and CSCE
+(Coffee, Sugar and Cocoa Exchange, Inc.) on the relevant dates.
+(vi) Credit Risk
+The Group is exposed to credit related losses in the event of non-performance by
+counterparties to financial instruments, but it does not expect any counterparties to fail to
+meet their obligations given the Group’s policy of selecting only counterparties with high
+credit ratings. The credit exposure of interest rate and foreign exchange contracts is
+represented by the fair value of contracts with a positive fair value at the reporting date.
+Fair Value
+Market Risk
+£m
+£m
+Highest long position 
+110
+11
+Lowest long position 
+57
+6
+Average long position 
+76
+8
+
+44 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+Review of Accounting Policies
+(a) Critical Accounting Policies
+The preparation of the Group’s financial statements in conformity with UK GAAP and the
+reconciliation of these financial statements to US GAAP, requires management to make
+estimates and assumptions that affect the reported amounts of assets and liabilities at the date
+of the financial statements and turnover and expenses during the period. Significant
+accounting policies employed by the Group, including the use of estimates, are presented in
+the notes to the financial statements.
+Critical accounting policies are those that are most important to the portrayal of the Group’s
+financial condition, results of operations and cash flows, and require management to make
+difficult, subjective or complex judgements and estimates about matters that are inherently
+uncertain. Management bases its estimates on historical experience and other assumptions
+that it believes are reasonable. The Group’s critical accounting policies are discussed below.
+Actual results could differ from estimates used in employing the critical accounting policies and
+these could have a material impact on the Group’s results. The Group also has other policies
+that are considered key accounting policies, such as the policies for revenue recognition;
+however, these policies do not meet the definition of critical accounting estimates, because
+they do not generally require estimates to be made or judgements that are difficult or
+subjective.
+(i) Brands and other intangibles 
+Brands and, under US GAAP, other intangibles that are acquired through acquisition, above a
+threshold of £10 million, are capitalised on the balance sheet. These brands and other
+intangibles are valued on acquisition using a discounted cash flow methodology and the Group
+makes assumptions and estimates regarding future turnover growth, prices, marketing costs
+and economic factors in valuing a brand. These assumptions reflect management’s best
+estimates but these estimates involve inherent uncertainties, which may not be controlled by
+management.
+Upon acquisition the Group assesses the useful economic life of the brands and intangibles. 
+The cost of brands and other intangibles with a finite life are amortised using a methodology
+that matches management’s estimate of how the benefit of the assets will be extinguished.
+Each year the Group re-evaluates the remaining useful life of the brands and other intangibles.
+If the estimate of the brand and other intangibles remaining useful life changes, the remaining
+carrying value is amortised prospectively over that revised remaining useful life. Where
+management consider the remaining life to be indefinite the cost of the brands are not
+amortised, but are subject to at least an annual impairment review. If the annual impairment
+review indicated that a brand was impaired then the impairment would be charged to the
+profit and loss account in the year. The estimated impairment charge is generally determined
+on the basis of discounted future cash flows. The assumptions used in the estimates of fair
+value are generally consistent with the past performance of each intangible asset and are also
+consistent with the projections and assumptions that are used in current operating plans. 
+Such assumptions are subject to change as a result of changing economic and competitive
+conditions. If actual useful lives or actual future cash flows were less than those estimated by
+management there might be a significant impact on the operating results, however no
+impairments of brands have been recorded in the last five years.
+The Group does not amortise over 99% of its brands by value, as it believes that through
+marketing investment in the brand the value of the brand is maintained indefinitely. The Group
+however has a few smaller brands that it feels may not have an indefinite life and is therefore
+amortising these brands over their useful economic life. 
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 45
+Under US GAAP the Group has identified some definite life intangibles (customer
+relationships and research and development databases) that it is amortising over their useful
+economic life. This is 20 years on a reducing balance methodology for customer relationships
+and for research and development databases.
+(ii) Goodwill
+Goodwill is initially recorded when the purchase price paid for an acquisition exceeds the
+estimated fair value of the net identified tangible and intangibles assets. In arriving at the fair
+value of the acquired assets the principal areas of judgement are the valuation of brands, 
+other non-brand intangibles, tangible fixed assets, pension obligations transferred to the
+Group, and other fair value provisions.
+The Group uses qualified independent valuation consultants to assist management in the
+selection of appropriate assumptions and the calculation of significant valuations. The principal
+assumptions of the pension, brands and other intangible valuations are discussed elsewhere in
+this section. The tangible fixed assets are valued based upon the open market cost of similar
+facilities in similar locations for production facilities and on an estimate of fair value for other
+assets. These assumptions reflect management’s best estimates but these estimates involve
+inherent uncertainties that may not be controlled by management.
+Goodwill arising on the acquisition of subsidiary undertakings is amortised over its estimated
+economic life, being 20 years or a shorter period where management consider the economic
+life to be shorter. If the estimate of the goodwill remaining useful life changes, the remaining
+carrying value is amortised prospectively over that revised remaining useful life. Goodwill
+arising on the acquisition of associates is not amortised but subject to at least an annual
+impairment review. If all goodwill was not subject to amortisation but instead reviewed for
+impairment annually the impact on the current year’s results would be to increase reported
+profit by £120 million.
+Under US GAAP goodwill is not amortised, instead being subject to annual impairment
+reviews. As required by US GAAP impairment reviews are carried out at the reporting unit
+level, being a sub-division of the Group’s five reporting segments. The impairment review
+process compares the fair value of each reporting unit to its carrying value, including the
+associated goodwill. The fair value of each reporting unit is valued using a discounted cash flow
+methodology and the Group makes assumptions and estimates regarding future turnover
+growth, estimated costs, marketing costs and economic factors in arriving at the fair value.
+These cash flows are discounted at rates that management estimate to be the risk affected
+average cost of capital for the particular businesses. The estimates are based on historical data,
+various internal estimates and a variety of external sources and are developed as part of the
+long term planning process. The Group review’s the reasonableness of the outputs by
+reference to available market data, including the publicly quoted share price. These assumptions
+reflect management’s best estimates but these estimates involve inherent uncertainties, which
+may not be controlled by management. 
+(iii) Marketing turnover and promotional expenses
+Accrued liabilities requiring the most difficult or subjective judgements include liabilities
+associated with marketing promotion programmes. The Group utilises numerous trade
+promotions and consumer coupon programmes. These costs are recognised as a reduction to
+turnover with a corresponding accrued liability based on estimates at the time of shipment or
+coupon release. The accrued liability for marketing promotions is determined through analysis
+of programmes, historical trends, expectations around customer and consumer participation,
+turnover and payment trends, and experiences of payment patterns associated with similar
+programmes that have previously been offered. The estimated costs of these programmes are
+expected to change in the future as a result in movements in the above trends.
+
+46 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+(iii) Marketing turnover and promotional expenses continued
+Up front payments are made to secure product installation in the fountain and food service
+channel of several of the Group’s beverage markets. These payments are amortised over the
+period of the supply contract on a straight-line basis or using other suitable estimates, if
+more appropriate.
+The Group also has multi year contracts in respect of branded cold drink vending machines supplied
+by bottlers, and related payments are amortised over the life of the assets owned by the bottlers.
+(iv) Capitalised costs
+The Group is currently developing global standardised business processes and systems, called
+Project PROBE. Part of the costs of this development are capitalised and the Group
+accounting policy has been designed to comply with both UK and US GAAP. Capitalised costs
+include the following directly attributable costs: external consultants, internal payroll costs,
+hardware and software costs. The local implementation costs will be amortised over the period
+of their estimated benefit to the business, which is currently eight years. The central costs will
+be amortised over their useful life. These assumptions will be reviewed annually and
+accounting for capitalised costs could change materially if management used different
+estimates or if different conditions occurred in future periods.
+(v) Pensions
+Several subsidiaries around the world maintain defined benefit pension plans. The biggest plans
+are located in UK, Ireland, USA, Canada, Mexico, Australia, South Africa. The pension liabilities
+recorded are based on a number of actuarial assumptions. These assumptions include discount
+rate, expected long term rate of return on plan assets and inflation rates. The assumptions are
+based on current market conditions, historical information and consultation with and input
+from our actuaries. These assumptions are reviewed annually at year end. If the assumptions
+change, or if actual experience is different from the assumptions made previously, the funding
+status of the plan will change and the Group may need to record adjustments to our previously
+recorded pension liabilities.
+Under UK GAAP the cost of providing pension benefits is calculated by the use of recognised
+actuarial methods which are appropriate and whose assumptions reflect the long-term nature
+of the assets and liabilities involved. Under US GAAP the costs of providing these benefits are
+calculated using the projected unit credit method and a discount rate that reflects market rates. 
+The Group has taken direct account of the actual investment strategy of the associated pension
+schemes and expected rates of return on the different asset classes held. In the case of bond
+investments, the rates assumed have been directly based on market redemption yields at the
+measurement date, whilst those on other asset classes represent forward-looking rates that
+have typically been based on other independent research by investment specialists.
+The Group uses SSAP 24 for UK GAAP reporting of retirement benefits and the 2003 profit
+and loss charge for defined retirement benefit schemes was £48 million (2002: £27 million).
+The Group also provides disclosures under FRS 17 for UK GAAP and the profit and loss
+charge for defined retirement benefit schemes for 2003 would have been £53 million
+(2002: £17 million). Under US GAAP (SFAS 87/SFAS 88) the profit and loss charge for
+defined retirement benefit schemes for 2003 was £67 million (2002: £25 million).
+Under FRS 17 the total retirement benefit liabilities at December 2003 were £386 million
+(2002: £387 million). The movement from 2002 to 2003 includes an actuarial gain of
+£41 million offset by £41 million of liabilities acquired with Adams, and a profit and loss
+charge of £53 million offset by contributions into the schemes of £51 million.
+Under US GAAP (SFAS 87/SFAS 88) the total retirement benefit liabilities recorded at
+December 2003 were £95 million (2002: £40 million). The increase in liabilities of £55 million
+from 2002 to 2003 was driven by an increase of £41 million in liabilities acquired with Adams,
+and a profit and loss charge of £67 million offset by contributions into the schemes of
+£51 million.
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 47
+(vi) Income taxes
+As part of the process of preparing the financial statements the Group is required to estimate
+the income tax in each of the jurisdictions in which it operates. This process involves an
+estimation of the actual current tax exposure together with assessing timing differences
+resulting from differing treatment of items for tax and accounting purposes. These differences
+result in deferred tax assets and liabilities, which are included within the balance sheet.
+Under UK GAAP, deferred tax assets are only recognised when the Group believes it is more
+likely that not that these assets will be recovered, while under US GAAP deferred tax assets
+are recognised for all temporary differences and reduced by a valuation allowance if it is more
+likely than not that some portion or all of the deferred tax assets will not be realised.
+Significant management judgement is required in determining the provision for income tax
+and the recognition of deferred tax assets and liabilities. In the event that actual results differ
+from these estimates the Group adjusts these estimates in future periods, which could
+materially impact the Group’s financial position and results of operations.
+The Group operates in numerous countries but the tax regulations in the USA and the United
+Kingdom have the most significant effect on income tax and deferred tax assets and liabilities,
+and the income tax expense. The tax regulations are highly complex and whilst the Group aims
+to ensure the estimates of tax assets and liabilities that are recorded are accurate, there may be
+instances where the process of agreeing tax liabilities with the tax authorities could require
+adjustments to be made to estimates previously recorded. The provision for income taxes is
+affected by various factors.
+Under UK GAAP the Group recognised deferred tax assets of £224 million at December
+2003 (2002: £318 million), and has recognised deferred tax assets with respect to losses for 
+£4 million (2002: £4 million). There are further unrecognised deferred tax assets for losses 
+of £115 million (2002: £69 million). These losses relate to unrelieved tax losses in certain
+countries where losses have been made. Management is required to assess the likelihood of the
+utilisation of these losses when determining the level of deferred tax assets for losses to be
+recognised. This is done based on the historical performance of the businesses, the expected
+expiry of the losses and the forecast performance of the business. These estimates continue to
+be assessed annually and may change in future years. Any change in the recognition of deferred
+tax assets for losses would generate an income tax benefit in the profit and loss account in the
+year of recognition.
+(vii) Cocoa accounting
+In connection with the purchasing of cocoa, sugar, and certain other products for anticipated
+manufacturing requirements, the Group enters into commodities futures contracts as deemed
+appropriate to reduce the effect of price fluctuations. Under UK GAAP, these futures contracts
+meet the hedge criteria and are accounted for as hedges. Accordingly, gains and losses related
+with the fluctuation of the price of these contracts are deferred and recognised in cost of sales
+as part of the product cost, when the goods are sold. Under US GAAP, these contracts are
+recognised in the balance sheet and measured at fair value.
+(b) Accounting policy changes
+In 2003 there were no new Financial Reporting Standards adopted.
+In 2002 there were no new Financial Reporting Standards adopted.
+In 2002 the Group adopted, for UK and US reporting purposes, the Financial Accounting
+Standards Board’s Emerging Issues Task Force (the EITF) Issue No. 00-25, “Vendor Income
+Statement Characterisation of Consideration Paid to a Reseller of the Vendor’s Products,” and
+Issue No. 00-14, “Accounting for Certain Sales Incentives,” which were codified along with
+other similar issues, into Issue 01-09, “Accounting for Consideration Given by a Vendor to a
+Customer or a Reseller of the Vendor’s Products” in April 2001. This resulted in a restatement
+
+48 Cadbury Schweppes Report & Accounts and Form 20-F 2003
+Operating and Financial Review
+(b) Accounting policy changes continued
+of Group turnover for 2001 and 2000 to reflect these new accounting provisions. EITF Issue
+01-09 clarifies the Profit and Loss Account classification of costs incurred by a vendor in
+connection with the reseller’s purchase or promotion of the vendor’s products, resulting in
+certain cooperative advertising and product placement costs previously classified as operating
+expenses to be reflected as a reduction of turnover. As a result of applying the provisions 
+of EITF Issue 01-09, the Group turnover and operating expenses have been restated by 
+£457 million for 2000 and £559 million in 2001. This had no effect on Group operating
+profit or net earnings.
+In 2001 the Group adopted FRS 18 ‘Accounting Policies’ which did not lead to a restatement
+of prior year results, and FRS 19 ‘Deferred Tax’ which did lead to a restatement of prior year
+results.
+In 2004 the Group expects to adopt UITF Abstract 38. This will have the effect of moving the
+Group’s investment in the Cadbury Schweppes Employee Trust from Fixed Asset Investments
+(see Note 12(a) to the Financial Statements on page 108) to Capital and Reserves. This will 
+have the effect of reducing Net Assets and Shareholders’ Funds by up to £215 million in 2003
+(2002: up to £226 million). Prior year results will be restated.
+(c) Summary of significant UK GAAP to US GAAP differences
+All UK to US GAAP differences applicable to the Group are explained in Note 31 to the
+Financial Statements.
+The required disclosures on changes and proposed changes to US GAAP are given in Note 32
+to the Financial Statements starting on page 159. These disclosures cover:
+• FIN 46R – Consolidation of Variable Interest Entities
+• SFAS 132 – Employers’ Disclosures about Pensions and Other Post-Retirement Benefits an
+amendment to FASB Statements No 87, 88 and 106
+• SFAS 149 – Amendment of Statement 133 on Derivative Instruments and Hedging
+Activities.
+• SFAS 150 – Accounting for Certain Financial Instruments with Characteristics of both
+Liabilities and Equity.
+The Group does not believe that the adoption of any of these changes and proposed changes
+to US GAAP will have a material impact on its results of operations and financial position.
+(d) International financial reporting standards
+Under a regulation adopted by the European Parliament the Group is required to prepare its
+financial statements under International Financial Reporting Standards (IFRS) with effect from
+the 2005 financial year.
+In 2003 the Group carried out a review of IFRS to identify the changes to accounting policy
+that will be necessary to comply with IFRS for the Group. The key changes arising from IFRS
+are expected to relate to:
+• IAS 32 and 39 – Financial Instruments, including Cocoa Futures;
+• IFRS 2 – Share based payments;
+• IAS 19 – Retirement benefits;
+• ED2 – Business combinations and accounting for intangibles.
+The Group is planning to complete its analysis of IFRS in 2004 and will continue to monitor
+developments in IFRS especially in relation to retirement benefits.
+
+Report & Accounts and Form 20-F 2003 Cadbury Schweppes 49

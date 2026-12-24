@@ -1,0 +1,618 @@
+MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS 
+OF OPERATIONS 
+ 
+     The following Management's Discussion and Analysis of Financial Condition 
+and Results of Operations section contains forward-looking statements 
+pertaining to the expected continuation of our collaborative agreements, the 
+receipt of research payments thereunder, the future achievement of various 
+milestones in product development and the receipt of payments related thereto, 
+the potential receipt of royalty payments, pre-clinical testing and clinical 
+trials of potential products, the period of time that our existing capital 
+resources will meet our funding requirements, and our financial results of 
+operations. Our actual results could differ materially from those anticipated 
+in these forward-looking statements as a result of various risks and 
+uncertainties, including those set forth in this Annual Report on Form 10-K 
+under the heading "Item 1. Business-Risk Factors." 
+ 
+Overview 
+ 
+     We incorporated in California in 1992 and reincorporated in Delaware in 
+1996. We discover, develop and intend to commercialize drugs for the treatment 
+of neurological and endocrine-related diseases and disorders. Our product 
+candidates address some of the largest pharmaceutical markets in the world, 
+including insomnia, anxiety, depression, various female and male health 
+41
+
+NEUROCRINE BIOSCIENCES INC
+Filing Date: 12/31/03
+disorders, multiple sclerosis, diabetes and other neurological and endocrine 
+related diseases and disorders. To date, we have not generated any revenues 
+from the sale of products, and we do not expect to generate any revenues from 
+product sales until 2005. We have funded our operations primarily through 
+private and public offerings of our common stock and payments received under 
+research and development agreements. We are developing a number of products 
+with corporate collaborators and will rely on existing and future collaborators 
+to meet funding requirements. We expect to generate future net losses due to 
+significant increases in operating expenses as product candidates are advanced 
+through the various stages of clinical development. As of December 31, 2003, we 
+have incurred a cumulative deficit of $232.2 million and expect to incur 
+operating losses in the future, which may be greater than losses in prior 
+years.  
+ 
+Critical Accounting Policies 
+ 
+     Our discussion and analysis of our financial condition and results of 
+operations is based upon financial statements that we have prepared in 
+accordance with accounting principles generally accepted in the United States. 
+The preparation of these financial statements requires management to make 
+estimates and judgments that affect the reported amounts of assets, liabilities 
+and expenses, and related disclosures. On an on-going basis, we evaluate these 
+estimates, including those related to revenues under collaborative research 
+agreements and grants, clinical trial accruals (R&D expense), facility lease, 
+investments, and fixed assets. Estimates are based on historical experience, 
+information received from third parties and on various other assumptions that 
+are believed to be reasonable under the circumstances, the results of which 
+form the basis for making judgments about the carrying values of assets and 
+liabilities that are not readily apparent from other sources. Actual results 
+may differ from these estimates under different assumptions or conditions. The 
+items in our financial statements requiring significant estimates and judgments 
+are as follows:  
+ 
+     Revenues under collaborative research agreements and grants are recognized 
+as research costs are incurred over the period specified in the related 
+agreement or as the services are performed. These agreements are on a 
+best-efforts basis, and do not require scientific achievement as a performance 
+obligation, and provide for payment to be made when costs are incurred or the 
+services are performed. All fees are nonrefundable to the collaborators. 
+Up-front, nonrefundable payments for license fees and advance payments for 
+sponsored research revenues received in excess of amounts earned are classified 
+as deferred revenue and recognized as income over the contract or development 
+period. Estimating the duration of the development period includes continual 
+assessment of development stages and regulatory requirements. Milestone 
+payments are recognized as revenue upon achievement of pre-defined scientific 
+events, which requires substantive effort, and achievement of the milestone was 
+not readily assured at the inception of the agreement. Revenues from government 
+grants are recognized based on a percentage-of-completion basis as the related 
+costs are incurred.  
+ 
+     Research and development (R&D) expenses include related salaries, 
+contractor fees, facilities costs, administrative expenses and allocations of 
+corporate costs. All such costs are charged to R&D expense as incurred. These 
+expenses result from our independent R&D efforts as well as efforts associated 
+with collaborations, grants and in-licensing arrangements. In addition, we fund 
+R&D at other companies and research institutions under  
+ 
+33 
+ 
+-------------------------------------------------------------------------------- 
+ 
+Table of Contents 
+ 
+agreements, which are generally cancelable. We review and accrue clinical 
+trials expenses based on work performed, which relies on estimates of total 
+costs incurred based on patient enrollment, completion of studies and other 
+42
+
+NEUROCRINE BIOSCIENCES INC
+Filing Date: 12/31/03
+events. We follow this method since reasonably dependable estimates of the 
+costs applicable to various stages of a research agreement or clinical trial 
+can be made. Accrued clinical costs are subject to revisions as trials progress 
+to completion. Revisions are charged to expense in the period in which the 
+facts that give rise to the revision become known.  
+ 
+Results of Operations for Years Ended December 31, 2003, 2002 and 2001 
+ 
+The following table summarizes our primary sources of revenue: 
+ 
+ 
+ 
+                                               Year Ended December 31, 
+                                                  2003     2002     2001 
+ 
+                                             --------- -------- -------- 
+                                                   (in thousands) 
+Revenues under collaboration agreements: 
+Pfizer                                       $ 128,894       --       -- 
+GlaxoSmithKline                                  7,779    7,600   19,230 
+Taisho                                           1,144    6,770   16,575 
+Wyeth                                                8    1,510    3,408 
+Other                                               --       --      604 
+ 
+                                             --------- -------- -------- 
+Total revenue under collaboration agreements   137,825   15,880   39,817 
+Grant income and other revenue                   1,253    2,165    1,425 
+ 
+                                             --------- -------- -------- 
+Total revenues                               $ 139,078 $ 18,045 $ 41,242 
+ 
+                                             --------- -------- -------- 
+  
+
+ 
+     Our revenues for the year ended December 31, 2003 were $139.1 million 
+compared with $18.0 million in 2002. The $121.1 million increase in revenues 
+from 2002 to 2003 resulted primarily from $90.9 million of sponsored 
+development reimbursements and $38.0 million in amortized upfront fees under 
+the Pfizer collaboration. Our revenues for the year ended December 31, 2002 
+were $18.0 million compared with $41.2 million in 2001. The $23.2 million 
+decrease in revenues from 2001 to 2002 resulted primarily from $21.0 million of 
+milestones achieved in 2001 under the Taisho and GSK collaborations.  
+ 
+     Research and development expenses increased to $177.3 million during 2003 
+compared with $108.9 million during 2002 and $74.3 million in 2001. Increased 
+expenses over the three years primarily reflect advancement of our drug 
+candidates through progressive clinical development phases and the higher costs 
+associated with expanding development activities and increased enrollment in 
+clinical trials. External development costs increased by $55.4 million from 
+2002 to 2003 and $32.0 million from 2001 to 2002 primarily related to the 
+indiplon Phase III program. Additionally, personnel and laboratory costs 
+related to the expansion of research and development activities have increased 
+by $11.1 million from 2002 to 2003 and by $2.0 million form 2001 to 2002. We 
+expect research and development expenses to decrease during 2004, primarily due 
+to the completion of the Phase III indiplon development program during 2004. 
+Research and development costs will increase in 2005 as clinical trials 
+progress for other compounds in our pipeline.  
+ 
+     General and administrative expenses increased to $20.6 million during 2003 
+compared with $12.7 million during 2002 and $10.9 million during 2001. The 
+increase in expenses from 2002 to 2003 resulted primarily from increased 
+professional fees related to business development ($1.7 million) and the 
+addition of administrative personnel ($4.8 million) needed to support expanding 
+research and development activities and the implementation of our 
+commercialization strategy. The increase in general and administrative expenses 
+43
+
+NEUROCRINE BIOSCIENCES INC
+Filing Date: 12/31/03
+from 2001 to 2002 resulted primarily from increased marketing research and 
+marketing related costs ($.3 million), increased recruiting and relocation 
+costs for new employees ($.8 million), and increased insurance costs ($.6 
+million).  
+ 
+     Interest income increased to $11.1 million during 2003 compared with $9.3 
+million during 2002 and $7.0 million during 2001. The increase in 2003, 
+compared with 2002 and 2001, resulted primarily from higher investment balances 
+achieved through public offerings of our common stock offset by lower 
+investment yields. In September 2003, we sold 3.75 million shares of our common 
+stock in a public offering resulting in net proceeds of $187.4 million. In 
+December 2001, we sold 4.0 million shares of our common stock in a public 
+offering resulting in net proceeds of $175.6 million.  
+ 
+34 
+ 
+-------------------------------------------------------------------------------- 
+ 
+Table of Contents 
+ 
+     During the fourth quarter of 2003, we sold our corporate headquarters to 
+Pfizer. As a result of this transaction we recognized a one-time gain on the 
+sale of the property of approximately $18.0 million.  
+ 
+     Our net loss for 2003 was $30.3 million, or $0.93 per share, compared with 
+$94.5 million, or $3.10 per share, in 2002 and $36.9 million, or $1.42 per 
+share, in 2001. The decrease in net loss from 2002 to 2003 resulted primarily 
+from increased revenue under the Pfizer collaboration agreement, offset 
+partially by increased external development costs, and the gain on the sale of 
+our corporate headquarters. The increase in net loss from 2001 to 2002 resulted 
+primarily from an increase in scientific personnel and expanded clinical 
+development activities, related primarily to the indiplon program.  
+ 
+     We expect to incur a net loss in 2004 as our research, development, 
+pre-clinical studies and clinical trial activities continue. We will continue 
+to recognize revenue from the amortization of the Pfizer $100 million upfront 
+license fee through the estimated commercialization date of indiplon. 
+Additionally, we will continue to recognize revenue under our collaboration 
+agreement with Pfizer as we incur external development costs for indiplon, net 
+of $7.5 million that we will contribute to external indiplon development costs 
+during 2004. We also expect to achieve certain milestones under our 
+collaboration agreement with Pfizer upon filing of our NDA for indiplon. We 
+will also recognize revenue in 2004 under our research collaboration agreement 
+with GlaxoSmithKline. Additionally, in mid-2004 we will begin to build our 200 
+person sales force, with the routine costs of this sales force to be funded by 
+Pfizer. Costs associated with research and development are expected to decrease 
+in 2004 as the Phase III indiplon program ends, however this decrease will be 
+partially offset by increased research and development costs on other products 
+in our pipeline.  
+ 
+     Upon approval of indiplon by the FDA, expected in 2005, we will then begin 
+to receive royalties from Pfizer based on sales of indiplon. We also expect to 
+achieve milestones based on FDA approval of indiplon and the labeling received 
+by indiplon. Additionally, Pfizer will continue to fund our sales force in 
+2005. Research and development costs will increase from 2004 levels as we 
+progress compounds through our pipeline. Sales costs will increase as well 
+during 2005 as we begin to market indiplon. However, we expect to cross over 
+into profitability during 2005.  
+ 
+Liquidity and Capital Resources 
+ 
+     At December 31, 2003, our cash, cash equivalents, and short-term 
+investments totaled $453.2 million compared with $244.7 million at December 31, 
+2002. This increase from December 31, 2002 to December 31, 2003 is primarily 
+from the receipt of the initial license and collaboration payments from Pfizer 
+totaling $100.0 million and the sale of 3.75 million shares of our common stock 
+44
+
+NEUROCRINE BIOSCIENCES INC
+Filing Date: 12/31/03
+in a public offering which generated net cash proceeds of $187.4 million, 
+offset by capital acquisitions and operating losses. At December 31, 2002, our 
+cash, cash equivalents, and short-term investments totaled $244.7 million 
+compared to $320.0 million at December 31, 2001. This decrease from December 
+31, 2001 to December 31, 2002 is a result of increased research and clinical 
+development costs, primarily related to the indiplon Phase III program.  
+ 
+     Net cash provided by (used in) operating activities during fiscal year 
+2003 was $37.1 million compared with ($79.9) million in 2002 and ($21.9) 
+million during 2001. The increase in cash provided by operations from 2002 to 
+2003 is a result of the receipt of the initial payment of $100.0 million under 
+the collaboration agreement with Pfizer, and an increase in accrued liabilities 
+related to accrued clinical trial costs, offset by an increase in accounts 
+receivable from collaborators due to increased reimbursable external 
+development costs. The increase in cash used in operations form 2001 to 2002 is 
+a result of expanded research efforts and an increase in clinical development 
+activities, primarily our indiplon program.  
+ 
+     Net cash used in investing activities during fiscal year 2003 was $186.6 
+million compared to $45.5 million during 2002 and $16.6 million in 2001. These 
+fluctuations resulted primarily from timing differences in investment 
+purchases, sales and maturities and the fluctuations in our portfolio mix 
+between cash equivalents and short-term investment holdings. We expect similar 
+fluctuations to continue in future periods. Additionally, net cash used in 
+investing activities includes construction in progress and land acquisition 
+costs related to our new corporate headquarters totaling approximately $43.0 
+million, which was partially offset by the sale of our current headquarters for 
+$40.0 million. Capital equipment purchases for 2003, 2002 and 2001 were $7.2 
+million, $5.3 million and $3.8  
+ 
+35 
+ 
+-------------------------------------------------------------------------------- 
+ 
+Table of Contents 
+ 
+million, respectively, and were financed primarily through debt arrangements. 
+Capital equipment purchases for 2004 also will be financed primarily through 
+debt agreements and are expected to be approximately $11.3 million.  
+ 
+     During 2003, our subsidiary Science Park Center LLC sold our research and 
+administrative facility and an undeveloped parcel of land adjacent to the 
+facility for $40.0 million and recognized a gain on the sale of these 
+properties of approximately $18.0 million. We have negotiated a leaseback 
+provision, as part of the sale agreements to allow us to remain in our current 
+location pending completion of the construction of our new facility.  
+ 
+     In May 2003, Science Park Center LLC entered into an agreement to acquire 
+undeveloped real property in San Diego, California for approximately $17.0 
+million to construct a new corporate facility. We also placed a deposit of $3.5 
+million and a $4.4 million irrevocable standby letter of credit for an adjacent 
+parcel of land, which we purchased in January 2004. The letter of credit was 
+secured by a $4.4 million cash deposit with the issuer. The letter of credit 
+expired upon closing on the parcel of land in January 2004.  
+ 
+     Additional costs we expect to incur in connection with these two 
+properties include design and construction costs as well as the purchase and 
+installation of equipment and furnishings for these facilities. We estimate 
+these costs at $45.0 million and expect to finance these costs through the net 
+proceeds of the sale of the existing facility, a construction loan and a 
+subsequent permanent financing. The construction loan agreement was completed 
+in September 2003 for an amount up to $60.6 million and requires us to place a 
+$17.5 million guaranty deposit with the lender for the term of the loan. The 
+loan bears interest at the prime rate plus .75 percentage points and interest 
+is payable monthly. Construction of the new facility commenced in June 2003 and 
+is expected to be completed in July 2004.  
+45
+
+NEUROCRINE BIOSCIENCES INC
+Filing Date: 12/31/03
+ 
+     Net cash provided by financing activities during fiscal year 2003 was 
+$211.1 million compared with $5.8 million in 2002 and $181.3 million during 
+2001. The increase in cash provided from financing activities from 2002 to 2003 
+resulted primarily from the issuance of 3.75 million shares of our common stock 
+in September 2003 yielding net cash proceeds of $187.4 million. Cash proceeds 
+from the issuance of common stock upon exercise of outstanding stock options 
+and employee stock purchase plans increased by $5.9 million during 2003 
+compared to the same period last year. We expect similar fluctuations to occur 
+throughout the year, as the amount and frequency of stock-related transactions 
+are dependent upon the market performance of our common stock. Additionally 
+during 2003, we obtained financing for $31.5 million of capital purchases, 
+primarily under the construction loan discussed above, and paid off the 
+outstanding debt related to our corporate headquarters of approximately $14.0 
+million. Net cash provided by financing activities during 2001 includes $175.6 
+million of net proceeds from offerings of our common stock.  
+ 
+     On February 26, 2004, we entered into several agreements with Wyeth and 
+DOV pursuant to which, we will acquire Wyeth's financial interest in indiplon 
+for approximately $95 million, consisting of $50 million payable in cash and 
+$45 million payable in our common stock. Wyeth's financial interest in indiplon 
+arises from a 1998 license agreement between Wyeth and DOV whereby Wyeth 
+licensed the indiplon technology to DOV in exchange for milestone payments and 
+royalties on future sales of indiplon. We subsequently licensed the indiplon 
+technology from DOV in exchange for milestones (a portion of which is payable 
+by DOV to Wyeth) and royalties (a portion of which is payable by DOV to Wyeth). 
+The agreements among us, Wyeth and DOV provide that we will make milestone and 
+royalty payments to DOV net of amounts that DOV would have been obligated to 
+pay to Wyeth such that we will retain all milestone, royalty and other payments 
+on indiplon commercialization that would have otherwise been payable to Wyeth. 
+This decreases our overall royalty obligation on sales of indiplon from six 
+percent to three and one-half percent. This transaction will be recorded as a 
+long-term asset, and the asset will be amortized over the commercialization 
+period of indiplon, based upon indiplon sales. The closing of this transaction 
+is conditioned upon the approval of the Wyeth Board of Directors and 
+termination of waiting periods under the Hart Scott Rodino Act. Both of these 
+conditions have been met and the transaction is scheduled to close on March 15, 
+2004.  
+ 
+Factors that may affect future financial condition and liquidity 
+ 
+     We anticipate significant increases in expenditures as we continue to 
+expand our research and development activities. Because of our limited 
+financial resources, our strategies to develop some of our programs include 
+collaborative agreements with major pharmaceutical companies and sales of our 
+common stock in both public and private offerings. Our collaborative agreements 
+typically include a partial recovery of our research costs through license 
+fees, contract research funding and milestone revenues. Our collaborators are 
+also financially and managerially responsible for clinical development and 
+commercialization. In these cases, the estimated completion date would largely 
+be under the control of the collaborator. We cannot forecast, with any degree 
+of certainty, which proprietary products or indications, if any, will be 
+subject to future collaborative arrangements, in whole or in part, and how such 
+arrangements would affect our capital requirements.  
+ 
+36 
+ 
+-------------------------------------------------------------------------------- 
+ 
+Table of Contents 
+ 
+     The following table summarizes our contractual obligations at December 31, 
+2003 and the effect such obligations are expected to have on our liquidity and 
+cash flow in future periods. Our license, research and clinical development 
+agreements are generally cancelable with written notice in 0-180 days. In 
+addition to the minimum payments due under our license and research agreements, 
+46
+
+NEUROCRINE BIOSCIENCES INC
+Filing Date: 12/31/03
+we may be required to pay up to $73.2 million in milestone payments, plus sales 
+royalties, in the event that all scientific research under these agreements is 
+successful. Some of our clinical development agreements contain incentives for 
+time-sensitive activities. 
+ 
+ 
+ 
+                            Less than 1                            More than 5 
+   Contractual      Total      year      1 - 3 years   3 - 5 years    years 
+   Obligations 
+ 
+-----------------  -------- ----------- -------------- ----------- ----------- 
+                                        (in thousands) 
+Debt               $ 36,433     $ 3,960       $ 31,564       $ 909 
+Operating lease       2,578       2,578             --          -- 
+License & research      765         765             --          -- 
+agreements 
+Clinical             39,695      26,587         12,826         282 
+development 
+agreements 
+ 
+                   -------- ----------- -------------- ----------- 
+Total contractual  $ 79,471    $ 33,890       $ 44,390     $ 1,191 
+obligations 
+  
+
+ 
+     The funding necessary to execute our business strategies is subject to 
+numerous uncertainties, which may adversely affect our liquidity and capital 
+resources. Completion of clinical trials may take several years or more, but 
+the length of time generally varies substantially according to the type, 
+complexity, novelty and intended use of a product candidate. It is also 
+important to note that if a clinical candidate is identified, the further 
+development of that candidate can be halted or abandoned at any time due to a 
+number of factors. These factors include, but are not limited to, funding 
+constraints, safety or a change in market demand.  
+ 
+     An important element of our business strategy is to pursue the research 
+and development of a diverse range of product candidates for a variety of 
+disease indications. We pursue this goal through proprietary research and 
+development as well as searching for new technologies for licensing 
+opportunities. This allows us to diversify the risks associated with our 
+research and development spending. To the extent we are unable to maintain a 
+diverse and broad range of product candidates, our dependence on the success of 
+one or a few product candidates would increase.  
+ 
+     The nature and efforts required to develop our product candidates into 
+commercially viable products include research to identify a clinical candidate, 
+pre-clinical development, clinical testing, FDA approval and commercialization. 
+This process may cost in excess of $100 million and can take as long as 10 
+years to complete for each product candidate.  
+ 
+     We test our potential product candidates in numerous pre-clinical studies 
+to identify disease indications for which our product candidates may show 
+efficacy. We may conduct multiple clinical trials to cover a variety of 
+indications for each product candidate. As we obtain results from trials, we 
+may elect to discontinue clinical trials for certain product candidates or for 
+certain indications in order to focus our resources on more promising product 
+candidates or indications. The duration and the cost of clinical trials may 
+vary significantly over the life of a project as a result of differences 
+arising during the clinical trial protocol, including, among others, the 
+following:  
+ 
+ 
+ 
+ 
+47
+
+NEUROCRINE BIOSCIENCES INC
+Filing Date: 12/31/03
+ù we or the FDA may suspend the trials; 
+ù we may discover that a product candidate may cause harmful side effects; 
+ù patient recruitment may be slower than expected; and 
+ù patients may drop out of the trials. 
+  
+
+ 
+     For each of our programs, we periodically assess the scientific progress 
+and merits of the programs to determine if continued research and development 
+is economically viable. Certain of our programs have been terminated due to the 
+lack of scientific progress and lack of prospects for ultimate 
+commercialization. Because of the uncertainties associated with research and 
+development of these programs, we may not be successful in achieving 
+commercialization. As such, the ultimate timeline and costs to commercialize a 
+product cannot be accurately estimated.  
+ 
+     Our product candidates have not yet achieved FDA regulatory approval, 
+which is required before we can market them as therapeutic products. In order 
+to proceed to subsequent clinical trial stages and to ultimately achieve 
+regulatory approval, the FDA must conclude that our clinical data establish 
+safety and efficacy. The results from  
+ 
+37 
+ 
+-------------------------------------------------------------------------------- 
+ 
+Table of Contents 
+ 
+pre-clinical testing and early clinical trials may not be predictive of results 
+in later clinical trials. It is possible for a candidate to show promising 
+results in clinical trials, but subsequently fail to establish sufficient 
+safety and efficacy data necessary to obtain regulatory approvals.  
+ 
+     As a result of the uncertainties discussed above, among others, the 
+duration and completion costs of our research and development projects are 
+difficult to estimate and are subject to considerable variation. Our inability 
+to complete our research and development projects in a timely manner or our 
+failure to enter into collaborative agreements, when appropriate, could 
+significantly increase our capital requirements and could adversely impact our 
+liquidity. These uncertainties could force us to seek additional, external 
+sources of financing from time to time in order to continue with our business 
+strategy. Our inability to raise additional capital, or to do so on terms 
+reasonably acceptable to us, would jeopardize the future success of our 
+business.  
+ 
+     We also may be required to make further substantial expenditures if 
+unforeseen difficulties arise in other areas of our business. In particular, 
+our future capital requirements will depend on many factors, including:  
+ 
+ 
+ 
+ 
+ù continued scientific progress in our research and development programs; 
+ù the magnitude of our research and development programs; 
+ù progress with pre-clinical testing and clinical trials; 
+ù the time and costs involved in obtaining regulatory approvals; 
+ù the costs involved in filing and pursuing patent applications and enforcing patent claims; 
+ù competing technological and market developments; 
+ù the establishment of additional strategic alliances; 
+ù the cost of manufacturing facilities and of commercialization activities and arrangements; and 
+ù the cost of product in-licensing and any possible acquisitions. 
+  
+
+ 
+     We believe that our existing capital resources, together with interest 
+income and future payments due under our strategic alliances, will be 
+48
+
+NEUROCRINE BIOSCIENCES INC
+Filing Date: 12/31/03
+sufficient to satisfy our current and projected funding requirements for at 
+least the next 12 months. However, we cannot guarantee that these capital 
+resources and payments will be sufficient to conduct all of our research and 
+development programs as planned. The amount and timing of expenditures will 
+vary depending upon a number of factors, including progress of our research and 
+development programs.  
+ 
+     We will require additional funding to continue our research and product 
+development programs, to conduct pre-clinical studies and clinical trials, for 
+operating expenses, to pursue regulatory approvals for our product candidates, 
+for the costs involved in filing and prosecuting patent applications and 
+enforcing or defending patent claims, if any, for the cost of product 
+in-licensing and for any possible acquisitions, and we may require additional 
+funding to establish manufacturing and marketing capabilities in the future. We 
+may seek to access the public or private equity markets whenever conditions are 
+favorable. We may also seek additional funding through strategic alliances and 
+other financing mechanisms. We cannot assure you that adequate funding will be 
+available on terms acceptable to us, if at all. If adequate funds are not 
+available, we may be required to curtail significantly one or more of our 
+research or development programs or obtain funds through arrangements with 
+collaborators or others. This may require us to relinquish rights to certain of 
+our technologies or product candidates. To the extent that we are unable to 
+obtain third-party funding for such expenses, we expect that increased expenses 
+will result in increased losses from operations. We cannot assure you that we 
+will successfully develop our products under development or that our products, 
+if successfully developed, will generate revenues sufficient to enable us to 
+earn a profit.  
+ 
+Interest Rate Risk 
+ 
+     We are exposed to interest rate risk on our short-term investments. The 
+primary objective of our investment activities is to preserve principal while 
+at the same time maximizing yields without significantly increasing risk. To 
+achieve this objective, we invest in highly liquid and high quality government 
+and other debt securities. To minimize our exposure due to adverse shifts in 
+interest rates, we invest in short-term securities and ensure that the maximum 
+average maturity of our investments does not exceed 40 months. If a 10% change 
+in interest rates were to have occurred on December 31, 2003, this change would 
+not have had a material effect on the fair value of our investment portfolio as 
+of that date. Due to the short holding period of our investments, we have 
+concluded that we do not have a material financial market risk exposure.  
+ 
+38 
+ 
+-------------------------------------------------------------------------------- 
+ 
+Table of Contents 
+ 
+Cautionary Note on Forward-Looking Statements 
+ 
+     Our business is subject to significant risks, including but not limited 
+to, the risks inherent in our research and development activities, including 
+the successful continuation of our strategic collaborations, the successful 
+completion of clinical trials, the lengthy, expensive and uncertain process of 
+seeking regulatory approvals, uncertainties associated both with the potential 
+infringement of patents and other intellectual property rights of third 
+parties, and with obtaining and enforcing our own patents and patent rights, 
+uncertainties regarding government reforms and of product pricing and 
+reimbursement levels, technological change, competition, manufacturing 
+uncertainties and dependence on third parties. Even if our product candidates 
+appear promising at an early stage of development, they may not reach the 
+market for numerous reasons. Such reasons include the possibilities that the 
+product will be ineffective or unsafe during clinical trials, will fail to 
+receive necessary regulatory approvals, will be difficult to manufacture on a 
+large scale, will be uneconomical to market or will be precluded from 
+commercialization by proprietary rights of third parties. For more information 
+49
+
+NEUROCRINE BIOSCIENCES INC
+Filing Date: 12/31/03
+about the risks we face, see "Item 1. Business - Risk Factors" included in this 
+report.  
+ 
+New Accounting Pronouncements 
+ 
+     In May 2003, the Financial Accounting Standards Board ("FASB") issued 
+Statement of Financial Accounting Standard ("SFAS") No. 150, "Accounting for 
+Certain Financial Instruments with Characteristics of Both Liabilities and 
+Equity." This statement clarifies the definition of a liability, as currently 
+defined under FASB Concepts Statement No. 6 "Elements of Financial Statements", 
+as well as other items. The statement requires that financial instruments that 
+embody an obligation of an issuer be classified as a liability. Furthermore, 
+the standard provides guidance for the initial and subsequent measurement as 
+well as disclosure requirements of these financial instruments. This statement 
+is effective for financial instruments entered into after May 31, 2003. The 
+adoption of this statement has not had a material impact on our results of 
+operations or financial condition.  
+ 
+     In January 2003, the FASB issued FASB Interpretation No. 46 ("FIN 46"), 
+"Consolidation of Variable Interest Entities, an Interpretation of ARB No. 51." 
+FIN 46 requires certain variable interest entities to be consolidated by the 
+primary beneficiary of the entity if the equity investors in the entity do not 
+have the characteristics of a controlling financial interest or do not have 
+sufficient equity at risk for the entity to finance its activities without 
+additional subordinated financial support from other parties. In December 2003, 
+the FASB issued FIN 46R, a revision to FIN 46. FIN 46R provides a broad 
+deferral of the latest date by which all public entities must apply FIN 46 to 
+certain variable interest entities to the first reporting period ending after 
+March 15, 2004. We do not expect the adoption of FIN 46 or FIN 46R to have a 
+material impact upon our financial position, cash flows or results of 
+operations.

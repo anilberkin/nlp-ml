@@ -1,0 +1,344 @@
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF 
+FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+Overview
+We are a leading biopharmaceutical company focused on the development
+of novel therapeutic products and the development and marketing of predic-
+tive medicine products. We employ a number of proprietary technologies that
+permit us to identify genes, their related proteins and the biological pathways
+they form. We use this information to better understand the role proteins play
+in the onset and progression of human disease. 
+We believe that the future of medicine lies in the creation of new classes
+of drugs that prevent disease from occurring or progressing and that treat
+the cause, not just the symptoms, of disease. In addition, we believe that
+advances in the emerging ﬁeld of predictive medicine will improve our ability
+to determine which patients are subject to a greater risk of developing these
+diseases and who therefore should receive these new preventive medicines. 
+Myriad researchers have made important discoveries in the ﬁelds of cancer,
+Alzheimer’s disease, viral diseases such as HIV, depression, and obesity. These
+discoveries point to novel disease pathways that may pave the way for the
+development of new drugs. Flurizan™(MPC-7869), our lead therapeutic candi-
+date for the treatment of prostate cancer, is currently in a large, multi-center
+human clinical trial. We are also conducting a Phase I human clinical trial
+for the evaluation of MPC-7869 for the treatment of Alzheimer’s disease. The
+Phase I study will evaluate the safety of MPC-7869 in healthy older volunteers
+and is being conducted at the Mayo Clinic and the University of California,
+San Diego. We recently initiated a Phase II human clinical study in Europe and
+Canada to assess the efﬁcacy of MPC-7869 in patients with mild to moderate
+Alzheimer’s disease. We intend to independently develop and, subject to regula-
+tory approval, market our therapeutic products, particularly in the area of
+cancer, viral disease, and Alzheimer’s disease.
+We also have developed and commercialized a number of innovative predic-
+tive medicine products; including BRACAnalysis®, which assesses a woman’s
+risk of developing breast and ovarian cancer, COLARIS® and COLARIS AP™,
+which determine a person’s risk of developing colon cancer, and MELARIS®,
+which assesses a person’s risk of developing malignant melanoma, a deadly
+form of skin cancer. In the United States we market these products using our
+own 100 person internal sales force. We have complemented our internal sales
+and marketing efforts through a marketing collaboration with Laboratory
+Corporation of America Holdings to sell our products to primary care physi-
+cians. Revenues from these proprietary products were $34.7 million for the
+year ended June 30, 2003. 
+We have devoted substantially all of our resources to undertaking our drug
+discovery and development programs, operating our predictive medicine
+business, and continuing our research and development efforts. Our revenues
+have consisted primarily of sales of predictive medicine products, research
+payments, upfront fees, and milestone payments. We have yet to attain
+proﬁtability and, for the year ended June 30, 2003, we had a net loss of $24.8
+million. As of June 30, 2003 we had an accumulated deﬁcit of $98.7 million. 
+We expect to incur losses for at least the next several years, primarily due
+to the expansion of our drug discovery and development efforts, the initiation
+and continuing conduct of human clinical trials, the launch of new predic-
+tive medicine products, the continuation of our internal research and
+development programs, and expansion of our facilities. Additionally, we expect
+to incur substantial sales, marketing and other expenses in connection with
+building our pharmaceutical and predictive medicine businesses. We expect
+that losses will ﬂuctuate from quarter to quarter and that such ﬂuctuations
+may be substantial.
+Critical Accounting Policies
+Critical accounting policies are those policies which are both important to the
+portrayal of a company’s ﬁnancial condition and results and require manage-
+ment’s most difﬁcult, subjective or complex judgments, often as a result of the
+need to make estimates about the effect of matters that are inherently uncer-
+tain. Our critical accounting policies are as follows:
+• revenue recognition;
+• allowance for doubtful accounts; and
+• investments in privately-held companies.
+Revenue Recognition 
+We apply the provisions of Securities and Exchange Commission (SEC) Staff
+Accounting Bulletin No. 101, Revenue Recognition (SAB 101) to all our
+revenue transactions. In applying the principles of SAB 101 to our research
+and technology licensing agreements we consider the terms and conditions
+of each agreement separately to arrive at a proportional performance method-
+ology of recognizing revenue. Such methodologies involve recognizing revenue
+in accordance with the percentage-of-completion method of accounting and 
+following the guidance in Statement of Position 81-1, Accounting for
+Performance of Construction-Type and Certain Production-Type Contracts,
+as well as other proportional performance methodologies as considered appro-
+priate. Percent complete is estimated based on costs incurred relative to total
+estimated contract costs. We make adjustments, if necessary, to the estimates
+used in the percentage-of-completion method of accounting as work progresses
+and we gain experience. Our estimates of total contract costs include assump-
+tions, such as estimated research hours to complete, materials costs, and other
+direct and indirect costs. Actual results may vary signiﬁcantly from our
+estimates. Revenues related to up-front payments and technology license
+fees when continuing involvement or research services are required of us are
+recognized over the period of performance. 
+Predictive medicine revenues include revenues from the sale of predictive
+medicine products and related marketing agreements. Predictive medicine
+revenue is recognized upon completion of the test and communication of
+results. Up-front payments related to marketing agreements are recognized
+ratably over the life of the agreement. 
+Allowance for Doubtful Accounts
+The preparation of our ﬁnancial statements requires us to make estimates and
+assumptions that affect the reported amount of assets at the date of the ﬁnan-
+cial statements and the reported amounts of revenues and expenses during the
+reporting period. Trade accounts receivable are comprised of amounts due
+from sales of our predictive medicine products. We analyze trade accounts
+receivable and consider historic experience, customer creditworthiness, facts
+and circumstances speciﬁc to outstanding balances, and payment term changes
+when evaluating the adequacy of the allowance for doubtful accounts. Changes
+in these factors could result in material adjustments to the expense recognized
+for bad debt. 
+Investments in Privately-Held Companies
+We review the valuation of our investments in privately-held biotechnology
+and pharmaceutical companies for possible impairment as changes in facts
+and circumstances indicate that impairment should be assessed. The amount
+of impairment, if any, and valuation of these investments are based on our
+estimates and, in certain circumstances, the completion of independent, third-
+party appraisals of the investments. Inherent in these estimates and appraisals
+are assumptions such as the comparability of the investee to similar publicly
+traded companies, the value of the investee’s underlying research and devel-
+opment efforts, the likelihood that the investee’s current research projects will
+result in a marketable product, and the investee’s expected future cash ﬂows.
+Accordingly, the amount recognized by us upon ultimate liquidation of these
+investments may vary signiﬁcantly from the estimated fair values at June 30, 2003.
+Recent Accounting Pronouncements
+In November 2002, the Financial Accounting Standards Board (FASB) issued
+Interpretation No. 45 (FIN 45), Guarantor’s Accounting and Disclosure
+Requirements for Guarantees, Including Indirect Guarantees of Indebtedness
+of Others. FIN 45 clariﬁes and expands existing disclosure requirements for
+guarantees, including loan guarantees. The provisions of FIN 45 are effec-
+tive for ﬁnancial statements issued after December 15, 2002. The adoption of
+FIN 45 did not have a material impact on our business, results of opera-
+tions, ﬁnancial position, or liquidity.
+In January 2003, the FASB issued Interpretation No. 46, Consolidation
+of Variable Interest Entities. This interpretation establishes new guidelines for
+consolidating entities in which a parent company may not have majority voting
+control, but bears residual economic risks or is entitled to receive a majority
+of the entity’s residual returns, or both. As a result, certain subsidiaries that
+were previously not consolidated under the provisions of Accounting Research
+Bulletin No. 51 may now require consolidation with the parent company. This
+interpretation applies in the ﬁrst year or interim period beginning after June
+15, 2003, to variable interest entities in which an enterprise holds a variable
+interest that it acquired before February 1, 2003. We are currently evalu-
+ating this interpretation but do not expect that it will have a material effect
+on our business, results of operations, ﬁnancial position, or liquidity.
+In April 2003, the FASB issued SFAS No. 149, Amendment of Statement
+133 on Derivative Instruments and Hedging Activities. This Statement amends
+and clariﬁes ﬁnancial accounting and reporting for derivative instruments,
+including certain derivative instruments embedded in other contracts (collec-
+tively referred to as derivatives) and for hedging activities under SFAS No. 133,
+Accounting for Derivative Instruments and Hedging Activities. This statement
+is effective for contracts entered into or modiﬁed after June 30, 2003. We are
+currently evaluating this statement but do not expect that it will have a material
+effect on our business, results of operations, ﬁnancial position, or liquidity.
+Myriad Genetics, Inc. and Subsidiaries
+
+12
+
+In May 2003, the FASB issued SFAS No. 150, Accounting for Certain
+Financial Instruments with Characteristics of Both Liabilities and Equity (SFAS
+150). SFAS 150 establishes standards for how an issuer classiﬁes and measures
+certain ﬁnancial instruments with characteristics of both liabilities and equity.
+It requires that an issuer classify a ﬁnancial instrument that is within its scope
+as a liability (or an asset in some circumstances). Many of those instruments
+were previously classiﬁed as equity. SFAS 150 is effective for ﬁnancial instru-
+ments entered into or modiﬁed after May 31, 2003, and otherwise is effective
+at the beginning of the ﬁrst interim period beginning after June 15, 2003.
+We are currently evaluating this statement but do not expect that it will have
+a material effect on our business, results of operations, ﬁnancial position, or
+liquidity.
+Results of Operations
+Years ended June 30, 2003 and 2002
+Predictive medicine revenue for our ﬁscal year ended June 30, 2003 was $34.7
+million compared to $26.8 million for the prior ﬁscal year, an increase of 29%.
+Predictive medicine revenue is comprised of sales of predictive medicine
+products and marketing fees from our predictive medicine product marketing
+partners. Increased sales and marketing efforts and wider acceptance of our
+products by the medical community have resulted in increased revenues for
+the year ended June 30, 2003. However, there can be no assurance that predic-
+tive medicine revenue will continue to increase at historical rates.
+Total research revenue for our ﬁscal year ended June 30, 2003 was $29.6
+million compared to $27.0 million for the prior ﬁscal year. Related party
+research revenue included in total research revenue for the ﬁscal year ended
+June 30, 2003 was $1.8 million. Related party research revenue is comprised
+of certain scientiﬁc outsourcing services performed for Myriad Proteomics,
+Inc., which is 49% owned by us. Research revenue is comprised of research
+payments received pursuant to collaborative agreements, amortization of
+upfront fees and milestone payments. This increase of 10% in total research
+revenue is primarily attributable to revenue recognized from our DuPont
+and Abbott Laboratories collaborations, including a $1 million milestone
+recognized and received from Abbott Laboratories for the discovery of a gene
+involved in depression. Research revenue from our research collaboration
+agreements is generally recognized as related costs are incurred. Consequently,
+as these programs progress and costs increase or decrease, revenues increase
+or decrease proportionately.
+Predictive medicine cost of revenue for our ﬁscal year ended June 30, 2003
+was $12.6 million compared to $10.7 million for the prior ﬁscal year. This
+increase of 17% in predictive medicine cost of revenue is primarily due to
+the 29% increase in predictive medicine revenue for the ﬁscal year ended June
+30, 2003 compared to prior ﬁscal year. Gross margin percent for the ﬁscal year
+ended June 30, 2003 was 64% compared to 60% for the prior ﬁscal year. This
+increase in gross margin percent resulted from technology improvements
+and gains in efﬁciencies in the operations of our predictive medicine business. 
+Research and development expenses for our ﬁscal year ended June 30, 2003
+were $47.6 million compared to $36.3 million for the prior ﬁscal year. This
+increase of 31% was primarily due to increased costs associated with our
+ongoing clinical trials in prostate cancer and Alzheimer’s disease, other drug
+development programs, and increased research efforts associated with our
+Dupont and Abbott Laboratories collaborations.  
+Selling, general and administrative expenses for our ﬁscal year ended June
+30, 2003 were $31.5 million compared to $25.5 million for the prior ﬁscal
+year. Selling, general and administrative expenses consist primarily of salaries,
+commissions and related personnel costs for sales, marketing, executive, legal,
+ﬁnance, accounting, human resources and business development personnel,
+allocated facilities expenses and other corporate expenses. This increase of
+24% was attributable to marketing costs related to our direct-to-consumer
+campaign and general increases in personnel and costs related to the support
+of our predictive medicine business and drug development efforts. We expect
+our selling, general and administrative expenses will continue to ﬂuctuate
+depending on the number and scope of new product launches and our drug
+discovery and drug development efforts.
+Cash, cash equivalents, and marketable investment securities increased $2.1
+million or 2% from $124.2 million at June 30, 2002 to $126.3 million at June
+30, 2003. This increase in cash, cash equivalents, and marketable invest-
+ment securities is primarily attributable to the public offering of $57.1 million
+(net proceeds) of our common stock in November 2002. This increase was
+mostly offset by capital expenditures for research equipment, leasehold
+improvements for our new research facilities, increased expenditures for our
+internal drug development programs and other expenditures incurred in the
+ordinary course of business. As a result of declining interest rates, interest
+income for our ﬁscal year ended June 30, 2003 was $2.9 million compared to
+$5.4 million for the prior ﬁscal year, a decrease of 46%. 
+Years Ended June 30, 2002 and 2001
+Predictive medicine revenue for our ﬁscal year ended June 30, 2002 was $26.8
+million, an increase of 57% or $9.7 million over the prior ﬁscal year. Predictive
+medicine revenue is comprised of sales of predictive medicine products and
+marketing fees from our predictive medicine product marketing partners.
+Increased sales and marketing efforts and wider acceptance of our products
+by the medical community have resulted in increased revenues for the ﬁscal
+year ended June 30, 2002. However, there can be no assurance that predictive
+medicine revenues will continue to increase at historical rates.
+Research revenue for our ﬁscal year ended June 30, 2002 was $27.0 million
+compared to $28.1 million for the ﬁscal year ended June 30, 2001. Research
+revenue is comprised of research payments received pursuant to collaborative
+agreements, amortization of license fees and milestone payments. This decrease
+of 4% in research revenue is primarily attributable to greater emphasis on our
+internal research and drug development programs, performing research for
+Myriad Proteomics, and the successful completion of the Bayer and TMRI
+collaborations in December 2001. Partially offsetting the overall decrease in
+research revenue were revenues from our new collaborations with Abbott
+Laboratories and DuPont, both entered into in March 2002. Research revenue
+from our research collaboration agreements is generally recognized as related
+costs are incurred. Consequently, as these programs progress and costs increase
+or decrease, revenues increase or decrease proportionately.
+Research and development expenses for the ﬁscal year ended June 30, 2002
+were $36.3 million compared to $33.8 million for the prior ﬁscal year. The
+increase of 7% was primarily due to increased costs associated with our
+ongoing clinical trial for Flurizan™and increased research spending for our
+ongoing drug discovery efforts in Myriad Pharmaceuticals. Research and devel-
+opment expenses were partially offset by reimbursement for research we
+performed for Myriad Proteomics as part of a scientiﬁc outsourcing agree-
+ment. For the ﬁscal year ended June 30, 2002, research and development
+expenses were reduced by $5.5 million as a result of these scientiﬁc outsourcing
+services. 
+Selling, general and administrative expenses for the ﬁscal year ended June
+30, 2002 were $25.5 million compared to $17.1 million for the prior ﬁscal
+year. Selling, general and administrative expenses consist primarily of salaries,
+commissions and related personnel costs for sales, marketing, executive, legal,
+ﬁnance, accounting, human resources, information technology, and business
+development personnel, allocated facilities expenses and other corporate
+expenses. The increase of 49% was primarily attributable to increases in
+our sales force from 75 to 106 sales representatives, the launch of two new
+predictive medicine products, and marketing costs related to our direct-to-
+consumer campaign to support our predictive medicine business. We expect
+this larger sales force and related marketing efforts to enable us to increase
+awareness of our predictive medicine business. We expect our selling, general
+and administrative expenses will continue to ﬂuctuate dependent on the
+number and scope of new product launches and our drug discovery and devel-
+opment efforts.
+Cash, cash equivalents, and marketable investment securities decreased
+$21.7 million or 15% from $146.0 million at June 30, 2001 to $124.2 million
+at June 30, 2002. This decrease in cash, cash equivalents, and marketable
+investment securities is primarily attributable to increased expenditures for
+our internal drug development programs and other expenditures incurred in
+the ordinary course of business. As a result of the our decreased cash position
+and declining interest rates, interest income for the ﬁscal year ended June
+30, 2002 was $5.4 million compared to $6.9 million for the ﬁscal year ended
+June 30, 2001, a decrease of 22%. 
+Liquidity and Capital Resources
+Net cash used in operating activities was $46.5 million during the ﬁscal year
+ended June 30, 2003 compared to $16.3 million used in operating activities
+during the prior ﬁscal year. Trade receivables increased $6.1 million between
+June 30, 2002 and June 30, 2003, primarily due to the 29% increase in predic-
+tive medicine sales during the same period. Other receivables increased $9.0
+million between June 30, 2002 and June 30, 2003, primarily due to amounts
+receivable from DuPont for research performed under our research collabo-
+ration agreement. Prepaid expenses increased $2.9 million between June 30,
+2002 and June 30, 2003 due to advance payments to purchase lab supplies at
+a discount. Accounts payable increased by $2.0 million between June 30, 2002
+and June 30, 2003, primarily as a result of purchases of equipment and lab
+supplies. Accrued liabilities increased by $1.3 million between June 30, 2002
+and June 30, 2003 primarily due to payroll and royalty accruals. Related party
+Myriad Genetics, Inc. and Subsidiaries
+
+13
+
+payables decreased $1.0 million between June 30, 2002 and June 30, 2003
+due to payments made for equipment purchased from Myriad Proteomics.
+Deferred revenue, representing the difference in collaborative payments
+received and research revenue recognized, decreased by $11.5 million between
+June 30, 2002 and June 30, 2003.
+Our investing activities used cash of $12.0 million during the ﬁscal year
+ended June 30, 2003 and provided cash of $38.1 million during the prior ﬁscal
+year. Investing activities were comprised primarily of changes to marketable
+investment securities and capital expenditures for research equipment. Other
+assets increased $2.9 million between June 30, 2002 and June 30, 2003 due
+to the acquisition of intellectual property and a library of chemical compounds.
+During the ﬁscal year ended June 30, 2003, we shifted a portion of our invest-
+ments from marketable investment securities to cash and cash equivalents due
+to changes in interest rates.
+Financing activities provided $59.0 million during the ﬁscal year ended June
+30, 2003 and provided cash of $3.4 million in the prior ﬁscal year. On
+November 26, 2002, we received $57.1 million in net proceeds from an under-
+written offering of 3 million shares of our common stock pursuant to our
+outstanding shelf registration statement on Form S-3 (Registration No. 333-
+73124). Morgan Stanley & Co. Incorporated served as the sole underwriter
+of the offering. Following the offering we have approximately $193 million
+of securities available for sale under the shelf registration statement. During
+the ﬁscal year ended June 30, 2003 additional funds were received from the
+exercise of stock options and warrants.
+We believe that with our existing capital resources, we will have adequate
+funds to maintain our current and planned operations for at least the next two
+years, although no assurance can be given that changes will not occur that
+would consume available capital resources before such time. Our future capital
+requirements will be substantial and will depend on many factors, including: 
+• the progress of our preclinical and clinical activities;
+• the progress of our research and development programs;
+• the progress of our drug discovery and drug development programs;
+• the cost of developing and launching additional predictive medicine products;
+• the costs of ﬁling, prosecuting and enforcing patent claims;
+• the costs associated with competing technological and market developments;
+• the payments received under collaborative agreements and changes in collab-
+orative research relationships;
+• the costs associated with potential commercialization of our discoveries, if
+any, including the development of manufacturing, marketing and sales
+capabilities; and
+• the cost and availability of third-party ﬁnancing for capital expenditures and
+administrative and legal expenses.
+Because of our signiﬁcant long-term capital requirements, we intend to raise
+funds when conditions are favorable, even if we do not have an immediate
+need for additional capital at such time. 
+Effects of Inﬂation
+We do not believe that inﬂation has had a material impact on our business,
+sales, or operating results during the periods presented.

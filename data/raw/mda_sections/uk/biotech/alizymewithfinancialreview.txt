@@ -1,0 +1,534 @@
+Financial review
+13 Financial contents
+14 Consolidated profit and loss account
+15 Consolidated balance sheet
+16 Company balance sheet
+17 Consolidated cash flow statement
+19 Notes to the financial statements
+32 Independent auditors’ report
+34 Directors’ report
+36 Combined Code report
+42 Remuneration report
+50 Glossary of terms
+51 Corporate advisors
+52 Shareholder notes
+
+Highlights for 2003
+Renzapride (Irritable Bowel Syndrome; IBS)
+I Successful results from Phase IIb clinical trial in constipation-predominant IBS (c-IBS) patients
+I Successful results from Phase IIb clinical trial in mixed symptom IBS (m-IBS) patients
+I Successful results from clinical study at Mayo Clinic, USA (announced in January 2004)
+I New manufacturing patent application filed (further patent application announced in January 2004)
+ATL-962 (Obesity)
+I Successful results from Phase IIb clinical trial in clinically obese patients
+I Grant of USA patent for ATL-962 which could provide protection through to 2020
+COLAL-PRED™
+I Progressed manufacturing process optimisation and scale-up for Phase III trials and commercialisation
+ATL-104 (Mucositis)
+I Granted CTX for Phase IIa clinical trial in cancer patients
+Commercial
+I Grant to Takeda of rights to a licence and development agreement for ATL-962 in Japan
+Fundraising
+I Placing and Open Offer raised £16.1m (£15.1m net of expenses) in February 2003
+I Institutional Placing raised £11.5m (£11.1m net of expenses) in October 2003
+Financial
+I First revenues reported of £1.2m (2002: nil)
+I Net loss of £10.0m (2002: £9.8m), in line with expectations
+I Cash and short term investments £22.3m at year end (2002: £5.3m)
+Alizyme plc Annual Report & Accounts 2003
+01
+
+Chairman’s statement
+At the start of 2003 we were looking forward to a landmark year in the history of the Company. Prospects
+for substantial progress on our development projects through the results of robust clinical trials, the
+potential for first commercialisation of one of our products and the strengthening of the financial position of
+the Company, were all possibilities. The achievement of all of these has resulted in the most successful year
+in our history and has strengthened all aspects of the Company. Alizyme is now maturing into a speciality
+pharmaceutical development company, with a portfolio of later stage clinical development products.
+Product Development
+During the year we completed and reported success on three robust Phase IIb clinical trials involving
+renzapride and ATL-962. These trials involved a total of over 1,000 patients. As a result, renzapride is being
+prepared for entry into Phase III development and commercialisation and ATL-962 has demonstrated its
+target product profile, such that further investment is justified in expanding the target patient population
+and in preparing for entry into Phase III development. Progress has also been made on our other
+development products, with COLAL-PRED™ continuing to move through manufacturing process optimisation
+and scale-up in preparation for Phase III registration trials and ATL-104 being approved to commence its 
+first proof of concept Phase II clinical trial in cancer patients.
+Licence and Development Agreement
+The first step towards commercialisation of one of our products was achieved when Takeda Chemical
+Industries, Ltd. (“Takeda”), the largest pharmaceutical company in Japan, was granted rights to a licence 
+and development agreement for ATL-962 in Japan, for the treatment of obesity and all related diseases. 
+This provided us with an up-front payment of US $2 million that was supplemented by a further payment 
+of US $3 million in January 2004.
+Intellectual Property
+One of the core elements of our value as a product development company is ownership and thorough
+prosecution of our intellectual property portfolio. We continued to strengthen our asset base through the
+grant of a patent in the USA for ATL-962, which could provide patent protection until 2020, and the filing of
+new patent applications on renzapride. If granted, patents based on these applications could provide
+protection for renzapride until 2024. In addition, a further five patents were granted in various jurisdictions
+relating to applications in respect of the obesity and mucositis programmes.
+Fundraising
+The year started with a successful fundraising in difficult market conditions. We raised £16.1 million 
+(£15.1 million net of expenses) through a Placing and Open Offer and were encouraged by the level of
+support from both existing and new shareholders. Additionally, we raised a further £11.5 million (£11.1 million
+net of expenses) through an institutional placing in October 2003. These proceeds, together with the £2.9
+million (US $5 million) received to date from our agreement with Takeda, puts Alizyme in a strong financial
+position to progress our products to their next stages of value creation for our shareholders.
+Alizyme plc Annual Report & Accounts 2003
+02
+“Alizyme is now maturing 
+into a speciality pharmaceutical
+development company, with a
+portfolio of later stage clinical
+development products, which
+provides a firm base to add
+further longer term value for 
+our shareholders.”
+
+Progress during the year resulted in a substantial enhancement of the value and profile of Alizyme, and an
+endorsement of its strategy and methods of operation. This was reflected in a corresponding increase in the
+Company’s share price during the year from £0.34 to £1.73 per share. This, together with the two
+fundraisings in 2003, resulted in an increase in the market capitalisation of the Company from £27 million to
+£250 million at the year end. It is worth reflecting that, from inception to 31 December 2003, Alizyme has
+invested a net total of £48.5 million of shareholders’ funds in developing the Company and its product
+opportunities. Compared with industry standards, this continues to be a remarkable achievement, with
+Alizyme continuing to operate a low overhead operating base, with only fifteen permanent staff, whilst
+focusing its strategic investment on developing its product portfolio.
+The Year Ahead
+We expect 2004 to be a year of building on and exploiting the achievements of 2003, with renzapride
+joining COLAL-PRED™ in registration studies at Phase III in preparation for commercialisation, with ATL-962
+building on its sound base towards entry into Phase III clinical development and ATL-104 progressing
+through its proof of concept study.
+As the Board seeks to exploit the new strength of the Company and looks to maximize value for our
+shareholders for the longer term, there are a number of potential strategies open to us for further
+developing the Company.
+The Board wishes to express its appreciation to both our longstanding and to our new investors for 
+their support in the two successful rounds of fundraising in 2003. This provides Alizyme with a strong
+financial base from which to explore various ways to fully exploit the commercial potential of its current
+portfolio of products.
+Finally, our thanks again go to all the staff of Alizyme, whose continuous efforts have been rewarded through
+the successes achieved in 2003.
+Sir Brian Richards CBE
+Chairman
+1 April 2004 
+Alizyme plc Annual Report & Accounts 2003
+03
+
+Chief Executive’s report
+Our corporate strategy of developing drug products, by demonstrating efficacy in patients and providing
+comprehensive data packages to support further development and commercialisation, made significant
+progress in 2003. As a result we now have two products entering Phase III registration studies, one product
+being prepared for Phase III clinical development, with a fourth product currently in Phase II. This progress
+has reduced the risk profile and enhanced the chance of success within our pipeline.
+Renzapride
+It was a busy year for renzapride with three separate clinical trials completing in irritable bowel syndrome
+(“IBS”) patients, two in Europe and one in the USA.
+In April 2003, the largest of these trials, a 510 patient Phase IIb trial in constipation-predominant IBS 
+(“c-IBS”) patients in the UK reported successful results. This trial evaluated the efficacy and safety of three
+doses of renzapride and placebo, administered once daily, over a twelve-week treatment period. At the
+optimum dose of 4mg, the results demonstrated an improvement in relief of pain and discomfort and bowel
+function over placebo, similar to the level of overall benefit reported for Novartis’ tegaserod
+(Zelmac®/Zelnorm®) during its original Phase III clinical trials. Additional analysis indicated that the improved
+response rate over placebo is enhanced by analysing the data from female patients only.
+Later in the year, in September, we reported encouraging results in our Phase IIb clinical trial in 168
+patients with mixed-symptom IBS (“m-IBS”). This was the first demonstration of efficacy and safety
+specifically in the m-IBS patient population. This trial evaluated the efficacy and safety of three doses of
+renzapride against placebo, administered once daily for eight weeks. At the optimum dose of 2mg per day,
+there was an increase in the number of patients who responded positively with satisfactory relief of IBS
+compared to placebo.
+In January 2004, we reported positive clinical trial data from our pharmacokinetic/pharmacodynamic study in
+48 c-IBS patients conducted at Mayo Clinic, USA. Renzapride caused substantial, dose-dependent
+enhancement of colonic motility, which was statistically and clinically significant at the highest dose.
+Improved bowel function was associated with accelerated colonic transit.
+Although the study was not statistically powered to show efficacy, approximately twice as many patients
+reported satisfactory relief of overall IBS symptoms with renzapride, than on placebo.
+As a result of our manufacturing development activities on the renzapride programme during the year, we
+filed a new patent application claiming various features of the manufacture of renzapride on a commercial
+scale. If granted, patents based on this filing could provide protection for renzapride manufactured by this
+process until 2024. Additionally, in January 2004 we announced that we had filed a new patent application
+relating to a crystal form of renzapride with improved pharmaceutical properties, its manufacture and use in
+medicine. If granted, patents based on this filing could provide protection for this invention until 2024.
+The purpose of the Phase II clinical programme was to define the product profile in each patient population.
+We are currently preparing renzapride for its Phase III development. We aim to seek regulatory approval for
+entry into Phase III during the course of 2004 whilst continuing to evaluate opportunities, including out-
+licensing, to exploit its commercial potential. Given the positive data derived from all three of these
+independently run clinical trials, renzapride, through its unique mode of action, represents significant
+potential in the management of IBS.
+ATL-962
+In September we reported successful results of our Phase IIb clinical trial of ATL-962 in 372 clinically obese
+patients. This trial compared three doses of ATL-962 with placebo, over three months. The objectives of the
+study were to determine the effect of ATL-962 on weight loss, together with its safety and tolerability profile,
+in clinically obese subjects.
+The trial met its primary endpoint, which was a statistically significant reduction in weight at all doses. The
+clinical trial also demonstrated efficacy comparable to other approved obesity drugs of the same class,
+whilst being generally well tolerated and with no safety issues.
+Alizyme plc Annual Report & Accounts 2003
+04
+“We have a track record of
+successfully developing early
+stage products, an attractive and
+maturing portfolio, a strong cash
+position and we have
+demonstrated that we have an
+identified path to revenue
+generation and longer term,
+sustainable profitability.”
+
+In August, we announced the grant of rights to a licence and development agreement to ATL-962 for the
+treatment of obesity and all related diseases to Takeda. This agreement, the first commercialisation of any of
+Alizyme’s products, provided us with an up-front payment of US $2 million. In January 2004, we announced
+that, following a detailed review of the Phase IIb clinical trials results, Takeda had paid a further US $3
+million to exercise its rights to the licence and development agreement. Takeda will pay for all development
+costs in Japan and Alizyme could receive a further US $37 million payable on future milestones/events, with
+double digit royalties payable on future sales by Takeda in Japan. We were extremely pleased to be able to
+conclude this agreement with the leading Japanese company in metabolic disease, as we believe Takeda is
+uniquely positioned to maximise the potential of ATL-962 in the Japanese market.
+We are currently pursuing the further commercialisation of ATL-962, whilst preparing it for a second Phase
+IIb clinical trial, this time in obese patients with diabetes. We aim to seek regulatory approval for this trial
+with a view to commencing recruitment of patients in the second half of the year. Successful results from
+this additional Phase IIb trial should further enhance the value of ATL-962 and provide a data package to
+support an expanded Phase III development programme.
+COLAL-PRED™
+Activity continues to concentrate on manufacturing process optimisation and on scale-up for COLAL-PRED™
+in preparation for the commencement of a Phase III clinical trial in Europe in patients with active ulcerative
+colitis. We will seek regulatory approval for the Phase III trial in the coming months and would expect to
+commence patient recruitment in the second half of 2004.
+In order to exploit the extensive work we have undertaken in the manufacturing process optimisation and scale-
+up and to maximise the future value from COLAL-PRED™, we have taken a strategic decision to manufacture
+COLAL-PRED™ under contract and to retain the manufacturing rights to the marketed product. This decision allows
+us to co-ordinate and control manufacturing on an international basis and supports our strategy of maximising
+future shareholder returns, as we continue discussions with potential licensing and/or distribution partners.
+ATL-104
+During the year, ATL-104, our product for mucositis, was granted regulatory permission in the form of a CTX
+from the UK Medicines and Healthcare products Regulatory Agency (MHRA) to undertake a Phase IIa clinical
+trial to evaluate ATL-104 for the treatment of mucositis in cancer patients. The trial is designed to recruit up
+to 60 patients, with ATL-104 being administered as a swallowable mouthwash. Results from this trial are
+expected to be reported in the first quarter of 2005.
+Summary and Outlook
+The year 2003 was one of significant achievements and we have entered 2004 in a much stronger position. 
+This allows a degree of flexibility in how we develop Alizyme and provide longer term value for our shareholders.
+Alizyme’s assets are important to the ongoing success of our business. We have a track record of successfully
+developing early stage products, an attractive and maturing portfolio, a strong cash position and we have
+demonstrated that we have an identified path to revenue generation and longer term, sustainable profitability. 
+This now allows us to further develop our pipeline whilst considering various strategic alternatives to develop
+the Company. So, the main focus for 2004 is simple, to build on and exploit the achievements of 2003.
+Dr Richard Palmer
+Chief Executive Officer
+1 April 2004
+Alizyme plc Annual Report & Accounts 2003
+05
+
+Renzapride
+A unique approach to the challenge of IBS
+Potentially an effective treatment for both constipation-predominant 
+IBS (c-IBS) and mixed-symptom IBS (m-IBS).
+Disease
+IBS is a chronic gastrointestinal disorder characterised by recurrent symptoms of abdominal pain and
+discomfort associated with disturbed bowel function, which may also be accompanied by a feeling of
+bloating. It is one of the disorders most frequently seen by physicians, with estimates of up to 22% of the
+adult population experiencing it at some time, of which the vast majority are women. Patients may have 
+c-IBS, m-IBS or diarrhoea-predominant symptoms. IBS is a complex syndrome, for which there are currently
+few effective drug treatments, especially for those patients with m-IBS.
+Development status of renzapride
+Renzapride, which is a 5-HT4 receptor full agonist/5-HT3 receptor antagonist, has completed Phase I and
+extensive Phase II clinical studies including a c-IBS trial involving 510 patients and an m-IBS trial involving
+168 patients. In addition, a trial at Mayo Clinic in the USA explored the relationship between gastrointestinal
+motility and absorbed drug from three different doses in 48 c-IBS patients.
+Clinical experience with renzapride
+In Phase I and Phase II studies, renzapride has been shown to be safe and well-tolerated, and to provide
+clinical benefit in IBS when compared to placebo in both c-IBS and m-IBS patients. We have now built up a
+safety database of more than 1,100 subjects in up to 12 weeks dosing, showing renzapride to be potentially
+a competitive product in the management of IBS.
+Next steps
+The data from the Phase II clinical programme aimed to define the product profile in each patient
+population. We are currently preparing renzapride for entry into Phase III clinical development whilst
+evaluating opportunities, including out-licensing, to exploit the commercial potential of this product.
+Intellectual property
+Renzapride is protected in major territories under granted patents, now owned by Alizyme, which are due to
+expire in 2007. Protection may be available in certain jurisdictions for between 5 to 10 years by patent term
+extensions or data exclusivity. Alizyme has filed two new patent applications on renzapride, for its crystal
+form and also its manufacturing process, which could offer protection until 2024.
+Commercial Opportunity
+Irritable bowel syndrome currently affects up to 22% of the general population, of which around 30% have
+predominantly constipation symptoms, around 30% predominantly diarrhoea symptoms and around 40%
+have mixed symptoms. There are currently two main marketed products; Zelmac® / Zelnorm® treating 
+c-IBS and Lotronex® treating diarrhoea-predominant IBS. There is currently no product either on the market
+or in development targeting m-IBS specifically. As a result of its unique product profile, renzapride may
+provide benefit in up to 70% of the IBS patient population. An effective drug with no patient compliance
+issues could provide potential sales in excess of US $1 billion per annum.
+Alizyme plc Annual Report & Accounts 2003
+06
+
+ATL-962
+For the management of obesity and associated disorders
+Potentially an effective treatment for obesity and associated conditions,
+accompanied by a competitive side-effect profile.
+Disease
+The worldwide incidence of obesity is increasing at an alarming rate, with over 160 million people estimated
+to be clinically obese. Clinical obesity is closely linked to increased incidence of several conditions, including
+Type II diabetes, coronary heart disease and hypertension. Drug treatment is recommended for both weight
+loss and weight loss maintenance in clinically obese patients and in overweight patients with these
+associated medical conditions. A product with an attractive profile can therefore be expected to have
+substantial global commercial potential.
+Development status of ATL-962
+ATL-962, which is a gastrointestinal lipase inhibitor, has completed Phase I clinical development, and during
+2004 successfully completed a Phase IIb clinical trial in 372 clinically obese patients.
+Clinical Experience with ATL-962
+In a total of five Phase I clinical studies involving a total of 137 volunteers, ATL-962 was found to be safe
+and well tolerated at doses up to three times the anticipated therapeutic dose. A series of three Phase Ib
+studies were carried out in 99 healthy volunteers dosing three times daily for five days with a range of
+doses of ATL-962. Subjects excreted similar levels of faecal fat, a surrogate marker for inhibition of
+gastrointestinal lipases, but had substantially fewer gastrointestinal side-effects than subjects similarly dosed
+with orlistat, the active ingredient in Xenical®, Roche’s obesity drug which also inhibits lipase.
+In a Phase IIb study involving 372 clinically obese patients, the trial met its primary endpoint of statistically
+significant weight loss across all three dose levels, compared to placebo. There was no significant difference
+in the extent of weight loss between the three treatment groups receiving ATL-962 (60, 120 and 240mg three
+times a day). The levels of weight loss measured over the three-month period were consistent with those of
+other approved obesity drugs of the same class.
+Next steps
+We are currently pursuing further commercialisation of ATL-962 following the exercise by Takeda of its rights
+to a licence and development agreement for the Japanese rights. We are also preparing ATL-962 for a second
+Phase IIb trial, this time in obese patients with diabetes. We aim to seek regulatory approval for this trial
+with a view to commencing recruitment of patients in the second half of the year. Successful results from
+this additional Phase IIb trial should further enhance the value of ATL-962 and provide a data package to
+support an expanded Phase III development programme.
+Intellectual property
+ATL-962 is covered by a family of Alizyme’s patent applications that arose from its discovery programme
+AZM-119 for novel lipase inhibitors. During 2003, we strengthened our asset position through the grant of a
+patent in the USA for ATL-962, which could provide patent protection until 2020. We also had further patents
+granted in various jurisdictions relating to applications in respect of the obesity programmes. We await
+additional patents proceeding to grant through the national examination stages, with a view to being
+granted in major and other territories worldwide from 2004 onwards.
+Commercial Opportunity
+The potential market for obesity, in major territories, is estimated to be in excess of 160 million patients,
+although currently only 6 million patients are being therapeutically treated. The two main marketed products
+for obesity, Xenical® and Meridia®, currently have safety and/or compliance issues. The only potential
+significant competitor, that is currently in Phase III development, is Sanofi-Synthelabo’s rimonabant
+(Acomplia™). An effective drug with no patient compliance issues could provide potential sales in excess of
+US $1 billion per annum.
+Alizyme plc Annual Report & Accounts 2003
+07
+
+COLAL-PRED™
+The ‘safe steroid’ for ulcerative colitis
+Potentially an effective anti-inflammatory steroid treatment for mild-to-
+moderate ulcerative colitis (UC) without the typical side effects of steroids.
+Disease
+UC and Crohn’s colitis are inflammatory diseases of the colon, which cause symptoms such as abdominal
+pain, bleeding, cramping, fatigue and diarrhoea. In severe cases, surgery may be required to remove the
+diseased tissue. These conditions are characterised by episodes of acute flare of the inflammation, followed
+by periods of remission, before relapse into another flare. Mild cases are treated with non-steroidal anti-
+inflammatory drugs based on 5-amino-salicylic acid (5-ASA) which are also currently used in the maintenance
+of remission. In mild-to-moderate cases, anti-inflammatory steroids, such as prednisolone, are used, but they
+are limited to short term use by their side-effects on a number of body systems. A product with the profile
+of COLAL-PRED™ would represent a significant advance in the management of this condition.
+Development status of COLAL-PRED™
+COLAL-PRED™, which is an approved steroid (prednisolone sodium metasulphobenzoate) together with
+Alizyme’s proprietary colonic drug delivery system, COLAL™, has completed Phase II development in
+Europe, and has regulatory approval to conduct a twelve month dosing Phase III clinical trial in
+maintaining remission in UC patients.
+Clinical experience with COLAL-PRED™
+In a series of Phase I clinical trials in healthy volunteers, COLAL-PRED™ was shown to be reliably and
+effectively delivered to the colon, with a consequently low level of drug absorbed into the blood, as a result
+of delivery to the colon, providing a basis for the target product profile. In a Phase II trial in 37 mild-to-
+moderate UC patients, COLAL-PRED™ showed similar anti-inflammatory efficacy, but with an absence of
+steroid-related side-effects, compared to that reported for the gold standard, prednisolone.
+Next steps
+COLAL-PRED™ is being prepared for a Phase III registration trial in Europe for patients with active UC, 
+whilst manufacturing is being optimised and scaled up to support the trial and for the Marketing
+Authorisation Application in Europe. We would expect to commence patient recruitment in the second half of
+2004. In parallel, Alizyme continues discussions with potential licensing and/or distribution partners to
+commercialise the product.
+Intellectual property
+COLAL-PRED™ is protected under granted patents for the COLAL™ colonic delivery technology, exclusively
+licensed from BTG plc, which are due to expire in 2011. In addition, patent applications for COLAL-PRED™
+were made by Alizyme in 2002, which if granted, could provide protection for the product until 2022.
+Commercial Opportunity
+The potential market for ulcerative colitis is currently around 1 million patients in major territories. The
+market is currently dominated by corticosteroids and 5-ASA products, which have safety and/or efficacy
+issues, therefore offering a significant opportunity for a ‘safe’ steroid product such as COLAL-PRED™. 
+There are currently no competitor products, either on the market or in development, with the same target
+product profile, whilst new biological products are likely to be restricted in their use by cost. COLAL-PRED™
+could be used to treat acute ulcerative colitis, Crohn’s colitis, steroid dependent patients and potentially 
+the maintenance of remission of ulcerative colitis, providing a potential market of more than US $250 million
+per annum.
+Alizyme plc Annual Report & Accounts 2003
+08
+
+ATL-104
+Treating the side-effects of cancer therapy 
+Potentially an orally administered treatment for mucositis of the 
+mouth and gastrointestinal tract, caused by cancer chemotherapy and
+radiotherapy, for which there is currently no approved drug treatment.
+Disease
+Mucositis is characterised by severe ulceration, bleeding and pain in the mouth and gastrointestinal tract,
+caused by damage to the cells that line these tissues by cancer chemotherapy and radiotherapy. 
+It occurs in 40% of all cancer sufferers. The severity of the mucositis is influenced by the intensity of the
+cancer therapy and by the individual drugs used to treat particular cancer types. It can be a dose-limiting
+side-effect of cancer treatment, which can require the use of powerful pain relieving medications, feeding via
+a tube, and antibiotic therapy to control associated infection. There is currently no effective drug treatment
+for mucositis. ATL-104 administered orally has a similar effect in laboratory models to that published for
+palifermin, an intravenous preparation of keratinocyte growth factor, that Amgen has in development for
+mucositis. Amgen’s product has shown encouraging Phase III clinical data in mucositis in cancer patients.
+Development status of ATL-104 
+ATL-104 has completed pre-clinical development and three Phase I clinical trials in healthy volunteers. It is
+now in a Phase IIa clinical trial in cancer patients.
+Clinical experience with ATL-104 
+Phase I clinical trials in 68 healthy volunteers, involving single dose and repeat daily dosing of a range of
+doses for five days, have shown ATL-104 to be safe and well tolerated.
+Next steps 
+ATL-104 has regulatory and Ethics Commitee approval for a Phase IIa clinical trial in cancer patients, to
+evaluate whether Alizyme’s pre-clinical data translate into clinical benefit in patients. The trial is designed to
+recruit up to 60 cancer patients, with ATL-104 being administered as a swallowable mouthwash. Results from
+this trial are expected to be reported in the first quarter of 2005.
+Intellectual property 
+ATL-104 is protected under patents, wholly owned by Alizyme, which have been granted in Europe and the
+USA and are due to expire in 2017. We had additional patents granted in various jurisdictions relating to
+applications in respect of the mucositis programmes during 2003. Further patent applications are under
+examination with a view to being granted in other territories worldwide from 2004 onwards.
+Commercial Opportunity 
+Oral mucositis occurs in 40% of all cancer patients. In head and neck cancer and bone marrow transplant
+patients, 70 – 80% of patients suffer mucositis. There are currently no marketed products for treating
+mucositis, although Amgen have an intravenous product, palifermin, currently in Phase III clinical
+development. ATL-104 can be administered orally, which gives it a unique product profile, enabling the
+treatment of oral and gastrointestinal mucositis locally, rather than systemically. The potential market for a
+successful mucositis product could be in excess of US $500 million per annum.
+Alizyme plc Annual Report & Accounts 2003
+09
+
+Board of Directors
+Alizyme plc Annual Report & Accounts 2003
+10
+Sir Brian Richards CBE BSc PhD Non-Executive Chairman
+Dr Richard Palmer BSc PhD Chief Executive Officer
+Tim McCarthy MBA FCCA Finance Director
+John Gordon MA FCA Non-Executive Director
+William Edge MA, MBA Non-Executive Director
+Richard Forrest BSc Non-Executive Director
+
+Sir Brian Richards CBE BSc PhD (Aged 71, Non-Executive Chairman)
+Sir Brian Richards has been Non-Executive Chairman of Alizyme since its founding. He was research and
+development director for Searle UK and has been Chairman or non-executive director of a number of other
+biotechnology companies internationally and has sat on a number of advisory committees including the CBI
+Biotechnology Strategy Group and the Council of the Biotechnology and Biological Sciences Research
+Council. He was knighted in 1997 for services to the biotechnology industry.
+Dr Richard Palmer BSc PhD (Aged 52, Chief Executive Officer)
+Dr Palmer joined the Board of Alizyme as Chief Operating Officer, to be responsible for the Group's research
+and development, in September 1996 and became Chief Executive in March 1997. He has a PhD in
+pharmacology from University College, London and over 30 years' experience in both research and in
+international product development management at Wellcome and GlaxoWellcome. He has co-authored over
+one hundred research papers and several patents and is one of the most-cited biomedical research scientists
+in the UK. He has led multi-disciplinary drug discovery and international product development teams
+involving both chemical and biotechnology products in oncology, cardiovascular disease, immunology and
+inflammation in pre-clinical and clinical development. Dr Palmer retains overall responsibility for the Group's
+research and development activities.
+Tim McCarthy MBA FCCA (Aged 47, Finance Director)
+Mr McCarthy is a co-founder of Alizyme. He is a qualified accountant and gained an MBA from Cranfield
+School of Management in 1988. He has held senior financial positions in a number of multinational
+companies. He has been instrumental in the start up and early stages of development of a number of
+biotechnology companies over the last 10 years, including being the founding finance director of Peptide
+Therapeutics Group plc (now Acambis plc) until April 1995. Mr McCarthy is also Company Secretary of 
+Alizyme plc and has overall responsibility for the Group’s financial, investor relations and business
+development matters.
+John Gordon MA FCA (Aged 64, Non-Executive Director)
+Mr Gordon joined the Board of Alizyme in June 1996. He is a qualified chartered accountant and moved into
+corporate finance, initially at Hill Samuel and then Robert Fleming, where he became a director in 1974. In
+1985 he became head of corporate finance at Capel-Cure Myers. In 1989 he became a co-founder and head
+of corporate finance at Beeson Gregory. He is the designated senior independent non-executive director of
+Alizyme and is a non-executive director of a number of other companies.
+William Edge MA, MBA (Aged 67, Non-Executive Director)
+Mr Edge joined the Board of Alizyme in June 1998. He has extensive experience in the pharmaceutical
+industry and as a venture capitalist. He held senior positions at Wyeth Laboratories and PA Consulting. He
+co-founded Grosvenor Venture Managers in 1985, which was sold to Mercury Asset Management in 1994. He
+now acts as a consultant to Northern Venture Managers and to Merlin Biosciences Limited.
+Richard Forrest BSc (Aged 55, Non-Executive Director)
+Mr. Forrest joined the Board of Alizyme in May 2002. He has gained extensive commercial experience in the
+international pharmaceutical industry over the last 30 years, of which 19 years were spent in the Rhone-
+Poulenc Rorer Group (now Aventis), where his most senior position was Senior Vice-President, Europe. His
+roles have included responsibility for General Management, Marketing and Sales and Business Development
+in Europe and Rest of the World (South America, Africa, Middle East and South-East Asia). His most recent
+position was Chief Operating Officer of Novuspharma SpA, an Italian biopharmaceutical company, which
+merged with Cell Therapeutics Inc. in January 2004.
+Alizyme plc Annual Report & Accounts 2003
+11
+
+Financial review
+Results of Operations
+We report a loss of £10.0 million for the year ended 31 December 2003 (2002: £9.8 million), in line with
+expectations. The loss for the year is again consistent with the large clinical trials that were ongoing during
+the year and the focused investment in our late stage clinical programmes.
+Turnover
+The Group’s first revenue of £1.2 million (US $2 million) was recorded following the grant of rights to a
+licence and development agreement for Japanese rights to Takeda for ATL-962.
+We concluded the agreement with Takeda in August 2003, at which time they made a non-refundable
+payment of US $2 million. In January 2004, Takeda made a further payment of US $3 million in order to
+exercise its rights under the agreement. The total agreement is worth up to US $42 million, with the further
+US $37 million payable on future milestones/events. The agreement also provides for Takeda to pay all
+development costs in Japan and for Alizyme to receive double-digit royalties on future sales in Japan.
+Research and Development
+Alizyme is committed to maximising shareholder value through the development of its portfolio of clinical
+products. As a result, we continue to focus our investment of shareholders’ funds into the research and
+development process. Research and development remains our most significant investment totalling £11.4
+million in 2003 (2002 : £9.7 million) or 91% (2002 : 89%) of the operating expenses for the year.
+Management and Administration
+Management and administration costs in 2003 remained static at £1.2 million (2002: £1.2 million).
+Interest
+Interest receivable increased to £0.5 million (2002 : £0.4 million) as a result of higher average cash and
+short term investment balances throughout the year, although average interest rates achieved of 3.64% were
+lower when compared to interest rates achieved in 2002 of 4.07%.
+Taxation
+The research and development tax credit for 2003 amounts to £0.9 million (2002: £0.7 million) and is a
+continuing source of support for research and development investment. There was a charge for overseas
+withholding tax of £0.1 million (2002: nil) as a result of a 10% withholding tax on the US $2 million received
+from Takeda under the licence and development agreement.
+Liquidity and Cash Resources
+At 31 December 2003, the Company had cash and short term investments of £22.3 million (2002 : £5.3
+million). The net cash outflow during the year, before management of liquid resources and financing, was
+£9.4 million (2002: £10.1 million).
+Fundraising
+In February 2003, we raised £16.1 million (£15.1 million net of expenses) through a Placing and Open Offer
+of 57,542,499 new ordinary shares at a price of 28 pence per share. In October 2003, we raised a further
+£11.5 million (£11.1 million net of expenses) through an institutional placing of 6,844,800 new ordinary
+shares at a price of 168 pence per share. We are delighted to welcome a number of new institutional
+investors to the Company.
+Alizyme has now raised a total of £70.8 million from inception. As at 31 December 2003, a net total of £48.5
+million had been invested in developing Alizyme and its product opportunities.
+Tim McCarthy
+Finance Director
+1 April 2004
+Alizyme plc Annual Report & Accounts 2003
+12
+Fundraising History
+1996
+Pre-float funding 
+£2.6m
+July 1996
+Initial Public Offering 
+£5.0m
+April 1998
+Placing and Open Offer 
+£5.5m
+July 1999 
+Placing and Open Offer 
+£5.2m
+2000 
+Warrants exercised 
+£3.1m
+August 2000 
+Placing and Open Offer 
+£21.2m
+February 2003 
+Placing and Open Offer 
+£16.1m
+October 2003 
+Institutional Placing 
+£11.5m
+2000 – 2003
+Options exercised 
+£0.6m
+
+Alizyme plc Annual Report & Accounts 2003
+13
+Financial contents
+14 Consolidated profit and loss account
+15

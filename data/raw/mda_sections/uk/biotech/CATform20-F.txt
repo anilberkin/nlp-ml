@@ -1,0 +1,701 @@
+Operating and Financial 
+Review and Prospects.”  
+  
+12 
+
+ 
+ˆ1BGKBFBK414WH86_Š
+1BGKBFBK414WH86
+38570 TX 13
+CAMBRIDGE ANTIBODY
+FORM 20-F
+03-Dec-2003 18:26 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI dolct0cw
+3*
+ESS
+0C
+CHWFBU-2K-PF003
+8.0.26
+Public Takeover Bids  
+  
+CAT is not aware of any public takeover bids made in respect of its shares during the 2003 financial year or since the beginning 
+of the 2004 financial year.  
+  
+Proposed Merger with Oxford GlycoSciences  
+  
+In January 2003, CAT and Oxford GlycoSciences Plc announced that they had agreed to terms for the merger of the two 
+companies by way of a share for share exchange. CAT shareholders subsequently approved the merger at an Extraordinary General 
+Meeting in March 2003. However, a decline in CAT’s share price, particularly after the announcement of the dispute with Abbott 
+over the level of HUMIRA royalties, depressed the value of CAT’s offer. Subsequently, Oxford GlycoSciences Plc shareholders 
+accepted a competing cash offer made by Celltech.  
+  
+Antibody Microarrays  
+  
+CAT terminated all activity in its development of the application of antibodies on microarrays for personalized medicine in the 
+Summer of 2003.  
+  
+B. Business Overview  
+  
+Overview  
+  
+CAT is a biotechnology company with an advanced platform technology for the rapid isolation of human monoclonal 
+antibodies, which have potential to identify and treat human diseases. CAT uses its proprietary technology for the discovery and 
+development of human monoclonal antibodies as treatments for human disease.  
+  
+Based near Cambridge, Cambridgeshire, UK, CAT was established in 1990 by Dr. David Chiswell, the former Chief Executive 
+Officer, and leading scientists from the Medical Research Council. As of September 30, 2003, CAT employed 279 people. In March 
+1997, CAT completed its initial public offering and listing on the London Stock Exchange, raising approximately £38.4 million (net 
+of expenses). In April 2000, CAT raised a further £89.5 million (net of expenses) in a share offering. In June 2001, CAT listed ADRs 
+representing its shares on the Nasdaq Stock Market.  
+  
+Background to Antibodies  
+  The Function of Antibodies 
+  
+Antibodies are part of the body’s principal defense mechanism against disease-causing organisms and other foreign molecules. 
+They are proteins made naturally by the immune system and each recognizes and binds to a specific molecular structure on a target 
+known as an antigen. The specificity of antibodies is such that they are capable of distinguishing the subtlest of molecular differences. 
+They serve to recognize, bind to and eliminate disease-causing organisms and to neutralize toxins. Antibodies are naturally present in 
+the blood and can survive in the circulation for extended periods in order to perform their surveillance and defense functions.  
+  
+Each individual B-cell (which is the class of human white blood cell that produces antibodies) produces a unique antibody that 
+can be capable of recognizing and binding to one type of antigen. A monoclonal antibody is derived from a single clone of cells, all 
+molecules of which have identical target (antigen) binding sites.  
+  
+The basic structure of an antibody comprises two protein chains, designated as “heavy chain” and “light chain” because of their 
+relative size. Each chain has a variable domain, which contains the binding site for an antigen and gives the antibody its specificity, 
+and a constant domain, which interacts with other parts of the immune system to facilitate the removal of the pathogen or foreign 
+molecule.  
+  
+13 
+
+ 
+ˆ1BGKBFBK3XHFCY6AŠ
+1BGKBFBK3XHFCY6
+38570 TX 14
+CAMBRIDGE ANTIBODY
+FORM 20-F
+03-Dec-2003 07:56 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI GITTN0BR
+1*
+IFV
+0C
+chidoc1
+7.6
+As with all proteins, antibody structure is defined largely by genes. Different antibodies are produced, in part, as a result of the 
+random pairing of genes for the variable domains. As a result, the immune system is able to adapt and produce antibodies against 
+virtually any antigen. When an antibody encounters an antigen to which it binds, the B-cell which produces the antibody proliferates 
+to generate more antibodies against the target antigen.  
+  
+Antibodies as Drugs  
+  
+Monoclonal antibodies are an increasingly important class of drugs and today represent the second fastest growing therapeutic 
+protein class.  
+  
+There are just over a dozen products approved and marketed by industry participants today. They include 
+Rituaxan®/MabThera®, Zevalin® and Bexxar® for Non-Hodgkin lymphoma, Orthoclone®, Simulect® and Zenapzx® for transplant 
+rejection, Campath® and Mylotarg® for leukemia, Reopro® for use in angioplasty, Synagis® for prevention of RSV infection, 
+Remicade® for rheumatoid arthritis and Crohn’s disease, Herceptin® for cancer and more recently Xolair® for asthma and HUMIRA 
+for rheumatoid arthritis. HUMIRA is the first human monoclonal antibody obtained by modern technologies to reach market.  
+  
+Development in the class is very active with well over 100 products at various stages of clinical studies. The product of this 
+class with the most sales (Rituxan/MabThera) almost reached a worldwide sales figure of $1.5 billion in 2002.  
+  
+Early efforts to develop monoclonal antibodies into human therapeutic products were based on immunizing mice with a target 
+antigen and isolating the mouse’s B-cells that produce the antibodies that bind the antigen. Those B-cells were then used to produce 
+the desired monoclonal antibodies. This process generally took between two and six months. Mouse-derived monoclonal antibodies 
+were flawed, however, because when administered, they were recognized as foreign by the human immune system, thus causing an 
+adverse immune reaction. Generally this reaction increases in severity with repeat dosing, which reduces or negates the effectiveness 
+of the antibody and may be harmful to recipients. The mouse-derived antibodies were also poorly effective at interacting with other 
+components of the human immune system.  
+  
+In an attempt to make mouse-derived monoclonal antibodies better tolerated and more effective, monoclonal antibodies were 
+designed to be more human. Monoclonal antibodies were therefore developed composed of variable regions from mouse antibodies 
+and constant regions from human antibodies, which are known as “chimaeric antibodies”. Subsequently, mouse antibodies were 
+converted into a human form by grafting the mouse amino acid sequences which comprise the antigen-binding regions of the antibody 
+into a human framework. These antibodies are known as “humanized” or CDR-grafted antibodies. These techniques reduce the mouse 
+genetic content from 100% to approximately 30% in the case of chimeric antibodies and 10% in the case of humanized antibodies. A 
+number of chimeric and humanized monoclonal antibodies have been approved for marketing as therapeutic products. However, these 
+antibodies still contain elements derived from mouse genes.  
+  
+CAT has developed a process to isolate quickly and effectively human monoclonal antibodies of the required specificity from 
+CAT’s libraries of antibodies. CAT’s libraries are derived from antibody-producing cells from human donors and other sources of 
+human antibody genes. This system does not require immunization of mice or humans. Human monoclonal antibodies should reduce 
+or remove adverse human immune response, such as that caused by “foreign” mouse protein. Companies other than  
+  
+14 
+
+ 
+ˆ1BGKBFBK3XHQJX6DŠ
+1BGKBFBK3XHQJX6
+38570 TX 15
+CAMBRIDGE ANTIBODY
+FORM 20-F
+03-Dec-2003 07:56 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI GITTN0BR
+1*
+IFV
+0C
+chidoc1
+7.6
+CAT have developed alternative methods for obtaining human monoclonal antibodies, such as those involving the use of transgenic 
+mice, whereby immunizing those mice with antigens causes those mice to produce genetically human antibodies.  
+  
+Antibody Libraries  
+  
+CAT has created extensive human monoclonal antibody libraries for the discovery and identification of drug candidates. CAT 
+has developed its libraries primarily using phage display technology. All antibodies share the same basic structure. They are large “Y” 
+shaped protein molecules, comprising two chains, a “heavy” chain and a “light” chain. The tips of the forked region, which come into 
+contact with the antigen, are highly variable in structure, enabling the antibody to be specific for a particular antigen. The “backbone” 
+of the molecule is reasonably consistent between different antibodies and has an important role in activating the next steps in the 
+body’s process to neutralize or eliminate the foreign molecule or pathogen. CAT’s libraries are derived from the combination of 
+human “heavy chain” and “light chain” genes, which encode the antigen binding parts (variable domain) of the antibody.  
+  
+Phage display is the process by which a phage is made to display human antibody proteins on its surface. A phage, which is a 
+bacterial virus that is harmless to humans, can be engineered, when combined with human antibody genes, to display functional 
+antibody proteins – in this case fragments of human antibodies capable of specifically recognizing and binding to an antigen. Genes 
+from the human antibody libraries are inserted into a population of phage. Each phage carries the genes for an antibody and thus 
+displays that antibody protein on its surface. These genes can be recovered and made available for use in the onward development and 
+potential manufacture of antibody products.  
+  
+A large and diverse antibody library has a greater chance of containing high quality antibodies that will bind to any given target 
+molecule. Each of CAT’s phage antibodies contains a combination of human antibody genes, giving each one its specificity. CAT has 
+engineered combinations of these to produce libraries that currently incorporate around 100 billion distinct antibodies allowing it to 
+isolate antibodies to potential disease targets rapidly and efficiently.  
+  
+CAT’s antibody libraries are contained in phage particles and stored under refrigeration. A copy of the library has the 
+appearance of a clear fluid. One teaspoon of this fluid would represent approximately 400 copies of the libraries. When testing the 
+libraries against a target antigen, the target is typically bound to a solid surface, such as a plastic microplate, and incubated with the 
+antibody libraries. The antibody libraries are so large that in a typical case many phage antibodies will bind the target, whatever the 
+target is. A simple wash removes those phage antibodies which do not bind to the target. The bound phage antibodies are recovered 
+and allowed to infect bacteria, one phage entering a single bacterium. These infected bacteria are spread on agar plates where each 
+bacterial cell grows into a colony of identical bacterial cells. Each colony produces small quantities of a single monoclonal antibody. 
+All of CAT’s libraries can be screened against a target molecule (antigen) in less than a week. CAT believes than no other antibody 
+isolation technology can match the speed and capacity of this approach.  
+  
+As the phage antibody contains the genes that code for the antibody protein, the genes are available for use in the onward 
+development and potential manufacture of human monoclonal antibody therapeutic products.  
+  
+CAT believes that it has strengthened its position in antibody display technology through its July 1998 acquisition of Aptein, 
+giving CAT key patents in the field of ribosome display. Ribosome display involves the use of ribosomes, a type of molecular 
+complex responsible for protein synthesis within living organisms, to display functional antibody proteins in a laboratory 
+environment. Using ribosome display technology, there is no need for phage particles and bacteria to generate antibodies as described 
+above. Since its acquisition of Aptein, CAT has continued to refine the ribosome display technology platform.  
+  
+15 
+
+ 
+ˆ1BGKBFBK3XH=PW6bŠ
+1BGKBFBK3XH=PW6
+38570 TX 16
+CAMBRIDGE ANTIBODY
+FORM 20-F
+03-Dec-2003 07:56 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI GITTN0BR
+1*
+IFV
+0C
+chidoc1
+7.6
+Together with CAT’s phage display technology, this new technology has the potential to enhance significantly CAT’s capabilities and 
+its leading position in combinatorial antibody libraries through the creation of even larger antibody libraries offering greater 
+efficiency in the development of antibody therapeutics.  
+  
+Advantages of CAT’s Technology  
+  
+CAT believes that its platform technology has a number of advantages over alternative techniques for obtaining antibodies. 
+  
+CAT’s platform technology:  
+  
+  
+ 
+•
+avoids the need for immunization in animals, which is lengthy; and 
+  
+CAT’s platform technology enables the isolation of:  
+  
+ 
+•
+enables the rapid identification and isolation of antibodies, usually within days. 
+  
+ 
+•
+antibodies to a large number of target antigens simultaneously and cost effectively; 
+  
+ 
+•
+a broad spectrum of antibodies to each target antigen; 
+  
+ 
+•
+antibodies to a diverse range of target antigens directly (including naturally occurring proteins that the immune system 
+would not normally respond to); 
+  
+ 
+•
+antibodies of completely human origin, reducing the likelihood of an adverse immunological response; and 
+  
+CAT’s technology processes can be automated in many areas which allows CAT to screen potential antibody drug candidates 
+rapidly and efficiently.  
+  
+CAT’s Product Candidates and Product Development Activities  
+  
+ 
+•
+antibodies which can be further engineered, if required, to optimize potential utility as the basis for a human therapeutic 
+product. 
+Product Development  
+  
+The pipeline of CAT-derived human monoclonal antibody product candidates has three CAT products in clinical development 
+and two further product candidates in pre-clinical development. At CAT’s licensees, there are six CAT-derived products in various 
+stages of clinical development and a further three in pre-clinical development. In addition, there are ongoing research programs at 
+CAT involving 14 distinct molecular targets.  
+  
+HUMIRA™  
+  
+HUMIRA (adalimumab), a human anti-TNFα monoclonal antibody, has become the first CAT-derived antibody to receive 
+approval for marketing and the first human monoclonal antibody approved anywhere in the world for the treatment of rheumatoid 
+arthritis. It was isolated and optimized by CAT in collaboration with Abbott.  
+  
+On December 31, 2002, Abbott announced that it had received U.S. Food and Drug Administration approval to market 
+HUMIRA in the United States as a treatment for rheumatoid arthritis.  
+  
+16 
+
+ 
+ˆ1BGKBFBK5CT5YL6oŠ
+1BGKBFBK5CT5YL6
+38570 TX 17
+CAMBRIDGE ANTIBODY
+FORM 20-F
+04-Dec-2003 12:20 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI walkr0cw
+3*
+ESS
+0C
+CHWFBU-2K-PF009
+8.0.26
+On April 16, 2003, Abbott received marketing approval for HUMIRA in Switzerland and on September 10, 2003 Abbott announced 
+that it had received approval from the European Commission to market HUMIRA for the treatment of adult rheumatoid arthritis in the 
+European Union. HUMIRA is now being marketed in the United States, the United Kingdom and Germany. Abbott reported global 
+sales of HUMIRA of $161 million in the first nine months of 2003, and has stated global sales expectations of over $250 million for 
+2003, over $500 million in 2004 and peak sales of over $1 billion in rheumatoid arthritis alone, excluding the potential of the other 
+indications in development.  
+  
+During the year, Abbott announced the expansion of its HUMIRA program. Phase III clinical trials are now underway in 
+psoriatic arthritis, juvenile arthritis, Crohn’s disease and ankylosing spondylitis, and a Phase II clinical trial in patients with chronic 
+plaque psoriasis continues.  
+  
+CAT receives royalties on the sales of HUMIRA and received its first payment in October 2003. This payment represented 
+Abbott’s calculation of the royalties due to CAT on HUMIRA sales in the six month period ended June 30, 2003.  
+  
+CAT’s entitlement to royalties in relation to sales of HUMIRA is governed by an agreement dated April 1, 1995 between 
+Cambridge Antibody Technology Limited and Knoll Aktiengesellschaft. The agreement allows for offset, in certain circumstances, of 
+royalties due to third parties against royalties due to CAT, subject to a minimum royalty level. Abbott indicated to CAT in March 
+2003 its wish to initiate discussions regarding the applicability of these royalty offset provisions for HUMIRA. CAT strongly believes 
+that the offset provisions do not apply and is seeking an outcome consistent with that position. Following unsuccessful efforts to 
+resolve the matter with Abbott, CAT has commenced legal proceedings against Abbott Biotechnology Limited and Abbott GmbH in 
+the High Court in London.  
+  
+CAT Product Candidates  
+  
+TrabioTM  
+  
+There are three ongoing clinical trials of Trabio (lerdelimumab, CAT-152), a human anti-TGFß2 monoclonal antibody with anti-
+scarring effects being developed for improving outcomes in glaucoma filtration surgery (trabeculectomy).  
+  
+In June 2003, CAT announced the completion of enrollment in the Phase II/III European clinical trial of Trabio, with 344 
+patients undergoing first time trabeculectomy enrolled at major eye hospitals in six countries. Data from this trial are expected to be 
+available towards the end of 2004 when all patients will have completed at least one year of follow-up post surgery.  
+  
+In the International Phase III clinical trial in patients undergoing first time trabeculectomy, patient enrollment is nearing 
+completion. This trial is being carried out in major eye hospitals in six European countries and South Africa. Data from this trial are 
+expected in early 2005.  
+  
+Following CAT’s first successful Investigational New Drug application and regulatory clearance from the Food and Drug 
+Administration (“FDA”) within the U.S. Department of Health and Human Services at the end of 2002, a clinical trial of Trabio has 
+been initiated in the United States. The trial is a head-to-head comparison of Trabio with 5-Flurouracil (5-FU) in patients undergoing 
+trabeculectomy. Patient recruitment in this trial is ongoing.  
+  
+In May 2003, three-year follow-up results of an earlier trial of Trabio, the Phase I/IIa clinical trial of Trabio in patients 
+undergoing first time trabeculectomies, were presented at the annual meeting of the Association for Research in Vision and 
+Ophthalmology. The results show a clinically significant benefit in the outcome of surgery in patients treated with Trabio. 
+Additionally, there were no significant long-term safety issues observed.  
+  
+17 
+
+ 
+ˆ1BGKBFBK3XJS336yŠ
+1BGKBFBK3XJS336
+38570 TX 18
+CAMBRIDGE ANTIBODY
+FORM 20-F
+03-Dec-2003 09:31 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI gittn0br
+2*
+ESS
+0C
+chidoc1
+7.9.16
+Having held initial discussions with a number of potential marketing partners for Trabio, it is now more likely that CAT will 
+wait until the results of the European Phase III clinical trial are available before bringing in a partner.  
+  
+CAT-192  
+  
+In the Phase I/II clinical trial of CAT-192 (metelimumab), a human anti-TGFß1 monoclonal antibody being developed with 
+Genzyme as a potential treatment for diffuse systemic sclerosis, patient recruitment was completed early in 2003. 45 Patients in five 
+countries were recruited to the trial, which is being conducted by Genzyme, and data are expected to be made available in early 2004.  
+  
+GC-1008  
+  
+GC-1008 is a pan-specific human anti-TGFß monoclonal antibody, one of the GC-1000 series of human monoclonal antibodies 
+against TGFß that are being developed by CAT and Genzyme. It is currently in pre-clinical studies and it is expected that an 
+Investigational New Drug application will be filed towards the end of the fourth quarter of 2003 for a clinical trial in the United States 
+in idiopathic pulmonary fibrosis.  
+  
+CAT-213  
+  
+CAT-213 (bertilimumab) is a human anti-eotaxin1 monoclonal antibody which CAT has been evaluating as a treatment for 
+severe allergic disorders. During the year, a Phase I/IIa allergen challenge study of a topically applied single dose of CAT-213 in 
+patients with allergic conjunctivitis was carried out. The results showed CAT-213 to be safe and well tolerated, however, there was no 
+effect on symptoms. Analysis has shown that the allergen challenge did not provoke a large enough late phase response involving 
+eosinophils, thus denying the opportunity to show an effect of CAT-213.  
+  
+Data from a non-interventional study of the effects of CAT-213 on sputum from asthmatic sufferers, carried out separately, 
+suggest a possible role for CAT-213 as a treatment for severe and unstable asthma. These results add to those obtained from the 
+single-dose Phase I/IIa allergic rhinitis challenge study carried out in 2002 which showed that CAT-213 had a significant positive 
+effect upon nasal patency and reduced the numbers of tissue eosinophils and mast cells associated with nasal allergen challenge. 
+Following an internal review of its product development portfolio, and specifically the opportunities in asthma, CAT has commenced 
+the process of partnering CAT-213.  
+  
+CAT-354  
+  
+CAT-354, a human anti-IL13 monoclonal antibody derived from CAT’s proprietary research programs and optimized using 
+ribosome display, has commenced pre-clinical development. It is being developed as a potential treatment for asthma and also, 
+possibly, for other indications. Subject to the achievement of pre-clinical milestones it is expected that CAT-354 will enter clinical 
+development by the end of 2004.  
+  
+18 
+
+ 
+ˆ1BGKBFBK3XK7CD6$Š
+1BGKBFBK3XK7CD6
+38570 TX 19
+CAMBRIDGE ANTIBODY
+FORM 20-F
+03-Dec-2003 09:31 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI gittn0br
+2*
+ESS
+0C
+chidoc1
+7.9.16
+Licensed Product Candidates  
+  
+During the year, there has been significant progress in CAT’s collaboration with Human Genome Sciences, Inc (“HGSI”), with 
+four CAT-derived antibodies being developed by HGSI now in clinical trials.  
+  
+HGSI Candidates  
+  
+In April 2003, HGSI announced that LymphoStat-BTM (belimumab) had received Fast Track Product Designation from the FDA 
+for the treatment of systemic lupus erythematosus (“SLE”) and reported positive results from the Phase I clinical trial which showed 
+LymphoStat-B to be safe and biologically active in patients with SLE. In September 2003, HGSI announced that it had commenced a 
+double-blind, placebo-controlled, multi-center Phase II clinical trial in approximately 300 patients with SLE, designed to evaluate 
+safety, optimal dosing and preliminary efficacy. In addition, HGSI plans to initiate a phase II clinical trial of LymphoStat-B for the 
+treatment of rheumatoid arthritis before the end of 2003.  
+  
+TRAIL-R1 mAb is an apoptosis-inducing human monoclonal antibody that recognizes TRAIL Receptor-1 (TRAIL-R1) 
+expressed on a number of solid tumor and haemotopoetic cancer cells. Phase I clinical trials, being carried out by HGSI in patients 
+with advanced cancers, continue and HGSI expects to report results in 2004. A Phase I clinical trial in patients with multiple myeloma 
+has also commenced.  
+  
+At the annual meeting of the American Association for Cancer Research (“AACR”) in July 2003, HGSI presented data that 
+demonstrated that TRAIL-R2 mAb (an agonistic human monoclonal antibody which binds to TRAIL Receptor-2 (TRAIL-R2) 
+expressed on the surface of some types of cancer cell), induces apoptosis and has anti-tumor activity in a broad range of tumor types, 
+both as a single agent and in combination with chemotherapy. HGSI subsequently initiated a Phase I open-label, dose-escalating study 
+in the UK to evaluate the safety and pharmacology of TRAIL-R2 mAb in patients with advanced tumors.  
+  
+In March 2003, HGSI publicized its work in developing a human anti-protective antigen monoclonal antibody, ABthrax™, and 
+reported its effect in protecting against anthrax exposure in multiple experimental models. This antibody was isolated and developed 
+by HGSI from antibody libraries licensed from CAT. In June 2003, HGSI announced that it had received clearance from the FDA to 
+begin human trials and, in August 2003, HGSI announced that it had received Fast Track Product Designation from the FDA for 
+ABthrax and confirmed that it had initiated a Phase I placebo-controlled, dose-escalation clinical trial in healthy adult volunteers.  
+  
+ABthrax has been demonstrated to be effective in preventing the lethal effects of anthrax exposure in two relevant models and, 
+more recently, has been demonstrated to be effective in protecting against the lethal effects of anthrax when administered at different 
+time points following spore challenge. According to the guidelines of the U.S. Bioterrorism Act, clinical trials will be required to 
+establish safety, tolerability, and pharmacology, but not efficacy in man. HGSI has stated that large-scale development and 
+manufacture of ABthrax is dependent on U.S. government funding.  
+  
+ABT-874  
+  
+In May 2003, Abbott announced development progress with ABT-874 (formerly J695), a human anti-IL12 monoclonal antibody 
+isolated and optimized by CAT in collaboration with Abbott and licensed by CAT to Abbott under the 1995 agreement between CAT 
+and Knoll Aktiengesellschaft (which has since been acquired by Abbott) as HUMIRA. Abbott discussed promising Phase II Crohn’s 
+disease data for ABT-874, and announced plans for a Phase II study in multiple sclerosis in the first half of 2004.  
+  
+There are three product candidates at pre-clinical development stage at CAT’s collaborators.  
+  
+19 
+
+ 
+ˆ1BGKBFBK415FT66ÉŠ
+1BGKBFBK415FT66
+38570 TX 20
+CAMBRIDGE ANTIBODY
+FORM 20-F
+03-Dec-2003 18:26 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI dolct0cw
+2*
+ESS
+0C
+CHWFBU-2K-PF003
+8.0.26
+Discovery Stage Programs 
+  
+There are ongoing research programs to 14 distinct molecular targets at CAT. Over half of these programs are funded or co-
+funded by CAT, including co-development programs with Amgen, Amrad and Elan.  
+  
+Markets  
+  
+Information regarding markets can be found in the second table under Note 2 in the financial statements included in this Form 
+20-F.  
+  
+Collaborative Arrangements  
+  
+A key element of CAT’s strategy is to exploit its technology platforms in partnership with other companies. CAT has been 
+successful in attracting partners and continues to seek further collaborations.  
+  
+CAT’s own product development activities focus on the value-adding stages from identification of potential antibody targets 
+through to clinical demonstration of effectiveness for an antibody-based drug. In general, CAT will seek partners for further clinical 
+trials of product candidates, in gaining marketing approval of product candidates and for subsequent marketing of products. If a 
+product based on CAT’s technology is developed solely by CAT’s collaborative partner, CAT will generally receive long term 
+revenue in the form of milestone payments and royalties should the product be marketed. CAT will typically receive royalties until 
+the later of (1) the expiration of the last of CAT’s patents upon which the product is based and (2) at least ten years after the first 
+commercial sale of the product. Where CAT is responsible for product development, either on its own or with a partner, it can expect 
+to receive a higher share of the revenues derived from the product.  
+  
+Our significant collaboration agreements are described below.  
+  
+Genzyme  
+  
+CAT, through its wholly owned subsidiary Aptein, and Genzyme are collaborating under an agreement entered into in 
+September 2003 which replaces their original strategic alliance entered into in September 2000. Under the collaboration, Genzyme 
+has received an exclusive worldwide license to CAT’s human antibodies targeted against TGFß for all uses except in the eye. CAT 
+and Genzyme have focused initially on developing a human monoclonal antibody-based treatment for diffuse systemic sclerosis; a 
+second human monoclonal antibody has been developed for ideopathic pulmonary fibrosis. Other potential clinical indications of anti-
+TGFß treatment include post-surgical scarring, fibrosis of other major organs such as the liver and kidneys and certain forms of 
+cancer.  
+  
+The parties will jointly fund the research, development and commercialization activities and will share profits resulting from the 
+sale of commercialized products. Genzyme will manage the clinical and regulatory development of any products developed by the 
+collaboration, and will also be responsible for worldwide marketing and sales. CAT will be responsible for antibody optimization and 
+will co-develop antibodies with Genzyme. Under the September 2003 amendment to the agreement, CAT has increased its 
+commitment to the program by agreeing to fund 50% of program costs through to early 2006. In addition, CAT will receive an 
+additional credit in the formula by which profits arising from the program are apportioned between the parties, which significantly 
+enhances CAT’s position with respect to its share of profits from the program.  
+  
+Either party may terminate the alliance at any time upon one year’s notice after the earlier of (1) the date that Genzyme receives 
+final marketing approval for the first collaboration product and  
+  
+20 
+
+ 
+ˆ1BGKBFBK5CVMQF6ÆŠ
+1BGKBFBK5CVMQF6
+38570 TX 21
+CAMBRIDGE ANTIBODY
+FORM 20-F
+04-Dec-2003 12:21 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI walkr0cw
+3*
+ESS
+0C
+CHWFBU-2K-PF009
+8.0.26
+(2) December 31, 2006. CAT may terminate the alliance upon six months’ notice if Genzyme has not filed a biologics license 
+application for a collaboration product on or before September 30, 2010. If the alliance is terminated as described above, the 
+continuing party has the ability to produce and market products developed in the collaboration after termination, subject to the 
+payment of a payout amount. The September 2003 amendment to the agreement also amends the rights of the parties in the event of a 
+“change of control,” giving the party not subject to the change of control the right to purchase the other’s interest in the program for 
+fair value.  
+  
+Additionally, Genzyme has received a non-exclusive worldwide license for non-antibody antagonists of TGFß in exchange for 
+milestones and royalties. CAT may receive fixed milestone payments with respect to non-antibody products conditional upon the 
+occurrence of certain events. No such milestones have been received to date.  
+  
+In October 2000, CAT issued 307,982 of its ordinary shares to Genzyme for $20 million. The shares were valued at 15% 
+premium to CAT’s average share price over the 20 days preceding the date of the agreement.  
+  
+CAT and Genzyme entered into a further subscription agreement on September 19, 2003. Under this subscription agreement, 
+Genzyme made a further equity investment in CAT of approximately £22.9 million through a cash purchase of 4.3 million shares. 
+This purchase was effected in two tranches; an initial purchase of 1.8 million shares and a subsequent purchase of 2.5 million shares. 
+Following these purchases, Genzyme now holds approximately 11.28% of the enlarged share capital of CAT. Under the terms of the 
+subscription agreement, Genzyme has agreed, except in certain specified circumstances, not to sell or otherwise dispose of the 
+subscription shares for a period of six months from the date of the subscription agreement and, subject to certain exceptions, not to 
+increase its percentage holding of CAT shares for a period of three years from the date of the subscription agreement.  
+  
+Pfizer  
+  
+In December 1999, CAT entered into a strategic alliance with Pharmacia for the development of human monoclonal antibody-
+based therapeutic drugs, focusing particularly on the field of cancer. Pfizer has since acquired Pharmacia.  
+  
+CAT and Pfizer are both committing technology, intellectual property and expertise to the alliance. Pfizer is supplying target 
+proteins, and both companies are performing collaborative research to demonstrate and validate their disease association.  
+  
+CAT is isolating human monoclonal antibodies directed to the targets. Over the initial three year term of the research 
+collaboration, CAT received research funding.  
+  
+Subject to CAT’s obligations existing at the time of exercise, Pfizer may obtain exclusive licenses to produce and market 
+products against selected targets in return for which CAT will be entitled to receive technical performance and clinical development 
+milestones (which together amount to up to U.S.$15 million per product) and a royalty on product sales.  
+  
+CAT has also granted Pfizer multi-site options to license CAT’s library technology for use in-house.  
+  
+Pfizer has the option to extend the research collaboration for additional one-year periods on similar terms. A slightly amended 
+version of the agreement extended the collaboration through to September 2003; the agreement was subsequently extended by a 
+further two months. CAT currently has the right to terminate the collaboration. If the agreement is terminated, Pfizer would remain 
+obligated to pay royalties on product sales.  
+  
+21 
+
+ 
+ˆ1BGKBFBK5CXTXJ6JŠ
+1BGKBFBK5CXTXJ6
+38570 TX 22
+CAMBRIDGE ANTIBODY
+FORM 20-F
+04-Dec-2003 12:23 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI walkr0cw
+2*
+ESS
+0C
+CHWFBU-2K-PF009
+8.0.26
+CAT has recognized £8.1 million in revenues under U.K. GAAP pursuant to this arrangement during the three years ended 
+September 30, 2003.  
+  
+Human Genome Sciences, Inc. (“HGSI”)  
+  
+In August 1999, CAT entered into a collaborative agreement with HGSI for up to three target human proteins identified by 
+HGSI. HGSI may obtain exclusive licenses to produce and sell products directed to these targets.  
+  
+CAT will be entitled to receive contract research funding, milestone payments and royalties.  
+  
+In March 2000, CAT and HGSI expanded their arrangement by entering into a ten year collaboration agreement. The 1999 
+arrangement was not terminated as a result of this agreement. HGSI and CAT will collaborate to develop and sell therapeutic 
+antibody products. CAT may access selection gene sequence and biological information derived by HGSI and has the right to select 
+up to 24 antigens proprietary to HGSI for pre-clinical development. CAT has an option to obtain an exclusive license to develop six 
+such products on its own. CAT is obligated to pay HGSI clinical development milestones and royalty payments on such products. 
+HGSI has the option to share clinical development costs and to share the profits equally with CAT on up to 18 such products.  
+  
+Subject to CAT’s obligations at the time of exercise, the agreement gives HGSI the right to obtain exclusive licenses to develop 
+and sell human antibodies against selected targets for therapeutic and diagnostic purposes. HGSI will pay CAT license fees, milestone 
+payments and royalties. HGSI also has rights to use CAT’s antibody technology for the use and sale of research tools incorporating 
+antibodies. CAT will receive a proportion of revenues on any such sales. HGSI paid an initial licensing fee to CAT, which included 
+consideration for research support at CAT for a period of three years to develop human antibody products.  
+  
+Under the 1999 and 2000 agreements, four exclusive license options have been exercised, namely Lymphostat B for use in 
+Lupus and Rheumatoid Arthritis in October 2000, TRAIL-R1 for use in the treatment of certain cancers in January 2002, TRAIL-R2 
+for use in the treatment of a number of solid tumors (including prostate, lung and breast tumors) in May 2002 and Abthrax, a human 
+anti-protective antigen monoclonal antibody for use in protecting against anthrax exposure.  
+  
+In addition to royalties on sales of products, CAT may receive milestone payments of up to between U.S.$8 million and U.S.$10 
+million for each therapeutic product developed pursuant to the arrangement.  
+  
+CAT has recognized £6.6 million in revenues under U.K. GAAP pursuant to these HGSI arrangements during the three years 
+ended September 30, 2003.  
+  
+Wyeth-Ayerst  
+  
+In March 1999, CAT entered into a strategic alliance with Wyeth-Ayerst. Under the agreement, CAT received contract research 
+funding and was entitled to possible library option payments, product license fees, milestones and royalties. The term of the contract 
+research arrangement was initially three years but was extended to four years.  
+  
+22 
+
+ 
+ˆ1BGKBFBK5D1DD06KŠ
+1BGKBFBK5D1DD06
+38570 TX 23
+CAMBRIDGE ANTIBODY
+FORM 20-F
+04-Dec-2003 12:26 EST
+CLN
+HTM
+CHW
+RR Donnelley ProFile
+CHI walkr0cw
+3*
+ESS
+0C
+CHWFBU-2K-PF009
+8.0.26
+Wyeth-Ayerst and CAT also collaborated for three years to validate and develop a portfolio of antibody product candidates 
+directed at proprietary Wyeth-Ayerst targets. The companies shared equally the initial target and product validation costs. After this 
+stage, each company had the opportunity to select candidates from this portfolio for further development and obtain a license to 
+commercialize these products. For products developed by Wyeth-Ayerst, CAT was entitled to receive milestone fees and royalties on 
+product sales. For those products developed by CAT, CAT could pay Wyeth-Ayerst license fees, royalties on product sales and 
+clinical milestone payments. Wyeth-Ayerst had limited rights to partner products developed by CAT after those products completed 
+Phase II clinical trials.  
+  
+Under the agreement, in September 2000, CAT granted Wyeth-Ayerst an exclusive product license and in June 2002, CAT 
+granted Wyeth Research (the pharmaceutical arm of Wyeth) an exclusive product license. Both were to human monoclonal antibodies 
+identified by CAT against targets supplied by Wyeth Research. CAT received a license fee and will potentially receive clinical 
+milestones and royalties associated with product sales.  
+  
+In addition to royalties, CAT may receive license fees and milestone payments of up to U.S.$7 million for each therapeutic 
+product developed and marketed by Wyeth-Ayerst pursuant to this arrangement.  
+  
+CAT has recognized £3.6 million in revenues under U.K. GAAP pursuant to this arrangement during the three years ended 
+September 30, 2003.  
+  
+Abbott  
+  
+CAT’s collaborative program with Knoll AG commenced in 1993. Knoll was acquired by Abbott Laboratories in 2001. Under 
+the program Abbott may select up to six target antigens against which CAT will develop antibodies. Abbott has the right to obtain an 
+exclusive license to produce and sell products against these antigens. CAT in conjunction with Knoll, has isolated and optimized 
+human monoclonal antibodies against the first two targets selected by Knoll, which are now in clinical trials (HUMIRA and ABT-
+874). CAT receives a license fee at the time Abbott obtains an exclusive license, milestones based on product development events, 
+clinical trial progression and regulatory approvals and royalties on product sales. In addition to royalties, CAT may receive payments 
+of up to between £5 million and £5.6 million in license fees and milestones for each product developed pursuant to this arrangement. 
+CAT has commenced legal proceedings against Abbott regarding HUMIRA royalties as discussed in

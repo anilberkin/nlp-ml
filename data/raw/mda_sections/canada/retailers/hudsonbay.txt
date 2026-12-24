@@ -1,0 +1,29 @@
+management’s discussion and analysis
+
+Some of the Company’s signiﬁcant accounting policies involve a higher degree of judgement or complexity than
+its other accounting policies. The policies described below are considered to be critical accounting estimates, as they
+require signiﬁcant estimation or judgement.
+Inventory valuation
+Merchandise inventories are carried at the lower of cost and net realizable value less normal gross proﬁt margins. The
+cost of inventories is determined principally on an average basis by the use of the retail inventory method.
+Under the retail inventory method, inventory is segregated into categories of merchandise having similar charac-
+teristics, and is stated at its current retail selling value. Inventory retail values are converted to a cost basis by applying
+speciﬁc average cost factors for each merchandise category. Cost factors represent the average cost-to-retail ratio for
+each merchandise category based on beginning inventory and the ﬁscal year purchase activity. 
+The valuation of merchandise inventories requires signiﬁcant management judgement in certain areas, which
+can lead to different ﬁnancial results. The areas requiring judgement include (1) setting the original retail value for the
+merchandise held for sale, (2) recognizing merchandise for which the customer’s perception of value has declined and
+appropriately marking the retail value of the merchandise down to the perceived value, and (3) estimating the shrinkage
+that has occurred between annual physical inventory counts.
+The judgements and estimates for the ﬁrst two areas above are based on assumptions about count and anticipated
+demand, market conditions, customer preferences, and fashion trends. When a decision is made to permanently mark
+down merchandise, the resulting gross proﬁt reduction is recognized in the period the markdown is recorded.
+Shrinkage is estimated as a percentage of sales for the period from the last physical inventory count date to the end
+of the ﬁscal period. Such estimates are based on experience and the most recent physical inventory results. 
+The accounting estimates used in the determination of inventory valuation have not changed signiﬁcantly over the
+past two years.
+Inventory valuation is determined at the Bay and Zellers segment levels. The assumptions used for each of the
+segments are speciﬁc to their situation. Each of the segments has different experiences for shrinkage, markdowns, and
+other factors. While the Bay has merchandise that is more predominantly susceptible to markdowns, Zellers is on the
+everyday lower pricing program, with a lesser need for markdowns.
+Inventory and cost of sales are the most signiﬁcant components of the

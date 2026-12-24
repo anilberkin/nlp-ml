@@ -1,0 +1,21 @@
+Some of the companies did not match. 
+-	Rinker used subsections in MDA, which caused Claude Code not to extract the sections. 
+-	Fletcher does not have MDA section. Chairmans review was used. 
+-	Biovail has subsections in MDA, which caused Claude Code not to extract the sections. 
+-	Pfizer’s section is called Financial Review, not an MDA. We used FR in manual coding. That is why Claude coult not identify. 
+-	SAKS: Results and discussion are separete subsections under MDA. 
+-	Masco has two documents. 10k and AR. 10k has subsections. We have to remove the AR statements from our analysis as well, as we cannot benchmark them. 
+-	Sysco MDA part was not identified by Claude. It identified a wrong section by looking at the specific words. It was found being mentioned in CEO report as : 
+
+
+“Resolutely, we continue to maintain our long-term financial objectives: 1) high single-digit real sales
+growth (as defined in Management’s Discussion and Analysis); 2) earnings per share growth at least
+five percentage points above real sales growth; 3) add 3 percent per year to sales from acquisitions, on
+average; 4)return on average shareholders’ equity of at least 33 percent; and 5) long-term debt to
+capitalization ratio of 35 percent to 40 percent. In fiscal 2003 we achieved or exceeded all these goals,
+and as a result, are raising our long-term return on equity target to 37 percent.”
+
+
+This caused wrong identification of the section. We have to be careful with these. 
+
+-	Bristol : The MDA section has subtitles/subsections. 

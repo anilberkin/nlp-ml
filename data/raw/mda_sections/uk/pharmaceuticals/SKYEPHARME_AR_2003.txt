@@ -1,0 +1,2405 @@
+Review of operations
+24
+The shares
+26
+Corporate social responsibility
+28
+Directors and officers
+30
+Financial review
+34
+Report of the Directors
+36
+Statement of Directors’ responsibility 
+in relation to the accounts/
+Corporate governance
+38
+Remuneration report
+49
+Independent auditors’ report to 
+the members of SkyePharma PLC
+50
+Consolidated profit and loss account
+51
+Consolidated statement of total
+recognised gains and losses/
+Reconciliation of movements 
+in shareholders’ funds
+52
+Consolidated balance sheet
+53
+Company balance sheet
+54
+Consolidated cash flow statement
+55
+Notes to the consolidated cash 
+flow statement
+57
+Notes to the financial statements
+85
+Reconciliation to US 
+accounting principles
+89
+Company information and advisors
+
+SkyePharma annual report 2003
+SkyePharma’s mission is to become the
+world’s leading speciality pharmaceutical
+company, powered through excellence in
+drug delivery.
+We aim to use our multiple delivery
+technologies to create a product pipeline
+for out-licensing to marketing partners. 
+In addition we will strive to maintain our
+leadership position in drug delivery.
+
+02/03
+corporate and financial highlights
+SkyePharma annual report 2003
+Paxil CR™US prescription share 
+increases to 8%
+UroXatral® launched in USA
+FDA issues “approvable” letter 
+for Foradil® Certihaler®
+DepoMorphine™filed for approval 
+in US and Europe 
+Turnover down by 24% to £53.2 million – mainly
+from lower milestone payments because of
+delays to completion of new agreements
+Two key new agreements completed since 
+year-end, others still in negotiation
+
+SkyePharma annual report 2003
+2003
+2002
+Financial highlights presented under UK GAAP
+£’000
+$’000
+£’000
+$’000
+Turnover
+53,152
+87,424
+69,573
+114,434
+Gross profit
+23,366
+38,432
+44,743
+73,593
+Operating (loss)/profit
+(39,519)
+(65,001)
+4,716
+7,757
+Retained (loss)/profit
+(43,223)
+(71,093)
+1,109
+1,824
+Earnings per Ordinary Share
+(7.1)p
+(11.7)c
+0.2p
+0.3c
+US dollar value equivalents are shown for convenience and have been calculated for both periods 
+using the current period average rate of $1.6448 to the pound sterling.
+A reconciliation to US GAAP is included on pages 85 to 88 for the convenience of US readers.
+96
+97
+98
+99
+00
+01
+02
+03
+5.7
+6.1
+2.1
+6.7
+13.1
+17.9
+30.5
+29.3
+0
+5
+10
+15
+20
+25
+30
+35
+Research and development expenditure in £million
+-5
+0
+5
+10
+15
+20
+25
+30
+Cash
+Overdraft
+Net cash
+22.2
+21.9
+23.2
+22.0
+28.1
+28.1
+Net cash in £million
+Dec 02
+Jun 03
+-0.3
+Dec 03
+-1.2
+Cash use in £million
+Cash generation
+Financing
+CAPEX
+Investments
+Interest
+Taxation
+6.6
+2.8
+-6.6
+-5.7
+-3.0
+-0.2
+-8
+Total -£6.1 million
+-6
+-4
+-2
+0
+2
+4
+6
+8
+Turnover in £million
+97
+96
+98
+99
+00
+01
+02
+03
+Turnover
+Collaboration equity
+10.9
+6.1
+13.8
+9.0
+17.7
+4.9
+24.3
+46.1
+69.6
+53.2
+0
+10
+20
+30
+40
+50
+60
+70
+
+04/05
+market overview
+SkyePharma annual report 2003
+0
+5
+10
+15
+25
+30
+35
+40
+20
+US prevalence of some conditions relevant to SkyePharma
+Patient population (millions)
+Source: US National Center for Health Statistics, American Urological Association, 
+National Institutes of Health, National Institute for Mental Health
+In-patient surgical procedures (1996)
+Benign prostatic hypertrophy
+Asthma
+Depression
+29
+17
+19
+41
+0
+2.0
+4.0
+8.0
+10.0
+12.0
+6.0
+Top 10 prescription products 2003
+Global sales US$bn         
+Source: IMS Global Review 2004
+Annual growth rates are in constant currency terms      
+10.3
+6.1
+4.8
+4.5
+4.0
+4.0
+3.8
+3.7
+3.7
+3.4
+Lipitor (+14%)
+Zocor (-4%)
+Zyprexa (+13%)
+Norvasc (+7%)
+Erypo (+13%)
+Ogastro/Prevacid (unch)
+Nexium (+62%)
+Plavix (+40%)
+Seretide (+40%)
+Zoloft (+11%)
+0
+5
+10
+15
+20
+25
+30
+Leading therapeutic categories 2003
+Global sales US$bn         
+Source: IMS Global Review 2004
+Annual growth rates are in constant currency terms      
+8.3
+9.0
+9.4
+10.1
+12.2
+12.4
+19.5
+24.3
+26.1
+Cholesterol and 
+triglyceride reducers (+14%)
+Anti-ulcerants (+9%)
+Antidepressants (+10%)
+Non-steroidal 
+antirheumatics (+6%)
+Antipsychotics (+20%))
+Calcium antagonists (+2%)
+Erythropoietins (+16%)
+Anti-epileptics (+22%)
+Oral antidiabetics (+10%)
+Cephalosporins (+3%)
+10.8
+The effectiveness of any new drug, no matter how
+promising, will always be limited by one major
+factor: how well it can be delivered and absorbed
+into the human body. New ways are constantly
+being sought of administering medicines in 
+a controlled way to achieve a predetermined
+therapeutic outcome: ensuring that the right
+amount of drug is delivered, at the right time, 
+to the right place in the body, with the minimum
+of side-effects. This process is known as drug
+delivery, and over the last 30 years a whole new
+industry segment has emerged. According to 
+a recent report, products incorporating delivery
+systems generated $14 billion in market
+revenues in 2002. This sector is expected to grow
+at 14% per annum and by 2012 will account for
+$45-50 billion, 7% of all pharmaceutical sales.
+Since 1983 SkyePharma has been working at 
+the forefront of current research into drug
+delivery. During the course of the last few years,
+the Company has assembled what we believe is
+the largest number of drug delivery technologies
+compared with any other drug delivery company.
+This allows cross-fertilisation of ideas among
+our scientists as they strive to solve drug delivery
+problems and helps to bring more effective
+products to the market. Our technology portfolio
+covers over 90% of all the drug delivery needs 
+of the pharmaceutical industry.
+By far the most popular method of dosing is by
+mouth, as a tablet, capsule, lozenge or sachet.
+More than 50% of all medicines are administered
+in this way. However, many drugs must be taken
+several times a day and this inconvenience often
+results in patients not complying with prescription
+instructions and so failing to take full benefit from
+
+SkyePharma annual report 2003
+medication. In the United States alone, it is
+estimated that poor patient compliance results
+in a financial burden to healthcare providers of
+some US$20 billion a year. This is illustrated in
+the chart below containing the results of a recent
+US survey of how patients take prescription
+medications. Nearly one in three patients took
+drugs less frequently than prescribed and one 
+in seven took less than the prescribed dose.
+While drug delivery technology cannot get the
+patient to go to the pharmacy, it can address many
+of these shortcomings. We are all more likely to
+take our medicines if we have to do so less often.
+Reformulating a drug so that it only needs to be
+taken once a day is a simple and effective way of
+benefiting patient, prescriber and the healthcare
+system as a whole. In addition to prolonging 
+the duration of action of a drug, drug delivery
+technology is also capable of improving a drug’s
+efficacy by minimising undesirable fluctuations
+in drug levels in the bloodstream and by reducing
+dose-related side-effects.
+A number of very promising new biological
+drugs are being developed, in particular by the
+biotechnology industry, but these must normally
+be delivered by injection. If taken by mouth, protein
+drugs are rapidly destroyed by the digestive system,
+becoming inactive. Often these drugs have a very
+short duration of action, requiring repeated
+injections or infusions, which may take hours 
+to deliver. Despite improvements in injection
+equipment, such as finer, sharper needles, most
+patients still find injections traumatic and painful.
+New injection systems go some way to addressing
+these issues but their use is limited to only a very
+few compounds, many of which still require
+repeated dosing. This challenge has led to the
+development of sustained-release injectable
+products such as DepoFoam™ and Biosphere™,
+SkyePharma’s depot technologies. These allow
+a drug to be administered as a weekly or monthly
+injection in place of daily injections or the need for
+continuous infusion. Such sustained-release
+injectables prolong the effects of the drug as well as
+providing greater levels of comfort and convenience
+for the patient. Significant benefits will also be
+realised by health providers through savings in
+nursing costs and improvements in compliance.
+‘Drug delivery is playing an increasingly important
+role within the pharmaceutical industry. 
+We believe many exciting new developments lie
+just around the corner because of the growing
+challenges faced by the whole pharmaceutical
+industry. Patients are becoming increasingly
+influential in the prescribing process and are
+demanding safer drugs that are easier and more
+convenient to use. Governments and insurance
+companies are under growing pressure to bring
+down the costs of drugs. At the same time, 
+the pharmaceutical industry is faced by more
+technically challenging drug substances as 
+a result of the increasing complexity of new 
+drug discovery science, in a marketplace that is
+becoming more competitive and heavily regulated.’
+Scrip Drug Delivery Companies Fact File 2002, PJB
+Publications Ltd, Copyright 2002.
+Inhaled pharmaceuticals are used almost
+exclusively to treat the more than 150 million
+patients in the industrialised world who suffer
+from asthma or bronchitis. SkyePharma has
+developed inhalation technologies that are
+either breath-actuated or powered by non-CFC
+propellants, protecting the environment and
+providing patients with convenient and effective
+symptom control.
+We are also working on a range of topical delivery
+systems, whereby drugs are absorbed through the
+skin. An example is Solaraze®, an easy-to-use
+gel for the treatment of a common pre-cancerous
+skin condition.
+One major problem facing all drug companies is
+solubility. In order to be properly absorbed by the
+body, nearly all drugs need to dissolve in water,
+no matter how they are delivered. Many drugs,
+particularly those emerging from the newer
+discovery technologies, are either not soluble 
+at all, or are not sufficiently soluble to be properly
+absorbed and thus effective. We address this
+problem by transforming raw drugs into nano-
+particles less than one millionth of a metre in
+diameter. This often has remarkable effects on
+drug solubility and rates of absorption, enabling
+many otherwise ineffective therapeutics to be
+developed into successful medicines.
+Finally, for the pharmaceutical company itself,
+the application of drug delivery technology can
+be useful in extending a successful product’s 
+life cycle. By reformulating an existing marketed
+product, it can be possible to receive patent
+extensions and thus prolong the protected life 
+of the product. Moreover, such reformulated
+products will be differentiated from their
+competitors, often by expanded therapeutic 
+use, targeting different or additional patients
+and expanding the market. A win-win formula
+for patients, for the pharmaceutical industry –
+and for SkyePharma.
+0%
+5%
+10%
+20%
+25%
+30%
+15%
+In the past 12 months, have you...
+% of respondents         
+Source: Harris Interactive 10,000 Patients Survey (2002)
+not filled a prescription?
+delayed filling a prescription?
+taken a prescription drug in 
+smaller doses than prescribed?
+taken a prescription medication 
+less often than prescribed?
+stopped taking a prescription 
+medication sooner than prescribed?
+18%
+26%
+14%
+30%
+21%
+Global Prescription Drug Market 2003 $466 bn (+9%) 
+Source: IMS Global Review 2004 
+Annual growth rates are in constant currency terms
+ North America (+11%)
+ Europe (EU) (+8%)
+ Other Europe (+14%)
+ Japan (+3%)
+ Asia, Africa & Australia (+12%)
+ Latin America (+6%)
+
+06/07
+chairman’s statement
+SkyePharma annual report 2003
+2003 was a very frustrating year for SkyePharma.
+While we made significant progress in a number
+of important areas (outlined in the Review of
+operations), for a number of reasons we did not
+complete several key new agreements by the 
+end of the year and therefore our revenues fell
+short of the target we had set ourselves. Delaying
+completion of these deals also raised our costs
+since our budget had been based on the assumption
+of development funding by the partner. These two
+factors meant that we slipped back into losses
+after reporting an initial profit in 2002.
+I wish to underscore the limited relevance of this
+in the context of the long-term growth of the
+company. Our business model involves revenues
+from both milestone payments and royalties on
+product sales. Royalty income is the key to future
+sustainable growth in profits. However to secure
+these royalties we need to enter into agreements
+with marketing partners. The timing and structure
+of these agreements by their nature cannot be
+predicted accurately. Therefore at our current
+stage of development, when milestone payments
+still represent a significant proportion of our
+income, there is bound to be a degree of
+uncertainty about our forecast revenues.
+Attempting to complete negotiations on a new
+agreement within the rather artificial timeframe
+imposed by a financial reporting period is
+impractical – and can even be counter-productive.
+What is important for the Company (and for
+shareholders) are deal structures that optimise
+long-term royalty income rather than ensuring
+that one-off payments are made by a certain date.
+In our 5 January Trading Update, we reported 
+that three key licence agreements which we 
+had expected to conclude in 2003 were still in
+negotiation. These consisted of the European
+rights for DepoMorphine™; an unnamed pipeline
+product; and a package of products in the
+pulmonary field. Of these, the latter was the
+largest licensing opportunity. We also indicated
+that, because of certain internal and external
+developments in the second half of 2003, 
+we had decided to reject a substantial offer 
+we had received for this package.
+The first of the deals deferred from 2003 to 
+be completed was finalised in April, when we
+announced that we had granted an exclusive
+licence for DepoMorphine™ in Europe to Medeus
+Pharma, on terms which we believe are highly
+satisfactory. These involve milestone payments 
+in excess of a100 million (US$120 million) and 
+a share of sales that varies between 35% and 
+50% depending on sales levels. These terms
+exemplify our strategic determination to maximise
+returns on our products and to prioritise royalty
+income or profit share over milestone payments.
+The management of SkyePharma is now in
+advanced negotiations with our preferred
+partner for the pulmonary package. We expect
+this agreement to be completed in the near
+future. In addition to this negotiation, we are
+simultaneously conducting late-stage negotiations
+with a number of alternative partners for these
+products. We also remain in advanced negotiations
+with several potential partners for the unnamed
+oral pipeline product disclosed in the January
+Trading Update. This product was filed for
+approval with the FDA in March 2004.
+We have now completed a reorganisation of 
+our R&D units with the aim of removing some
+geographical inefficiencies arising from previous
+acquisitions. We now have a simplified structure
+that will improve our ability to develop products
+for partners and for ourselves. Regrettably this
+has involved a reduction of about 10% in our 
+staff numbers. Although there was a cost of 
+£2.7 million in 2003 and further costs in 2004,
+there will be significant savings going forward. 
+As previously indicated, I will be stepping down 
+as Executive Chairman at the Annual General
+Meeting on 23 June and seeking reappointment
+in a Non-Executive capacity. Since founding
+SkyePharma in 1996, I have seen the company
+develop a strong internal organisation and 
+I am confident that I can leave day-to-day
+management in the capable hands of Michael
+Ashton and his team. My particular area of
+expertise is in establishing new companies 
+and I have a number of other interests where
+these skills can more appropriately be applied.
+However shareholders can be assured that my
+decision does not imply any loss of confidence 
+in SkyePharma’s potential and I shall continue to
+be closely involved with the company’s progress.
+Outlook
+This year we expect two important new products,
+DepoMorphine™ and Foradil® Certihaler®, to reach
+the market, underpinning an expected further
+substantial increase in royalty income. This and
+the conclusion of recent deals and the status 
+of those still pending make me confident in the
+outcome for the year.
+Ian Gowrie-Smith 
+Executive Chairman
+Ian Gowrie-Smith Executive Chairman
+
+our pipeline
+SkyePharma annual report 2003
+Our patented approach to solubilisation of highly insoluble drugs is based on the formation
+of sub-micron sized, water-insoluble drug cores stabilised with phospholipid surface
+modifiers. The drug core can either be solid or liquid and the reformulated drug can 
+be delivered in many ways, including orally, intravenously or topically. The technology
+can be used to formulate drugs in a wide range of therapeutic categories.
+Our oral delivery technology is based on the proprietary Geomatrix™ system which controls
+the amount, timing and location of drug release in the digestive tract. This is achieved 
+by a tablet composed of several layers, each with a different release profile for the drug.
+Inert barrier layers further control the drug release out of the tablet to achieve early 
+or delayed release as desired. It is even possible to deliver more than one drug, with
+different release profiles, from a single tablet.
+SkyePharma is one of the leading independent providers of inhaled pharmaceutical
+delivery technology. We can deliver pulmonary drugs either though our own breath-
+actuated multidose dry powder inhaler or by metered dose aerosol inhalers powered 
+by environmentally-friendly hydrofluoroalkane (HFA) propellants. These propellants
+replace the widely-used chlorofluorocarbons (CFCs), now being phased out because 
+of their potential to damage the ozone layer. Our formulation capability ensures
+consistent and accurate dose delivery even for hard-to-formulate materials.
+SkyePharma has two complementary sustained-release technologies for injectable drugs.
+These technologies can encapsulate a wide variety of drugs, from small molecules to
+proteins, peptides and nucleic acids, and drugs can be released over a period ranging
+from hours to weeks, thereby reducing the frequency of injections. The DepoFoam™
+system is based on tiny particles containing the drug dissolved in water in discrete
+compartments distributed throughout a lipid “honeycomb” matrix. In our Biosphere®
+system, the drug is dispersed in dry starch within particles coated with an inert barrier
+layer and the drug is protected from moisture until the particles gradually break down
+in the body after injection. 
+We have five basic technologies to support topical drug delivery. Two of these involve
+hyaluronic acid, a naturally-occurring substance, to hold drug substances in the outer
+layers of the skin. The others enhance the stability of drugs or modify their uptake
+through the skin. Since the year-end, we have licensed our topical delivery technologies
+and new product pipeline to Trigenesis although we retain all existing product licenses
+and the right to use these technologies with new products.
+
+02/03
+08/09
+product pipeline
+SkyePharma annual report 2003
+In addition there are a number of early stage and internal development projects at various stages for each of the technology platforms.
+Oral
+5
+Inhalation
+2
+Injectable
+5
+Solubilisation
+4
+Feasibility
+In vitro (laboratory) feasibility
+study to determine whether,
+under laboratory conditions,
+the formulation of the product
+candidate can be achieved.
+*Through a service agreement, SkyePharma is providing development, manufacturing, pre-clinical and clinical development services
+to Astralis for second generation Psoraxine™, up to completion of Phase II studies. In the event that Phase II studies are successfully
+completed, Astralis will offer SkyePharma the option to acquire worldwide licensing and distribution rights to Psoraxine™.
+†SkyePharma has licensed its dermatology assets to Trigenesis. The status of the most advanced product is shown in the above chart.
+Technology
+Client/licensee
+Drug
+Therapeutic category
+Feasibility
+Oral
+GlaxoSmithKline
+Paxil CR™
+CNS
+Sanofi-Synthélabo
+Xatral® OD/UroXatral®
+Genito-Urinary
+Roche
+Madopar DR
+Parkinson’s Disease
+Therabel
+Coruno™
+Angina
+Mundipharma
+Nifedipine
+Hypertension
+Ratiopharm
+Diclofenac
+Arthritis
+GlaxoSmithKline
+Requip®
+Parkinson’s Disease
+Critical Therapeutics
+Zileuton
+Asthma/COPD
+Merck KGaA
+Undisclosed
+Undisclosed
+Kowa
+Statin NK-104
+Cardiovascular
+Undisclosed
+Undisclosed
+Undisclosed
+King
+Altace®
+Hypertension
+Inhalation
+Novartis
+Foradil® Certihaler®
+Asthma
+AstraZeneca
+Pulmicort® HFA
+Asthma
+SkyePharma
+Formoterol HFA
+Asthma
+Novartis
+QAB 149
+Asthma/COPD
+SkyePharma
+Formoterol Combi
+Asthma
+Injectable
+Enzon/Mundipharma/Nippon
+DepoCyt®
+Oncology
+Endo/Medeus
+DepoMorphine™
+Acute Pain
+Astralis*
+Psoraxine™
+Psoriasis
+SkyePharma
+DepoBupivacaine
+Local Anaesthetic
+SkyePharma
+HGH
+Growth Disorders
+GeneMedix
+Interferon alpha-2b
+Anti-viral/Oncology
+Chugai
+Undisclosed
+Undisclosed
+Topical
+Quintiles/Shire
+Solaraze®
+Actinic Keratosis
+Trigenesis†
+Multiple†
+Dermal
+Solubilisation
+SkyePharma
+Fenofibrate
+Cardiovascular
+Endo/SkyePharma
+Propofol IDD-D™
+Anaesthesia/Sedation
+SuperGen
+Busulfan
+Oncology
+Baxter
+Multiple
+Undisclosed
+
+SkyePharma annual report 2003
+Phase I
+First stage of human
+clinical testing for 
+toxicity in healthy 
+human volunteers.
+Phase II 
+Additional in vivo testing
+may be performed (also
+called pre-pivotal trials)
+involving a small patient
+population to evaluate
+the optimal clinical dose.
+Phase III 
+Trials in an expanded
+patient population, 
+typically at dispersed sites.
+All of the improved outcome
+or new products under
+development require 
+a Phase III trial. 
+Also called pivotal trials.
+Approved 
+Approved by the relevant
+regulatory authority,
+awaiting launch.
+Marketed 
+Marketed by partner 
+or licensee.
+Filed 
+SkyePharma or its partners
+file for regulatory approval
+in the jurisdictions in which
+it is intended that the
+product will be marketed.
+For example, in the US,
+this will require filing
+with the FDA and in the
+European community
+with the EMEA.
+>
+Phase I
+Phase II
+Phase III
+Filed
+Approved
+Marketed
+
+10/11
+products on the market
+SkyePharma uses drug delivery technologies 
+to improve the characteristics of pharmaceutical
+products. Normally we work with medicines that
+have already been shown to be safe and effective
+but which have disadvantages in terms of dosing
+frequency. By reformulation, we can often improve
+the therapeutic effect, minimise side-effects and
+make dosing more convenient for the patient.
+Our delivery technologies cover four routes 
+of administration: oral, inhaled, injectable and
+topical. Together these four routes account for
+about 90% of all drugs now on the market.
+Regulatory approval of products incorporating
+our oral, injectable and topical delivery systems
+has now validated these proprietary technologies.
+The issue of an “approvable” letter for Foradil®
+Certihaler® by the US Food & Drug Administration
+(“FDA”) in October 2003 also provides strong
+endorsement of our respiratory delivery
+technology. Our fifth technology, solubilisation, 
+is designed to overcome the growing problem for
+the pharmaceutical industry of low bioavailability
+of many promising drug leads. Products based
+on our solubilisation technologies are in late-
+stage clinical development. 
+The four marketed products highlighted below
+exemplify the proven potential of our approach.
+GlaxoSmithKline’s Paxil® is an oral tablet 
+that is taken once a day. Paxil® is an SSRI
+antidepressant and with this class of drug gastric
+side-effects cause many patients to discontinue
+therapy before the drug can be effective. In our
+controlled-release version Paxil CR™, the active
+ingredient passes through the stomach
+Xatral® OD/UroXatral®
+A once-daily oral version of Sanofi-Synthélabo’s
+alfuzosin, a selective alpha-blocker for treating
+the urinary symptoms of benign prostatic
+hypertrophy. Xatral® OD has been marketed in
+Europe and many other territories since 2000. 
+It was launched in the USA (as UroXatral®) in
+November 2003.
+DepoCyt™
+An injectable treatment for lymphomatous
+meningitis, a complication of late-stage cancer,
+featuring our sustained-release technology
+DepoFoam™. DepoCyt® is marketed in the 
+USA by Enzon Pharmaceuticals. It has recently
+been launched in Europe (as DepoCyte®) 
+by Mundipharma.
+SkyePharma annual report 2003
+>
+
+Paxil CR™
+An improved oral formulation of GlaxoSmithKline’s
+Paxil®, a leading SSRI antidepressant. Paxil CR™
+uses our Geomatrix™ technology to reduce
+gastrointestinal side-effects, an issue with all
+drugs of this class. Since its launch in April 2002,
+Paxil CR™ has captured 8% of the US prescription
+market for SSRI antidepressants. This share has
+been largely unaffected by the commencement of
+generic competition for Paxil® in September 2003.
+unchanged and is absorbed from the lower
+intestine. This reduces the incidence of nausea
+and results in a significant reduction in the drop-
+out rate due to adverse events.
+Sanofi-Synthélabo’s Xatral® is an effective
+treatment for the urinary symptoms of benign
+prostatic hypertrophy. However it must be taken
+three times a day, not only inconvenient for the
+patient but also placing Xatral® at a competitive
+disadvantage. We developed a new version that
+only needs to be taken once a day. Xatral® OD has
+revitalised sales in Europe and was launched 
+in the US (as UroXatral®) in November 2003.
+Solaraze® is a topical treatment for a common
+dermatological condition. Our proprietary
+hyaluronic acid gel technology maximises and
+prolongs the concentration of the active drug
+ingredient in the upper layers of the skin, thereby
+improving efficacy and minimising systemic
+side-effects. Solaraze® now offers a cosmetically
+acceptable alternative to conventional treatments
+that are painful or disfiguring.
+Finally, a complication of late-stage lymphoma,
+lymphomatous meningitis, can be controlled
+with cytarabine. However, the drug’s short 
+half-life means a spinal injection is needed 
+every few days, distressing for the patient and
+incurring a high nursing cost. DepoCyt®, using
+our DepoFoam™ sustained-release injectable
+technology, cuts the injection frequency to every
+second week.
+Solaraze®
+A topical treatment for actinic keratosis, 
+a common pre-cancerous skin condition caused
+by overexposure to sunlight. Solaraze®, based on
+our hyaluronic acid gel formulation, is licensed to
+Quintiles Transnational in the USA and to Shire
+Pharmaceuticals in Europe and Australasia.
+SkyePharma annual report 2003
+>
+
+upcoming products
+>
+We expect the four products featured below 
+to come to the market over the next few years.
+Two of these products (Foradil® Certihaler®
+and Requip®) are being developed for partners.
+However, for the other two, DepoMorphine™ 
+and Propofol IDD-D™, we decided to undertake
+development ourselves with the expectation 
+of out-licensing on more favourable terms 
+from the availability of late-stage clinical data.
+The attractive terms of our licensing deals with
+Endo for North America and Medeus Pharma 
+for Europe support this strategy. 
+There is widespread recognition that relief of post-
+operative pain is sub-optimal. In DepoMorphine™
+our DepoFoam™ sustained-release injectable
+technology maintains therapeutically effective
+levels of morphine for 48 hours (the period 
+of peak post-operative pain) from a single
+epidural injection given before or during the
+surgical procedure. Epidural analgesia has many
+theoretical advantages but is only used in about
+50% of procedures today because of some
+practical issues. Conventional morphine is
+relatively short-acting so an epidural catheter
+has to be left in place for repeat administration.
+This not only impairs patient mobility but also
+can cause complications such as dislodgement,
+infections and bleeding within the spinal column
+(which can lead to paralysis). DepoMorphine™
+avoids the need for an indwelling catheter.
+Clinical trials in several different post-operative
+indications have confirmed that the product 
+is safe and at least as effective as conventional
+12/13
+SkyePharma annual report 2003
+Requip®
+SkyePharma is developing a new once-daily 
+oral version of GlaxoSmithKline’s Requip®
+for Parkinson’s disease. The long-acting
+formulation should bring therapeutic benefits 
+as well as being more convenient. Phase III 
+trials commenced in 2003.
+>
+0-29
+40-49
+30-39
+50-59
+60-69
+70-79
+Over 80
+Parkinson’s disease – UK prevalence with age
+0
+300
+600
+900
+1,500
+1,800
+1,200
+Source: BMJ July 2000
+Prevalence per 100,000
+Propofol IDD-D™
+A novel formulation of a widely-used injectable
+anaesthetic and sedative. In contrast with currently-
+marketed versions of propofol, our formulation 
+is designed to be not susceptible to bacterial
+contamination and so to be suitable for long-term
+use in the intensive care setting. Propofol IDD-D™
+is expected to commence Phase III development 
+in mid-2004.
+
+SkyePharma annual report 2003
+>
+morphine. DepoMorphine™ was filed with 
+the FDA in July 2003 and with the European
+regulatory agencies in November and should
+begin to reach the market in the second half of
+2004. DepoMorphine™ will be marketed in North
+America by Endo Pharmaceuticals (“Endo”) and
+in Europe we have recently appointed Medeus
+Pharma as our licensee.
+Foradil® Certihaler™ is a multi-dose dry-powder
+inhaler version of the long-acting bronchodilator
+formoterol. We developed not only the inhalation
+device but also the dry-powder formulation
+technology that successfully achieves repeat dose
+consistency of this low-dose product. After our
+partner Novartis filed for approval in the USA
+and Europe in December 2002, the October 2003
+issue of an “approvable” letter by the FDA implies
+likely approval in the latter part of this year. 
+We have already received the first European
+approval (in Switzerland) and expect others 
+to follow during the year. In the US, the Foradil®
+franchise has been licensed by Novartis to
+Schering-Plough, a recognised leader in the
+asthma market. During the year we also entered
+a new agreement to work with Novartis on 
+a dry-powder inhaler version of QAB149, 
+an experimental drug that could be the first
+once-daily bronchodilator.
+Propofol IDD-D™ is a new emulsion formulation
+of the injectable anaesthetic and sedative
+propofol. We believe our version to be the first
+that cannot support bacterial growth and is
+designed for long-term sedation, with no need
+for a preservative. We completed a Phase II trial
+last year and will initiate a Phase III trial shortly.
+The product will also be marketed by Endo 
+in North America and we expect to appoint 
+a European licensee later this year.
+Requip® is GlaxoSmithKIine’s drug for Parkinson’s
+disease. Requip® is a dopamine agonist, a class
+of drug now recommended as first-line therapy.
+Our new once-daily version is more convenient
+for the patient than the current three times a day
+version and should provide additional therapeutic
+benefits by reducing fluctuations in drug levels 
+in the brain. This product commenced Phase III
+trials in mid-2003 and should be filed for approval
+later this year.
+Foradil®Certihaler®
+A new version of Novartis’ long-acting
+bronchodilator formoterol for asthma.
+SkyePharma developed not only the multi-dose
+dry-powder inhaler device but also the unique
+formulation of the drug. In November 2003 
+the FDA issued an “approvable” letter for this
+product and it received its first European
+approval in February.
+DepoMorphine™
+A sustained-release injectable formulation of
+morphine. Given as a single epidural injection
+before an operation, it provides effective relief 
+of pain for the first 48 hours after major surgery.
+DepoMorphine™ was filed for regulatory approval
+in the US and Europe in 2003 and should begin
+to reach the market later this year.
+
+14/15
+on the market
+Michael Ashton Chief Executive 
+SkyePharma annual report 2003
+review of operations
+Paxil CR™, an improved version of
+GlaxoSmithKline’s selective serotonin reuptake
+inhibitor (“SSRI”) antidepressant Paxil®
+(paroxetine), continues to make encouraging
+progress. Paxil CR™ was designed to reduce the
+incidence of nausea, a troubling early side-effect
+of all SSRI antidepressants that contributes 
+to poor compliance with this class of drug. 
+A recently published study of US prescription
+data for depression showed a significantly lower
+discontinuation rate with Paxil CR™ than with
+competing SSRI antidepressants. GlaxoSmithKline
+launched Paxil CR™ in the USA in April 2002 for
+treating depression and panic disorder and it has
+recently also been launched in Canada. Paxil CR™
+has subsequently been approved by the FDA 
+for two other depression-related indications,
+social anxiety disorder and the continuous 
+and intermittent treatment of pre-menstrual
+dysphoric disorder (“PMDD”). Paxil® was never
+filed for the latter indication so Paxil CR™ is 
+the only version approved for PMDD.
+By the end of 2003, Paxil CR™ had captured
+approximately 8% of all new US prescriptions 
+for SSRI antidepressants. This share has been
+largely unaffected by the commencement of
+generic competition for Paxil® in September
+2003. A prescription written for Paxil CR™ cannot
+be substituted by generic paroxetine because
+Paxil CR™ is a clinically differentiated product.
+Finally, on our interpretation of the agreement
+between GlaxoSmithKline and ourselves, we are
+entitled to a significant enhancement in the rate
+of the royalty we receive on sales of Paxil CR™
+from the date on which generic paroxetine entered
+the US market. Should we be unable to arrive 
+at a mutually satisfactory agreement with our
+partner, we will resort to the binding arbitration
+procedure laid down in the original agreement. 
+Our second oral product on the market is a 
+once-daily version of Sanofi-Synthélabo’s Xatral®
+(alfuzosin), a treatment for the urinary symptoms
+of benign prostatic hypertrophy, a common
+condition affecting males in middle age. Xatral®
+OD has now been launched throughout Europe
+and also in Canada and other territories in Africa,
+Asia and Latin America. The older multi-dose
+versions of Xatral®, which had to be taken two 
+or three times a day, have now been withdrawn
+from the market in some areas. The main event
+of 2003 was the November launch in the USA,
+where the product is marketed as UroXatral®. 
+The older versions of Xatral® had never been
+launched in that market so UroXatral® is a new
+product in the US market. By the end of January
+2004, UroXatral® had captured an encouraging
+8% of new US prescriptions for this class of 
+drug. Our partner Sanofi-Synthélabo reports 
+that combined global sales of all versions rose 
+by 25% in constant exchange rate terms in 2003
+to a222 million. Sanofi-Synthélabo continues to
+invest in the development of this product with
+Phase III trials ongoing for a second indication,
+acute urinary retention. This indication has now
+>
+
+been approved in Europe, with a US filing planned
+for late next year.
+DepoCyt® is our first sustained-release injectable
+product to reach the market. It is a treatment for
+lymphomatous meningitis, a serious complication
+of the later stages of non-Hodgkin’s lymphoma.
+DepoCyt®, a long-acting formulation of the
+chemotherapy drug cytarabine, provides effective
+treatment and only needs an injection every two
+weeks against every few days for conventional
+cytarabine. We are close to completing a Phase IV
+trial, the results of which should provide the data
+required to expand the indication to neoplastic
+meningitis associated with solid tumours, a more
+common form of this distressing condition.
+DepoCyt® received FDA approval in 1999 as an
+orphan drug and is marketed in North America
+by Enzon Pharmaceuticals. Sales of DepoCyt®
+in North America in 2003 were around $5 million.
+Enzon and we believe that this is well below the
+peak market potential. In 2003, we reacquired
+European marketing rights for DepoCyt® from
+Elan Pharmaceuticals for an unspecified amount
+and relicensed the product to Mundipharma
+International Holdings (“Mundipharma”, part of
+the privately-owned Purdue/Mundipharma /Napp
+group of companies). Mundipharma has recently
+SkyePharma annual report 2003
+>
+
+16/17
+on the market continued
+>
+SkyePharma annual report 2003
+review of operations
+Products
+PaxilCR™
+Xatral® OD/UroXatral®
+Madopar DR
+Coruno™
+Nifedipine
+Diclofenac
+DepoCyt®
+Solaraze®
+Partner/licensee
+GlaxoSmithKline
+Sanofi-Synthélabo
+Roche
+Therabel
+Mundipharma
+Ratiopharm
+Enzon/Mundipharma/
+Nippon-Shinyaku
+Quintiles/Shire
+>
+launched the product (as DepoCyte®) in Europe.
+We have also licensed DepoCyt® to Pharmis 
+for Brazil.
+Solaraze® is a topical treatment for actinic
+keratosis, an increasingly common pre-
+cancerous skin condition caused by excessive
+exposure to the sun. Solaraze® is marketed by
+Quintiles Transnational in the USA and by Shire
+Pharmaceuticals in Europe. Sales in these
+territories were approximately $18 million in
+2003. Shire has also acquired rights to Solaraze®
+in Australia and certain Pacific Rim territories. 
+The incidence of actinic keratosis is exceptionally
+high in Australia so we expect the results of an
+ongoing clinical trial in that country (funded by
+Shire) will be helpful in supporting marketing
+efforts elsewhere.
+Strategic developments
+We invested £2.1 million to acquire an 18.2% stake
+in Micap plc, a small UK company developing a
+novel encapsulation technology based on yeast
+cells. Originally developed for use in the food
+industry, there are several potential applications
+of this technology to oral and topical drug delivery,
+including taste-masking for unpleasant-tasting
+medicines and enhanced uptake through mucosal
+membranes. SkyePharma has an option over
+the pharmaceutical applications of Micap’s
+technology. Micap successfully completed an
+initial public offering on the UK Alternative
+Investment market in August 2003.
+We also converted an existing investment in 
+a private US company (e-nutriceuticals) into 
+a strategic stake of 24.4% in Vital Living Inc, 
+a leader in the field of pharmaceutical-grade
+nutraceuticals. We also entered into a contract 
+to develop certain products for Vital Living that
+incorporate our Geomatrix™ oral controlled-
+release technology. Finally our partner Astralis
+Ltd initiated the Phase I clinical trial in the USA 
+of Psoraxine™, its novel treatment for psoriasis.
+This has recently moved into Phase II trials.
+These strategic investments give us exposure to
+potentially valuable technologies that we would
+not be able to develop internally without diverting
+resources from our mainstream business.
+>
+
+Progress in 2003
+Two new indications approved 
+for Paxil CR™ in USA
+Paxil CR™ new US prescription 
+share increases to 8%
+Paxil CR™ launched in Canada
+UroXatral® launched in USA
+Sanofi-Synthélabo files Xatral® OD 
+for second indication in Europe
+DepoCyt® European rights reacquired 
+and relicensed to Mundipharma
+DepoCyt® licensed to Pharmis for Brazil
+DepoCyt® Phase IV study completes enrolment
+Solaraze® Phase IV study completes enrolment
+Strategic stake in Micap
+Strategic stake in Vital Living
+SkyePharma annual report 2003
+>
+
+18/19
+on the way
+Foradil® Certihaler® is a new version of Novartis’
+long-acting bronchodilator Foradil® (formoterol)
+for the relief of bronchoconstriction in asthma and
+chronic obstructive pulmonary disease (“COPD”).
+We developed the multi-dose dry-powder inhaler
+device and also the formulation that ensures dose
+consistency regardless of storage conditions.
+These technologies will also be employed in 
+a new agreement we signed with Novartis last
+year to jointly develop a dry-powder formulation
+of another bronchodilator, QAB149, which
+Novartis currently has in Phase II development.
+QAB149 appears to be even longer-acting than
+formoterol and could be the first once-daily
+bronchodilator to enter the market. Novartis filed
+Foradil® Certihaler® with the FDA and European
+regulatory authorities in December 2002 and 
+the FDA issued an “approvable” letter in October
+2003. On normal approval timelines, we would
+expect Foradil® Certihaler® to begin to be approved
+during the second half of 2004. The product 
+has also received its first European approval in
+Switzerland in February and has subsequently
+received additional approvals in Finland and
+Austria. Novartis will market Foradil® Certihaler®
+in Europe but in the US the Foradil® franchise has
+been licensed to Schering-Plough Corporation –
+a commercial decision we welcome given the
+latter’s strong position in the US asthma market.
+The current version of Foradil®, using Novartis’
+own single dose inhaler Aeroliser™, had global
+sales in 2003 of approximately $300 million.
+SkyePharma will receive a royalty on product
+sales and will also manufacture for both parties.
+The role of formoterol in asthma therapy should
+be enhanced by the recent publication of a 
+major independent study on its use as a routine
+“rescue” medication, showing that formoterol 
+is superior to the widely used short-acting
+bronchodilator salbutamol.
+DepoMorphine™ is our new analgesic for the relief
+of acute post-operative pain. Our sustained-
+release injectable technology means that a single
+epidural injection immediately before surgery
+maintains a therapeutically effective level of
+morphine for up to 48 hours – the typical period
+of peak pain after a major operation. Results from
+Phase III trials in over one thousand patients 
+in four different pain models (hip arthroplasty,
+major abdominal surgery, caesarean section 
+and knee surgery) confirm that DepoMorphine™
+is at least as safe and effective as conventional
+immediate-release morphine. Our clinical
+investigators also believe that DepoMorphine™
+will bring significant advantages for patients
+arising from freedom from pain and faster
+recovery times and for hospitals in terms of
+savings in labour and equipment costs and
+improvements in resource utilisation. We filed
+DepoMorphine™ with the FDA in July and with
+the European regulatory authorities in November.
+We would expect to hear the first reaction from
+the FDA in May this year. North American rights
+to DepoMorphine™ and a second product,
+Propofol IDD-D™, were licensed to Endo
+SkyePharma annual report 2003
+review of operations
+>
+
+Progress in 2003
+FDA issues “approvable” letter 
+for Foradil® Certihaler®
+New agreement with Novartis 
+to jointly develop QAB149
+DepoMorphine™ filed for approval 
+in US and Europe
+Propofol IDD-D™ completed Phase II trial
+Pharmaceuticals in December 2002. In April
+2004 we announced the appointment of 
+Medeus Pharma as our European licensee for
+DepoMorphine™, with additional licences in other
+territories still to come.
+Propofol IDD-D™ is a novel formulation of a
+widely used injectable anaesthetic and sedative.
+Our proprietary microemulsion formulation 
+is designed not to support microbial growth, 
+a recognised problem with current versions, 
+and should provide uninterrupted sedation for 
+24 hours, making it ideal for the fast-growing
+intensive care market. We completed a Phase II
+trial last year and we expect the Phase III trials
+to start by mid-year. Propofol IDD-D™ was
+licensed in December 2002 to Endo for North
+America. We expect to license Propofol IDD-D™
+in Europe this year.
+SkyePharma annual report 2003
+>
+Approved/filed products
+Foradil® Certihaler®
+DepoMorphine™
+Late stage development
+Propofol IDD-D™
+Partner/licensee
+Novartis
+Endo/Medeus
+Partner/licensee
+Endo/SkyePharma
+
+20/21
+in trials
+review of operations
+>
+SkyePharma annual report 2003
+In the oral area, we are conducting clinical studies
+of our once-daily version of the oral Parkinson’s
+disease drug Requip® (ropinirole) for our partner
+GlaxoSmithKline. Requip® is a dopamine agonist,
+a class of drug increasingly recommended as
+first-line treatment for Parkinson’s, but the
+current version has to be taken three times 
+a day. Our once-daily Geomatrix™ version is not
+only more convenient for patients but also reduces
+fluctuations in levels of the drug, which should
+bring therapeutic benefits. We commenced the
+Phase III trial in June and expect to file the
+product for approval towards the end of 2004.
+We are also developing an undisclosed product
+for Merck KGaA. This project, involving our 
+oral controlled-release technology, is about to
+commence Phase III development.
+In addition to our collaboration with Novartis 
+on dry-powder inhalers, we are also developing
+several asthma drugs in metered-dose aerosol
+inhalers ( MDI ). These widely-used MDIs have
+traditionally been powered by chlorofluorocarbon
+( CFC ) propellant gases but the use of CFCs 
+is being phased out on environmental concerns.
+Replacing CFCs with hydrofluoroalkane ( HFA )
+alternatives is not straightforward and requires
+modification of virtually every component of the
+MDI device and of the formulation of the active
+drug. For AstraZeneca we have developed 
+an HFA-MDI version of their inhaled steroid
+Pulmicort® (budesonide) for the European market
+(with US rights retained by SkyePharma). After
+successfully completing pharmacokinetic studies,
+Phase III pivotal trials started in the second half
+of 2003. SkyePharma has also developed at its
+own expense an HFA-MDI version of the long-
+acting bronchodilator formoterol. This completed
+Phase II trials in 2003, and Phase III trials will
+commence shortly.
+We have also begun clinical trials of our own
+HFA-MDI containing a fixed-dose combination 
+of formoterol with the inhaled steroid fluticasone.
+A single delivery device containing two separate
+agents with complementary therapeutic roles
+(steroids are anti-inflammatory whereas
+bronchodilators control those attacks that still
+occur) brings obvious convenience benefits for
+patients. GlaxoSmithKline’s Advair® (combining
+fluticasone with salmeterol, another long-acting
+bronchodilator) has been very successful, with
+2003 global sales of $3.7 billion. Advair® was only
+launched in the US in April 2001 and we believe
+our combination could be the third (or possibly
+even the second) such combination to enter 
+the US market. Given the recent publication of 
+a major study confirming the benefits of routine
+use of formoterol and the advantage that
+formoterol has over salmeterol in terms of time
+to onset of action, we are excited by the potential
+of our combination product.
+Because of the growing interest in the respiratory
+field, we decided to out-license these three
+asthma products as a package. We had expected
+to conclude an agreement by the end of 2003 
+but the prospects for this group of products 
+have justified extending negotiations into 2004.
+Several parties are competing for this package.
+Negotiations of commercial terms have been
+completed, and all parties are now concluding 
+due diligence. Under the draft terms of these
+agreements, SkyePharma will receive upfront
+milestone payments upon signature, additional
+milestone payments on achievement of various
+clinical and commercial targets and a premium
+royalty rate.
+In early 2004 we also concluded an agreement 
+on another asthma product, in this case an oral
+drug, zileuton. This is a potent anti-inflammatory
+agent but has the disadvantages of a short half-
+life coupled with liver toxicity, requiring patients
+to undergo regular monitoring of liver function. 
+A four times daily version was marketed in the
+US as Zyflo® by Abbott Laboratories. We had
+developed a once-daily version for Abbott which
+has completed Phase III development for asthma
+but has not been filed. A new company, Critical
+Therapeutics, has now licensed zileuton from
+Abbott and we will work with Critical Therapeutics
+to develop the product for severe asthma and
+COPD, indications where the current dearth 
+of other therapeutic options suggests the liver
+testing requirement will not be a major
+commercial drawback.
+Products
+Requip® 
+Undisclosed
+Formoterol HFA
+Pulmicort® HFA
+Zileuton
+DepoBupivacaine
+Busulfan
+QAB149
+Partner/licensee
+GlaxoSmithKline
+Merck KGaA
+SkyePharma
+AstraZeneca
+Critical Therapeutics
+SkyePharma
+SuperGen
+Novartis
+
+Progress in 2003
+SkyePharma annual report 2003
+DepoBupivacaine™ is our sustained-release
+injectable version of bupivacaine, a widely-used
+local anaesthetic. The useful anaesthesia period
+has been extended from 12-18 hours for
+unmodified bupivacaine to 3-4 days. This should
+make the product suitable for the control of post-
+operative pain in patients who have undergone
+certain particularly painful out-patient procedures
+such as knee arthroscopy and laparoscopic
+surgery. Currently many day surgery patients have
+to take extended time off work after discharge
+because of the level of post-operative pain. 
+We have now completed a Phase I study. Our
+agreement with Endo for North American rights
+to DepoMorphine™ and Propofol IDD-D™ includes
+an option over DepoBupivacaine™, on terms 
+that will be negotiated at the conclusion of our
+Phase II studies. In Europe bupivacaine is the
+local anaesthetic most widely used in day surgery
+and we are confident of finding high interest in 
+a licence for this product, not only in Europe but
+also in Japan. 
+Start of Phase III trial of Requip® OD 
+in Parkinson’s disease
+Start of Phase III trial for HFA MDI 
+version of AstraZeneca’s Pulmicort®
+Completion of Phase II trial of HFA MDI 
+version of formoterol
+New agreement with Critical Therapeutics 
+to develop zileuton
+Start of Phase I study of DepoBupivacaine™
+>
+
+in the lab
+22/23
+review of operations
+SkyePharma annual report 2003
+>
+Products
+Interferon alpha-2b
+Psoraxine™
+Formoterol Combi
+Statin NK-104
+Altace®
+Partner/licensee
+GeneMedix
+Astralis
+SkyePharma
+Kowa
+King
+In 2003 we entered into a new agreement with
+King Pharmaceuticals to develop a once-daily
+version of its lead product, the antihypertensive
+Altace® (ramipril). Altace® is the leading US
+angiotensin converting enzyme (ACE) inhibitor,
+with 2003 sales of $527 million.
+The delivery of protein drugs is an increasingly
+important challenge for the pharmaceutical
+industry. There are already over one hundred
+protein or peptide drugs on the market (with
+many hundreds more in clinical development)
+and this type of drug normally cannot be given
+orally because proteins will not survive passage
+through the digestive system. 
+However, the short half-life of most protein
+drugs means that injections usually need to be
+given frequently and as injections are unpopular
+with patients, compliance tends to be poor. 
+We have two complementary sustained release
+injectable technologies, DepoFoam® and
+Biosphere™, making us well-positioned to add
+value to currently marketed proteins and peptides
+and to new compounds. Our Biosphere™ version
+of human growth hormone has successfully
+completed proof of principle studies and is now
+in early-stage clinical trials.
+Our 2001 strategic collaboration with Astralis Ltd
+(Astralis) covers the development of Psoraxine™,
+a unique injectable treatment for psoriasis, 
+a chronic skin disorder that affects approximately
+3% of the world population. There is no approved
+cure for psoriasis and most approved treatments
+provide only temporary or incomplete relief and
+may also cause serious side effects. Given as 
+a course of injections, Psoraxine™ is a protein
+that stimulates cells from the patient’s immune
+system to reverse the inflammatory process
+responsible for psoriasis symptoms. Clinical
+studies in Venezuela using an early version 
+of Psoraxine™ involved nearly 3,000 psoriasis
+patients, the vast majority of whom responded
+positively with a low level of side effects. We are
+working with Astralis to develop a second-
+generation product, now being produced in the
+USA, and to validate the promising results from
+Venezuela in US clinical studies that will be used
+>
+
+Progress in 2003
+Agreement with King Pharmaceuticals 
+to develop once-daily version of Altace®
+Unnamed partner takes option over 
+our pulmonary delivery technology
+GlaxoSmithKline licenses pulmonary 
+delivery technology
+Biosphere™ version of human growth
+hormone enters Phase I clinical trial
+Astralis’ Psoraxine™ commences 
+US Phase I clinical trial
+SkyePharma annual report 2003
+as the basis for regulatory submissions and
+marketing approval. The US Phase I clinical trials
+commenced in September 2003 and the Phase II
+study has recently been initiated.
+Conclusion 
+Our strategic goal remains the maximisation 
+of returns on products we develop for ourselves
+and for our partners. The progress we have
+made in 2003 and in the current year has been
+very encouraging and we believe that we can
+continue to reduce our current dependence 
+on milestone payments. Although it was
+disappointing not to complete the key deals we
+had expected to conclude in 2003, we have now
+licensed DepoMorphine™ in Europe on highly
+satisfactory terms. We look forward with
+confidence to future profitable growth.
+Michael Ashton
+Chief Executive Officer 
+>
+
+24/25
+SkyePharma’s shares are listed on the London
+Stock Exchange (where the ticker symbol is SKP).
+The company’s American Depository Receipts
+(“ADR”) are listed on the US NASDAQ exchange
+(ticker symbol SKYE). One ADR represents 
+10 ordinary shares. 
+Share price performance
+After a dismal performance in 2002, world stock
+markets showed a strong recovery in 2003, marking
+the end of a three year bear market. Despite the
+uncertainties posed by the Iraq invasion, growing
+investor confidence resulted in a reversal from the
+oversold position at the end of 2002, particularly
+evident in the smaller capitalisation technology
+stocks that had under-performed so dramatically
+in the 2000-2002 period. As an example, the US
+Dow Jones Industrial Average index rose by 25%
+in 2003 whereas the technology-rich NASDAQ
+composite index soared by 50%. SkyePharma
+benefited from this trend, with the share price
+nearly doubling, even though the pharmaceutical
+sector was generally out of favour.
+During 2003, SkyePharma’s share price rose by
+81% from 41.5 pence to 75.25 pence. The year’s
+low was 41.5 pence (in February) and the high
+79.25 pence (in November). For comparison, the
+broad FTSE All-share index rose by 14% in 2003.
+The figure below shows that SkyePharma shares
+broadly moved in line with the UK market in 2002
+but significantly outperformed during the
+stockmarket recovery in 2003.
+During 2003 the FT Pharmaceutical and
+Biotechnology sector index (dominated by
+pharmaceutical companies) rose by 13%, in line
+with the market as a whole. The Biotechnology
+sector did better, with an increase of 35%. 
+The figure below indicates that in the period
+2002-2003 SkyePharma comfortably
+outperformed not only the Pharmaceutical
+the shares
+SkyePharma annual report 2003
+Jan
+Feb
+Market Capitalisation £million
+200
+250
+300
+350
+400
+450
+500
+Dec
+Mar
+Apr
+Jun
+May
+Jul
+Aug
+Nov
+Oct
+Sep
+SkyePharma Market Capitalisation 2003        
+SkyePharma
+Distribution of Non-UK Shareholdings by Country
+33.9%
+24.8%
+19.2%
+4.9%
+4.0%
+3.2%
+2.7%
+2.2%
+1.2%
+USA
+Canada
+Switzerland
+Germany
+Luxembourg
+Netherlands
+Finland
+Denmark
+Italy
+Fig 1: Ownership distribution as at 31 December 2003
+Number of shares
+Number of shareholders
+% of shareholders
+% of share capital 
+Less than 1,000
+8,798
+44.9
+0.8
+1,001 – 10,000
+9,410
+48.0
+5.1
+10,001 – 100,000
+1,117
+5.9
+4.9
+100,001 – 1,000,000 
+208 
+1.1
+11.8
+1,000,001 – 10,000,000
+61
+0.3
+36.3
+Above 10 million
+10
+0.1
+41.1
+Fig 2: Ten largest shareholders* as at 31 December 2003
+Shareholder
+shareholding (million)
+% of share capital
+Fidelity Investments
+83.0
+13.4
+Dr J Gonella
+42.0
+6.8
+ADRs
+41.0
+6.6
+Standard Life Investments 
+31.8
+5.1
+Kowa Company
+30.0
+4.9
+Legal & General Investment Management
+21.1
+3.4
+Axa Investment Managers
+16.9
+2.7
+Oppenheimer Funds
+13.9
+2.3
+Royal London Asset Management
+11.9
+1.9
+Merrill Lynch Investment Management
+11.3
+1.8
+* The investor holding information in this table is derived from our analysis of the share register, which combines
+shareholding data and the responses to our enquiries issued under Section 212 of the Companies Act (1985). 
+The reported institutional shareholdings may therefore include funds which are non-beneficially owned and/or 
+those which are managed on a discretionary basis by the investor. As such some institutional shareholdings 
+stated may differ from the figures reported by those institutions on a beneficial ownership basis only.
+
+sector but also the European Biotechnology
+sector index.
+The release of our Trading Update in early
+January, disclosing that our 2003 revenues 
+and profits would be significantly below market
+expectations because of delays to completion 
+of certain new agreements, resulted in an initial
+decline in the share price of approximately 20%.
+As of 5 May the share price was 58 pence, 
+28% below the end-2003 level.
+Market Capitalisation
+On 31 December 2003, SkyePharma’s market
+capitalisation was £465 million (US$830 million),
+compared with £255 million (US$411 million) 
+a year earlier. The chart below shows the trend
+in the company’s market capitalisation 
+during 2003. 
+Issued share capital 
+SkyePharma’s issued share capital at the end 
+of 2003 amounted to some 619 million shares
+(against 613 million shares at the end of 2002).
+In addition the company had 52 million share
+options outstanding and certain contingent
+shares and warrants. The company’s share
+option scheme aims to incentivise staff and 
+to align shareholder and management objectives.
+Conversion of the convertible bonds (due in 
+June 2005) would involve the issue of a further
+72 million shares. 
+Shareholders 
+At the end of 2003, SkyePharma had 19,600
+shareholders. Share ownership in SkyePharma
+is concentrated, with the top 10 shareholders
+owning about half of the shares and the 25 largest
+shareholders owning approximately two-thirds.
+Approximately 60% of SkyePharma’s shares
+were held by institutional or corporate investors
+and 40% by private individuals (including holders
+of the company’s ADRs, believed to be primarily
+owned by retail investors). Fig 1 shows the
+distribution of share ownership. 
+During 2003, there have been significant changes
+in the composition of SkyePharma’s largest
+shareholdings. The international fund manager
+Fidelity has become the largest shareholder,
+holding 83 million shares (13.4%) of the issued
+share capital at the end of the year. This was 
+a substantial increase since at the beginning of
+October 2003 Fidelity only held 4 million shares.
+Fidelity has subsequently further increased its
+holding and as of 1 April held approximately 
+88 million shares (14.2%). At the end of 2003, 
+Dr Jacques Gonella, the founder of JAGO and 
+a former director of SkyePharma, was the second
+largest holder with 42 million shares (6.8% of
+the issued share capital) and the third largest
+shareholder was Standard Life with 32 million
+shares (5.1%). As of 31 December 2003, the 
+10 largest shareholders collectively owned 
+306 million shares (49% of the issued share
+capital) (see Fig 2).
+At the end of 2003, 52% of SkyePharma’s shares
+were held by UK shareholders. The proportion 
+of shares owned by individuals or legal entities
+domiciled outside the UK was 48%. The bar chart
+below shows the percentage distribution of the
+shares held by non-UK shareholders by country
+of domicile, with the USA being the most important
+country followed by Canada and Switzerland.
+Investor relations 
+It is the objective of SkyePharma’s management
+and investor relations team to ensure a timely,
+open, comprehensive and consistent flow of
+information to investors and the financial
+community. By this means we aim to help
+investors to understand the company’s activities
+and strategic objectives and thereby facilitate 
+the company’s access to capital markets. 
+All information disseminated to institutional
+investors and analysts by print, email or fax is
+simultaneously made available on our website
+(www.skyepharma.com) so that private investors
+have equal access. We also webcast our regular
+meetings and teleconferences with analysts 
+and investors.
+SkyePharma takes a proactive stance on investor
+relations, with investor relations offices in London
+and New York. In 2003 we held 277 one-on-one
+meetings with shareholders or potential investors.
+The vast majority of these included an executive
+management representative. In addition
+SkyePharma participated in 8 investment
+conferences in the USA and Europe during 
+the year. The investor relations section of the
+company’s website attracted over 43,000 hits 
+in 2003.
+Analyst coverage 
+The sell-side analysts listed below currently
+issue regular reports on SkyePharma. Please
+note that any opinions, estimates or forecasts
+regarding SkyePharma made by these analysts
+are theirs alone and do not represent opinions,
+forecasts or predictions of SkyePharma or 
+its management. SkyePharma does not by 
+its reference below or distribution imply its
+endorsement of or concurrence with such
+information, conclusions or recommendations.
+CODE Securities (Paul Diggle)
+Credit Suisse First Boston (Genghis Lloyd-Harris*)
+Dresdner Kleinwort Benson (Shawn Manning)
+Evolution Beeson Gregory (Jonathan Senior)
+ING Barings (Richard Parkes)
+Merrill Lynch (James Culverwell/Rachna Upadhya)
+SG Cowen (Kevin Scotcher/Ian Sanderson) 
+Panmure Gordon (Keith Redpath*)
+* these analysts have resigned since the end of 2003 
+but replacements are being recruited
+SkyePharma annual report 2003
+Jan
+02
+% change from 1/1/02
+SkyePharma
+-60
+-50
+-40
+-30
+-20
+-10
+0
+10
+20
+30
+40
+Dec
+03
+Jun
+02
+Dec
+02
+Jan
+03
+Jun
+03
+FT Pharma & Biotech Index
+European Biotech Index
+SkyePharma vs FT Pharma & Biotech 
+and European Biotech Indices 2002-03        
+Jan
+02
+% change from 1/1/02
+-40
+-30
+-20
+-10
+0
+10
+20
+-40
+40
+Dec
+03
+Jun
+02
+Dec
+02
+Jan
+03
+Jun
+03
+SkyePharma vs FT All-share Index 2002-03        
+SkyePharma
+FT All-share Index
+
+26/27
+corporate social responsibility
+SkyePharma annual report 2003
+>
+
+Corporate Social Responsibility
+As a pharmaceutical company, our mission is to
+develop better medicines to improve the treatment
+of human disease. We believe that this in itself
+is a worthwhile enterprise. Furthermore, the
+pharmaceutical industry as a whole is intensively
+regulated to ensure that all medicinal products
+are both safe and effective and manufactured 
+to the highest standards. However, we also
+recognise that our business will prosper for the
+long term only if we act in a responsible manner.
+We are encouraged that there is now growing
+interest among investors and other stakeholders
+in the compliance of companies with ethical,
+social and environmental issues. As a matter 
+of policy, we respond to the increasing number
+of questionnaires on CSR matters. 
+Ethical issues
+We aim to demonstrate and promote the 
+highest standards of honest and ethical conduct
+throughout our company. We have now
+established formal policies and procedures,
+including a Code of Ethics for Senior Financial
+Officers and a Complaints and Whistleblower
+Procedure. A new Code of Business Conduct
+and Ethics has been introduced this year
+throughout the company that complies with 
+or exceeds the requirements of the published
+US SEC/Nasdaq Code of Business Conduct 
+and Ethics.
+Employment issues 
+SkyePharma is committed to a policy of equal
+opportunities in its employment practices. 
+We believe that the contribution an employee
+can make should not be affected by factors such
+as gender, age, marital status, disability, sexuality,
+race, colour, religion, ethnic or national origin 
+or any other conditions not relevant to the
+performance of the job. Our formal Equal
+Opportunities Policy is posted on the company’s
+website. We also recognise that a safe, secure
+and healthy working environment contributes 
+to productivity and improved performance. 
+All employees are encouraged to participate 
+in the company’s share purchase scheme, 
+and we promote internal communication of the
+Company’s progress by means of an “intranet”
+and our periodic company magazine, Skye News.
+The Environment 
+As a Company we are committed to protecting
+the environment in which we conduct our
+activities. Our formal Environmental Policy 
+aims to foster a positive attitude towards the
+environment and to raise the awareness of
+employees to responsible environmental
+practices at all sites operated by the company.
+We will ensure compliance with all relevant
+legislation and regulatory requirements and
+where practical and economically viable we 
+will develop standards in excess of such
+requirements. We aim to set a high standard
+through continuous improvement in our
+environmental performance. We now undertake
+routine monitoring of various measures of our
+environmental performance at our main R&D
+and manufacturing sites in Switzerland, France
+and the USA, the results of which are submitted
+to external review bodies. 
+The chart below showed that we achieved
+significant environmental improvements in 
+2003. Despite raising our manufacturing output
+by 23% (and more than doubling its value), 
+our use of energy only increased by 8% and 
+we actually reduced our consumption of water
+by 5%. Furthermore we cut the amount of waste
+disposed by landfill by 8% and the amount
+incinerated by 36% while increasing the amount
+recycled by 26%. Although we are proud of this
+achievement, we are determined to do better in
+the current year.
+The Community
+We aim to be a ‘good neighbour’ wherever we
+have business units and to be active participants
+in the community. While we do not believe that
+we have a mandate from shareholders for the
+company to make charitable donations, we do
+encourage our employees to support various
+charitable causes. For example, our San Diego
+employees raised nearly $5,000 for the victims
+of the forest fires that ravaged the surrounding
+area in November. The picture below shows one
+of the burnt-out homes. 
+SkyePharma annual report 2003
+>
+Key environmental metrics
+Production volume
+Production value
+Energy used
+Water used 
+Waste to landfill
+Waste recycled
+Waste incinerated
+26
+-36
+-8
+-5
+8
+103
+23
+-40
+-20
+0
+20
+40
+60
+80
+100
+200
+% change  2003 vs 2002
+
+28/29
+SkyePharma annual report 2003
+01 Ian Gowrie-Smith * (aged 55)
+Executive Chairman, appointed in January 1995.
+Mr Gowrie-Smith has more than 17 years of
+management experience in the pharmaceutical
+industry and was responsible for the founding
+and subsequent flotation of Medeva plc. He is
+non-executive chairman of Triple Plate Junction
+PLC and Micap PLC.
+02 Michael Ashton * (aged 58)
+Became Chief Executive Officer in November 1998,
+appointed to the Board in March 1997. He has over
+31 years of experience in the pharmaceutical
+industry having worked for Merck Inc., Pfizer Inc.,
+Purepac Inc. and prior to this appointment,
+Faulding Inc. where Mr Ashton was chairman,
+president and CEO. He is a non-executive director
+of Transition Therapeutics Inc., Astralis Limited
+and Vital Living Inc.
+03 Air Chief Marshal Sir Michael Beavis (aged 74)
+Non-executive Director, appointed in May 1989
+and was appointed Senior Independent Non-
+executive Director in May 2001. Sir Michael
+entered the Royal Air Force in 1947 and retired 
+in 1987, his last appointment being Deputy
+Commander-in-Chief Allied Forces Central
+Europe, NATO. He is a defence consultant with
+Burdeshaw Associates, USA, a Companion of 
+the Chartered Management Institute, a Freeman
+of the City of London and a Liveryman in the
+Guild of Air Pilots and Navigators.
+04 Dr David Ebsworth (aged 49)
+Non-executive Director, appointed in April 2002.
+Dr Ebsworth has over 20 years of pharmaceutical
+industry experience. He provides consultancy
+services to a variety of clients including venture
+capital companies. He was chief executive officer
+of Oxford GlycoSciences PLC until May 2003.
+Prior to this he held the position of president 
+and general manager of the Pharmaceutical
+Business Group for Bayer AG in Leverkusen,
+Germany, and has also worked for Bayer AG in 
+a series of global positions in Canada, Europe and
+the United States. Dr Ebsworth is non-executive
+chairman of Wilex AG and a non-executive
+director of Intercell AG, Betapharm GmbH and
+CuraGen Corporation and held the same office,
+until 1998, with Schein Pharmaceutical, Inc.
+(now known as Watson Pharmaceuticals, Inc.)
+05 R Stephen Harris (aged 61)
+Non-executive Director, appointed in November
+1995. He has 40 years’ commercial experience 
+in the pharmaceutical industry, having worked
+for ICI Pharmaceuticals, Merck, Eli Lilly, Boots,
+Reckitt & Colman and Gensia; and was director
+of Development and Licensing with Medeva plc.
+He is non-executive chairman of Proteome
+Sciences plc, Sinclair Pharma plc and Conve Ltd
+and non-executive director of Advanced Medical
+Solutions Group plc, Microscience Ltd,
+Prophilian plc and GeneMedix plc.
+06 Dr Jerry Karabelas (aged 51)
+Non-executive Director, appointed in November
+2000. Dr Karabelas has more than 21 years’
+experience in the pharmaceutical industry having
+spent the majority of his career with SmithKline
+Beecham. Dr Karabelas is a partner at Care
+Capital LLC. He was previously the CEO of
+Novartis Pharma AG where he had responsibility
+for pharmaceuticals, R&D, consumer products,
+and the generics business. He is also an external
+director of Human Genome Sciences, Fox Chase
+Cancer Center and the International Partnership
+for Microbicides. He is also a director of
+NitroMed Inc., Halsey Pharmaceuticals, Inotek,
+Anadys, Renovo and a member of the scientific
+advisory board of Epigenesis.
+07 Dr Keith Mansford (aged 72)
+Non-executive Director, appointed in March
+1996. He has over 45 years' experience in 
+the pharmaceutical and biotechnology sectors
+principally with Beecham Group and SmithKline
+Beecham. From 1984 to 1992 Dr Mansford was
+chairman of Research and Development at
+Beecham Group and subsequently SmithKline
+Beecham plc. He is an external director of
+Sepracor Inc, chairman of Mansford Associates,
+an international healthcare consultancy, chairman
+of Protemix Inc, a biotech company based in
+New Zealand, and professor of Metabolic
+Biochemistry at the University of Buckingham.
+08 Donald Nicholson * (aged 46)
+Finance Director, appointed in March 1997, joined
+SkyePharma in February 1996. He is a member of
+the Institute of Chartered Accountants of Scotland.
+He began his professional career with Deloitte
+Haskins & Sells and has spent over 18 years 
+in healthcare including Wellcome plc and
+Corange Ltd, the holding company of Boehringer
+Mannheim and DePuy, where he was corporate
+strategy & finance director.
+09 Torao Yamamoto (aged 61)
+Non-executive Director, appointed in October
+2002. Mr. Yamamoto is the senior managing
+director of the Pharmaceutical Division of Kowa
+Company Limited in Japan. Mr. Yamamoto has
+been with Kowa, a Japanese conglomerate with
+interests in pharmaceuticals, textiles, electronics,
+optics and chemicals, since 1965. He has held
+management positions in Japan and the US,
+where he was general manager of all Kowa’s
+operations for four years until June 1998. 
+He currently serves on the board of directors of
+Kowa Company Limited, Kowa Pharmaceutical
+Europe, Ltd., and Kowa Research Europe, Ltd.
+10 Douglas Parkhill (aged 52)
+Company Secretary, appointed in September
+2002. Mr Parkhill is a graduate of Glasgow
+University and a member of the Institute of
+Chartered Accountants of Scotland.
+* Member of Executive Committee
+directors and officers
+
+SkyePharma annual report 2003
+01
+05
+06
+03
+09
+04
+02
+07
+10
+08
+
+30/31
+financial review
+Turnover
+As a result of delays in concluding a number of key deals in 2003, turnover for the year decreased 
+by 24% to £53.2 million, compared with £69.6 million in 2002. The major transactions postponed from
+2003 to 2004 included the licensing of a package of products in the pulmonary field, the licensing 
+of DepoMorphine for Europe and the licensing of an unnamed pipeline product subsequently filed 
+for approval with the FDA in March 2004. In April 2004 SkyePharma announced the licensing of
+DepoMorphine for Europe to Medeus Pharma and its dermatology assets to Trigenesis Therapeutics.
+Contract development and licensing revenue decreased by 47% to £29.7 million due primarily to 
+the delay in the above licensing transactions. Revenues recognised from milestone payments and
+payments received on the signing of agreements amounted to £24.2 million compared with 
+£47.7 million in 2002. The 2003 total included revenue from Endo upon the FDA formally accepting
+for filing a NDA for DepoMorphine, Mundipharma for the rights to market and distribute DepoCyt 
+in most European countries, King for developing and commercialising a modified-release formulation
+of Altace (ramipril) and the signing of an option agreement in respect of an undisclosed pulmonary
+product. In addition, SkyePharma received milestones from GlaxoSmithKline and AstraZeneca on the
+initiation of phase III clinical trials of Requip (ropinirole) and budesonide HFA respectively. Milestone
+payments and payments on signing are expected to continue to be an important component of
+turnover in the near term. 
+Royalty income almost tripled to £18.7 million, compared with £6.8 million in 2002, following 
+a fourfold increase in 2002. Royalty income in 2003 derives principally from Paxil CR, Xatral OD,
+DepoCyt and Solaraze.
+Manufacturing and distribution revenues decreased by 35% to £4.8 million, compared with £7.4 million
+in 2002, due principally to the way in which the revenue from the new licensing arrangements agreed
+with Enzon, signed in December 2002, is accounted for. Revenue from Enzon is split between royalty
+and manufacturing and distribution income in accordance with the contract. Under the previous
+arrangements with Chiron the Company recorded its 50% share of sales as manufacturing and
+distribution income. This category also includes £1.0 million from Kowa under our collaboration 
+on NK-104 and £0.9 million in respect of Foradil Certihaler for Novartis.
+Deferred income
+During 2003, the Group released a net £2.1 million of turnover and other operating income under 
+its revenue recognition policy, leaving a total deferral of £15.9 million at the end of 2003 comprising:
+31 December 
+31 December
+2002
+Received
+Recognised
+2003
+£ million
+£ million
+£ million
+£ million
+Contract development and licensing revenue
+10.2
+26.6
+(29.7)
+7.1
+Other operating income
+7.8
+7.1
+(6.1)
+8.8
+18.0
+33.7
+(35.8)
+15.9
+This deferred income will be released in later years in line with the related costs or as the associated
+obligations under the relevant contracts are satisfied.
+In addition, the Group recognised £2.0 million of revenue through the statement of total recognised
+gains and losses rather than the profit and loss account, as the amount earned did not meet the
+definition of qualifying consideration.
+Cost of sales
+Cost of sales consists of research and development expenditures, including the costs of certain clinical
+trials incurred on behalf of our collaborative partners; the direct costs of contract manufacturing;
+direct costs of licensing arrangements and royalties payable. Cost of sales was £29.8 million in 2003,
+Donald Nicholson Finance Director
+SkyePharma annual report 2003
+
+compared with £24.8 million in 2002. This was mainly due to increased royalty payments made 
+to Paul Capital of £2.5 million and increased manufacturing and distribution costs. The resulting gross
+profit decreased by £21.4 million to £23.4 million, primarily as a result of the decreased milestone
+payments and payments received on the signing of agreements and a £4.8 million increase in
+manufacturing losses. The manufacturing losses arise primarily due to inadequate overhead recovery
+in the US and Lyon prior to the start of manufacture or increased sales of the Company’s own products
+and licensee products.
+Expenses
+Selling, marketing and distribution expenses decreased marginally to £4.3 million, compared to 
+£4.8 million in 2002. Other administration expenses before exceptionals were £18.0 million in 2003,
+compared with £13.7 million in 2002. The increase mainly relates to the cost of reacquiring the
+DepoCyt European rights from Elan and writing down the Group’s investment in GeneMedix plc to
+market value at the year-end.
+Exceptional items and amortisation amounted to £16.2 million in 2003, comprising exceptional items
+of £9.5 million and amortisation of £6.7 million. Amortisation of intangible assets increased slightly
+by £0.2 million from £6.5 million. The exceptional charge includes £2.7 million cash costs relating 
+to the reorganisation of some research and development operations and other business functions,
+involving reductions in staff at most sites. The remaining restructuring provision of approximately
+£1.8 million will be utilised in 2004. A further charge will be recognised in 2004.
+A further non-cash charge of £4.0 million is in respect of the impairment of associated intellectual
+property and tangible fixed assets. In addition, £1.6 million of the charge relates to a write-down in
+the value of investments. A further £1.2 million of the charge relates to the settlement of a licensing
+dispute on favourable terms. 
+Our own research and development expenses in the year increased by £1.2 million to £30.5 million,
+as contrary to our previous expectations we were unable to transfer certain costs to our partners 
+due to the delays to completion of new agreements.
+Other operating income
+Paul Capital Royalty Acquisition Fund provided a total of $30 million between 2000 and 2002, in return
+for the sale of a portion of the potential future royalty and revenue streams from DepoMorphine,
+Xatral OD, Solaraze and DepoCyt. Income of £1.1 million (2002: £9.7 million) was recognised as Other
+operating income under this agreement on a cost to complete basis. All of the income under this
+agreement has now been recognised. Royalty payments to Paul Capital of £1.0 million (2002: £Nil)
+have been expensed during the year.
+Under a second transaction Paul Capital provided a further $30 million during 2002 and 2003, in return
+for the sale of a portion of the potential future royalty and revenue streams from nine products from the
+Group’s drug pipeline. Income of £5.0 million (2002: £4.5 million) was recognised as Other operating
+income under this agreement on a cost to complete basis. Royalty payments to Paul Capital of 
+£2.2 million (2002: £0.7 million) have been expensed during the year. Further details are provided 
+in note 3; Other operating income.
+Operating results
+The delay in concluding a number of key new deals in 2003 was the most significant factor contributing
+to the Group’s operating loss after exceptionals of £39.5 million, compared with an operating profit 
+of £4.7 million in 2002. The exceptional charge of £9.5 million and the reduction in income being
+recognised under the Paul Capital agreements of £8.1 million have also contributed to the 2003 loss.
+The net loss was £43.2 million in 2003, compared with a net profit of £1.1 million in 2002. Earnings
+before interest, tax, depreciation and amortisation (‘EBITDA’), a commonly used performance indicator,
+was a loss of £26.6 million in 2003 compared with a profit of £17.3 million in 2002. EBITDA before
+exceptionals was a loss of £17.1 million compared with a profit of £17.3 million in 2002.
+SkyePharma annual report 2003
+
+32/33
+financial review continued
+SkyePharma annual report 2003
+Comparing the first half of 2003 with the second, the net loss for the second half of the year before
+exceptionals was less than that for the first half. The periods compare as follows:
+Six months to 
+Six months to
+30 June 
+31 December
+2003
+2003
+£’000
+£’000
+Net loss before exceptional items
+(17,280)
+(16,456)
+Exceptional items
+(1,409)
+(8,078)
+Net loss
+(18,689)
+(24,534)
+The loss per share after exceptionals was 7.1 pence, which compares with a profit per share of 0.2 pence
+in 2002. Foreign exchange movements did not have a material impact on the results of operations in
+2003 compared with 2002.
+Cash balances and cash flow
+At 31 December 2003 SkyePharma had cash and short term deposits of £23.2 million (£22.0 million net
+of overdrafts). The latter figure compares with £28.1 million at 31 December 2002 and £21.9 million
+at 30 June 2003. 
+In 2003 there was a net cash inflow from operating activities of £6.6 million for the full year, compared
+with £1.6 million in 2002.
+During the year the Group spent £12.2 million on capital expenditure and fixed asset investments.
+Purchases of tangible fixed assets were £4.0 million and purchases of intangible assets amounted 
+to £2.5 million. Purchases of fixed asset investments were £5.7 million, of which £2.1 million relates
+to Micap plc, £1.5 million to Astralis Ltd, £1.2 million to Vital Living Inc and £0.9 million was spent 
+on the purchase of SkyePharma shares as part of the Group’s hedging strategy for share scheme
+based remuneration.
+SkyePharma received £1.4 million of cash during the year from the issue of Ordinary Shares, of which
+£0.8 million related to the exercise of employee share options over Ordinary Shares and £0.6 million
+was received in early 2003 in respect of the exercise of the ‘B’ Warrants which expired at the end of 2002.
+Balance sheet
+The Group balance sheet at 31 December 2003 shows shareholders’ funds of £86.3 million (2002:
+£124.3 million). Goodwill written off to the profit and loss account reserve remained at £147.6 million. 
+At 31 December 2003 SkyePharma had fixed asset investments totalling £23.4 million. The
+investments include Astralis Ltd, a US company; Micap plc, a UK company listed on the Alternative
+Investment Market; Transition Therapeutics Inc, a Canadian company; and Vital Living Inc, a US
+company. Further details are provided in note 12; Fixed Asset Investments.
+The Group’s fixed asset investments are primarily held in development stage pharmaceutical companies
+as long term investments associated with collaboration agreements or as part of SkyePharma’s long
+term strategy. The Board continues to review the underlying performance of the individual companies
+and the investments have been recorded at cost or Directors’ valuation less provision for permanent
+diminution in value. At the year end a provision of £1.6 million was made against the Group’s fixed
+asset investments. The Group will continue to monitor its investments and the underlying value of
+the companies closely. 
+Current asset investments comprise a £3.25 million 5% convertible loan note from GeneMedix plc.
+This has been recorded at £1.0 million at 31 December 2003, being the lower of cost and net realisable
+value assuming conversion of the note into GeneMedix ordinary shares. 
+
+SkyePharma annual report 2003
+At 31 December 2003 bank and other non-convertible debt amounted to £12.7 million (2002: 
+£11.3 million) consisting primarily of a £7.5 million (2002: £7.8 million) property mortgage secured 
+on the Swiss assets and a £2.7 million loan agreed during 2003. In addition the company has 6%
+Convertible Bonds due 2005 of £58.8 million (2002: £58.4 million). Net of cash and short term deposits
+less overdrafts net debt amounted to £49.5 million (2002: £41.6 million). 
+Throughout most of 2003 £30 million of the 6% Convertible Bonds were subject to an interest rate
+swap agreement, swapping a fixed rate obligation of 6% for a floating rate. The weighted average
+floating rate for the year was 5.77%, and the floating rate at 31 December 2003 was 6.35%. The swap
+is cancellable at the option of the fixed rate payer.
+As part of the 2001 RTP acquisition, deferred consideration of 3,690,211 SkyePharma Ordinary Shares
+were issued to the former RTP shareholders during the year.
+In April 2004 the Group issued £20 million 6% convertible bonds, with a first put after five years by the
+holder of the bonds, and a final maturity of May 2024. The bonds are convertible at the option of the
+holder into SkyePharma Ordinary Shares at a conversion price of £1.00 at any time prior to maturity.
+Unless previously redeemed or converted, the bonds will be redeemed by the Group at their principal
+amount in May 2024. The convertible bonds existing at 31 December 2003, due in June 2005, are not
+affected by this transaction.
+International Financial Reporting Standards
+SkyePharma will be required to prepare consolidated financial statements under International Financial
+Reporting Standards (‘IFRS’) from 1 January 2005 and to restate the 2004 results for comparison.
+The transition to IFRS could have a material impact on the Group’s financial position and reported
+results from this date. The Group expects to quantify the potential impact during 2004, and has 
+a project team to manage its convergence to IFRS.
+US GAAP
+Under US GAAP, the Group’s loss on ordinary activities would have been £37.1 million (2002: £45.3
+million), and shareholders’ funds would be positive at £101.7 million (2002: £138.5 million). The
+differences from UK GAAP relate principally to the treatment of goodwill, sale of royalty interests and
+revenue recognition, as explained more fully in the Reconciliation to US accounting principles.
+Forward-looking statements
+The foregoing discussions include forward-looking statements that may involve a number of risks
+and uncertainties. Actual results may vary significantly based upon a number of factors, which are
+described in SkyePharma’s 20-F and other documents on file with the SEC. These include without
+limitation risks in obtaining and maintaining regulatory approval for existing, new or expanded
+indications for its products, other regulatory risks, risks relating to SkyePharma’s ability to manufacture
+pharmaceutical products on a large scale, risks that customer inventory will be greater than previously
+thought, risks concerning SkyePharma’s ability to manage growth, market a pharmaceutical product
+on a large scale and integrate and manage an internal sales and marketing organisation and maintain
+or expand sales and market share for its products, risks relating to the ability to ensure regulatory
+compliance, risks related to the research, development and regulatory approval of new pharmaceutical
+products, risks related to research and development costs and capabilities, market acceptance of
+and continuing demand for SkyePharma’s products and the impact of increased competition, risks
+associated with anticipated top and bottom line growth and the possibility that upside potential will
+not be achieved, competitive products and pricing, and risks associated with the ownership and use
+of intellectual property rights. SkyePharma undertakes no obligation to revise or update any such
+forward-looking statement to reflect events or circumstances after the date of this Annual Report.
+Donald Nicholson
+Finance Director
+
+34/35

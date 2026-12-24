@@ -1,0 +1,423 @@
+Review of Operations continued
+GLOSSARY OF ONCOLOGY TERMS
+adenocarcinoma (AD-in-o-kar-sin-O-ma): Cancer that begins in cells that line certain internal organs and that have glandular
+(secretory) properties.
+adjuvant therapy (AD-joo-vant): Treatment given after the primary treatment to increase the chances of a cure. Adjuvant
+therapy may include chemotherapy, radiation therapy, or hormone therapy.
+alkaloid : A member of a large group of chemicals that are made by plants and have nitrogen in them.  Some alkaloids have
+been shown to work against cancer.
+anecdotal report : An incomplete description of the medical and treatment history of one or more patients.  Anecdotal reports
+may be published in places other than peer-reviewed, scientific journals.
+animal model : An animal with a disease either the same as or like a disease in humans.  Animal models are used to study the
+development and progression of diseases and to test new treatments before they are given to humans.  Animals with
+transplanted human cancers or other tissues are called xenograft models.
+antibody (AN-tih-BOD-ee): A type of protein made by certain white blood cells in response to a foreign substance (antigen).
+Each antibody can bind to only a specific antigen.  The purpose of this binding is to help destroy the antigen. Antibodies can
+work in several ways, depending on the nature of the antigen.  Some antibodies destroy antigens directly.  Others make it easier
+for white blood cells to destroy the antigen.
+apoptosis (ap-o-TOE-sis): A normal series of events in a cell that leads to its death.
+carcinosarcoma : A malignant tumor that is a mixture of carcinoma (cancer of epithelial tissue, which is skin and tissue that
+lines or covers the internal organs) and sarcoma (cancer of connective tissue, such as bone, cartilage, and fat).
+clinical trial : A research study that tests how well new medical treatments or other interventions work in people.  The study
+tests new methods of screening, prevention, diagnosis, or treatment of a disease.
+controlled study : An experiment or clinical trial that includes a comparison (control) group.
+disease-free survival : Length of time after treatment during which no cancer is found.  Can be reported for an individual
+patient or for a study population.
+disease-specific survival : The percentage of subjects in a study who have survived a particular disease for a defined period of
+time.  Usually reported as time since diagnosis or treatment.  In calculating this percentage, only deaths from the disease being
+studied are counted.  Subjects who died from some other cause are not included in the calculation.
+ex-vivo : from a living organism.
+fibrosarcoma : A type of soft tissue sarcoma that begins in fibrous tissue, which holds bones, muscles, and other organs in
+place.
+gastric (GAS-trik): Having to do with the stomach.
+glioma (glee-O-ma): A cancer of the brain that comes from glial, or supportive, cells.
+interferon (in-ter-FEER-on): A biological response modifier (a substance that can improve the body's natural response to
+infection and disease).  Interferons interfere with the division of cancer cells and can slow tumor growth.  There are several
+types of interferons, including interferon-alpha, -beta, and -gamma.  These substances are normally produced by the body.
+They are also made in the laboratory for use in treating cancer and other diseases.
+In-vitro : In a test tube.
+In-vivo : In a living organism.
+Review of Operations continued
+
+11
+lectin : A protein of non-immune origin that binds with high specificity and high affinity to carbohydrate molecules. Lectins are
+able to bind to the outside of a cell and cause biochemical changes in it.  Lectins are made by both animals and plants.
+lymphoma (lim-FO-ma): Cancer that arises in cells of the lymphatic system.
+metastasis (meh-TAS-ta-sis): The spread of cancer from one part of the body to another.  Tumors formed from cells that have
+spread are called "secondary tumors" and contain cells that are like those in the original (primary) tumor.  The plural is
+metastases (meh-TAS-ta-seez).
+monoclonal antibody : A protein of immune system origin designed by scientists to recognise one particular protein found on
+the surface of some cancer cells.  The monoclonal antibody recognises the protein and locks onto it (like a key in a lock).  This
+may then trigger the body's immune system to attack the cancer cells and can sometimes cause the cells to destroy themselves.
+partial response : A decrease in the size of a tumor, or in the extent of cancer in the body, in response to treatment.
+phase I trial : Phase I trials are the first step in testing a new treatment in humans.  These studies test the best way to give a
+new treatment (for example, by mouth, intravenous infusion, or injection) and the best dose.  The dose is usually increased a
+little at a time in order to find the highest dose that does not cause harmful side effects.  Because little is known about the
+possible risks and benefits of the treatments being tested, phase I trials usually include only a small number of patients who
+have not been helped by other treatments.
+phase I/II trial : A trial to study the safety, dosage levels, and response to a new treatment.
+phase II trial : Phase II cancer trials test whether a new treatment has an anti cancer effect (for example, whether it shrinks a
+tumor or improves blood test results) and whether it works against a certain type of cancer.
+phase III trial : Phase III trials compare the results of people taking a new treatment with the results of people taking the
+standard treatment (for example, which group has better survival rates or fewer side effects).  In most cases, studies move into
+phase III trials only after a treatment seems to work in phases I and II.  Phase III trials may include hundreds of people.
+primary tumor : The original tumor.
+prospective : In medicine, a study or clinical trial in which participants are identified and then followed forward in time.
+quality of life : The overall enjoyment of life.  Many clinical trials measure aspects of an individual's sense of well-being and
+ability to perform various tasks to assess the effects of cancer and its treatment on the quality of life.
+radiation therapy (ray-dee-AY-shun): The use of high-energy radiation from x-rays, gamma rays, neutrons, and other sources to
+kill cancer cells and shrink tumors.  Radiation may come from a machine outside the body (external-beam radiation therapy), or
+it may come from radioactive material placed in the body in the area near cancer cells (internal radiation therapy, implant
+radiation, or brachytherapy).  Systemic radiation therapy uses a radioactive substance, such as a radiolabeled monoclonal
+antibody, that circulates throughout the body. Also called radiotherapy.
+squamous cell carcinoma (SKWAY-mus-kar-sin-O-ma): Cancer that begins in squamous cells, which are thin, flat cells
+resembling fish scales.  Squamous cells are found in the tissue that forms the surface of the skin, the lining of the hollow organs
+of the body, and the passages of the respiratory and digestive tracts.  Also called epidermoid carcinoma.
+stage I melanoma : Cancer is found in the outer layer of the skin (epidermis), the upper part of the inner layer of skin (dermis),
+or both but it has not spread to nearby lymph nodes.  The tumor is no thicker than 1.5 millimeters.
+stage IIB melanoma : Melanoma in which the tumor is more than 4 millimetres thick.  It has spread through the lower part of
+the inner layer of skin (dermis) and into subcutaneous (under the skin) tissue, but not to nearby lymph nodes.
+stage III pancreatic cancer : Cancer of the pancreas in which the cancer has spread to the lymph nodes near the pancreas.
+Cancer may have spread to nearby organs.
+stage IV pancreatic cancer : Cancer of the pancreas in which the cancer has spread to organs near the pancreas (stage IVA) or
+to organs far away from the pancreas (stage IVB).
+Corporate Governance Statement
+This statement outlines the main Corporate Governance practices that were in place throughout the financial year, unless
+otherwise stated.  These practices are dealt with under the following headlines:
+
+12
+Board of Directors, Internal Control Framework, Ethical Standards, Environmental Protection and Occupational Health,
+Management, Safety and Welfare, Business Risks and the Role of Shareholders.
+BOARD OF DIRECTORS AND ITS COMMITTEES
+The Board is responsible for the overall Corporate Governance of the Company including the strategic direction,
+establishing goals for management and monitoring the achievement of these goals.  The Board has established a
+framework for the management of the Company including an overall framework of internal control, a business risk
+management process and the establishment of appropriate ethical standards.
+COMPOSITION OF THE BOARD
+The Directors of the Company in office at the date of this statement are:
+Name
+Position
+Expertise
+Anthony Kiernan
+Director
+Law
+Michael Grant
+Director
+Finance
+P J Alcock
+Director
+Geology
+S J Carter
+Executive Director
+Pharmaceutical
+NOMINATION
+The composition of the Board is determined using the following principles:
+The Board should comprise three Directors.  This number may be increased where it is felt that additional expertise is
+required in specific areas, or when an outstanding candidate materialises.  The Board may comprise a mix of executive
+and non executive directors.  The Board should comprise directors with a broad range of expertise relevant to the
+Company’s business.
+The composition of the Board is reviewed on an annual basis by the Board to ensure that the Board has the appropriate
+mix of expertise and experience.
+INTERNAL CONTROL FRAMEWORK
+The Board acknowledges that it is responsible for the overall internal control framework, but recognises that no cost
+effective internal control system will preclude all errors and irregularities.  To assist in discharging this responsibility, the
+board has instigated an internal control framework including regular Board meetings, financial reporting, project
+accounting and appropriate investment appraisal.
+ETHICAL STANDARDS
+It is the Company’s policy that Directors and management conduct themselves with the highest ethical standards acting
+with integrity and objectivity aimed at enhancing the performance of the Company.
+ENVIRONMENTAL PROTECTION AND MANAGEMENT
+Solbec Pharmaceuticals Ltd is committed to performance of its obligations in protection of the environment in which it
+works.
+Corporate Governance Statement continued
+OCCUPATIONAL HEALTH, SAFETY AND WELFARE
+
+13
+Solbec Pharmaceuticals Ltd recognises that its employees and contractors are a vital factor in the conduct of its business.
+The company is committed to eliminating workplace injuries by providing a safe working environment and by properly
+instructing its employees and contractors in health, safety and welfare issues.
+BUSINESS RISK
+The Board will monitor and receive advice on areas of operational and financial risk, and consider strategies for
+appropriate risk management arrangements.
+Specific areas of risk which will be regularly considered at board meetings includes performance of activities, human
+resources, the environment and continuous disclosure obligations.
+THE ROLE OF SHAREHOLDERS
+The Board of Directors aims to ensure that the shareholders are informed of all major developments affecting the
+Company's state of affairs.  Information is communicated to shareholders routinely by quarterly, half yearly and annual
+reports and interim reports as matters of significance arise at short notice.
+The Board encourages full participation of shareholders at the Annual General Meeting to ensure a high level of
+accountability and identification with the company's strategy and goals.   Important issues are presented to the
+shareholders as single resolutions.
+TRADING IN COMPANY SHARES
+The Board does not place any restrictions on the Directors or staff in trading in the Company’s shares, other than that no
+trading is to take place unless all information which is price sensitive is first released to the market.  It is the Board’s
+policy to keep the market informed at all times.
+INDEPENDENT PROFESSIONAL ADVICE
+Each director has the right to seek independent professional advice at the company’s expense.  However, prior approval
+of the Chair is required, which is not unreasonably withheld.
+AUDIT COMMITTEE
+The audit committee was formed on 16th April 2003.  It consists of the Chairman, a Non Executive Director and the
+Company Secretary.
+The main responsibilities of the audit committee are to:
+• 
+review and report to the Board on the annual report and financial statements
+• 
+provide assurance to the Board that it is receiving adequate, up to date and reliable information
+• 
+assist the Board in reviewing the effectiveness of the organisation’s internal control environment covering:
+- 
+effectiveness and efficiency of operations
+- 
+reliability of financial reporting
+- 
+compliance with applicable laws and regulations
+• 
+coordination with the external auditors.
+The committee is also charged with the responsibilities of recommending to the Board the appointment, removal and
+remuneration of the external auditors, reviewing the terms of their engagement and the scope and quality of the audit.
+In fulfilling its responsibilities the committee receives regular reports from external auditors.
+The committee has authority, within the scope of its responsibilities, to:
+• 
+seek any information it requires from any employee or external party, and
+• 
+obtain external legal or other independent professional advice.
+The committee reports to the full Board after each committee meeting and relevant papers are provided to all Directors.
+
+14
+Directors' Report
+Your Directors submit their report for the year ended 30 June 2003.
+DIRECTORS
+The names and details of the Directors of the Company in office during the financial year and until the date of this report
+are as follows:
+Anthony Kiernan (Chairman Appointed 27th March 2003)
+Mr Kiernan is a Solicitor and was appointed on the 27th March 2003.  He has considerable experience in the administration
+and operation of listed public companies and practises extensively in the areas of media, resources and information
+technology law.
+In addition to his legal practice, Mr Kiernan provides commercial and corporate advice to various entities.  Mr Kiernan is
+Chairman of Amnet Limited and a Director of Bullion Minerals Ltd, both listed on the Australian Stock Exchange Limited.
+He is also Chairman of Anglicare (WA) and a Director of the Child Health Research Foundation of WA (Inc.).
+Michael Grant (Appointed 27th March 2003)
+Mr Grant has a masters degree from UWA and sixteen years experience in the securities industry.  Over this period he has
+worked in the UK, USA and Australian markets in both the mutual fund sector and private client advisory roles.  He has
+wide experience within the broking industry at both domestic and international levels.  In recent times he has been a
+senior advisor with Merrill Lynch Australia and is currently a senior client advisor with Bell Potter Securities.
+His early background in medical sciences and long experience in the financial markets brings a valuable and balanced
+contribution to the board of Solbec.
+Michael Ruane PhD MRACI (Resigned 27th March 2003)
+Mr Ruane holds BSc and PhD qualifications in Chemistry from the University of Western Australia, he has over 27 years
+experience as a technical consultant in the chemical and metallurgical industries.  He has held significant equity interests
+in a number of successful gold mining product operations and has extensive experience in management of exploration and
+mine development activities.
+Peter J Alcock BSc Hons (Geology), M Aus IMM (Exploration Manager)
+Mr Alcock is an exploration geologist with extensive experience throughout Australia working with gold, base metals and
+coal from exploration to feasibility.  He was employed by the Bureau of Mineral Resources (3 years) before joining Placer
+Exploration (7 years) reaching a senior exploration management role in Queensland.  Subsequently he travelled widely
+overseas studying mining operations and mineral deposits in Japan, Europe and North America before returning to WA
+working independently as a consultant.
+Stephen J Carter FAIM MRACI (Managing Director)
+Mr Carter has qualifications in Chemistry and over fifteen years experience in the Pharmaceutical Industry in drug
+development and registration in Australia, USA and other parts of the world.  Stephen held the positions Research and
+Development Manager, Operations Director and a General Manager for Delta West Ltd and Upjohn Australia prior to its
+takeover by the Pharmacia Pharmaceutical group.
+
+15
+Directors' Report continued
+INTERESTS IN THE SHARES AND OPTIONS OF THE COMPANY
+As at the date of this report the interests of the directors in the shares and options of the company were:-
+Director
+Ordinary Shares
+Options Over Ordinary Shares
+Direct
+Indirect
+Direct
+Indirect
+Interest
+Interest
+Interest
+Interest
+Anthony Kiernan
+ 75,000
+-
+-
+ -
+Michael Grant
+214,339
+150,000
+-
+ -
+Peter J Alcock
+250,000
+-
+-
+-
+Stephen J Carter
+-
+1,102,058
+-
+1,500,000
+INTERESTS IN CONTRACTS WITH THE COMPANY
+Stephen J Carter is a Director of Pearlcove Investments Pty Ltd a company that has provided management services under
+normal commercial conditions as set out in Note 19.
+CORPORATE INFORMATION
+Solbec Pharmaceuticals Ltd is a Company limited by shares that is incorporated and domiciled in Australia.  At the end of
+the financial year the Company had seven full time employees (2002: seven full time employees).
+PRINCIPAL ACTIVITY
+The principal activity of the Company during the year was pharmaceutical research. During the previous year, the
+company also participated in mineral exploration.
+RESULTS OF OPERATIONS
+The loss after income tax for the financial year was $2,522,127 (2002: loss $994,518).
+DIVIDENDS
+No dividend was paid during the financial year and the Directors do not recommend payment of a dividend.
+REVIEW OF OPERATIONS
+Detailed comments on operations are included separately in this annual report under the Chairman’s Report and Review
+of Operations.
+SIGNIFICANT CHANGES IN THE STATE OF AFFAIRS
+There were no significant changes in the state of affairs of the company that occurred during the financial year under
+review not otherwise disclosed in this report or the accounts.
+SIGNIFICANT EVENTS AFTER THE BALANCE DATE
+Refer to Note 24 for details of significant events occurring after balance date.
+LIKELY DEVELOPMENTS AND EXPECTED RESULTS OF OPERATIONS
+These are discussed in the Chairman's Report.
+
+16
+Directors' Report continued
+DIRECTORS AND SENIOR EXECUTIVES EMOLUMENTS
+Details of the nature and amount of each element of emolument of each Director of the Company for the financial year
+are as follows:
+Consulting
+Fees
+Directors
+Related
+Parties
+Fee
+Superannuation
+Options
+Salary
+Total
+Name
+$
+$
+$
+$
+M Ruane resigned27/03/03)
+49,000
+7,501
+675
+-
+-
+57,176
+P J Alcock
+2,625
+11,199
+1,008
+-
+-
+14,832
+S J Carter (Executive Director)
+110,687
+6,553
+590
+27,000
+23,835
+168,665
+A Kiernan (appointed 27/03/03)
+5,320
+6,881
+619
+-
+-
+12,820
+M Grant (appointed 27/03/03)
+-
+5,574
+551
+-
+-
+ 6,125
+The company has no formal policy regarding the provision of Directors’ emoluments.  The elements of emoluments have
+been determined on the basis of cost to the company.
+Mr Carter was also issued with 1,500,000 options in November 2002.  The options are not tradeable and are exercisable by
+the payment of 15 cents on or before 31st December 2004.  The options were valued at 1.8 cents each using the Black and
+Scholes method of valuation.
+INDEMNIFICATION AND INSURANCE OF DIRECTORS AND OFFICERS
+The company has not, during or since the financial period, in respect of any person who is or has been a director or
+officer of the company:
+Indemnified or made any relevant agreement for indemnifying against a liability incurred as an officer, including costs
+and expenses in successfully defending legal proceedings; or
+paid or agreed to pay a premium in respect of a contract insuring against a liability incurred as an officer for the costs
+or expenses to defend legal proceedings.
+SHARE OPTIONS
+Unissued Shares
+At the date of this report, there were 3,000,000 unissued ordinary shares under options as follows:
+3,000,000 options to take up one ordinary share in Solbec Pharmaceuticals Ltd at an issue price of 15 cents.  The
+options expire on 31 December 2004.  The option holders do not have any right, by virtue of the option to participate
+in any share issue of the Company or any related body corporate or in the interest issue of any other registered
+scheme.
+Shares Issued As A Result Of The Exercise Of Options
+During or since the end of the financial year no options were exercised.
+Options Lapsed During The Period
+156,264,990 options to take up 1 ordinary share in the Company at an issue price of 20 cents lapsed during the financial
+year.
+
+17
+Directors' Report continued
+DIRECTORS MEETINGS
+The number of meetings of directors (including meetings of committees of directors) held during the year and the number
+of meetings attended by each director were as follows:
+        Directors' Meetings                     Audit Committee
+Number eligible
+Meetings
+Number eligible
+Meetings
+to attend
+Attended
+to attend
+Attended
+Dr Michael Ruane (Resigned 27/03/03)
+2
+2
+-
+-
+Peter J Alcock
+5
+5
+-
+-
+Stephen J Carter
+5
+5
+-
+-
+Anthony Kiernan (Appointed 27/03/03)
+3
+3
+1
+1
+Michael Grant    (Appointed 27/03/03)
+3
+3
+1
+1
+AUDIT COMMITTEE
+The audit committee was formed on the 16th April 2003.  It is comprised of the Chairman of the Board, a non Executive
+Director and the Company Secretary.
+CORPORATE GOVERNANCE
+In recognising the need for the highest standards of corporate behaviour and accountability, the directors of Solbec
+Pharmaceuticals Ltd support and have adhered to the principles of corporate governance.  The company's corporate
+governance statement is contained in the additional corporate governance section of this annual report.
+ENVIRONMENTAL REGULATION AND PERFORMANCE
+The company’s operations are subject to environmental regulation under the laws of the Commonwealth and of the
+State.  All of the company’s tenements are granted under the Western Australian Mining Act 1978, with specific
+conditions relating to rehabilitation.
+In the case of Approved Notices of Intent to Mine, bonds are held by the Company’s bank which may be released to the
+company when Department of Minerals and Energy is satisfied that conditions imposed on those licences have been met.
+Notices of Intent to Mine incorporate environmental conditions, including those related to noise, dust, water run off, rare
+and endangered flora and fauna, sites of historical and aboriginal significance as well as rehabilitation criteria.
+The directors advise that during the year ended 30 June 2003, no claim has been made by any competent authority that
+any environmental issues condition of licence or notice of intent have been breached, or any bond forfeited.
+Signed at Perth this 26th day of September 2003 in accordance with a resolution of the directors.
+Anthony Kiernan - Chairman
+Stephen Carter – Managing Director
+Signed at Perth the 26th September 2003
+
+18

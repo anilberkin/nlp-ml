@@ -1,0 +1,1972 @@
+Management’s Discussion and Analysis of Financial Condition and Results of Operations
+  
+31
+Item 7A.
+    
+Quantitative and Qualitative Disclosures about Market Risk
+  
+41
+Item 8.
+    
+Financial Statements and Supplementary Data
+  
+41
+Item 9.
+    
+Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+  
+41
+Item 9A.
+    
+Control and Procedures
+  
+41
+PART III
+    
+ 
+  
+ 
+Item 10.
+    
+Directors and Executive Officers of the Registrant
+  
+42
+Item 11.
+    
+Executive Compensation
+  
+47
+Item 12.
+    
+Security Ownership of Certain Beneficial Owners and Management and Related
+Stockholder Matters
+  
+51
+Item 13.
+    
+Certain Relationships and Related Transactions
+  
+52
+Item 14.
+    
+Principal Accountant Fees and Services
+  
+53
+PART IV
+    
+ 
+  
+ 
+Item 15.
+    
+Exhibits, Financial Statement Schedules and Reports on Form 8-K
+  
+54
+Index to Financial Statements and Schedules
+  
+59
+ 
+“ViroPharma,” “ViroPharma” plus the design and “Picovir” are trademarks and service marks of ViroPharma or its
+licensors. We have obtained trademark registration in the United States for the marks in connection with certain products
+and services. All other brand names or trademarks appearing in this Annual Report on Form 10-K are the property of
+others.
+Table of Contents
+ 
+PART I
+ 
+Business
+ 
+We are a pharmaceutical company dedicated to the development and commercialization of products that address serious
+diseases treated by physician specialists and in hospital settings. We are focusing our current product development
+activities on viral diseases, including cytomegalovirus (CMV) infection and hepatitis C (HCV). The status of our current
+product development activities is described under the heading “Product Pipeline.”
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (3 of 187) [4/19/2004 4:38:55 PM]
+
+We intend to build franchises within narrowly focused prescribing groups. Initially we will focus on the transplant,
+hepatology and gastroenterology areas, using our clinical programs in CMV infections related to hematopoietic stem cell
+(bone marrow) transplantation, and HCV, as foundations for that effort. We intend to pursue aggressively products in late
+stage clinical development, and marketed products that are under-promoted or not currently promoted, to expand our
+current portfolio. Such products may be intended to treat, or are currently used to treat, the patient populations in which we
+hope our CMV and HCV product candidates will be used, or may be products to treat other diseases for which patients are
+treated by physician specialists or in hospital settings.
+ 
+We were incorporated in Delaware in September 1994 and commenced operations in December 1994. Our executive
+offices are located at 405 Eagleview Boulevard, Exton, PA 19341, our telephone number is 610-458-7300 and our website
+is at www.viropharma.com. Information contained on our website is not incorporated into this annual report on Form
+10-K.
+ 
+Overview of Recent Developments
+ 
+In January 2004, we announced that we had made the strategic decision to focus on later stage opportunities, and
+restructured our operations to substantially discontinue our early stage activities, including discovery research and most
+internal preclinical development activities. We will complete certain discrete efforts related to our early stage programs in
+order to finalize the transition. Upon completion of these activities in mid-2004, we will have reduced our workforce by
+approximately 70% overall. As a result of this restructuring, we expect to have sufficient cash available at the beginning of
+2004 to fund our current business operations and debt service requirements until at least the end of 2006. We believe that
+the reduction in expenses resulting from this restructuring should provide us with the flexibility to execute the planned
+development of our pipeline of antiviral programs, and consider new opportunities to expand our product portfolio.
+ 
+The discontinuation of our early stage activities requires us to wind down our biodefense program in the coming months as
+part of the transition. We have ceased efforts to develop pleconaril for the treatment of serious or life-threatening diseases
+as part of our restructuring. We also agreed with Wyeth to cease screening compounds against HCV under our
+collaboration. The development portion of our HCV collaboration with Wyeth will continue, and is not effected by our
+restructuring.
+ 
+We initiated phase 1 studies with maribavir, our most advanced product candidate, in January 2004, and we expect to
+initiate phase 2 studies in the second quarter of 2004. We intend to advance maribavir initially for the prevention of CMV
+infections related to hematopoietic stem cell (bone marrow) transplantation.
+ 
+We have a co-development and co-promotion collaboration with Wyeth for hepatitis C, or HCV. Together with Wyeth, we
+initiated Phase 1 clinical trials of our lead product candidate for the treatment of hepatitis C in February 2004.
+ 
+2003 Events
+ 
+In November 2003, we entered into an option agreement with Schering Corporation to license our intranasal formulation
+of the antiviral compound pleconaril for the treatment of the common cold in the United States and Canada. Schering paid
+us an upfront option fee of $3 million, and we are conducting a series of clinical studies to evaluate the antiviral activity,
+safety and other performance characteristics of the new intranasal pleconaril
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (4 of 187) [4/19/2004 4:38:55 PM]
+
+ 
+1
+Table of Contents
+formulation. After assessing data on the product’s performance from these characterization studies, Schering has the
+option to enter into a full license agreement with us under which Schering would assume responsibility for all future
+development and commercialization of intranasal pleconaril in the United States and Canada.
+ 
+In August 2003, we entered into a license agreement with GlaxoSmithKline (GSK) under which we acquired worldwide
+rights (excluding Japan) from GSK to an antiviral compound, maribavir (VP41263), for the prevention and treatment of
+CMV infections related to transplant (including solid organ and hematopoietic stem cell transplantation), congenital
+transmission, and in patients with HIV infection. Maribavir is a benzimidazole compound that was in development by
+GSK for the treatment of CMV retinitis in HIV+ patients.
+ 
+In July 2003, we announced that we had discovered a compound that demonstrated potent antiviral activity against the
+smallpox virus. We also announced in July 2003 that we discontinued further development of our previous HCV product
+candidate, HCV371.
+ 
+In March 2003, we announced that we submitted an application for Orphan Drug designation for oral Picovir ® (pleconaril)
+for the treatment of life-threatening chronic enteroviral meningoencephalitis in patients with agammaglobulinemia or
+hypogammaglobulinemia caused by primary immune deficiency (CEMA).
+ 
+In January 2003, we announced that we decided to discontinue the development of our respiratory syncytial virus, or RSV,
+compounds. We are seeking to outlicense the RSV program, as well as certain other assets related to our early stage
+programs that we discontinued as part of our restructuring in January 2004.
+ 
+Product Pipeline
+ 
+We are focusing our current product development activities on viral diseases, including cytomegalovirus, hepatitis C and
+the common cold. The following chart describes our product candidates:
+ 
+ 
+Product
+Candidate
+  
+Disease Indication
+  
+Development Status     
+ViroPharma
+Commercialization Rights
+Maribavir
+  
+CMV in transplant patients
+  
+Phase 1 in allogenic
+stem cell transplant
+patients
+  
+Worldwide, other than Japan
+HCV-086
+  
+Hepatitis C
+  
+Phase 1
+  
+Co-promotion rights in the United
+States and Canada with Wyeth
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (5 of 187) [4/19/2004 4:38:55 PM]
+
+Follow-On to
+HCV-086
+  
+Hepatitus C
+  
+Preclinical
+  
+Co-promotion rights in the United
+States and Canada with Wyeth
+Pleconaril-Intranasal
+  
+Common Cold
+  
+Proof-of-concept
+studies
+  
+United States and Canada, subject
+to an option granted to Schering
+Corporation
+ 
+Cytomegalovirus
+ 
+We initiated phase 1 clinical studies with maribavir in January 2004. We expect to advance maribavir into phase 2 clinical
+trials in patients who have undergone allogenic stem cell (e.g. bone marrow) transplantation in the second quarter of 2004.
+ 
+2
+Table of Contents
+Human cytomegalovirus, or HCMV, is a member of the herpes virus group which includes the viruses that cause chicken
+pox, mononucleosis, herpes labialis (cold sores) and genitalis (genital herpes). Like other herpes viruses, HCMV has the
+ability to remain dormant in the body for long periods of time. Human CMV infection rates average between 50% and
+85% of adults in the U.S. by 40 years of age. In most individuals with intact immune systems, CMV causes little to no
+apparent illness. However, in immunocompromised individuals, CMV can lead to serious disease or death. Before the
+availability of potent anti-HIV therapy, CMV associated retinitis was commonly seen in patients with HIV/AIDS.
+Currently, patients who are immunosuppressed following hematopoietic stem cell (e.g., bone marrow) or solid organ
+transplantation remain at high risk of CMV infection. In these patients, CMV can lead to severe conditions such as
+pneumonitis or hepatitis, or to complications such as acute or chronic rejection of a transplanted organ.
+ 
+Hepatitis C
+ 
+We initiated Phase 1 clinical trials of our lead product candidate for the treatment of hepatitis C in February 2004 with
+Wyeth, our HCV collaborator. Our Wyeth collaboration is a co-development and co-promotion effort.
+ 
+Hepatitis is an inflammation of the liver that is often caused by viruses, such as hepatitis A, B, or C. Hepatitis C virus is
+recognized as a major cause of chronic hepatitis worldwide. According to the World Health Organization and U.S. Centers
+for Disease Control and Prevention (CDC), about 4 million Americans and 170 million people worldwide are infected with
+HCV. Approximately 3 to 4 million people are newly infected with HCV each year, with the highest prevalence of HCV
+infection occurring among males and those between the ages of 30 to 49.
+ 
+The acute stage, which occurs 2 weeks to 6 months after infection, usually is so mild that most people do not know they
+have been infected. About 75% of people that are newly infected with HCV progress to develop chronic infection. Liver
+damage (cirrhosis) develops in about 10% to 20% of persons with chronic infection, and liver cancer develops in 1% to
+3% of persons with chronic infection over a period of 20 to 30 years. Liver damage caused by HCV infection is the most
+common reason for liver transplantation in the United States.
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (6 of 187) [4/19/2004 4:38:55 PM]
+
+There currently are no approved antiviral agents directed specifically against HCV and no vaccine for prevention of HCV
+infection, although some companies, in addition to ViroPharma and Wyeth, are working on developing such products.
+Approximately 50% of patients who receive full courses of currently available therapies achieve a sustained virologic
+response. There are several interferon products available worldwide, but there are substantial limitations to the use of these
+products when given as monotherapy or in conjunction with ribavirin in the treatment of chronic HCV infection. These
+include poor treatment response in patients infected with particular genotypes of the virus and significant side effects that
+can lead to discontinuation of therapy in approximately 20% of patients. We believe that this is an underserved market and
+are working with Wyeth toward advancing specific antiviral product candidates for treatment of hepatitis C.
+ 
+Picornaviruses
+ 
+Pleconaril is a proprietary, small molecule inhibitor of picornaviruses. In preclinical studies, pleconaril has demonstrated
+the ability to inhibit picornavirus replication in vitro by a novel, virus-specific mode of action. Pleconaril works by
+inhibiting the function of the viral protein coat, also known as the viral capsid, which is essential for virus infectivity and
+transmission. Preclinical studies have shown that pleconaril integrates within the picornavirus capsid at a specific site that
+is common to a majority of picornaviruses and disrupts several stages of the virus infection cycle. In July 2002, the United
+States Food and Drug Administration, or FDA, issued a “not-approvable” letter in response to our new drug application for
+an oral formulation of pleconaril for the treatment of the common cold in adults.
+ 
+In November 2003, we entered into an option agreement with Schering Corporation regarding our intranasal formulation
+of pleconaril for the treatment of the common cold in the United States and Canada. Under terms of
+ 
+3
+Table of Contents
+the agreement, Schering paid us an up-front option fee of $3 million. ViroPharma is conducting a series of clinical studies
+designed to evaluate the antiviral activity, safety and other performance characteristics of the new intranasal pleconaril
+formulation. We expect results from these studies to be available in mid-2004.
+ 
+After assessing data on the product’s performance from these characterization studies, Schering has the option to enter into
+a full license agreement with us under which Schering would assume responsibility for all future development and
+commercialization of intranasal pleconaril in the United States and Canada. If Schering chooses to exercise its option, we
+expect to receive an initial license fee of $10 million and Schering will purchase our existing inventory of bulk drug
+substance for an additional pre-determined fee. We would also be eligible to receive additional milestone payments upon
+achievement of certain targeted events as well as royalties on Schering’s sales of intranasal pleconaril in the United States
+and Canada.
+ 
+Business Development
+ 
+We intend to pursue aggressively in-licensing or other means of acquiring products in a late stage of clinical development,
+and marketed products that are under-promoted or not currently promoted, in order to expand our current portfolio. Such
+products may be intended to treat, or are currently used to treat, the patient populations in which we hope our CMV and
+HCV product candidates will be used, or may be products to treat other diseases for which patients are treated by physician
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (7 of 187) [4/19/2004 4:38:55 PM]
+
+specialists or in hospital settings.
+ 
+Competition for products in late stage clinical development, or that are currently on the market but are under-promoted or
+not currently promoted, is intense and may require significant resources. There is no assurance that we will be successful
+in acquiring such products, or that such products can be acquired on terms acceptable to us. Additionally, if we are
+successful in acquiring a marketed product, we will have to build marketing and sales forces. There is no assurance that we
+would be successful in developing a sales and marketing force, that we would be able to penetrate the markets for any such
+products or that we could achieve market acceptance of our products.
+ 
+Strategic Relationships
+ 
+GlaxoSmithKline
+ 
+In August 2003 we entered into a license agreement with GlaxoSmithKline (GSK) under which we acquired worldwide
+rights (excluding Japan) to an antiviral compound, maribavir (VP41263), for the treatment of human cytomegalovirus
+(HCMV) disease. Maribavir is a benzimidazole compound that was in development by GSK for the treatment of CMV
+retinitis in HIV+ patients. We initiated phase 1 clinical studies with maribavir in January 2004. We expect to advance
+maribavir into phase 2 clinical trials in patients that have undergone allogenic stem cell (e.g., bone marrow) transplantation
+in the second quarter of 2004.
+ 
+Under the terms of the agreement, we have exclusive worldwide rights (excluding Japan) to develop and commercialize
+maribavir for the prevention and treatment of cytomegalovirus infections related to transplant (including solid organ and
+hematopoietic stem cell transplantation), congenital transmission, and in patients with HIV infection. The patents covering
+maribavir expire in 2015. We paid GSK a $3.5 million up-front licensing fee and will pay additional milestones based
+upon defined clinical development and regulatory events. We also will pay royalties to GSK and its licensor on product
+sales in the United States and rest of world (excluding Japan). We will be dependent on GSK to prosecute and maintain the
+patents related to maribavir, and to file any applications for patent term extension. We also may be dependent on GSK to
+protect such patent rights. We have the right to sublicense our rights under the agreement, which under certain
+circumstances requires GSK’s consent. Our agreement with GSK terminates when we are no longer obligated to pay
+royalties to GSK on sales of products developed under the agreement.
+ 
+Wyeth
+ 
+In December 1999, we entered into a collaboration and license agreement with Wyeth (formerly American Home Products
+Corporation) to jointly develop products for use in treating hepatitis C due to the hepatitis C virus
+ 
+4
+Table of Contents
+in humans. Under the agreement, we licensed to Wyeth worldwide rights under certain patents and know-how owned by us
+or created under the agreement. We have the right to co-promote these products in the United States and Canada and
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (8 of 187) [4/19/2004 4:38:55 PM]
+
+Wyeth will promote the products elsewhere in the world. Wyeth has the right to manufacture any commercial products
+developed under the agreement.
+ 
+In June 2003, we amended our collaboration agreement with Wyeth to, among other things, focus the parties’ screening
+activity on one target, to allocate more of the collaboration’s pre-development efforts to ViroPharma (subject to our cost
+sharing arrangement with Wyeth for this work), and to clarify certain of the reconciliation and reimbursement provisions
+of the collaboration agreement. In addition, under the amended agreement both companies are permitted to work outside
+the collaboration on screening against targets other than the target being addressed together under the collaboration. In
+connection with our restructuring in January 2004, we agreed with Wyeth to cease screening compounds against HCV
+under our collaboration. During the term of the agreement, the two parties will work exclusively with each other on any
+promising compounds against the collaboration’s HCV target.
+ 
+Wyeth paid us $5.0 million on the effective date of the original agreement, and is obligated to make milestone payments to
+us, and purchase additional shares of our common stock at a premium to the market price, upon the achievement of certain
+development milestones. Through December 31, 2003, Wyeth has purchased an aggregate of 200,993 shares of our
+common stock for $6,000,000 upon the achievement of two milestones. The remaining milestone events generally include
+successful completion of steps in the clinical development of an HCV product and the submission for, and receipt of,
+marketing approval for the product in the United States and abroad. These milestones, however, may never be attained.
+Wyeth will provide significant financial support for the development of HCV therapeutic compounds developed under the
+agreement.
+ 
+Until the expiration or termination of the agreement, any profits from the sale of products developed under the agreement
+and sold in the United States and Canada will be shared equally between us and Wyeth, subject to adjustment under certain
+circumstances. For sales of these products outside the United States and Canada, Wyeth will make royalty payments to us.
+These royalty payments will be reduced upon the expiration of the last of our patents covering those products.
+ 
+Our agreement with Wyeth terminates, country-by-country, in the United States and Canada, if the parties are no longer
+co-promoting any product developed under the agreement, and outside the United States and Canada, when Wyeth is no
+longer obligated to pay us royalties on sales of products developed under the agreement.
+ 
+Schering Corporation
+ 
+In November 2003, we entered into an agreement granting Schering Corporation the option to license our intranasal
+formulation of pleconaril for the treatment of the common cold in the United States and Canada.
+ 
+Under terms of the agreement, Schering paid us an up-front option fee of $3 million. We are conducting a series of clinical
+studies designed to evaluate the antiviral activity, safety and other performance characteristics of the new intranasal
+pleconaril formulation. We expect results from these studies to be available in mid-2004.
+ 
+After assessing data from these characterization studies, Schering has the option to enter into a full license agreement with
+us under which Schering would assume responsibility for all future development and commercialization of intranasal
+pleconaril in the United States and Canada. If Schering chooses to exercise its option, we expect to receive an initial
+license fee of $10 million and Schering will purchase our existing inventory of bulk drug substance for an additional
+pre-determined fee. We would also be eligible to receive additional milestone payments upon achievement of certain
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (9 of 187) [4/19/2004 4:38:55 PM]
+
+targeted events as well as royalties on Schering’s sales of intranasal pleconaril in the licensed territory.
+ 
+5
+Table of Contents
+Sanofi-Synthelabo
+ 
+In our agreement with Sanofi-Synthelabo, originally entered into in December 1995 and amended and restated in February
+2001, we received exclusive rights under patents owned by Sanofi-Synthelabo to develop and market all products relating
+to pleconaril and related compounds for use in picornavirus disease indications in the United States and Canada, as well as
+a right of first refusal for any other indications in the United States and Canada. We further amended our agreement with
+Sanofi in November 2003 in connection with our entry into the option agreement with Schering Corporation in respect of
+intranasal pleconaril. If Schering exercises its option to continue the development and commercialization of pleconaril, the
+November 2003 amendment, among other things, reduces the royalty rate payable to Sanofi-Synthelabo. Pleconaril is
+covered by one of the licensed United States patents, which expires in 2012, and one of the licensed Canadian patents,
+which expires in 2013. We will be dependent on Sanofi-Synthelabo to prosecute and maintain certain of these patents, and
+to file any applications for patent term extension. We also may be dependent on Sanofi-Synthelabo to protect such patent
+rights. We have the right to sublicense our rights under the agreement, which under certain circumstances requires
+Sanofi-Synthelabo’s consent, such consent not to be unreasonably withheld.
+ 
+Under our agreement with Sanofi-Synthelabo, until the expiration or termination of the agreement, we must make royalty
+payments on any sales of products in the United States and Canada developed under the agreement, which royalty
+payments will be reduced upon the expiration of the last patent on pleconaril or any related drug, except for reduced
+royalty payments on Schering’s sales of the drug, which extends indefinitely. We are entitled to royalties from
+Sanofi-Synthelabo on sales of products by Sanofi-Synthelabo outside the United States and Canada. Sanofi-Synthelabo
+will make a milestone payment to us upon submission of pleconaril for regulatory approval in Japan.
+ 
+Our patent licenses under the amended and restated agreement with Sanofi-Synthelabo terminate on the later of expiration
+of the last patent licensed to us under the agreement or ten years following our first sale of a product in the United States or
+Canada containing a compound licensed to us under the agreement, or earlier under certain circumstances. In the event that
+our rights to use Sanofi-Synthelabo’s patents and trademarks terminate, under certain circumstances the agreement may
+restrict our ability to market pleconaril and compete with Sanofi-Synthelabo. In addition, Sanofi-Synthelabo has the right
+to terminate the agreement if we are subject to a change of control that would materially and adversely affect the
+development, manufacturing and marketing of the products under the agreement. The term automatically renews for
+successive five-year terms unless either party gives six months’ prior written notice of termination. We also have the right
+to manufacture, or contract with third parties to manufacture, any drug product derived from the pleconaril drug substance.
+ 
+Manufacturing
+ 
+We currently do not have capabilities to manufacture commercial or clinical trial supplies of drugs, and do not intend to
+develop such capabilities for any product in the near future. Our commercialization plans are to rely on the infrastructure
+of third parties for the manufacture and distribution of our product candidates.
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (10 of 187) [4/19/2004 4:38:55 PM]
+
+We require in our manufacturing and processing agreements that all third-party contract manufacturers and processors
+produce drug substance and product in accordance with the Food and Drug Administration’s (or the FDA) current Good
+Manufacturing Practices and all other applicable laws and regulations. We maintain confidentiality agreements with
+potential and existing manufacturers in order to protect our proprietary rights related to our drug candidates.
+ 
+For the preparation of compounds for preclinical development and for the manufacture of limited quantities of drug
+substances for clinical development, we have used both in-house capabilities and the capabilities of our collaborators, and
+we contract with third-party manufacturers. In the future, we expect to rely solely on third-party manufacturers to
+manufacture drug substance and final drug products for both clinical development and commercial sale.
+ 
+6
+Table of Contents
+Marketing and Sales
+ 
+Under our agreement with GlaxoSmithKline, we have the exclusive right to market and sell maribavir throughout the
+world (other than Japan). Under our agreement with Wyeth, we have the right to copromote in the United States and
+Canada hepatitis C products arising from our collaboration. Under our agreement with Sanofi-Synthelabo, we have the
+exclusive right to market and sell pleconaril for all picornavirus indications in the United States and Canada. If Schering
+Corporation exercises its option to further develop and commercialize pleconaril, Schering will be solely responsible for
+the marketing, promotion and sale of pleconaril following its approval.
+ 
+We currently do not have a marketing or sales staff. The success and commercialization of our hepatitis C product
+candidates depend in part on the performance of Wyeth. If Schering exercises its option to undertake the exclusive right to
+develop and commercialize pleconaril in the United States and Canada, then the success and commercialization of
+pleconaril in those territories will depend entirely on the performance of Schering. If we are successful in acquiring FDA
+approval of maribavir or any other product candidate that we may acquire as a result of our business development efforts,
+we will need to build a commercial capability. There is no assurance that any of our collaboration partners will be
+successful in commercializing the products that we have licensed to them, that they will perform adequately their
+obligations as expected, or that any revenue would be derived from such arrangements. There is no assurance that we will
+be able to build our own commercial organization.
+ 
+Patents and Proprietary Technology
+ 
+We believe that patent protection and trade secret protection are important to our business and that our future will depend,
+in part, on our ability to maintain our technology licenses, maintain trade secret protection, obtain patents and operate
+without infringing the proprietary rights of others both in the United States and abroad. We currently have received five
+issued United States patents and three non-United States patents describing compounds, compositions and methods for
+treating hepatitis C, one non-United States patents describing technology and methods for identifying inhibitors of HCV,
+two issued United States patents and three non-United States issued patents describing methods for treating pestivirus
+disease (a disease caused by viruses related to HCV) and related technology and four issued United States patents for
+compounds, compositions or methods for treating influenza. We have one issued United States patent and two non-United
+States patents describing compounds, compositions and methods for treating RSV diseases. We have two pending United
+States patent applications describing compounds, compositions and methods of treating and preventing picornavirus
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (11 of 187) [4/19/2004 4:38:55 PM]
+
+disease and related technology. We have nineteen United States patent applications describing compounds and methods for
+treating hepatitis C and related virus diseases, as well as compounds active against pestivirus diseases. We have three
+pending United States patent applications describing technology and methods for identifying inhibitors of HCV. We have
+one pending United States patent application describing compounds and methods of treating orthopoxvirus infection. We
+also have filed related patent applications under the Patent Cooperation Treaty (PCT) as well as other non-United States
+national and/or regional patent applications. These patent applications describe compounds and methods for treating
+hepatitis C and related virus diseases, pestivirus diseases, RSV diseases and rotavirus and technology, compositions and
+methods for identifying inhibitors of HCV and related technology. We intend to seek patent protection on these inventions
+in countries having significant market potential around the world on the basis of our PCT and related foreign filings.
+ 
+As patent applications in the United States are maintained in secrecy until patents issue (unless earlier publication is
+required under applicable law or in connection with patents filed under the PCT) and as publication of discoveries in the
+scientific or patent literature often lags behind the actual discoveries, we cannot be certain that we or our licensors were
+the first to make the inventions described in each of these pending patent applications or that we or our licensors were the
+first to file patent applications for such inventions. Furthermore, the patent positions of biotechnology and pharmaceutical
+companies are highly uncertain and involve complex legal and factual questions, and, therefore, the breadth of claims
+allowed in biotechnology and pharmaceutical patents or their enforceability cannot be predicted. We cannot be sure that
+any patents will issue from any of these patent applications or, should any patents issue, that we will be provided with
+adequate protection against
+ 
+7
+Table of Contents
+potentially competitive products. Furthermore, we cannot be sure that should patents issue, they will be of commercial
+value to us, or that private parties, including competitors, will not successfully challenge these patents or circumvent our
+patent position in the United States or abroad. In the absence of adequate patent protection, our business may be adversely
+affected by competitors who develop comparable technology or products.
+ 
+Pursuant to the terms of the Uruguay Round Agreements Act, patents filed on or after June 8, 1995 have a term of twenty
+years from the date of filing, irrespective of the period of time it may take for the patent to ultimately issue. This may
+shorten the period of patent protection afforded to our products as patent applications in the biopharmaceutical sector often
+take considerable time to issue. Under the Drug Price Competition and Patent Term Restoration Act of 1984, a sponsor
+may obtain marketing exclusivity for a period of time following Food and Drug Administration approval of certain drug
+applications, regardless of patent status, if the drug is a new chemical entity or if new clinical studies were used to support
+the marketing application for the drug. Pursuant to the FDA Modernization Act of 1997, this period of exclusivity can be
+extended if the applicant performs certain studies in pediatric patients. This marketing exclusivity prevents a third party
+from obtaining FDA approval for a similar or identical drug under an Abbreviated New Drug Application or a “505(b)(2)”
+New Drug Application.
+ 
+The Drug Price Competition and Patent Term Restoration Act of 1984 also allows a patent owner to obtain an extension of
+applicable patent terms for a period equal to one-half the period of time elapsed between the filing of an Investigational
+New Drug Application and the filing of the corresponding New Drug Application plus the period of time between the
+filing of the New Drug Application and FDA approval, with a five year maximum patent extension. We cannot be sure that
+we will be able to take advantage of either the patent term extension or marketing exclusivity provisions of this law.
+ 
+In order to protect the confidentiality of our technology, including trade secrets and know-how and other proprietary
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (12 of 187) [4/19/2004 4:38:55 PM]
+
+technical and business information, we require all of our employees, consultants, advisors and collaborators to enter into
+confidentiality agreements that prohibit the use or disclosure of confidential information. The agreements also oblige our
+employees, and to the extent practicable, our consultants, advisors and collaborators, to assign to us ideas, developments,
+discoveries and inventions made by such persons in connection with their work with us. We cannot be sure that these
+agreements will maintain confidentiality, will prevent disclosure, or will protect our proprietary information or intellectual
+property, or that others will not independently develop substantially equivalent proprietary information or intellectual
+property.
+ 
+The pharmaceutical industry is highly competitive and patents have been applied for by, and issued to, other parties
+relating to products competitive with those being developed by us. Therefore, our product candidates may give rise to
+claims that they infringe the patents or proprietary rights of other parties existing now and in the future. Furthermore, to
+the extent that we, or our consultants or research collaborators, use intellectual property owned by others in work
+performed for us, disputes may also arise as to the rights in such intellectual property or in related or resulting know-how
+and inventions. An adverse claim could subject us to significant liabilities to such other parties and/or require disputed
+rights to be licensed from such other parties. A license required under any such patents or proprietary rights may not be
+available to us, or may not be available on acceptable terms. If we do not obtain such licenses, we may encounter delays in
+product market introductions, or may find that we are prevented from the development, manufacture or sale of products
+requiring such licenses. In addition, we could incur substantial costs in defending ourselves in legal proceedings instituted
+before the United States Patent and Trademark Office or in a suit brought against us by a private party based on such
+patents or proprietary rights, or in a suit by us asserting our patent or proprietary rights against another party, even if the
+outcome is not adverse to us.
+ 
+Government Regulation
+ 
+The FDA and comparable regulatory agencies in state and local jurisdictions and in foreign countries impose substantial
+requirements on the clinical development, manufacture, distribution and marketing of pharmaceutical products. These
+agencies and other federal, state and local entities regulate research and development activities and
+ 
+8
+Table of Contents
+the testing, manufacture, quality control, safety, effectiveness, labeling, storage, distribution, record keeping, approval and
+promotion of our products. All of our products will require regulatory approval before commercialization. In particular,
+therapeutic products for human use are subject to rigorous preclinical and clinical testing and other requirements of the
+Federal Food, Drug, and Cosmetic Act, implemented by the FDA, as well as similar statutory and regulatory requirements
+of foreign countries. Obtaining these marketing approvals and subsequently complying with ongoing statutory and
+regulatory requirements is costly and time consuming. Any failure by us or our collaborators, licensors or licensees to
+obtain, or any delay in obtaining, regulatory approval or in complying with other requirements, could adversely affect the
+commercialization of products then being developed by us and our ability to receive product or royalty revenues.
+ 
+The steps required before a new drug product may be distributed commercially in the United States generally include:
+ 
+ 
+•
+ conducting appropriate preclinical laboratory evaluations of the product’s chemistry, formulation and stability,
+and animal studies to assess the potential safety and efficacy of the product;
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (13 of 187) [4/19/2004 4:38:55 PM]
+
+ 
+ 
+•  submitting the results of these evaluations and tests to the FDA, along with manufacturing information and
+analytical data, in an Investigational New Drug Application, or IND;
+ 
+ 
+•  making the Investigational New Drug Application effective after the resolution of any safety or regulatory
+concerns of FDA;
+ 
+ 
+•
+ obtaining approval of Institutional Review Boards, or IRBs, to introduce the drug into humans in clinical
+studies;
+ 
+ 
+•  conducting adequate and well-controlled human clinical trials that establish the safety and efficacy of the drug
+product candidate for the intended use, typically in the following three sequential, or slightly overlapping stages:
+ 
+ 
+•
+ Phase 1:     The drug is initially introduced into healthy human subjects or patients and tested for safety,
+dose tolerance, absorption, metabolism, distribution and excretion;
+ 
+ 
+•
+ Phase 2:     The drug is studied in patients to identify possible adverse effects and safety risks, to determine
+dose tolerance and the optimal dosage, and to collect initial efficacy data;
+ 
+ 
+•
+ Phase 3:     The drug is studied in an expanded patient population at multiple clinical study sites to confirm
+efficacy and safety at the optimized dose by measuring a primary endpoint established at the outset of the
+study;
+ 
+ 
+•  submitting the results of preliminary research, preclinical studies, and clinical studies as well as chemistry,
+manufacturing and controls information on the drug to the FDA in a New Drug Application, or NDA; and
+ 
+ 
+•
+ obtaining FDA approval of the New Drug Application prior to any commercial sale or shipment of the drug
+product.
+ 
+This process can take a number of years and typically requires substantial financial resources. The results of preclinical
+studies and initial clinical trials are not necessarily predictive of the results from large-scale clinical trials, and all clinical
+trials may be subject to additional costs, delays or modifications due to a number of factors, including the difficulty in
+obtaining enough patients, clinical investigators, drug supply, or financial support, or because of unforeseen adverse
+effects. The FDA has issued regulations intended to accelerate the approval process for the development, evaluation and
+marketing of new therapeutic products intended to treat life-threatening or severely debilitating diseases, especially where
+no alternative therapies exist. If applicable, these provisions may shorten the traditional product development process in
+the United States. Similarly, products that represent a substantial improvement over existing therapies may be eligible for
+priority review with a target review and approval time of six months. Nonetheless, even if a product is eligible for these
+programs, or for priority review, approval may be denied or delayed by FDA or additional trials may be required. As a
+condition of approval FDA
+ 
+9
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (14 of 187) [4/19/2004 4:38:55 PM]
+
+Table of Contents
+also can require further testing of the product and monitoring of the effect of commercialized products, and the agency has
+the power to prevent or limit further marketing of a product based on the results of these post-marketing programs. Upon
+approval, a drug product may be marketed only in those dosage forms and for those indications approved in the New Drug
+Application, although information may be distributed about off-label indications in certain circumstances and physicians
+are permitted to prescribe drugs for such off-label uses.
+ 
+In addition to obtaining FDA approval for each indication to be treated with each product, each domestic drug product
+manufacturing establishment must register with the FDA, list its drug products with the FDA, comply with current Good
+Manufacturing Practices and pass inspections by the FDA. Moreover, the submission of applications for approval may
+require additional time to complete manufacturing stability studies. Foreign establishments manufacturing drug products
+for distribution in the United States also must list their products with the FDA and comply with current Good
+Manufacturing Practices. They also are subject to periodic inspection by the FDA or by local authorities under agreement
+with the FDA.
+ 
+Any products manufactured or distributed by us pursuant to FDA approvals are subject to extensive continuing regulation
+by the FDA, including record-keeping requirements and a requirement to analyze and report adverse experiences with the
+drug. In addition to continued compliance with standard regulatory requirements, the FDA also may require
+post-marketing testing and surveillance to monitor the safety and efficacy of the marketed product. Product approvals may
+be withdrawn if compliance with regulatory requirements is not maintained or if problems concerning safety or efficacy of
+the product are discovered following approval.
+ 
+The Federal Food, Drug, and Cosmetic Act also mandates that drug products be manufactured consistent with current
+Good Manufacturing Practices. In complying with the FDA’s regulations on current Good Manufacturing Practices,
+manufacturers must continue to spend time, money and effort in production, recordkeeping, quality control, and auditing to
+ensure that the marketed product meets applicable specifications and other requirements. The FDA periodically inspects
+drug product manufacturing facilities to ensure compliance with current Good Manufacturing Practices. Failure to comply
+subjects the manufacturer to possible FDA action, such as warning letters, suspension of manufacturing, seizure of the
+product, voluntary recall of a product or injunctive action, as well as possible civil penalties. We currently rely on, and
+intend to continue to rely on, third parties to manufacture our compounds and products. Such third parties will be required
+to comply with current Good Manufacturing Practices.
+ 
+Even after FDA approval has been obtained, and often as a condition to expedited approval, further studies, including
+post-marketing studies, may be required. Results of post-marketing studies may limit or expand the further marketing of
+the products. If we propose any modifications to a product, including changes in indication, manufacturing process,
+manufacturing facility or labeling, we may need to submit a New Drug Application supplement to the FDA.
+ 
+Products manufactured in the United States for distribution abroad will be subject to FDA regulations regarding export, as
+well as to the requirements of the country to which they are shipped. These latter requirements are likely to cover the
+conduct of clinical trials, the submission of marketing applications, and all aspects of product manufacture and marketing.
+Such requirements can vary significantly from country to country. As part of our strategic relationships our collaborators
+may be responsible for the foreign regulatory approval process of our products, although we may be legally liable for
+noncompliance.
+ 
+We are also subject to various federal, state and local laws, rules, regulations and policies relating to safe working
+conditions, laboratory and manufacturing practices, the experimental use of animals and the use and disposal of hazardous
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (15 of 187) [4/19/2004 4:38:55 PM]
+
+or potentially hazardous substances, including radioactive compounds and infectious disease agents, previously used in
+connection with our research work. Although we believe that our safety procedures for handling and disposing of such
+materials comply with current federal, state and local laws, rules,
+ 
+10
+Table of Contents
+regulations and policies, the risk of accidental injury or contamination from these materials cannot be entirely eliminated.
+ 
+The extent of government regulation which might result from future legislation or administrative action cannot be
+accurately predicted. In this regard, although the Food and Drug Administration Modernization Act of 1997 modified and
+created requirements and standards under the Federal Food, Drug, and Cosmetic Act with the intent of facilitating product
+development and marketing, the FDA is still in the process of developing regulations implementing the Food and Drug
+Administration Modernization Act of 1997. Consequently, the actual effect of these developments on our business is
+uncertain and unpredictable.
+ 
+Moreover, we anticipate that Congress, state legislatures and the private sector will continue to review and assess controls
+on health care spending. Any such proposed or actual changes could cause us or our collaborators to limit or eliminate
+spending on development projects and may otherwise affect us. We cannot predict the likelihood, nature, or extent of
+adverse governmental regulation that might result from future legislative or administrative action, either in the United
+States or abroad. Additionally, in both domestic and foreign markets, sales of our proposed products will depend, in part,
+upon the availability of reimbursement from third-party payors, such as government health administration authorities,
+managed care providers, private health insurers and other organizations. Significant uncertainty often exists as to the
+reimbursement status of newly approved health care products. In addition, third-party payors are increasingly challenging
+the price and cost effectiveness of medical products and services. There can be no assurance that our proposed products
+will be considered cost-effective or that adequate third-party reimbursement will be available to enable us to maintain
+price levels sufficient to realize an appropriate return on our investment in product research and development.
+ 
+Competition
+ 
+We intend to pursue aggressively in-licensing or other means of acquiring products in a late stage of clinical development,
+or those that are currently on the market but are under-promoted or not currently promoted. We plan to seek products for
+diseases treated by physician specialists and in hospital settings to complement the markets that we hope our CMV and
+HCV programs will serve. We will face intense competition in acquiring products to expand our product portfolio. Many
+of the companies and institutions that we will compete with in acquiring products to expand our product portfolio have
+substantially greater capital resources, research and development staffs and facilities than we have, and substantially
+greater experience in conducting business development activities.
+ 
+Stem cell and solid organ transplant patients at risk for CMV infection or with active CMV disease are most likely to
+receive ganciclovir or valganciclovir (prodrug of ganciclovir), each of which were developed and are marketed by F.
+Hoffmann-La Roche. Ganciclovir and valganciclovir, however, are limited by a neutropenia side effect. A patient with
+neutropenia has a low level of neutrophils in his or her blood. Neutrophils are very important in defending the body against
+various infections, and therefore, a patient with too few neutrophils is more susceptible to these infections. Foscarnet
+(AstraZeneca) and cidofvir (Gilead Sciences) may also be used to treat active CMV infections in certain patient
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (16 of 187) [4/19/2004 4:38:55 PM]
+
+populations such as neutropenic patients, patients with ganciclovir-resistant CMV infection, or patients for whom
+ganciclovir is otherwise contraindicated. However, use of either foscarnet or cidofovir is limited by the side effect of renal
+impairment. Valaciclovir, a broad-spectrum antiviral agent marketed in several countries, is in late-phase development in
+the U.S. for CMV infections. Additionally, we believe that two vaccine products are in early-phase clinical trials that there
+are several preclinical drug development initiatives targeted for this indication.
+ 
+Non-specific medications are also available to treat HCV. Interferon products, alone or in combination with ribavirin, are
+used to treat hepatitis C.
+ 
+In addition to approved products, other companies are developing treatments for viral diseases, including compounds in
+preclinical and clinical development for CMV, HCV and rhinovirus infections. These companies
+ 
+11
+Table of Contents
+include both public and private entities, including well-known, large pharmaceutical companies, chemical companies,
+biotechnology companies and research institutions. For example, Eli Lilly, Merck & Co. and Boehringer Ingelheim,
+among several other companies, are developing compounds to treat hepatitis C. Pfizer, Inc. may be developing a
+compound to treat infections caused by rhinoviruses, which are viruses included in the picornavirus family. Developments
+by these or other entities may render our products under development non-competitive or obsolete. Our ability to compete
+successfully will be based on our ability to:
+ 
+ 
+•
+ 
+develop proprietary products;
+ 
+ 
+•
+ 
+attract and retain scientific personnel;
+ 
+ 
+•
+ 
+obtain patent or other protection for our products;
+ 
+ 
+•
+ 
+obtain required regulatory approvals; and
+ 
+ 
+•
+ 
+manufacture and successfully market our products either alone or through outside parties.
+ 
+Some of our competitors have substantially greater financial, research and development, manufacturing, marketing and
+human resources and greater experience in product discovery, development, clinical trial management, FDA regulatory
+review, manufacturing and marketing than we do.
+ 
+Human Resources
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (17 of 187) [4/19/2004 4:38:55 PM]
+
+As of January 31, 2004, we had 88 full-time employees. Of these employees, 53 are engaged in completing certain discrete
+activities relating to our early stage programs in order to finalize the transition in connection with our restructuring in
+January 2004. After the completion of these activities in mid-2004, we estimate that we will have approximately 35
+full-time employees , and we are currently seeking to fill certain additional positions. A significant number of our
+management and professional employees have had prior experience with pharmaceutical, biotechnology or medical
+products companies. None of our employees is covered by collective bargaining agreements. We believe that we have
+been successful in attracting skilled and experienced personnel; however, competition for such personnel is intense. We
+believe that our relations with our employees are good.
+ 
+Available Information
+ 
+Our Internet website is www.viropharma.com and you may find our SEC filings on the “Investors” page of that website.
+We provide access to all of our filings with the United States Securities and Exchange Commission, or SEC, free of
+charge, as soon as reasonably practicable after filing with the SEC on such site. Our Internet website and the information
+contained on that website, or accessible from our website, is not intended to be incorporated into this Annual Report on
+Form 10-K.
+ 
+12
+Table of Contents
+RISK FACTORS
+ 
+Our disclosure and analysis in this report contains some forward-looking statements. Forward-looking statements give
+our current expectations or forecasts of future events. You can identify these statements by the fact that they do not relate
+strictly to historical or current facts. They use words such as “anticipate,” “estimate,” “expect,” “project,” “intend,”
+“plan,” “believe,” and other words and terms of similar meaning in connection with any discussion of future operating or
+financial performance. In particular, these include statements relating to present or anticipated scientific progress,
+development and regulatory approval of potential pharmaceutical products, business development plans and initiatives,
+future revenues, capital expenditures, research and development expenditures, future financings and collaborations,
+personnel, manufacturing requirements and capabilities, and other statements regarding matters that are not historical
+facts or statements of current condition.
+ 
+Any or all of our forward-looking statements in this report may turn out to be wrong. They can be affected by inaccurate
+assumptions we might make or by known or unknown risks and uncertainties. Many factors mentioned in the discussion
+below will be important in determining future results. Consequently, no forward-looking statement can be guaranteed.
+Actual future results may vary materially. The risks described below are not the only ones facing our company. Additional
+risks not presently known to us, or that we currently deem immaterial, may also impair our business operations. We do not
+intend to update our forward-looking statements to reflect future events or developments.
+ 
+Our success depends on our ability to enhance our existing pipeline of product candidates through the in-license or
+other acquisition of late stage clinical development candidates or marketed products, and if our business
+development efforts are not successful, our ability to achieve profitability will depend on the successful development
+of our earlier stage product candidates and our ability to finance the development of such product candidates.
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (18 of 187) [4/19/2004 4:38:55 PM]
+
+Our current product portfolio consists of early stage compounds. For example, our most advanced product candidate is
+maribavir, which we expect will enter phase 2 clinical trials in the second quarter of 2004. We intend to pursue
+aggressively the in-license or the acquisition of products in late stage clinical development and marketed products that are
+under-promoted or not currently promoted, to expand our current portfolio. Such products may be intended to treat, or are
+currently used to treat, the patient populations in which we hope our cytomegalovirus, or CMV, and hepatitis C product
+candidates will be used, or may be products to treat other diseases for which patients are treated by physician specialists
+and in hospital settings. If we are not successful in acquiring products in late stage clinical development, or marketed
+products that are under-promoted or not currently promoted, then we will be dependent upon our ability to raise financing
+for, and the successful development and commercialization of, our product candidates in our CMV and hepatitis C
+programs.
+ 
+Many other large and small companies within the pharmaceutical and biotechnology industry seek to establish
+collaborative arrangements for product research and development, or otherwise acquire products, in competition with us.
+We face additional competition from public and private research organizations, academic institutions and governmental
+agencies in establishing collaborative arrangements for product development. Many of the companies and institutions that
+compete against us have substantially greater capital resources, research and development staffs and facilities than we
+have, and substantially greater experience in conducting business development activities. These entities represent
+significant competition to us as we seek to expand our pipeline through the in-license or acquisition of products in a late
+stage of clinical development, or that are currently on the market but are under-promoted or not currently promoted.
+Moreover, while it is not feasible to predict the actual cost of acquiring additional product candidates, that cost could be
+substantial and we may need additional financing in order to acquire new products. Furthermore, our convertible notes
+may make it difficult for us to raise additional funding.
+ 
+We have a history of losses and our future profitability is uncertain.
+ 
+We are a development stage company with no current source of product revenue. We have incurred losses in each year
+since our inception in 1994. As of December 31, 2003, we had an accumulated deficit of approximately
+ 
+13
+Table of Contents
+$257.6 million. Our ability to achieve profitability is dependent on a number of factors, including our ability to acquire
+additional product candidates to expand our product portfolio, develop and obtain regulatory approvals for our product
+candidates, successfully commercialize those product candidates, generate revenues from the sale of products from
+existing and potential future collaborative agreements, and secure contract manufacturing, distribution and logistics
+services. We do not know when or if we will acquire additional products to expand our product portfolio, complete our
+product development efforts, receive regulatory approval of any of our product candidates or successfully commercialize
+any approved products. As a result, we are unable to accurately predict the extent of any future losses or the time required
+to achieve profitability, if at all. Moreover, we expect to incur additional operating losses over the next several years,
+primarily due to development activities with our CMV and hepatitis C programs, and business development activities
+seeking new opportunities to expand our product pipeline.
+ 
+Our restructuring plan may not achieve the intended benefits.
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (19 of 187) [4/19/2004 4:38:55 PM]
+
+We restructured our company in January 2004, and we had previously restructured our company in August 2002 following
+the termination of our pleconaril copromotion agreement with Aventis Pharmaceuticals Inc. Our restructuring efforts have
+placed and may continue to place a significant strain on our managerial, operational, financial and other resources.
+Additionally, the restructuring may negatively affect our employee turnover, recruitment and retention of employees. We
+cannot assure you that our restructuring efforts will make us more efficient, or will provide sufficient resources to enable
+us to in-license or otherwise acquire additional product opportunities to expand our product portfolio as a result of our
+business development efforts.
+ 
+None of our product candidates is approved for commercial use and if our product candidates do not receive
+regulatory approval, or if we are unable to comply with applicable regulations and maintain our products’
+regulatory approval, we will be limited in our ability to commercialize these products and may never achieve
+profitability.
+ 
+We have not received regulatory approval to commercialize any of our product candidates. In May 2002, we received a
+“not approvable” letter from the FDA in connection with an oral formulation of pleconaril to treat the common cold. Our
+other product candidates are at early stages of development and may not be shown to be safe or effective. We may never
+receive regulatory approvals for these product candidates. We will need to complete preclinical and clinical testing of each
+of our product candidates before submitting marketing applications. Negative, inconclusive or inconsistent clinical trial
+results could prevent regulatory approval, increase the cost and timing of regulatory approval or cause us to perform
+additional studies or to file for a narrower indication than planned. In 2001, the FDA enacted new regulations requiring the
+development and submission of pediatric use data for new drug products. Our failure to obtain these data, or to obtain a
+deferral of, or exemption from, this requirement could adversely affect our chances of receiving regulatory approval, or
+could result in regulatory or legal enforcement actions.
+ 
+The development any of our product candidates is subject to many risks, including that:
+ 
+ 
+•
+ 
+the product candidate is found to be ineffective or unsafe;
+ 
+ 
+•
+ 
+the clinical test results for a product candidate delay or prevent regulatory approval;
+ 
+ 
+•
+ 
+the FDA forbids us to initiate or continue testing of our product candidates in human clinical trials;
+ 
+ 
+•
+ 
+the product candidate cannot be developed into a commercially viable product;
+ 
+ 
+•
+ 
+the product candidate is difficult or costly to manufacture;
+ 
+ 
+•
+ the product candidate later is discovered to cause adverse effects that prevent widespread use, require
+withdrawal from the market, or serve as the basis for product liability claims;
+ 
+14
+Table of Contents
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (20 of 187) [4/19/2004 4:38:55 PM]
+
+ 
+•
+ 
+third party competitors hold proprietary rights that preclude us from marketing the product; and
+ 
+ 
+•
+ 
+third party competitors market a more clinically effective or more cost-effective product.
+ 
+Even if we believe that the clinical data demonstrates the safety and efficacy of our product candidate, regulators may
+disagree with us, which could delay, limit or prevent the approval of our product candidates. As a result, we may not
+obtain regulatory approval, or even if a product is approved, we may not obtain the labeling claims we believe are
+necessary or desirable for the promotion of the product. In addition, regulatory approval may take longer than we expect as
+a result of a number of factors, including failure to qualify for priority review of our application. All statutes and
+regulations governing the approval of our product candidates are subject to change in the future. These changes may
+increase the time or cost of regulatory approval, limit approval, or prevent it completely.
+ 
+Even if we receive regulatory approval for our product candidates, or acquire an already approved product, the later
+discovery of previously unknown problems with a product, manufacturer or facility may result in adverse consequences,
+including withdrawal of the product from the market. Approval of a product candidate may be conditioned upon certain
+limitations and restrictions as to the drug’s use, or upon the conduct of further studies, and may be subject to continuous
+review.
+ 
+If we are unable to commercialize our product candidates as anticipated, we will not have a source of continuing revenue
+and we will be unable to achieve profitability and be able to service our debt requirements.
+ 
+Our long-term success depends upon our ability to develop and commercialize drug product candidates and if our
+drug development programs are not successful, we may not be able to achieve profitability.
+ 
+We have not completed the development of any of our product candidates. Our failure to develop and commercialize
+product candidates successfully may cause us to cease operations. We are performing clinical research on a product
+candidate for the prevention and treatment of CMV, preclinical and clinical research on product candidates for the
+treatment of hepatitis C and clinical research on an intranasal product for the treatment of the common cold. Our potential
+therapies under development for the treatment of CMV and hepatitis C will require significant additional development
+efforts by us and regulatory approvals prior to any commercializations. We cannot be certain that our efforts in this regard
+will lead to commercially viable products. We may abandon further development efforts of the follow-on compound in our
+hepatitis C program even before such compound enters clinical trials. We do not know what the final cost to manufacture
+our CMV and hepatitis C product candidates in commercial quantities will be, or the dose required to treat patients and
+consequently, what the total cost of goods for a treatment regimen will be.
+ 
+We are performing proof-of-concept studies with an intranasal formulation of pleconaril to treat the common cold. In
+November 2003, we entered into an option agreement with Schering Corporation regarding this formulation. Based on its
+assessment of the product’s performance in these proof-of-concept studies, Schering has the option to enter into a full
+license agreement with us under which Schering would assume responsibility for all future development and
+commercialization of intranasal pleconaril in the United States and Canada. Schering’s failure to exercise this option may
+cause us to abandon development work on this indication.
+ 
+We do not know whether any of our development products ultimately will be shown to be safe and effective. Moreover,
+governmental authorities may enact new legislation or regulations that could limit or restrict our development efforts. We
+may receive unfavorable results from ongoing clinical trials of these product candidates in clinical development, which
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (21 of 187) [4/19/2004 4:38:55 PM]
+
+may cause us to abandon further development efforts. If we are unable to successfully develop our product candidates, and
+if we are unable to acquire marketed products through our business development efforts, we will not have a source of
+revenue and will not achieve profitability and be able to service our debt requirements.
+ 
+15
+Table of Contents
+We may need substantial additional funding and may not have access to capital. If we are unable to raise capital
+when needed, we may need to delay, reduce or eliminate our clinical development and business development
+activities, which would delay the achievement of profitability.
+ 
+We will need to raise substantial additional funds to continue our business activities and fund our debt service obligations.
+We have incurred losses from operations since inception and we expect to incur additional operating losses over at least
+the next several years. We expect to continue to incur losses due primarily from limited revenues and costs associated with
+our CMV and hepatitis C programs, and business development activities seeking new opportunities to expand our product
+pipeline. We believe that we may require additional capital by 2007. In addition, the amount and timing of our actual
+capital requirements as well as our ability to finance such requirements will depend upon numerous factors, including:
+ 
+ 
+•
+ 
+the cost of acquiring products in late stage clinical development;
+ 
+ 
+•
+ 
+the cost of acquiring commercialized products;
+ 
+ 
+•
+ 
+the cost of commercializing our products;
+ 
+ 
+•
+ 
+our ability to generate revenue and positive cash flow through our collaboration agreement with Wyeth;
+ 
+ 
+•
+ 
+the cost and progress of our development programs;
+ 
+ 
+•  the cost of milestone payments that may be due to GlaxoSmithKline under our license agreement with them for
+maribavir, if defined clinical and regulatory events are achieved;
+ 
+ 
+•
+ 
+the time and cost involved in obtaining regulatory approvals;
+ 
+ 
+•
+ the cost of filing, prosecuting, defending and enforcing any patent claims and other intellectual property rights;
+ 
+ 
+•
+ 
+the cost of reducing the principal amount of our debt;
+ 
+ 
+•
+ 
+the effect of competing technological and market developments;
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (22 of 187) [4/19/2004 4:38:56 PM]
+
+ 
+ 
+•  whether Schering exercises its options to continue the development and commercialization of
+intranasal-pleconaril for the treatment of the common cold;
+ 
+ 
+•  if Schering does exercise its option, whether we receive the milestone payments and royalties associated with
+certain events along the development and commercialization lifecycle of that program;
+ 
+ 
+•
+ 
+our ability to license our early stage and other non-core assets to a third party;
+ 
+ 
+•
+ 
+the effect of changes and developments in our existing collaborative, licensing and other relationships; and
+ 
+ 
+•
+ 
+the outcome of our ongoing securities class action litigation.
+ 
+We may be unable to raise sufficient funds to complete our development, marketing and sales activities for any of our
+product candidates. Potential funding sources include:
+ 
+ 
+•
+ 
+public and private securities offerings;
+ 
+ 
+•
+ 
+debt financing, such as bank loans; and
+ 
+ 
+•
+ 
+expectation that we will sell additional collaborative, licensing and other arrangements with third parties.
+ 
+We may not be able to find sufficient debt or equity funding on acceptable terms. If we cannot, we may need to delay,
+reduce or eliminate development programs, as well as other aspects of our business. The sale by us of additional equity
+securities or the equity securities may have an adverse effect on the price of our common stock. In addition, collaborative
+arrangements may require us to grant product development programs or licenses to third parties for products that we might
+otherwise seek to develop or commercialize ourselves.
+ 
+16
+Table of Contents
+We have significant indebtedness and debt service payments which could negatively impact our liquidity.
+ 
+We are highly leveraged and have significant debt service requirements. We currently have $127.9 million in principal
+amount of indebtedness outstanding in the form of our 6.0% Subordinated Convertible Notes due 2007. The level of our
+indebtedness, among other things, could:
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (23 of 187) [4/19/2004 4:38:56 PM]
+
+ 
+•
+ make it difficult for us to obtain any necessary future financing for working capital, capital expenditures, debt
+service requirements or other purposes;
+ 
+ 
+•
+ 
+limit our flexibility in planning for, or reacting to changes in, our business; and
+ 
+ 
+•
+ 
+make us more vulnerable in the event of a downturn in our business.
+ 
+ 
+Currently, we are not generating sufficient cash flow from operations to satisfy the annual debt service payments for our
+outstanding subordinated convertible notes due in March 2007. This will require us to use a portion of our working capital
+to pay interest or borrow additional funds or sell additional equity to meet our debt service obligations. If we are unable to
+satisfy our debt service requirements, substantial liquidity problems could result, which would negatively impact our
+future prospects.
+ 
+Our ability to meet our debt service obligations and to reduce our total indebtedness depends on our future operating
+performance and on economic, financial, competitive, regulatory and other factors affecting our operations. Many of these
+factors are beyond our control and our future operating performance could be adversely affected by some or all of these
+factors. We historically have been unable to generate sufficient cash flow from operations to meet our operating needs and
+have relied on equity, debt and capital lease financings to fund our operations.
+ 
+We may not be able to pay our debt and other obligations.
+ 
+There can be no assurance that we will be able to meet our debt service obligations, including our obligations to pay
+principal and interest under the existing notes. If our cash, cash equivalents, short-term investments and operating cash
+flows are inadequate to meet our obligations, we could face substantial liquidity problems. If we are unable to generate
+sufficient cash flow or otherwise obtain funds necessary to make required payments on our convertible notes or our other
+obligations, we would be in default under the terms thereof, which would permit the holders of our convertible notes to
+accelerate their maturities and which could also cause defaults under any future indebtedness we may incur. Any such
+default would have a material adverse effect on our business, prospects, financial condition and operating results. In
+addition, we cannot be sure that we would be able to repay amounts due in respect of our convertible notes if payment of
+the notes were to be accelerated following the occurrence of an event of default as defined in the indenture of our
+convertible notes.
+ 
+We depend on collaborations with third parties, which may reduce our product revenues or restrict our ability to
+commercialize products, and also ties our success to the success of certain of our collaborators.
+ 
+We have entered into, and may in the future enter into additional, sales and marketing, distribution, manufacturing,
+development, licensing and other strategic arrangements with third parties. For example, in November 2003, we entered
+into an option agreement with Schering Corporation regarding our intranasal formulation of pleconaril for the treatment of
+the common cold in the United States and Canada. ViroPharma is conducting a series of clinical studies designed to
+evaluate the antiviral activity, safety and other performance characteristics of the new intranasal pleconaril formulation.
+Based on Schering’s assessment of the product’s performance in these characterization studies, Schering has the option to
+enter into a full license agreement with us. If Schering chooses to exercise its option, we expect to receive an initial license
+fee of $10 million, payments for our existing inventory of bulk drug substance, milestone payments upon achievement of
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (24 of 187) [4/19/2004 4:38:56 PM]
+
+certain targeted events and royalties on products sales, if any. However, Schering would thereafter have responsibility for
+all future development and commercialization of intranasal pleconaril in the United States and Canada. Sanofi-Synthelabo
+also has exclusive rights to market and sell pleconaril in countries other than the United States and Canada for which we
+will receive a royalty.
+ 
+17
+Table of Contents
+In August 2003, we entered into a license agreement with GlaxoSmithKline under which we acquired worldwide rights,
+excluding Japan, from GlaxoSmithKline to an antiviral compound, maribavir (VP41263), for the prevention and treatment
+of cytomegalovirus infections related to transplant (including solid organ and hematopoietic stem cell transplantation),
+congenital transmission, and in patients with HIV infection. GlaxoSmithKline has the exclusive right to market and sell
+products covered by these patents and patent applications in Japan.
+ 
+In December 1999, we entered into an agreement with Wyeth to develop jointly products for use in treating the effects of
+hepatitis C virus in humans. Under the agreement, we licensed to Wyeth worldwide rights under patents and know-how
+owned by us or created under the agreement. While we have the right to co-promote these products in the United States
+and Canada, Wyeth will promote the products elsewhere in the world. Wyeth also has the right to manufacture any
+commercial products developed under the agreement.
+ 
+If our partners do not successfully market and sell products in their territories, we will not receive revenue from royalties
+on their sales of products.
+ 
+We are currently engaged in additional discussions relating to other arrangements. We cannot be sure that we will be able
+to enter into any such arrangements with third parties on terms acceptable to us or at all. Third party arrangements may
+require us to grant certain rights to third parties, including exclusive marketing rights to one or more products, or may have
+other terms that are burdensome to us, and may involve the acquisition of our equity securities.
+ 
+Our ultimate success may depend upon the success of our collaborators. We have obtained, and will attempt to obtain in
+the future, licensed rights to certain proprietary technologies and compounds from other entities, individuals and research
+institutions, for which we may be obligated to pay license fees, make milestone payments and pay royalties. In addition,
+we may in the future enter into collaborative arrangements for the marketing, sales and distribution of our product
+candidates, which may require us to share profits or revenues. We may be unable to enter into additional collaborative
+licensing or other arrangements that we need to develop and commercialize our drug candidates. Moreover, we may not
+realize the contemplated benefits from such collaborative licensing or other arrangements. These arrangements may place
+responsibility on our collaborative partners for preclinical testing, human clinical trials, the preparation and submission of
+applications for regulatory approval, or for marketing, sales and distribution support for product commercialization. We
+cannot be certain that any of these parties will fulfill their obligations in a manner consistent with our best interests. These
+arrangements may also require us to transfer certain material rights or issue our equity securities to corporate partners,
+licensees and others. Any license or sublicense of our commercial rights may reduce our future potential product revenue.
+Moreover, we may not derive any revenues or profits from these arrangements. In addition, our current strategic
+arrangements may not continue and we may be unable to enter into future collaborations. Collaborators may also pursue
+alternative technologies or drug candidates, either on their own or in collaboration with others, that are in direct
+competition with us.
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (25 of 187) [4/19/2004 4:38:56 PM]
+
+If our licensors do not protect our rights under our license agreements with them or do not reasonably consent to
+our sublicense of rights or if these license agreements are terminated, we may lose revenue and expend significant
+resources defending our rights.
+ 
+We have licensed from GlaxoSmithKline worldwide rights, excluding Japan, to an antiviral compound, maribavir
+(VP41263), for the prevention and treatment of cytomegalovirus infections related to transplant (including solid organ and
+hematopoietic stem cell transplantation), congenital transmission, and in patients with HIV infection. This compound, and
+a related compound, are subject to patents and patent applications in a variety of countries throughout the world. We have
+licensed from Sanofi-Synthelabo the exclusive United States and Canadian rights to certain antiviral agents for use in
+picornavirus indications, which are the subject of U.S. and Canadian patents and patent applications owned by
+Sanofi-Synthelabo, certain of which describe pleconaril and others of which describe compounds that are either related to
+pleconaril or have antiviral activity. We depend on
+ 
+18
+Table of Contents
+GlaxoSmithKline and Sanofi-Synthelabo to prosecute and maintain many of these patents and patent applications and
+protect such patent rights. Failure by GlaxoSmithKline or Sanofi-Synthelabo to prosecute or maintain such patents or
+patent applications and protect such patent rights could lead to our loss of revenue. Under certain circumstances, our
+ability to sublicense our rights under these license agreements is subject to the licensor’s consent. If our license agreements
+with GlaxoSmithKline and Sanofi-Synthelabo are terminated, our ability to manufacture, develop, market and sell
+products under those agreements would terminate.
+ 
+Many potential competitors who have greater resources and experience than we do may develop products and
+technologies that make ours non-competitive or obsolete.
+ 
+There are many entities, both public and private, including well-known, large pharmaceutical companies, chemical
+companies, biotechnology companies and research institutions, engaged in developing pharmaceuticals for applications
+similar to those targeted by us. For example, there are products already marketed by F. Hoffman La-Roche for CMV and
+Schering Corporation for hepatitis C. In addition, Eli Lilly, Merck & Co. and Boehringer Ingelheim, among several other
+companies, are developing compounds to treat hepatitis C. Pfizer, Inc. may be developing a compound to treat infections
+caused by rhinoviruses, which are viruses included in the picornavirus family. Developments by these or other entities may
+render our products under development non-competitive or obsolete. Furthermore, many of our competitors are more
+experienced than we are in drug development and commercialization, obtaining regulatory approvals and product
+manufacturing and marketing. Accordingly, our competitors may succeed in obtaining regulatory approval for products
+more rapidly and more effectively than we do. Competitors may succeed in developing products that are more effective
+and less costly than any that we develop and also may prove to be more successful in the manufacturing and marketing of
+products.
+ 
+Any product that we successfully develop and for which we gain regulatory approval must then compete for market
+acceptance and market share. Accordingly, important competitive factors, in addition to completion of clinical testing and
+the receipt of regulatory approval, will include product efficacy, safety, timing and scope of regulatory approvals,
+availability of supply, marketing and sales capacity, reimbursement coverage, pricing and patent protection.
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (26 of 187) [4/19/2004 4:38:56 PM]
+
+Any of our future products may not be accepted by the market, which would harm our business and results of
+operations.
+ 
+Even if approved by the FDA and other regulatory authorities, our product candidates may not achieve market acceptance
+by patients, prescribers or third-party payors. As a result, we may not receive revenues from these products as anticipated.
+The degree of market acceptance will depend upon a number of factors, including:
+ 
+ 
+•
+ the receipt and timing of regulatory approvals, and the scope of marketing and promotion activities permitted
+by such approvals (e.g., the “label” for the product approved by the FDA);
+ 
+ 
+•  the availability of third-party reimbursement including government health administration authorities and private
+health insurers;
+ 
+ 
+•  the establishment and demonstration in the medical community, such as doctors and hospital administrators, of
+the clinical safety, efficacy and cost-effectiveness of drug candidates, as well as their advantages over existing
+treatment alternatives, if any;
+ 
+ 
+•
+ 
+the effectiveness of the sales and marketing force that may be promoting our products; and
+ 
+ 
+•
+ 
+the effectiveness of our contract manufacturers.
+ 
+Legal proceedings could require us to spend substantial amounts of money and impair our operations.
+ 
+In March and May 2002, complaints were filed in the United States District Court for the Eastern District of Pennsylvania
+against us seeking an unspecified amount of damages on behalf of an alleged class of persons who purchased shares of our
+common stock at various times between July 13, 1999 and March 19, 2002. In July 2002,
+ 
+19
+Table of Contents
+the complaints were consolidated into a single action. The consolidated complaint names us, as well as certain of our
+directors and officers, as defendants. The consolidated complaint alleges that we and/or such directors and officers violated
+federal securities laws by misrepresenting and failing to disclose certain information regarding Picovir ® (pleconaril). In
+August 2002, we filed a motion to dismiss the consolidated complaint. In April 2003, the court granted in part and denied
+in part the Company’s motion to dismiss the consolidated complaint. In December 2003, we filed a motion for partial
+summary judgment of this action and a memorandum opposing the certification of the plaintiffs’ class action status. In
+March 2004, we entered into an agreement in principle with plaintiffs’ counsel to settle this litigation. The proposed
+settlement will be paid from our insurance coverage and will not result in the payment of any funds by us. However, the
+proposed settlement is subject to the approval of the court. If the proposed settlement is not approved by the court, then the
+range of possible resolutions of these proceedings could include judgments against us or our directors or officers or
+settlements that could require substantial payments by us, which could have a material adverse impact on our financial
+position, results of operations and cash flows. These proceedings might require substantial attention of our management
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (27 of 187) [4/19/2004 4:38:56 PM]
+
+team and therefore divert time and attention from our business and operations.
+ 
+The regulatory process is expensive, time consuming and uncertain and may prevent us from obtaining required
+approvals for the commercialization of our product candidates.
+ 
+We have product candidates for the treatment of CMV in clinical development and hepatitis C in preclinical and clinical
+development. We must complete significant development, laboratory testing, and clinical testing on these product
+candidates before we submit marketing applications in the United States and abroad.
+ 
+The rate of completion of clinical trials depends upon many factors, including the rate of enrollment of patients. Our
+ability to enroll patients in certain clinical trials for maribavir depends on our ability to identify a sufficient number of
+patients who have undergone allogenic hematopoietic stem cell (e.g., bone marrow) transplantation. If we are unable to
+accrue sufficient clinical patients during the appropriate period, we may need to delay our clinical trials and incur
+significant additional costs. In addition, the FDA or Institutional Review Boards may require us to delay, restrict, or
+discontinue our clinical trials on various grounds, including a finding that the subjects or patients are being exposed to an
+unacceptable health risk. Moreover, we may be unable to submit a NDA to the FDA for our product candidates within the
+timeframe we currently expect. Once an NDA is submitted, an NDA must be approved by the FDA before we can
+commercialize the product described in the application. The cost of human clinical trials varies dramatically based on a
+number of factors, including:
+ 
+ 
+•
+ 
+the order and timing of clinical indications pursued;
+ 
+ 
+•
+ 
+the extent of development and financial support from corporate collaborators;
+ 
+ 
+•
+ 
+the number of patients required for enrollment;
+ 
+ 
+•
+ 
+the difficulty of obtaining clinical supplies of the product candidate; and
+ 
+ 
+•
+ 
+the difficulty in obtaining sufficient patient populations and clinicians.
+ 
+ 
+All statutes and regulations governing the conduct of clinical trials are subject to change in the future, which could affect
+the cost of our clinical trials. Any unanticipated costs or delays in our clinical studies could delay the commercialization of
+the product and harm our ability to achieve profitability.
+ 
+Even if we obtain positive preclinical or clinical trial results in initial studies, future clinical trial results may not be
+similarly positive. As a result, ongoing and contemplated clinical testing, if permitted by governmental authorities, may
+not demonstrate that a product candidate is safe and effective in the patient population and for the disease indications for
+which we believe it will be commercially advantageous to market the product. The failure of our clinical trials to
+demonstrate the safety and efficacy of our desired indications could delay the commercialization of the product and harm
+our ability to raise capital and achieve profitability and be able to service our debt requirements.
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (28 of 187) [4/19/2004 4:38:56 PM]
+
+20
+Table of Contents
+If we fail to comply with regulatory requirements, or if we experience unanticipated problems with our approved
+products, our products could be subject to restrictions or withdrawal from the market.
+ 
+Any product for which we obtain marketing approval from the FDA, along with the manufacturing processes,
+post-approval clinical data collection and promotional activities for such product, will be subject to continual review and
+periodic inspection by the FDA and other regulatory bodies. After approval of a product, we will have significant ongoing
+regulatory compliance obligations. Later discovery of previously unknown problems with our products or manufacturing
+processes, or failure to comply with regulatory requirements, may result in penalties or other actions, including:
+ 
+ 
+•
+ 
+warning letters;
+ 
+ 
+•
+ 
+fines;
+ 
+ 
+•
+ 
+product recalls;
+ 
+ 
+•
+ 
+withdrawal of regulatory approval;
+ 
+ 
+•
+ 
+operating restrictions, including restrictions on such products or manufacturing processes;
+ 
+ 
+•
+ 
+disgorgement of profits;
+ 
+ 
+•
+ 
+injunctions; and
+ 
+ 
+•
+ 
+criminal prosecution.
+ 
+We depend on patents and proprietary rights, which may offer only limited protection against potential
+infringement and if we are unable to protect our patents and proprietary rights, we may lose the right to develop,
+manufacture, market or sell products and lose sources of revenue.
+ 
+The pharmaceutical industry places considerable importance on obtaining patent and trade secret protection for new
+technologies, products and processes. Our success depends, in part, on our ability to develop and maintain a strong patent
+position for our products and technologies both in the United States and in other countries. Litigation or other legal
+proceedings may be necessary to defend against claims of infringement, to enforce our patents, or to protect our trade
+secrets, and could result in substantial cost to us and diversion of our efforts. We intend to file applications as appropriate
+for patents describing the composition of matter of our drug candidates, the proprietary processes for producing such
+compositions, and the uses of our drug candidates. We own twelve issued United States patents, nine non-United States
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (29 of 187) [4/19/2004 4:38:56 PM]
+
+patents and have twenty-five pending United States patent applications. We also have filed international, regional and
+non-United States national patent applications in order to pursue patent protection in major foreign countries.
+ 
+We also rely on trade secrets, know-how and continuing technological advancements to protect our proprietary
+technology. We have entered into confidentiality agreements with our employees, consultants, advisors and collaborators.
+However, these parties may not honor these agreements and we may not be able to successfully protect our rights to
+unpatented trade secrets and know-how. Others may independently develop substantially equivalent proprietary
+information and techniques or otherwise gain access to our trade secrets and know-how.
+ 
+Many of our scientific and management personnel were previously employed by competing companies. As a result, such
+companies may allege trade secret violations and similar claims against us.
+ 
+To facilitate development of our proprietary technology base, we may need to obtain licenses to patents or other
+proprietary rights from other parties. If we are unable to obtain such licenses, our product development efforts may be
+delayed. We may collaborate with universities and governmental research organizations which, as a result, may acquire
+certain rights to any inventions or technical information derived from such collaboration.
+ 
+21
+Table of Contents
+We may incur substantial costs in asserting any patent rights and in defending suits against us related to intellectual
+property rights, even if we are ultimately successful. If we are unsuccessful in defending a claim that we have infringed or
+misappropriated the intellectual property of a third party, we could be required to pay substantial damages, stop using the
+disputed technology, develop new non-infringing technologies, or obtain one or more licenses from third parties. If we or
+our licensors assert our patents, a court may determine that our patents or our licensors’ patents are invalid or
+unenforceable, or that the defendant’s activity is not covered by the scope of our patents or our licensors’ patents. The
+United States Patent and Trademark Office or a private party could institute an interference proceeding relating to our
+patents or patent applications. An opposition or revocation proceeding could be instituted in the patent offices of foreign
+jurisdictions. An adverse decision in any such proceeding could result in the loss of our rights to a patent or invention.
+ 
+We may not receive third party reimbursement for any of our future products, which would cause us to lose
+anticipated revenues and delay achievement of profitability.
+ 
+Even if we receive regulatory approval to sell any of our product candidates, our future revenues, profitability and access
+to capital will be determined in part by the price at which we and our distribution partners can sell such approved products.
+There are continuing efforts by governmental and private third-party payors to contain or reduce the costs of health care
+through various means. We expect a number of federal, state and foreign proposals to control the cost of drugs through
+governmental regulation. We are unsure of the form that any health care reform legislation may take or what actions
+federal, state, foreign, and private payors may take in response to the proposed reforms. Therefore, we cannot predict the
+effect of any implemented reform on our business.
+ 
+Our ability to commercialize our product candidates successfully will depend, in part, on the extent to which
+reimbursement for the cost of such products and related treatments will be available from government health
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (30 of 187) [4/19/2004 4:38:56 PM]
+
+administration authorities, such as Medicare and Medicaid in the United States, private health insurers and other
+organizations. Significant uncertainty exists as to the reimbursement status of newly approved health care products,
+particularly for indications for which there is no current effective treatment or for which medical care typically is not
+sought. Adequate third-party coverage may not be available to enable us to maintain price levels sufficient to realize an
+appropriate return on our investment in product development. If adequate coverage and reimbursement levels are not
+provided by government and third-party payors for use of our products, our products may fail to achieve market
+acceptance and we could lose anticipated revenues and experience delayed achievement of profitability and be unable to
+service our debt requirements.
+ 
+We depend on key personnel and may not be able to retain these employees or recruit additional qualified
+personnel, which would harm our ability to compete.
+ 
+We are highly dependent upon qualified scientific, technical, and managerial personnel, including our president and CEO,
+Michel de Rosen, and our vice president and chief financial officer, Vincent J. Milano. We are currently seeking to fill
+certain key positions, including a person to lead our development and regulatory efforts. Our anticipated growth and
+expansion into new areas and activities will require additional expertise and the addition of new qualified personnel. There
+is intense competition for qualified personnel in the pharmaceutical field. Therefore, we may not be able to attract and
+retain the qualified personnel necessary for the development of our business. Furthermore, we have not entered into
+non-competition agreements with our key employees. The loss of the services of existing personnel, as well as the failure
+to recruit additional key scientific, technical and managerial personnel in a timely manner, would harm our development
+programs, and our ability to manage day-to-day operations, attract collaboration partners, attract and retain other
+employees, and generate revenues. We do not maintain key man life insurance on any of our employees.
+ 
+We may be subject to product liability claims, which can be expensive, difficult to defend and may result in large
+judgments or settlements against us.
+ 
+The administration of drugs to humans, whether in clinical trials or after marketing clearance is obtained, can result in
+product liability claims. Product liability claims can be expensive, difficult to defend and may result in large judgments or
+settlements against us. In addition, third party collaborators and licensees and may not
+ 
+22
+Table of Contents
+protect us from product liability claims. We currently only maintain product liability insurance for human clinical trials per
+claim and in the aggregate amount of $6 million. We may not be able to obtain or maintain adequate protection against
+potential liabilities arising from product sales. If we are unable to obtain insurance at acceptable cost or otherwise protect
+against potential product liability claims, we will be exposed to product liability claims. A successful product liability
+claim in excess of our insurance coverage could harm our financial condition, results of operations and prevent or interfere
+with our product commercialization efforts. In addition, any successful claim may prevent us from obtaining adequate
+product liability insurance in the future on commercially desirable terms. Even if a claim is not successful, defending such
+a claim may be time-consuming and expensive.
+ 
+We have limited sales and marketing experience and if we are unable to develop our own sales and marketing
+capability we may be unsuccessful in commercializing our products.
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (31 of 187) [4/19/2004 4:38:56 PM]
+
+ 
+Under our agreement with GlaxoSmithKline, we have the exclusive right to market and sell maribavir throughout the
+world, other than Japan. Under our agreement with Wyeth, we have the right to co-promote hepatitis C products arising
+from our collaboration in the United States and Canada. If Schering Corporation exercises its option to further develop and
+commercialize intranasal pleconaril, Schering will be solely responsible for the marketing, promotion and sale of
+intranasal pleconaril following its approval. We intend to pursue aggressively in-licensing or other means of acquiring
+products in a late stage of clinical development, or that are currently on the market but are under-promoted or not currently
+promoted.
+ 
+We currently do not have a marketing or sales staff. If we are successful in acquiring the FDA’s approval of any product
+candidate, including any product that we may acquire as a result of our business development efforts, we will need to build
+a commercial capability. The development of a marketing and sales capability will require significant expenditures,
+management resources and time. We may be unable to build such a sales force, the cost of establishing such a sales force
+may exceed any product revenues, or our marketing and sales efforts may be unsuccessful. We may not be able to find a
+suitable sales and marketing partner for our products. If we are unable to successfully establish a sales and marketing
+capability in a timely manner or find suitable sales and marketing partners, our business and results of operations will be
+harmed. Even if we are able to develop a sales force or find a suitable marketing partner, we may not successfully
+penetrate the markets for any of our proposed products.
+ 
+We currently depend, and will in the future depend, on third parties to manufacture our products and product
+candidates. If these manufacturers fail to meet our requirements and the requirements of regulatory authorities,
+our business, financial condition and results of operations will be harmed.
+ 
+We do not have the internal capability to manufacture commercial quantities of pharmaceutical products following the
+FDA’s cGMP. In order to continue to develop products, apply for regulatory approvals and commercialize our products,
+we will need to contract for or otherwise arrange for the necessary manufacturing capabilities.
+ 
+There are a limited number of manufacturers that operate under the FDA’s cGMP capable of manufacturing our products.
+If we are unable to enter into supply and processing contracts with any of these manufacturers or processors, there may be
+additional costs and delay in the development and commercialization of our products. Even if we are able to enter into
+supply and processing contracts with any of these manufacturers or processors, but such manufacturers or processors are
+unable to satisfy our requirements, there may be additional cost and delay in the development or commercialization of our
+products. If we are required to find an additional or alternative source of supply, there may be additional cost and delay in
+the development or commercialization of our products. Additionally, the FDA inspects all commercial manufacturing
+facilities before approving an NDA for a drug manufactured at those sites. If any of our manufacturers or processors fails
+to pass this the FDA inspection, the approval and eventual commercialization of our products may be delayed.
+ 
+ 
+23
+Table of Contents
+If our product manufacturers fail to comply with regulatory requirements, our product commercialization could be
+delayed or subject to restrictions.
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (32 of 187) [4/19/2004 4:38:56 PM]
+
+Any contract manufacturers that we use must adhere to the FDA’s regulations on cGMP, which are enforced by the FDA
+through its facilities inspection program. These facilities must pass a plant inspection before the FDA will issue an
+approval of the product. The manufacture of product at these facilities will be subject to strict quality control, testing and
+recordkeeping requirements. Moreover, while we may choose to manufacture products in the future, we have no
+experience in the manufacture of pharmaceutical products for clinical trials or commercial purposes. If we decide to
+manufacture products, we would be subject to the regulatory requirements described above. In addition, we would require
+substantial additional capital and would be subject to delays or difficulties encountered in manufacturing pharmaceutical
+products. No matter who manufactures the product, we will be subject to continuing obligations regarding the submission
+of safety reports and other post-market information.
+ 
+If we encounter delays or difficulties with contract manufacturers, packagers or distributors, market introduction and
+subsequent sales of our products could be delayed. If we change the source or location of supply or modify the
+manufacturing process, regulatory authorities will require us to demonstrate that the product produced by the new source
+or from the modified process is equivalent to the product used in any clinical trials that were conducted. If we are unable to
+demonstrate this equivalence, we will be unable to manufacture products from the new source or location of supply, or use
+the modified process, we may incur substantial expenses in order to ensure equivalence, and it may harm our ability to
+generate revenues.
+ 
+If we, or our manufacturers, are unable to obtain raw and intermediate materials needed to manufacture our
+products in sufficient amounts or on acceptable terms, we will incur significant costs and sales of our products
+would be delayed or reduced.
+ 
+We, or our manufacturers with whom we contract, may not be able to maintain adequate relationships with current or
+future suppliers of raw or intermediate materials for use in manufacturing our products or product candidates. If our
+current manufacturing sources and suppliers are unable or unwilling to make these materials available to us, or our
+manufacturers, in required quantities or on acceptable terms, we would likely incur significant costs and delays to qualify
+alternative manufacturing sources and suppliers. If we are unable to identify and contract with alternative manufacturers
+when needed, sales of our products would be delayed or reduced and will result in significant additional costs.
+ 
+We use hazardous materials in our business and any claims relating to improper handling, storage or disposal of
+these materials could be time consuming and costly.
+ 
+Prior to our restructuring in January 2004, we used, and during the transition period following that restructuring we may
+continue to use, radioactive and other materials that could be hazardous to human health, safety or the environment. In
+connection with our restructuring in January 2004, we are decommissioning our discovery laboratories, which requires the
+disposal of many of these materials. We are subject to stringent federal, state and local laws, rules, regulations and policies
+governing the use, generation, manufacture, storage, air emission, effluent discharge, handling and disposal of certain
+materials and wastes. We store these materials and various wastes resulting from their use at our facility pending ultimate
+use and disposal. Although we believe that our safety procedures for handling and disposing of such materials comply with
+federal, state and local laws, rules, regulations and policies, the risk of accidental injury or contamination from these
+materials cannot be entirely eliminated. We may be required to incur significant costs to comply with environmental laws,
+rules, regulations and policies. Additionally, if an accident occurs, we could be held liable for any resulting damages, and
+any such liability could exceed our resources. We do not maintain a separate insurance policy for these types of risks and
+we do not have reserves set aside for environmental claims. Any future environmental claims could harm our financial
+conditions, results of operations and prevent or interfere with our product commercialization efforts. In addition,
+compliance with future environmental laws, rules, regulations and policies could lead to additional costs and expenses.
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (33 of 187) [4/19/2004 4:38:56 PM]
+
+24
+Table of Contents
+The rights that have been and may in the future be granted to holders of our common or preferred stock may
+adversely affect the rights of other stockholders and may discourage a takeover.
+ 
+Our board of directors has the authority to issue up to 4,800,000 additional shares of preferred stock and to determine the
+price, privileges and other terms of such shares. Our board of directors may exercise this authority without the approval of,
+or notice to, our stockholders. Accordingly, the rights of the holders of our common stock may be adversely affected by
+the rights of the holders of any preferred stock that may be issued in the future. In addition, the issuance of preferred stock
+may make it more difficult for a third party to acquire a majority of our outstanding voting stock in order to effect a change
+in control or replace our current management. We are also subject to the anti-takeover provisions of Section 203 of the
+Delaware General Corporation Law. The application of Section 203 could also delay or prevent a third party or a
+significant stockholder of ours from acquiring control of us or replacing our current management. In general, Section 203
+prohibits a publicly held Delaware corporation from engaging in a business combination with an interested stockholder for
+a period of three years following the date the person became an interested stockholder, unless the business combination or
+the transaction in which the person became an interested stockholder is approved in a prescribed manner. Generally, a
+business combination includes a merger, asset or stock sale, or other transaction resulting in a financial benefit to the
+interested stockholder. Under Delaware law, an interested stockholder is a person who, together with affiliates and
+associates, owns 15% or more of a corporation’s voting stock.
+ 
+In September 1998, our board of directors adopted a plan that grants each holder of our common stock the right to
+purchase shares of our series A junior participating preferred stock. This plan is designed to help insure that all our
+stockholders receive fair value for their shares of common stock in the event of a proposed takeover of us, and to guard
+against the use of partial tender offers or other coercive tactics to gain control of us without offering fair value to the
+holders of our common stock. In addition, our charter and bylaws contain certain provisions that could discourage a hostile
+takeover, such as a staggered board of directors and significant notice provisions for nominations of directors and
+proposals. The plan and our charter and bylaws may make it more difficult for a third party to acquire a majority of our
+outstanding voting stock in order to effect a change in control or replace our current management.
+ 
+Our stock price could continue to be volatile.
+ 
+Our stock price, like the market price of the stock of other development-stage pharmaceutical companies, has been
+volatile. For example, during 2003 the market price for our common stock traded between $1.42 and $4.75 per share. The
+following factors, among others, could have a significant impact on the market for our common stock:
+ 
+ 
+•
+ results of preclinical studies and clinical trials with respect to our product candidates in development or those of
+our competitors;
+ 
+ 
+•
+ 
+developments with our collaborators;
+ 
+ 
+•
+ 
+announcements of technological innovations or new products by our competitors;
+ 
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (34 of 187) [4/19/2004 4:38:56 PM]
+
+ 
+•
+ 
+litigation or public concern as to the safety or efficacy of our products or our competitors’ products;
+ 
+ 
+•
+ 
+the outcome of our currently ongoing class action securities litigation;
+ 
+ 
+•
+ 
+developments in patent or other proprietary rights of ours or our competitors (including related litigation);
+ 
+ 
+•
+ 
+any other future announcements concerning us or our competitors;
+ 
+ 
+•
+ 
+any announcement regarding our acquisition of product candidates or entities;
+ 
+ 
+•
+ 
+future announcements concerning our industry;
+ 
+ 
+•
+ 
+governmental regulation;
+ 
+ 
+•
+ 
+actions or decisions by the SEC, the FDA or other regulatory agencies;
+ 
+25
+Table of Contents
+ 
+•
+ 
+changes or announcements of changes in reimbursement policies;
+ 
+ 
+•
+ 
+period to period fluctuations in our operating results;
+ 
+ 
+•
+ 
+our cash balances;
+ 
+ 
+•
+ 
+changes in our capital structure;
+ 
+ 
+•
+ 
+changes in estimates or our performance by securities analysts; and
+ 
+ 
+•
+ 
+general market conditions.
+ 
+Future sales of our common stock in the public market could adversely affect our stock price.
+ 
+We cannot predict the effect, if any, that future sales of our common stock or the availability for future sale of shares of
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (35 of 187) [4/19/2004 4:38:56 PM]
+
+our common stock or securities convertible into or exercisable for our common stock will have on the market price of our
+common stock prevailing from time to time. For example, in connection with the purchase of shares of our common stock
+by Aventis Pharmaceuticals Inc., we filed a registration statement on Form S-3 with the SEC to register 3.0 million shares
+of our common stock which may be resold by Aventis from time to time. Additionally, the registration statement on Form
+S-3 filed on July 3, 2001, allows us to sell up to an additional $212.0 million of securities in a “universal shelf” offering.
+The registration statement provides us with the flexibility to determine the type of security we choose to sell, including
+common stock, preferred stock, warrants and debt securities, as well as the ability to time such sales when market
+conditions are favorable. The registration statement became effective on October 19, 2001. In order for us to issue
+securities registered on this registration statement we must either have an aggregate market value of the voting and
+non-voting common equity excluding shares held by our affiliates of $75 million or more as of the date of our most
+recently filed annual report on Form 10-K, or we must file a post effective amendment to the registration statement on
+Form S-2 or S-1.
+ 
+As of February 28, 2004, we had outstanding options to purchase 3,740,531 shares of our common stock at a weighted
+average exercise price of $10.75 per share (1,611,305 of which have not yet vested) issued to employees, directors and
+consultants pursuant to our 1995 Stock Option and Restricted Share Plan, and outstanding options to purchase 355,800
+shares of our common stock at a weighted average exercise price of $1.34 per share (223,509 of which have not yet
+vested) to non-executive employees pursuant to our 2001 Stock Option Plan. In order to attract and retain key personnel,
+we may issue additional securities, including stock options, in connection with our employee benefit plans, or may lower
+the price of existing stock options. Sale, or the availability for sale, of substantial amounts of common stock by our
+existing stockholders pursuant to an effective registration statement or under Rule 144, through the exercise of registration
+rights or the issuance of shares of common stock upon the exercise of stock options or warrants, or the conversion of our
+preferred stock, or the perception that such sales or issuances could occur, could adversely affect the prevailing market
+prices for our common stock.
+ 
+As of December 31, 2003, we also had outstanding warrants exercisable for 595,000 shares of our common stock with an
+exercise price of $9.53 per share.
+ 
+If we are unable to comply with Nasdaq’s continued listing requirements, our common stock could be delisted from
+The Nasdaq National Market.
+ 
+Our common stock trades on The Nasdaq National Market, which has certain compliance requirements for continued
+listing of common stock, including a series of financial tests relating to shareholder equity, public float, number of market
+makers and shareholders, and maintaining a minimum bid price per share for our common stock. The result of delisting
+from The Nasdaq National Market could be a reduction in the liquidity of any investment in our common stock and a
+material adverse effect on the price of our common stock. Delisting
+ 
+26
+Table of Contents
+could reduce the ability of holders of our common stock to purchase or sell shares as quickly and as inexpensively as they
+could have done in the past. This lack of liquidity would make it more difficult for us to raise capital in the future.
+ 
+As of December 31, 2003 our stockholders’ equity was below $10 million. If our stockholders’ equity remains below $10
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (36 of 187) [4/19/2004 4:38:56 PM]
+
+million, then to maintain our Nasdaq listing we will be required to maintain a minimum bid price of $1.00 per share and a
+$50 million market value of our listed securities. If we fail to meet this standard for thirty consecutive days, Nasdaq would
+send us a “deficiency notice” informing us that we would be delisted after ninety days unless we meet this standard for at
+least ten consecutive trading days during such ninety day period. If we were unable to regain compliance for The Nasdaq
+National Market, we would have the option, subject to Nasdaq approval, of transferring to The Nasdaq SmallCap Market,
+where we would be permitted additional time to remedy a bid price deficiency, while remaining eligible for The Nasdaq
+National Market reinstatement.
+ 
+If our stock is delisted from The Nasdaq National Market and our stock price declines significantly, then our stock
+could become subject to penny stock rules, which may make it more difficult for you to sell your shares.
+ 
+The SEC has adopted regulations which define a “penny stock” to be any equity security that has a market price of less
+than $5.00 per share or with an exercise price of less than $5.00 per share, subject to certain exceptions described below.
+For any transaction involving a penny stock, unless exempt, these rules require delivery, prior to any transaction in a penny
+stock, of a disclosure schedule relating to the penny stock market. Disclosure is also required to be made about current
+quotations for the securities and about commissions payable to both the broker-dealer and the registered representative.
+Finally, broker-dealers must send monthly statements to purchasers of penny stocks disclosing recent price information for
+the penny stock held in the account and information on the limited market in penny stocks. The foregoing penny stock
+restrictions will not apply to our shares of common stock if: (1) they continue to be listed on The Nasdaq National Market;
+(2) certain price and simple average of the daily volume information is publicly available about our shares on a current and
+continuing basis; and (3) we meet certain minimum net tangible assets or average revenue criteria. Our common stock may
+not continue to qualify for an exemption from the penny stock restrictions. If our shares of common stock were subject to
+the rules on penny stocks, the liquidity of our common stock would be severely harmed.
+ 
+ 
+ITEM 2.
+ 
+PROPERTIES
+ 
+We lease an aggregate of 119,000 square feet in two facilities located in Exton, Pennsylvania for our corporate and
+development activities under operating leases expiring in 2008 and 2017, respectively. The lease that expires in 2008 has
+two 5-year renewal options. Following our restructuring in January 2004, we have reduced our space requirements. We are
+currently seeking to sublease all unused space. We cannot be certain that we will be able to sublease our unused space on
+favorable terms or at all.
+ 
+ 
+ITEM 3.
+ 
+LEGAL PROCEEDINGS
+ 
+In March and May 2002, complains were filed in the United States District Court for the Eastern District of Pennsylvania
+against us seeking an unspecified amount of damages on behalf of an alleged class of persons who purchased shares of our
+common stock at various times between July 13, 1999 and March 19, 2002. In July 2002, the complaints were
+consolidated into a single action. The consolidated complaint names us, as well as certain of our directors and officers, as
+defendants. The consolidated complaint alleges that we and/or such directors and officers violated federal securities laws
+by misrepresenting and failing to disclose certain information regarding Picovir ® (pleconaril). In August 2002, we filed a
+motion to dismiss the consolidated complaint. In April 2003, the court granted in part and denied in part the Company’s
+motion to dismiss the consolidated complaint. In December 2003, we filed a motion for partial summary judgment of this
+action and a memorandum opposing the
+ 
+27
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (37 of 187) [4/19/2004 4:38:56 PM]
+
+Table of Contents
+certification of the plaintiff’s class action status. In March 2004, we entered into an agreement in principle with plaintiff’s
+counsel to settle this litigation. The proposed settlement will be paid from our insurance coverage and will not result in the
+payment of any funds by us. However, the proposed settlement is subject to the approval of the court. If the proposed
+settlement is not approved by the court, then the range of possible resolutions of these proceedings could include
+judgments against us or our directors or offices or settlements that could require substantial payments by us, which could
+have a material adverse impact on our financial position, results of operation and cash flows. These proceedings might
+require substantial attention of our management team and therefore divert time and attention from our business and
+operations.
+ 
+ 
+ITEM 4.
+ 
+SUBMISSION OF MATTERS TO A VOTE OF SECURITY HOLDERS
+ 
+None.
+ 
+ 
+28
+Table of Contents
+ 
+PART II
+ 
+ 
+ITEM 5.
+ MARKET FOR THE REGISTRANT’S COMMON EQUITY AND RELATED
+STOCKHOLDER MATTERS
+ 
+Market Information
+ 
+Our common stock is traded on the National Market segment of The Nasdaq Stock Market under the symbol “VPHM.”
+We commenced trading on The Nasdaq Stock Market on November 19, 1996. The following table sets forth the high and
+low sale prices as quoted on The Nasdaq Stock Market for each quarter of 2002 and 2003 and through February 15, 2004.
+ 
+ 
+    
+High
+  
+Low
+Year ended December 31, 2002
+  
+  
+  
+  
+First Quarter
+  
+$23.03  
+$4.88
+Second Quarter
+  
+$ 5.17  
+$1.25
+Third Quarter
+  
+$ 1.75  
+$0.88
+Fourth Quarter
+  
+$ 1.90  
+$0.86
+Year ended December 31, 2003
+  
+  
+  
+  
+First Quarter
+  
+$ 2.70  
+$1.42
+VIROPHARMA INC (Form: 10-K, Received: 03/19/2004 15:27:46) 
+http://www.irconnect.com/mc/secfilings.mc?cmd=disp&id=2843148&type=HTML (38 of 187) [4/19/2004 4:38:56 PM]
+
+Second Quarter
+  
+$ 4.75  
+$1.59
+Third Quarter
+  
+$ 3.35  
+$1.95
+Fourth Quarter
+  
+$ 3.40  
+$2.47
+First Quarter 2004 (through February 15, 2004).
+  
+$ 3.74  
+$2.63
+ 
+Holders and Dividends
+ 
+There were approximately 738 record holders of our common stock as of March 1, 2004. We have never declared or paid
+any cash dividends on our common stock. We have declared and paid dividends in the past on our previously outstanding
+series A convertible participating preferred stock. As of March 1, 2004, we had no shares of preferred stock outstanding.
+Any future determination to pay dividends will be at the discretion of our board of directors and will be dependent on then
+existing conditions, including our financial condition, results of operations, contractual restrictions, capital requirements,
+business and other factors our board of directors deems relevant.
+ 
+Recent Sales of Unregistered Securities
+ 
+During the three months ended December 31, 2003, we issued a total of 473,054 shares of our common stock that were not
+registered under the Securities Act of 1933, as amended (“1933 Act”) in reliance on an exemption pursuant to Section
+3(a)(9) of the 1933 Act. These shares of common stock were issued in two separately and privately negotiated transactions
+occurring on October 2, 2003 and November 26, 2003 in exchange for an aggregate of $2,000,000 principal amount of our
+6% Convertible Subordinated Notes due March 1, 2007. No commission or other remuneration was paid to any person,
+directly or indirectly, in connection with these transactions.
+ 
+29
+Table of Contents
+ 
+ITEM 6.
+ 
+SELECTED FINANCIAL DATA
+ 
+The selected financial data presented below under the caption “

@@ -1,0 +1,22 @@
+﻿level,original_path,issue
+1,Nonper/Sheet216 (2).txt,duplicate text
+1,Nonper/Sheet256.txt,duplicate text
+1,Per/Sheet227.txt,duplicate text
+2,woa/Sheet173 (2).txt,label conflict: same text in two classes
+3,Training Data/Inter/B3/2/Sheet83 (4).txt,duplicate text in B3/2
+3,Training Data/Inter/B4/1/Sheet256.txt,duplicate text in B4/1
+3,Training Data/Inter/B4/2/Sheet367.txt,label conflict in explanation_nature: same text in two classes
+3,Training Data/Inter/B4/2/Sheet79.txt,label conflict in explanation_nature: same text in two classes
+3,Training Data/Intra/A1/1/Sheet256.txt,duplicate text in A1/1
+3,Training Data/Intra/A1/3/Sheet307.txt,label conflict in effect_nature: same text in two classes
+3,Training Data/Intra/A2/1/Sheet256.txt,duplicate text in A2/1
+3,Training Data/Intra/A4/2/Sheet56.txt,label conflict in effect_expression: same text in two classes
+3,Training Data/Intra/B3/2/Sheet355 (4).txt,label conflict in antecedent_expression: same text in two classes
+3,Training Data/Intra/B4/1/Sheet42 (2).txt,duplicate text in B4/1
+3,Training Data/Intra/B4/1/Sheet43 (2).txt,duplicate text in B4/1
+3,Training Data/Intra/B4/2/Sheet17.txt,label conflict in explanation_nature: same text in two classes
+3,Training Data/Intra/B4/2/Sheet197 (2).txt,label conflict in explanation_nature: same text in two classes
+3,Training Data/Intra/B4/2/Sheet304 (2).txt,label conflict in explanation_nature: same text in two classes
+3,Training Data/Intra/B5/1/Sheet51 (2).txt,duplicate text in B5/1
+3,Training Data/Intra/B5/2/Sheet211 (2).txt,label conflict in locus_of_causality: same text in two classes
+3,Training Data/Intra/B5/2/Sheet44.txt,label conflict in locus_of_causality: same text in two classes
