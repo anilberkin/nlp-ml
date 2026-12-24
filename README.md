@@ -43,9 +43,9 @@ The button opens the classifiers in **Google Colab**, a free Google service that
 1. **Open it.** Click the *Open in Colab* button above and sign in with your Google account.
 2. **Run it.** In the menu, click *Runtime → Run all*. If Colab warns that the notebook is not from Google, click *Run anyway*. Installing takes about 2 minutes.
 3. **Type statements.** Under *Type statements*, type or paste a statement, click *➕ Add a statement* for more, then *Classify*. For each statement you see every question the classifiers answer, their answer, and a coloured bar showing how sure they are. *Download as Excel* saves the results.
-4. **Classify a file.** Under *Classify a whole file*, click *Choose files* and pick an Excel (`.xlsx`) or CSV file with one statement per row in a column called `text`. Other columns (company, year, ...) are kept. Your browser downloads the file with the codes added.
+4. **Classify a file.** Under *Classify a whole file*, choose *my own file (upload)* in the box, click *Choose files* and pick an Excel (`.xlsx`) or CSV file with one statement per row in a column called `text`. Other columns (company, year, ...) are kept. Your browser downloads the file with the codes added.
 
-**Just trying it out?** Tick *USE_EXAMPLE_FILE* in step 4 to use [`examples/my_statements.xlsx`](examples/my_statements.xlsx): ten real MD&A sentences that were not used to train the classifiers.
+**Just trying it out?** Choose *the example file* in step 4 to use [`examples/my_statements.xlsx`](examples/my_statements.xlsx): ten real MD&A sentences that were not used to train the classifiers.
 
 **Your data:** the uploaded file is processed on Google's servers. Statements from public annual reports are normally no problem; don't upload material your institution keeps off Google services.
 
