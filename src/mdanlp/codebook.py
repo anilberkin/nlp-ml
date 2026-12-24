@@ -69,7 +69,7 @@ DIMENSIONS: dict[str, Dimension] = {
     ]
 }
 
-# Level-3 training folders (Berkin et al. 2022): folder name -> (slug, folder class -> label).
+# Level-3 training folders (Berkin et al. 2023): folder name -> (slug, folder class -> label).
 # The folder name is the last digit of the codebook code (A4 = A04, B5 = B15).
 TRAINING_FOLDERS: dict[str, tuple[str, dict[str, str]]] = {
     "A1": ("effect_nature", {"1": "revenue", "2": "expenses", "3": "income_earnings_profit"}),
@@ -82,7 +82,7 @@ TRAINING_FOLDERS: dict[str, tuple[str, dict[str, str]]] = {
     "B5": ("locus_of_causality", {"1": "internal", "2": "external"}),
 }
 
-# Paper (Berkin et al. 2022, Tables 2 and 6) label -> slug.
+# Paper (Berkin et al. 2023, Tables 2 and 6) label -> slug.
 PAPER_TARGETS: dict[str, str] = {
     "A1": "effect_nature",
     "A2": "effect_valence",

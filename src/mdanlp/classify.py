@@ -1,4 +1,4 @@
-"""Paper-mode classification (Berkin, Aerts & Van Caneghem 2022, section 3).
+"""Paper-mode classification (Berkin, Aerts & Van Caneghem 2023, section 3).
 
 TF-IDF (uni- and bigrams) -> optional SMOTE -> one of five classifiers, tuned with
 GridSearchCV (10-fold) on an 85/15 train-test split. Grids follow the paper's footnotes 12-19.
@@ -100,6 +100,10 @@ def run_task(texts: list[str], labels: list[str], models: list[str] | None = Non
     labels = [str(lab) for lab in labels]
     if len(set(labels)) < 2:
         raise ValueError("need at least two classes to classify")
+    few = sorted(c for c, n in Counter(labels).items() if n < 2)
+    if few:
+        raise ValueError(f"classes with fewer than 2 examples cannot be split or cross-validated:"
+                         f" {few}")
     docs = _tokenize_all(list(texts)) if preprocess else list(texts)
     x_train, x_test, y_train, y_test = train_test_split(
         docs, labels, test_size=TEST_SIZE, random_state=SPLIT_SEED, stratify=labels)

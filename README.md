@@ -34,6 +34,8 @@ pip install -e .
 python -m spacy download en_core_web_sm
 ```
 
+Install from the cloned folder as shown: the data lives in the repository, not in the Python package, so `pip install git+https://...` alone gives you the code without the data. To use a copy of the data stored elsewhere, set `MDANLP_DATA_DIR` to its `data/` folder.
+
 Then try:
 
 ```bash
@@ -53,9 +55,9 @@ Each command writes its results to `outputs/<command>-<date-time>/`. Run `mdanlp
 | What | Where | Size |
 |---|---|---|
 | MD&A texts, 2003 | `data/raw/mda_sections/<country>/<industry>/*.txt` | 180 files (AU 40, CA 35, UK 54, US 51) |
-| Coded statements, readable | `data/processed/attribution_statements.xlsx` / `.csv` | 5,400 rows, 173 companies |
+| Coded statements, readable | `data/processed/attribution_statements.xlsx` / `.csv` | 5,400 rows, 172 companies |
 | Codebook | `data/processed/codebook.csv` (and a sheet in the Excel file) | 11 dimensions, 32 codes |
-| Companies and their texts | `data/processed/companies.csv` | 173 companies, 156 linked to a text |
+| Companies and their texts | `data/processed/companies.csv` | 174 rows (172 companies), 157 linked to a text |
 | Level 1 training set | `data/training/training_level1_performance.csv` | 1,261 statements |
 | Level 2 training set | `data/training/training_level2_attribution.csv` | 1,205 statements |
 | Level 3 training set | `data/training/training_level3_characteristics.csv` | 4,681 statements (2,587 intra / 2,094 inter) |

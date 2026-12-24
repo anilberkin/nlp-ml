@@ -50,9 +50,10 @@ def load_raw_statements(path: Path = RAW_STATEMENTS) -> pd.DataFrame:
             df[col] = df[col].astype("string").str.strip().replace("", pd.NA)
     # Rows without a company code are notes in the coding file (e.g. "... Deleted"), not statements.
     df = df[df["company_code"].notna()].reset_index(drop=True)
-    # The effect text is written only on the first antecedent row of each effect.
+    # The effect text is written on one antecedent row of each effect (usually the first):
+    # copy it to every row of that effect.
     df["effect_text"] = df.groupby(["company_code", "effect_id"], dropna=False)[
-        "effect_text"].ffill()
+        "effect_text"].transform(lambda s: s.ffill().bfill())
     order = ["company_nr", "company", "company_code", "country_code", "industry_code",
              "effect_id", "antecedent_id", *DIMENSIONS, "n_antecedents", "report_section_code",
              "effect_text", "antecedent_text", "sentence_text",

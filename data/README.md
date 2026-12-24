@@ -12,7 +12,7 @@ One row is **one explained effect (A) linked to one antecedent or explanation (B
 
 | Column | Meaning |
 |---|---|
-| `statement_id` | `<company_code>-<effect_id>-<antecedent_id>`, e.g. `UKB1-A1-B1-2` |
+| `statement_id` | `<company_code>-<effect_id>-<antecedent_id>`, e.g. `UKB1-A1-B1-2`. Not fully unique: 3 ids occur twice (see *Data issues*); 5 rows have no effect id (e.g. `USFP2--B22-2`) |
 | `company`, `company_code` | company name and code (country + industry + number) |
 | `country`, `industry` | Australia / Canada / United Kingdom / United States; five industries |
 | `report_section` | where the statement appears: Review of operations, Management discussion and analysis, Managing director's report, Financial review, Chairman's review, Directors' report. Codes kept as found when unknown (SR, FAQ, CR + MDR, 0) |
@@ -44,15 +44,16 @@ One row is **one explained effect (A) linked to one antecedent or explanation (B
 ### Other files
 
 - `codebook.csv`: the table above, one row per code.
-- `companies.csv`: one row per company, with the number of statements and `corpus_doc_ids`, the MD&A text file(s) of that company. The link comes from the hand-checked `raw/company_corpus_map.csv`: 156 companies are linked, and 17 coded companies have no text in the corpus.
+- `companies.csv`: one row per company code and name (174 rows for 172 companies, because AstraZeneca and Viropharma each appear under two codes), with the number of statements and `corpus_doc_ids`, the MD&A text file(s) of that company. The link comes from the hand-checked `raw/company_corpus_map.csv`: 157 rows are linked to a text, and 17 have no text in the corpus.
 - `data_issues.csv` (also the *Data issues* sheet): known problems in the source, listed rather than changed.
 - `mda_corpus.csv`: one row per MD&A text, with cleaned text and word count.
 
 ### Known issues in the source (kept as found)
 
 - **Codes the 2010 codebook doesn't define.** The most frequent are B13 = 3 (495 rows), B14 = 3 (138), A04 = 3 (109) and A03 = 4 (27); a few others are rare, and 3 rows are all zeros. These rows are labelled `not in 2010 codebook`. They were not used in the training sets.
-- **Missing effect text.** For 334 effects (738 rows), no effect text was recorded in the coding file.
-- **Company codes.** Code `UKP3` is used for both Galen Holdings and one AstraZeneca row. Viropharma appears under two codes, `USB13` and `USB14`.
+- **Missing effect text.** The effect text is usually written on the first row of an effect, sometimes on a later one; it is copied to every row of its effect. For 279 effects (649 rows), no effect text was recorded at all.
+- **Duplicate rows.** `AUSBM3-A7-B7-1` and `USBM4-A21-B21-1/-2` each occur twice. They are kept and listed on the Data issues sheet.
+- **Company codes.** Code `UKP3` is used for both Galen Holdings and one AstraZeneca row (that row is about Ovcon, a Galen product, so it is probably a Galen row with the wrong name). Viropharma appears under two codes, `USB13` and `USB14`.
 - **Deleted company.** The coding file contains a note "Lafarge North Am. Deleted"; it isn't a statement and is not included.
 
 ## `training/` — the training sets of the paper

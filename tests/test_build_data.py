@@ -81,3 +81,19 @@ def test_company_code_inconsistencies_are_reported(tmp_path, mini_corpus):
     issues = pd.read_csv(paths["issues"], encoding="utf-8-sig")["issue"]
     assert issues.str.contains("UKP3 is used for 2 company names").any()
     assert issues.str.contains("Viropharma has 2 company codes").any()
+
+
+def test_duplicate_statement_ids_are_reported(tmp_path, mini_corpus):
+    from conftest import HEADER, _row
+
+    rows = [_row("Boral", "AUSBM3", "AUS", "A7", "B7-1", "Sales rose.", "Housing."),
+            _row("Boral", "AUSBM3", "AUS", "A7", "B7-1", "Sales rose.", "Prices.")]
+    xlsx = tmp_path / "dup.xlsx"
+    with pd.ExcelWriter(xlsx) as w:
+        pd.DataFrame(rows, columns=[h or "" for h in HEADER]).to_excel(
+            w, sheet_name="Raw Data", index=False)
+    paths = _build(tmp_path, xlsx, mini_corpus)
+    issues = pd.read_csv(paths["issues"], encoding="utf-8-sig")
+    hit = issues[issues["issue"].str.contains("appears 2 times", na=False)]
+    assert list(hit["statement_id"]) == ["AUSBM3-A7-B7-1"]
+    assert pd.api.types.is_integer_dtype(issues["value"].dropna()) or issues["value"].isna().all()

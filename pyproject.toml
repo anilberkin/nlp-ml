@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "mdanlp"
 version = "2.0.0"
-description = "Attribution and topic analysis of financial narratives (MD&A): data and code for Berkin, Aerts & Van Caneghem (2022)"
+description = "Attribution and topic analysis of financial narratives (MD&A): data and code for Berkin, Aerts & Van Caneghem (2023)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
