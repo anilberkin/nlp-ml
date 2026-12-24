@@ -1,0 +1,83 @@
+import pandas as pd
+import pytest
+
+from mdanlp import label
+from mdanlp.label import TASKS, cache_dir, get_models, label_statements, train_custom
+
+PERF = "revenue profit sales increased"
+NONPERF = "headquarters located office employees"
+
+
+def test_tasks_cover_three_levels():
+    assert TASKS["performance"] == 1 and TASKS["attribution"] == 2
+    assert len([t for t, lvl in TASKS.items() if lvl == 3]) == 8
+
+
+def test_level1_alone_gives_label_and_confidence(tiny_training):
+    out = label_statements([PERF], level="1", progress=lambda *_: None)
+    assert list(out.columns) == ["pred_performance", "pred_performance_confidence"]
+    assert out.loc[0, "pred_performance"] in {"performance", "non_performance"}
+    assert 0 <= out.loc[0, "pred_performance_confidence"] <= 1
+
+
+def test_chain_skips_rows_that_fail_a_level(tiny_training):
+    out = label_statements([PERF + " because demand", NONPERF], progress=lambda *_: None)
+    assert out.loc[1, "pred_performance"] == "non_performance"
+    later = [c for c in out.columns if c.startswith("pred_") and not c.endswith("confidence")
+             and c != "pred_performance"]
+    assert all(out.loc[1, c] == "" for c in later)
+
+
+def test_chain_with_no_performance_rows_keeps_empty_columns(tiny_training):
+    out = label_statements([NONPERF, NONPERF + " 3"], progress=lambda *_: None)
+    assert len(out.columns) == 20
+    assert (out.drop(columns=["pred_performance", "pred_performance_confidence"])
+            .filter(regex="confidence$").isna().all().all())
+
+
+def test_label_statements_blank_rows_get_empty_predictions(tiny_training):
+    out = label_statements(["", None, float("nan"), PERF], level="1", progress=lambda *_: None)
+    assert list(out["pred_performance"][:3]) == ["", "", ""]
+    assert out["pred_performance_confidence"][:3].isna().all()
+    assert out.loc[3, "pred_performance"] != ""
+
+
+def test_valence_is_merged(tiny_training):
+    texts = pd.read_csv(tiny_training / "training_level3_characteristics.csv")["text"].tolist()
+    out = label_statements(texts, level="3", targets=["effect_valence"], progress=lambda *_: None)
+    assert set(out["pred_effect_valence"]) <= {"positive", "negative_or_unchanged", ""}
+
+
+def test_models_are_cached_and_reused(tiny_training):
+    get_models(["performance"], progress=lambda *_: None)
+    assert (cache_dir() / "performance.joblib").exists()
+    said = []
+    get_models(["performance"], progress=said.append)
+    assert not any("train" in str(m).lower() for m in said)
+
+
+def test_cache_key_changes_with_training_data(tiny_training):
+    before = cache_dir()
+    with open(tiny_training / "training_level1_performance.csv", "a", encoding="utf-8") as f:
+        f.write("extra,more revenue,performance\n")
+    assert cache_dir() != before
+
+
+def test_corrupt_cache_file_is_retrained(tiny_training):
+    get_models(["performance"], progress=lambda *_: None)
+    (cache_dir() / "performance.joblib").write_bytes(b"not a model")
+    models = get_models(["performance"], progress=lambda *_: None)
+    assert "performance" in models
+
+
+def test_train_custom_rejects_singleton_class():
+    with pytest.raises(ValueError, match="fewer than 2"):
+        train_custom(["a b", "c d", "e f"], ["x", "x", "y"])
+
+
+def test_predict_on_custom_model():
+    texts = [f"sales revenue {i}" for i in range(10)] + [f"drug trial {i}" for i in range(10)]
+    model = train_custom(texts, ["a"] * 10 + ["b"] * 10)
+    out = label.predict(model, ["sales revenue grew", ""])
+    assert list(out.columns) == ["label", "confidence"]
+    assert out.loc[1, "label"] == ""

@@ -38,3 +38,51 @@ def mini_corpus(tmp_path):
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(text, encoding="utf-8")
     return tmp_path / "corpus"
+
+
+L3_LABELS = {
+    "effect_nature": ["revenue", "expenses"],
+    "effect_valence": ["positive", "negative", "unchanged"],
+    "effect_expression": ["quantitative", "qualitative"],
+    "effect_level": ["segment", "company_as_a_whole"],
+    "antecedent_direction": ["same_direction", "opposite_direction"],
+    "antecedent_expression": ["qualitative", "quantitative"],
+    "explanation_nature": ["causal", "accounting_technical"],
+    "locus_of_causality": ["internal", "external"],
+}
+
+
+def make_tiny_training(root, n=12):
+    """Three small, clearly separable training files in the bundled-data format."""
+    import pandas as pd
+
+    root.mkdir(parents=True, exist_ok=True)
+    l1 = [("performance", "revenue profit sales increased"),
+          ("non_performance", "headquarters located office employees")]
+    l2 = [("with_attribution", "because demand weather due"),
+          ("without_attribution", "percent million figure reported")]
+    for name, pairs in (("training_level1_performance.csv", l1),
+                        ("training_level2_attribution.csv", l2)):
+        pd.DataFrame([{"statement_id": f"{lab}{i}", "text": f"{words} {i}", "label": lab}
+                      for lab, words in pairs for i in range(n)]).to_csv(root / name, index=False)
+    rows = []
+    for i in range(3 * n):
+        row = {"statement_id": f"L3-{i}", "setting": "intra" if i % 2 else "inter"}
+        words = []
+        for k, (dim, labels) in enumerate(L3_LABELS.items()):
+            lab = labels[(i // (k + 1)) % len(labels)]
+            row[dim] = lab
+            words.append(f"{dim[:5]}{lab.replace('_', '')}")
+        row["text"] = " ".join(words)
+        rows.append(row)
+    cols = ["statement_id", "setting", "text", *L3_LABELS]
+    pd.DataFrame(rows)[cols].to_csv(root / "training_level3_characteristics.csv", index=False)
+    return root
+
+
+@pytest.fixture
+def tiny_training(tmp_path, monkeypatch):
+    root = make_tiny_training(tmp_path / "training")
+    monkeypatch.setenv("MDANLP_TRAINING_DIR", str(root))
+    monkeypatch.setenv("MDANLP_CACHE_DIR", str(tmp_path / "cache"))
+    return root

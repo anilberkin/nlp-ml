@@ -1,0 +1,179 @@
+"""Ready-trained classifiers: code new statements the way Berkin et al. (2023) did.
+
+One SVM per task (Level 1, Level 2 and the eight Level 3 characteristics), trained on the
+bundled training data (intra- and inter-sentential statements together) with settings chosen
+once by ``scripts/choose_label_settings.py``. Models are trained on first use and cached in
+``MDANLP_CACHE_DIR`` (default ``~/.cache/mdanlp``); the cache folder name contains the package
+and scikit-learn versions and a hash of the training files, so updates retrain automatically.
+
+    >>> from mdanlp.label import label_statements
+    >>> label_statements(["Revenue rose 12% thanks to strong demand in Asia."])
+"""
+
+from __future__ import annotations
+
+import hashlib
+import os
+from collections import Counter
+from pathlib import Path
+
+import joblib
+import numpy as np
+import pandas as pd
+import sklearn
+from imblearn.over_sampling import SMOTE
+from imblearn.pipeline import Pipeline
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.svm import SVC
+
+from mdanlp import __version__
+from mdanlp.classify import SMOTE_RATIO, SMOTE_THRESHOLD, imbalance_ratio
+from mdanlp.codebook import PAPER_MERGES, PAPER_TARGETS
+from mdanlp.io import TRAINING_FILES, load_training
+from mdanlp.paths import training_dir
+from mdanlp.preprocess import paper_tokenize_many
+
+TASKS: dict[str, int] = {"performance": 1, "attribution": 2,
+                         **{slug: 3 for slug in PAPER_TARGETS.values()}}
+LEVEL_PASS = {"performance": "performance", "attribution": "with_attribution"}
+
+DEFAULT_SETTINGS = {"C": 1, "kernel": "linear", "max_features": None, "ngram_range": (1, 2)}
+LABEL_SETTINGS: dict[str, dict] = {task: dict(DEFAULT_SETTINGS) for task in TASKS}
+EXPECTED_ACCURACY: dict[str, float | None] = {task: None for task in TASKS}
+
+
+def _silent(*_args) -> None:
+    pass
+
+
+def cache_dir() -> Path:
+    """Where trained models are kept for the current package, library and training data."""
+    base = Path(os.environ.get("MDANLP_CACHE_DIR", Path.home() / ".cache" / "mdanlp"))
+    digest = hashlib.sha256()
+    root = training_dir()
+    for name in TRAINING_FILES.values():
+        path = root / name
+        if path.exists():
+            digest.update(path.read_bytes())
+    return base / f"{__version__}-sklearn{sklearn.__version__}-{digest.hexdigest()[:12]}"
+
+
+def build_model(labels: list[str], settings: dict) -> Pipeline:
+    """TF-IDF + (SMOTE as in the paper, if binary and imbalanced) + SVM with probabilities."""
+    steps = [("tfidf", TfidfVectorizer(stop_words="english", strip_accents="unicode",
+                                       max_features=settings["max_features"],
+                                       ngram_range=tuple(settings["ngram_range"])))]
+    counts = Counter(labels)
+    if len(counts) == 2 and imbalance_ratio(labels) > SMOTE_THRESHOLD:
+        k = max(1, min(5, min(counts.values()) - 1))
+        steps.append(("smote", SMOTE(sampling_strategy=SMOTE_RATIO, k_neighbors=k,
+                                     random_state=0)))
+    steps.append(("clf", SVC(C=settings["C"], kernel=settings["kernel"], probability=True,
+                             random_state=0)))
+    return Pipeline(steps)
+
+
+def training_data(task: str) -> tuple[list[str], list[str]]:
+    """Texts and labels of one task from the bundled training data (intra + inter)."""
+    level = TASKS[task]
+    root = training_dir()
+    df = load_training(level, task if level == 3 else None, root=root)
+    labels = df["label"].replace(PAPER_MERGES.get(task, {}))
+    return df["text"].tolist(), labels.tolist()
+
+
+def _check_classes(labels: list[str]) -> None:
+    few = sorted(c for c, n in Counter(labels).items() if n < 2)
+    if len(set(labels)) < 2:
+        raise ValueError("need at least two classes to train a classifier")
+    if few:
+        raise ValueError(f"classes with fewer than 2 examples cannot be trained: {few}")
+
+
+def _fit(texts: list[str], labels: list[str], settings: dict) -> Pipeline:
+    _check_classes(labels)
+    model = build_model(labels, settings)
+    model.fit(paper_tokenize_many(texts), labels)
+    return model
+
+
+def _load(path: Path):
+    """A cached model, or None if it is missing or unreadable (it is then retrained)."""
+    if not path.exists():
+        return None
+    try:
+        return joblib.load(path)
+    except Exception:  # noqa: BLE001 - any unreadable cache file is simply rebuilt
+        return None
+
+
+def get_models(tasks: list[str], retrain: bool = False, progress=print) -> dict[str, Pipeline]:
+    """Load the cached model of each task, training (and caching) the ones that are missing."""
+    folder = cache_dir()
+    models = {}
+    for task in tasks:
+        path = folder / f"{task}.joblib"
+        cached = None if retrain else _load(path)
+        if cached is not None:
+            models[task] = cached
+            continue
+        progress(f"training the {task} classifier (first use only)...")
+        texts, labels = training_data(task)
+        models[task] = _fit(texts, labels, LABEL_SETTINGS[task])
+        folder.mkdir(parents=True, exist_ok=True)
+        joblib.dump(models[task], path)
+    return models
+
+
+def train_custom(texts, labels) -> Pipeline:
+    """Train one classifier on the user's own labelled statements (default settings, no cache)."""
+    texts = ["" if _blank(t) else str(t) for t in texts]
+    return _fit(texts, [str(lab) for lab in labels], DEFAULT_SETTINGS)
+
+
+def _blank(text) -> bool:
+    return text is None or (isinstance(text, float) and np.isnan(text)) or not str(text).strip()
+
+
+def predict(model: Pipeline, texts) -> pd.DataFrame:
+    """Label and confidence (probability of that label) per text; blank texts stay empty."""
+    texts = list(texts)
+    out = pd.DataFrame({"label": [""] * len(texts), "confidence": [np.nan] * len(texts)})
+    idx = [i for i, t in enumerate(texts) if not _blank(t)]
+    if idx:
+        proba = model.predict_proba(paper_tokenize_many([str(texts[i]) for i in idx]))
+        best = proba.argmax(axis=1)
+        out.loc[idx, "label"] = model.classes_[best]
+        out.loc[idx, "confidence"] = proba.max(axis=1).round(3)
+    return out
+
+
+def tasks_for(level: str = "all", targets: list[str] | None = None) -> list[str]:
+    """Task ids to run for a level (``"1"``, ``"2"``, ``"3"`` or ``"all"``)."""
+    if level not in {"1", "2", "3", "all"}:
+        raise ValueError(f"level must be 1, 2, 3 or all, got {level!r}")
+    wanted = [t for t, lvl in TASKS.items() if level == "all" or str(lvl) == level]
+    return [t for t in wanted if TASKS[t] < 3 or not targets or t in targets]
+
+
+def label_statements(texts, level: str = "all", targets: list[str] | None = None,
+                     retrain: bool = False, progress=print) -> pd.DataFrame:
+    """Predict the paper's codes for statements.
+
+    ``level="all"`` runs the paper's chain: Level 2 only for statements Level 1 calls
+    performance, Level 3 only for those Level 2 calls attributional. Columns: ``pred_<task>``
+    and ``pred_<task>_confidence``; statements a level skips stay empty.
+    """
+    texts = list(texts)
+    tasks = tasks_for(level, targets)
+    models = get_models(tasks, retrain=retrain, progress=progress or _silent)
+    active = pd.Series([not _blank(t) for t in texts])
+    columns = {}
+    for task in tasks:
+        current = [t if ok else None for t, ok in zip(texts, active)]
+        res = predict(models[task], current)
+        columns[f"pred_{task}"] = res["label"].tolist()
+        columns[f"pred_{task}_confidence"] = res["confidence"].tolist()
+        if level == "all" and task in LEVEL_PASS:
+            active = active & (res["label"] == LEVEL_PASS[task])
+    return pd.DataFrame(columns)
