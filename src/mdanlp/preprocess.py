@@ -54,3 +54,13 @@ def count_sentences(text: str) -> int:
 def setting_from_sentences(text: str) -> Literal["intra", "inter"]:
     """'intra' if the statement is one sentence, else 'inter' (used for levels 1-2)."""
     return "intra" if count_sentences(text) <= 1 else "inter"
+
+
+def paper_tokenize_many(texts: list[str], batch_size: int = 256) -> list[str]:
+    """``paper_tokenize`` for many texts at once (spaCy ``pipe``; much faster)."""
+    return [
+        " ".join(_STEMMER.stem(tok.text) for tok in doc
+                 if not (tok.is_stop or tok.is_punct or tok.is_space or tok.is_digit
+                         or tok.like_num))
+        for doc in nlp().pipe(texts, batch_size=batch_size)
+    ]
