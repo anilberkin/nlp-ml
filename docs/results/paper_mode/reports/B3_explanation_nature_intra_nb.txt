@@ -1,0 +1,8 @@
+                      precision    recall  f1-score   support
+
+accounting_technical       0.58      0.54      0.56       119
+              causal       0.80      0.82      0.81       260
+
+            accuracy                           0.73       379
+           macro avg       0.69      0.68      0.68       379
+        weighted avg       0.73      0.73      0.73       379

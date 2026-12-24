@@ -1,0 +1,8 @@
+                     precision    recall  f1-score   support
+
+   with_attribution       0.66      0.81      0.72        36
+without_attribution       0.73      0.56      0.63        34
+
+           accuracy                           0.69        70
+          macro avg       0.69      0.68      0.68        70
+       weighted avg       0.69      0.69      0.68        70

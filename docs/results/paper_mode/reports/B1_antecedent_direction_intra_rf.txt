@@ -1,0 +1,8 @@
+                    precision    recall  f1-score   support
+
+opposite_direction       0.79      0.60      0.68        45
+    same_direction       0.95      0.98      0.96       340
+
+          accuracy                           0.94       385
+         macro avg       0.87      0.79      0.82       385
+      weighted avg       0.93      0.94      0.93       385

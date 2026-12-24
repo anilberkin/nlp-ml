@@ -1,0 +1,8 @@
+                    precision    recall  f1-score   support
+
+company_as_a_whole       0.88      0.93      0.90       187
+           segment       0.88      0.82      0.85       126
+
+          accuracy                           0.88       313
+         macro avg       0.88      0.87      0.88       313
+      weighted avg       0.88      0.88      0.88       313
