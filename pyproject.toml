@@ -28,7 +28,6 @@ dependencies = [
 modern = [
     "torch>=2.2",
     "transformers>=4.40",
-    "datasets>=2.18",
     "accelerate>=0.30",
     "bertopic>=0.16",
     "sentence-transformers>=2.7",
