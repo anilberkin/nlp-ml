@@ -184,12 +184,43 @@ def _read_table(path: Path):
     return _read_user_csv(path, dtype=None)
 
 
+def _about_columns(df):
+    """One row per added column: what it means, and the expected accuracy if known."""
+    import pandas as pd
+
+    from mdanlp.label import EXPECTED_ACCURACY, TASK_DESCRIPTIONS
+
+    rows = []
+    for col in df.columns:
+        if col.startswith("predicted_"):
+            task = col.removeprefix("predicted_")
+            acc = EXPECTED_ACCURACY.get(task)
+            rows.append({"column": col,
+                         "meaning": TASK_DESCRIPTIONS.get(task, f"predicted {task}"),
+                         "expected accuracy": acc})
+        elif col.startswith("confidence_"):
+            rows.append({"column": col, "meaning": "how sure the classifier is about the "
+                         "prediction (0-1); check rows below about 0.7 by hand",
+                         "expected accuracy": None})
+    rows.append({"column": "(empty cells)", "meaning": "in the default chain, Level 2 is only "
+                 "predicted for performance statements and Level 3 only for statements with an "
+                 "attribution; empty text cells get no prediction", "expected accuracy": None})
+    rows.append({"column": "(source)", "meaning": "classifiers trained on the data of Berkin, "
+                 "Aerts & Van Caneghem (2023), https://github.com/anilberkin/nlp-ml",
+                 "expected accuracy": None})
+    return pd.DataFrame(rows)
+
+
 def _write_table(df, path: Path) -> Path:
     """Write as .xlsx (for any Excel input) or CSV; returns the path actually written."""
+    import pandas as pd
+
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.suffix.lower() in _EXCEL:
         path = path.with_suffix(".xlsx")
-        df.to_excel(path, index=False)
+        with pd.ExcelWriter(path) as writer:
+            df.to_excel(writer, index=False, sheet_name="Statements")
+            _about_columns(df).to_excel(writer, index=False, sheet_name="About these columns")
     else:
         df.to_csv(path, index=False, encoding="utf-8-sig")
     return path
@@ -249,8 +280,8 @@ def cmd_label(args) -> None:
         except ValueError as exc:
             raise UserError(f"could not train on {args.train_data}: {exc}") from None
         res = label.predict(model, texts)
-        preds = pd.DataFrame({f"pred_{args.label_col}": res["label"],
-                              f"pred_{args.label_col}_confidence": res["confidence"]})
+        preds = pd.DataFrame({f"predicted_{args.label_col}": res["label"],
+                              f"confidence_{args.label_col}": res["confidence"]})
     else:
         from mdanlp.paths import training_dir
 
@@ -259,7 +290,7 @@ def cmd_label(args) -> None:
                                        retrain=args.retrain,
                                        progress=lambda m: print(m, flush=True))
         known = {t: a for t, a in label.EXPECTED_ACCURACY.items()
-                 if a is not None and f"pred_{t}" in preds.columns}
+                 if a is not None and f"predicted_{t}" in preds.columns}
         if known:
             print("expected accuracy (cross-validated on the training statements): "
                   + ", ".join(f"{t} {a:.2f}" for t, a in known.items()))
