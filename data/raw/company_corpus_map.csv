@@ -1,0 +1,198 @@
+﻿company_code,company,doc_id
+AUSB1,Cellestis,australia/biotech/Cellestis
+AUSB2,Eastland Medical Systems,australia/biotech/eastland
+AUSB3,Metabolic,australia/biotech/Metabolic AR 2003
+AUSB4,Peptech,australia/biotech/peptech
+AUSB5,Polartechnics,australia/biotech/polartechnics1
+AUSB6,Solbec Pharmaceuticals,australia/biotech/solbec
+AUSB7,VRI Biomedical,australia/biotech/VRI
+AUSBM1,Adelaide Brighton,australia/building_materials/AdelbrightonAR
+AUSBM2,Boral,australia/building_materials/boral
+AUSBM3,BrickWorks,australia/building_materials/BrickworksAR
+AUSBM4,Danks Holdings,australia/building_materials/danksAR
+AUSBM5,Fletcher,australia/building_materials/FletcherAR
+AUSBM6,GWA International,australia/building_materials/GWAAR
+AUSBM7,James Hardie,
+AUSBM8,Reece,australia/building_materials/ReeceAR
+AUSBM9,Rinker Group,australia/building_materials/RinkerForm20
+AUSFP1,Blackmores,australia/food_processors/blackmores
+AUSFP2,Burns Philp,australia/food_processors/BurnsPhilipFinInfo
+AUSFP2,Burns Philp,australia/food_processors/BurnsphilipAR
+AUSFP3,GrainCorp,australia/food_processors/graincorpAR
+AUSFP4,Green's,australia/food_processors/greens
+AUSFP5,National Foods,australia/food_processors/nationalfoods
+AUSFP6,Select Harvests,australia/food_processors/Select
+AUSFP7,SPC Ardmona,australia/food_processors/SPC
+AUSP1,Australian Pharmaceutical Industries,australia/pharmaceuticals/AuspharmARincolour
+AUSP2,Chemeq,australia/pharmaceuticals/chemeq
+AUSP3,CSL,australia/pharmaceuticals/CSL
+AUSP4,Epitan,australia/pharmaceuticals/epitan
+AUSP5,Institute of Drug Technology,australia/pharmaceuticals/IDT
+AUSP6,Mayne,australia/pharmaceuticals/Mayne
+AUSP6,Mayne,australia/pharmaceuticals/MayneAR
+AUSP7,Novogen,australia/pharmaceuticals/novogen
+AUSR1,Brazin,australia/retailers/brazin
+AUSR2,ColesMyer,australia/retailers/colesmyerAnnual_Review_2003
+AUSR3,Colorado Group,australia/retailers/Colorado Group Annual Report 2003
+AUSR4,Country Road,australia/retailers/country road
+AUSR5,David Jones,australia/retailers/Davidjones
+AUSR6,HomeLeisure,australia/retailers/homeleisure
+AUSR7,Miller's Retail,australia/retailers/miller
+AUSR8,Oroton Group,australia/retailers/oroton
+CANB1,Cangene Corporation,
+CANB10,YM biosciences,canada/biotech/YMbiosciences
+CANB11,Oncolytics Biotechnology,canada/pharmaceuticals/Oncolytics
+CANB2,Diagnocure,
+CANB3,Forbes,canada/biotech/Forbes
+CANB4,Inex Pharmaceuticals Corp.,canada/biotech/Inex
+CANB5,Isotis Orthobiologics,canada/biotech/Isotis
+CANB6,Lorus Therapeutics,canada/biotech/Lorus
+CANB7,Transition Therapeutics,
+CANB8,Vasogen,canada/biotech/Vasogen
+CANB9,Viventia biotech,canada/biotech/Viventia AR 2003
+CANBM1,LaFarge North America,canada/building_materials/LafargeNAM
+CANBM2,Masonite International Corporation,canada/building_materials/MasoniteAR2003
+CANBM3,Royal Group Technologies,canada/building_materials/royalgroup
+CANBM4,Sino-Forest Corporation,canada/building_materials/SinoForest
+CANBM5,St. Lawrence Cement Group,canada/building_materials/stlawrence
+CANFP1,Canada Bread Company,canada/food_processors/canadabread
+CANFP2,Dover Industries,
+CANFP3,Empire,canada/food_processors/empire2003
+CANFP4,George Weston Limited,canada/food_processors/weston
+CANFP5,High Liner Foods,canada/food_processors/highliner
+CANFP6,Maple Leaf Foods,canada/food_processors/mapleleaf
+CANFP7,Metro,canada/food_processors/metro
+CANFP8,Saputo,
+CANP1,Angiotech Pharmaceuticals,canada/pharmaceuticals/angiotech
+CANP2,Anormed,canada/pharmaceuticals/anormed
+CANP3,Biovail Corporation,canada/pharmaceuticals/biovail
+CANP4,ID Biomedical,canada/pharmaceuticals/IDBiomedical
+CANP5,Neurochem,canada/pharmaceuticals/neurochem
+CANP7,Patheon,canada/pharmaceuticals/patheon
+CANP8,QLT,canada/pharmaceuticals/QLT
+CANP8,QLT,canada/retailers/QLT 10-k
+CANP8,QLT,canada/retailers/QLT_cdn_gaap_supplement
+CANR1,Forzani,canada/retailers/2003FebForzani
+CANR1,Forzani,canada/retailers/2004Febforzani_MDA
+CANR2,Hudson's Bay Company,canada/retailers/hudsonbay
+CANR3,Indigo,canada/retailers/indigoannuals
+CANR3,Indigo,canada/retailers/indigointerimMD&A
+CANR4,Lasenza,canada/retailers/lasenza
+CANR5,Sears,canada/retailers/SearsCan
+UKB1,Acambis,uk/biotech/acambisannualwithOFR
+UKB10,Xenova Group,
+UKB2,Alizyme,uk/biotech/alizymewithfinancialreview
+UKB3,Antisoma,uk/biotech/AntisomaannualwithoutOFR
+UKB4,Axis-Shield,uk/biotech/axisshieldannual2003
+UKB5,Cambridge Antibody Technology Group,uk/biotech/CAT_Annual_Report_2003_fin
+UKB5,Cambridge Antibody Technology Group,uk/biotech/CATform20-F
+UKB6,Celltech Group,
+UKB7,Cobra Biomanufactoring,uk/biotech/Cobra_Annual_03
+UKB8,Pharmagene,uk/biotech/pharmageneannualwithFR
+UKB9,Protherics,uk/biotech/Protherics_financial_review
+UKBM1,Aggregate,uk/building_materials/aggregate
+UKBM2,BPB,uk/building_materials/bpb
+UKBM3,Hanson,uk/building_materials/Hanson
+UKBM4,Marshalls,uk/building_materials/marshalls
+UKBM5,Pilkington,uk/building_materials/pilkingtonpart1
+UKBM5,Pilkington,uk/building_materials/pilkingtonpart2
+UKBM5,Pilkington,uk/building_materials/pilkingtonreportaccounts2003finalreport11june
+UKBM6,RMC Group,uk/building_materials/RMCGroup
+UKBM7,Ultraframe,uk/building_materials/ultraframe
+UKBM7,Ultraframe,uk/building_materials/ultraframeopandfinrev
+UKFP1,Associated British Foods,uk/food_processors/ABfoodannual03
+UKFP10,Uniq,uk/food_processors/UniqOFRonly2003
+UKFP2,Cadbury Schweppes,uk/food_processors/CadburySchweppesannualreivew2003
+UKFP2,Cadbury Schweppes,uk/food_processors/CadburywithOFR2003
+UKFP3,Dairy Crest Group,uk/food_processors/dairycrestwithOFR2003
+UKFP4,Express Diaries,uk/food_processors/arla2003withofr
+UKFP5,Geest,uk/food_processors/geestannual2003withOFR
+UKFP6,Northern Foods,uk/food_processors/northernfoodswithFR2003
+UKFP6,Northern Foods,uk/food_processors/northernfoodswithOFR2003
+UKFP7,Robert Wiseman Diaries,uk/food_processors/RobertWDairieswithFR2003
+UKFP8,Tate and Lyle,uk/food_processors/tate&lylewithOFR2003
+UKFP9,Unilever,uk/food_processors/unileverwithOFR2003
+UKP1,Alliance Unichem,uk/pharmaceuticals/allianceannual03
+UKP2,AstraZeneca,uk/pharmaceuticals/Astrazeneca
+UKP3,AstraZeneca,uk/pharmaceuticals/Astrazeneca
+UKP3,Galen Holdings,uk/pharmaceuticals/Galen_AR_2003
+UKP4,GlaxoSmithKline,uk/pharmaceuticals/GSK
+UKP5,GW Pharmaceuticals,uk/pharmaceuticals/GW_Pharms
+UKP6,Shire Pharmaceuticals,uk/pharmaceuticals/shireUS10K
+UKP6,Shire Pharmaceuticals,uk/pharmaceuticals/shirepharm
+UKP7,Skyepharma,uk/pharmaceuticals/SKYEPHARME_AR_2003
+UKR1,Boots Group,uk/retailers/bootsannual03
+UKR10,Ted Baker,uk/retailers/tedbakerAnnualreport20032004
+UKR11,The Body Shop International,uk/retailers/bodyshop
+UKR12,The Peacock Group,uk/retailers/Peacocks_AR_03
+UKR13,WH Smith Group,uk/retailers/WHSMITHAnnualReport2003
+UKR2,French Connection Group,uk/retailers/fcukannual03
+UKR3,GUS,uk/retailers/GUS
+UKR4,Kingfisher,uk/retailers/kingfisherFULLannual03
+UKR4,Kingfisher,uk/retailers/kingfisherannualreview03
+UKR5,Marks and Spencer,uk/retailers/marksandspencerannual03
+UKR6,Matalan,uk/retailers/matalanannual03
+UKR7,Mothercare,uk/retailers/mothercareannual03
+UKR8,Next,uk/retailers/NEXTannual03
+UKR9,N Brown Group,uk/retailers/brownNannual03
+USB1,Biogen Idec,us/biotech/biogen10K2003
+USB1,Biogen Idec,us/biotech/biogenannual2003
+USB10,Neurocrine Biosciences,us/biotech/neurocrine10K
+USB11,Pro Pharmaceuticals,
+USB12,Tularik,us/biotech/TULARIK10K
+USB13,Viropharma,us/biotech/Viropharma10K
+USB14,Viropharma,us/biotech/Viropharma10K
+USB2,Genentech,us/biotech/Genentech10K
+USB3,Gilead Sciences,
+USB4,Immunogen,us/biotech/immunogen10K
+USB5,Intermune,us/biotech/INTERMUNE10K
+USB6,Millennium,us/biotech/millennium10K
+USB7,Millipore Corp.,us/biotech/MILLIPORE10K
+USB8,Myriad Genetics,us/biotech/myriadannualwithMD&A
+USB9,Neose Technologies,us/biotech/NEOSE 2003 ANNUAL REPORT
+USB9,Neose Technologies,us/biotech/NEOSE 2003 ANNUAL REPORT with MD&A
+USBM1,Florida Rock Industries,us/building_materials/FloridaRock
+USBM3,Martin Marietta Material,us/building_materials/martin
+USBM4,Masco Corporation,us/building_materials/Masco10-K2003withMD&A
+USBM4,Masco Corporation,us/building_materials/MascoAnnualReport2003
+USBM5,Vulcan Materials,us/building_materials/Vulcan
+USFP1,American Italian Pasta,us/food_processors/Americanitalianpastaannualn10K
+USFP10,Sysco Corporation,us/food_processors/syscoannual03
+USFP11,Wm. Wrigley Jr. Company,us/food_processors/WrigleyAnnual03withMD&A
+USFP2,Bunge,us/food_processors/BungewithMD&A03
+USFP3,Chiquita International,us/food_processors/chiquitaannual
+USFP4,Dean Foods,us/food_processors/deanfoodsannualwithMD&A
+USFP5,Del Monte Foods,us/food_processors/delmontewithMD&A
+USFP6,Kraft Foods,us/food_processors/kraft03annualr
+USFP7,Sara Lee,us/food_processors/saraleeannual03
+USFP8,SmithField Foods,us/food_processors/smithfield
+USFP9,Standex International,
+USP1,Allergan,us/pharmaceuticals/allergan10K
+USP10,Pfizer,us/pharmaceuticals/pfizer
+USP11,Pharmaceutical Product Development,
+USP12,Pharmion Corp.,us/pharmaceuticals/PHARMIONCORP10K
+USP2,Amylin Pharmaceuticals,
+USP3,Bristol Myers Squibb,us/pharmaceuticals/BMS10K
+USP3,Bristol Myers Squibb,us/pharmaceuticals/BristolMSannual03
+USP4,Cephalon,
+USP5,Eli Lilly and Company,us/pharmaceuticals/lilly10K
+USP5,Eli Lilly and Company,us/pharmaceuticals/lillyannualreport03
+USP6,Idexx Laboratories,us/pharmaceuticals/IDEXXannual03
+USP6,Idexx Laboratories,us/pharmaceuticals/idexx10K
+USP7,Johnson & Johnson,us/pharmaceuticals/jnj_2003annual
+USP8,Merck,us/pharmaceuticals/merck2003_ar_financials
+USP8,Merck,us/pharmaceuticals/merck2003ar
+USP9,Mylan Laboratories,
+USR1,AnnTaylor Stores,us/retailers/anntaylor10K
+USR1,AnnTaylor Stores,us/retailers/anntaylorannual03
+USR10,Shopko Stores,us/retailers/shopkoannual03
+USR11,The TJX Companies,us/retailers/TJX10K
+USR2,Ambercrombie & Fitch,us/retailers/abercrombieannual03
+USR3,Brookstone,
+USR4,Footlocker,us/retailers/footlockerannual03
+USR5,GAP,us/retailers/Gapannual03
+USR6,JC Penney,us/retailers/JCPenneyannual03MD&Aonly
+USR6,JC Penney,us/retailers/JCpenneyannual03Editorialonly
+USR7,Kohls Corporation,
+USR8,Limited Brands,us/retailers/limitedannual03
+USR9,SAKS,us/retailers/saks10K

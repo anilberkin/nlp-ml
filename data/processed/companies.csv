@@ -1,0 +1,175 @@
+﻿company_code,company,country,industry,n_statements,corpus_doc_ids,in_corpus
+AUSB1,Cellestis,Australia,Biotech,5,australia/biotech/Cellestis,True
+AUSB2,Eastland Medical Systems,Australia,Biotech,6,australia/biotech/eastland,True
+AUSB3,Metabolic,Australia,Biotech,2,australia/biotech/Metabolic AR 2003,True
+AUSB4,Peptech,Australia,Biotech,11,australia/biotech/peptech,True
+AUSB5,Polartechnics,Australia,Biotech,2,australia/biotech/polartechnics1,True
+AUSB6,Solbec Pharmaceuticals,Australia,Biotech,1,australia/biotech/solbec,True
+AUSB7,VRI Biomedical,Australia,Biotech,2,australia/biotech/VRI,True
+AUSBM1,Adelaide Brighton,Australia,Building materials,16,australia/building_materials/AdelbrightonAR,True
+AUSBM2,Boral,Australia,Building materials,57,australia/building_materials/boral,True
+AUSBM3,BrickWorks,Australia,Building materials,32,australia/building_materials/BrickworksAR,True
+AUSBM4,Danks Holdings,Australia,Building materials,8,australia/building_materials/danksAR,True
+AUSBM5,Fletcher,Australia,Building materials,44,australia/building_materials/FletcherAR,True
+AUSBM6,GWA International,Australia,Building materials,34,australia/building_materials/GWAAR,True
+AUSBM7,James Hardie,Australia,Building materials,55,,False
+AUSBM8,Reece,Australia,Building materials,6,australia/building_materials/ReeceAR,True
+AUSBM9,Rinker Group,Australia,Building materials,71,australia/building_materials/RinkerForm20,True
+AUSFP1,Blackmores,Australia,Food processors,1,australia/food_processors/blackmores,True
+AUSFP2,Burns Philp,Australia,Food processors,8,australia/food_processors/BurnsPhilipFinInfo; australia/food_processors/BurnsphilipAR,True
+AUSFP3,GrainCorp,Australia,Food processors,5,australia/food_processors/graincorpAR,True
+AUSFP4,Green's,Australia,Food processors,35,australia/food_processors/greens,True
+AUSFP5,National Foods,Australia,Food processors,30,australia/food_processors/nationalfoods,True
+AUSFP6,Select Harvests,Australia,Food processors,15,australia/food_processors/Select,True
+AUSFP7,SPC Ardmona,Australia,Food processors,33,australia/food_processors/SPC,True
+AUSP1,Australian Pharmaceutical Industries,Australia,Pharmaceuticals,26,australia/pharmaceuticals/AuspharmARincolour,True
+AUSP2,Chemeq,Australia,Pharmaceuticals,1,australia/pharmaceuticals/chemeq,True
+AUSP3,CSL,Australia,Pharmaceuticals,26,australia/pharmaceuticals/CSL,True
+AUSP4,Epitan,Australia,Pharmaceuticals,1,australia/pharmaceuticals/epitan,True
+AUSP5,Institute of Drug Technology,Australia,Pharmaceuticals,6,australia/pharmaceuticals/IDT,True
+AUSP6,Mayne,Australia,Pharmaceuticals,57,australia/pharmaceuticals/Mayne; australia/pharmaceuticals/MayneAR,True
+AUSP7,Novogen,Australia,Pharmaceuticals,10,australia/pharmaceuticals/novogen,True
+AUSR1,Brazin,Australia,Retailers,23,australia/retailers/brazin,True
+AUSR2,ColesMyer,Australia,Retailers,21,australia/retailers/colesmyerAnnual_Review_2003,True
+AUSR3,Colorado Group,Australia,Retailers,15,australia/retailers/Colorado Group Annual Report 2003,True
+AUSR4,Country Road,Australia,Retailers,15,australia/retailers/country road,True
+AUSR5,David Jones,Australia,Retailers,31,australia/retailers/Davidjones,True
+AUSR6,HomeLeisure,Australia,Retailers,25,australia/retailers/homeleisure,True
+AUSR7,Miller's Retail,Australia,Retailers,4,australia/retailers/miller,True
+AUSR8,Oroton Group,Australia,Retailers,14,australia/retailers/oroton,True
+CANB1,Cangene Corporation,Canada,Biotech,2,,False
+CANB10,YM biosciences,Canada,Biotech,4,canada/biotech/YMbiosciences,True
+CANB11,Oncolytics Biotechnology,Canada,Pharmaceuticals,1,canada/pharmaceuticals/Oncolytics,True
+CANB2,Diagnocure,Canada,Biotech,9,,False
+CANB3,Forbes,Canada,Biotech,27,canada/biotech/Forbes,True
+CANB4,Inex Pharmaceuticals Corp.,Canada,Biotech,19,canada/biotech/Inex,True
+CANB5,Isotis Orthobiologics,Canada,Biotech,28,canada/biotech/Isotis,True
+CANB6,Lorus Therapeutics,Canada,Biotech,11,canada/biotech/Lorus,True
+CANB7,Transition Therapeutics,Canada,Biotech,12,,False
+CANB8,Vasogen,Canada,Biotech,19,canada/biotech/Vasogen,True
+CANB9,Viventia biotech,Canada,Biotech,24,canada/biotech/Viventia AR 2003,True
+CANBM1,LaFarge North America,Canada,Building materials,85,canada/building_materials/LafargeNAM,True
+CANBM2,Masonite International Corporation,Canada,Building materials,13,canada/building_materials/MasoniteAR2003,True
+CANBM3,Royal Group Technologies,Canada,Building materials,29,canada/building_materials/royalgroup,True
+CANBM4,Sino-Forest Corporation,Canada,Building materials,39,canada/building_materials/SinoForest,True
+CANBM5,St. Lawrence Cement Group,Canada,Building materials,33,canada/building_materials/stlawrence,True
+CANFP1,Canada Bread Company,Canada,Food processors,9,canada/food_processors/canadabread,True
+CANFP2,Dover Industries,Canada,Food processors,21,,False
+CANFP3,Empire,Canada,Food processors,63,canada/food_processors/empire2003,True
+CANFP4,George Weston Limited,Canada,Food processors,96,canada/food_processors/weston,True
+CANFP5,High Liner Foods,Canada,Food processors,58,canada/food_processors/highliner,True
+CANFP6,Maple Leaf Foods,Canada,Food processors,38,canada/food_processors/mapleleaf,True
+CANFP7,Metro,Canada,Food processors,15,canada/food_processors/metro,True
+CANFP8,Saputo,Canada,Food processors,53,,False
+CANP1,Angiotech Pharmaceuticals,Canada,Pharmaceuticals,47,canada/pharmaceuticals/angiotech,True
+CANP2,Anormed,Canada,Pharmaceuticals,13,canada/pharmaceuticals/anormed,True
+CANP3,Biovail Corporation,Canada,Pharmaceuticals,63,canada/pharmaceuticals/biovail,True
+CANP4,ID Biomedical,Canada,Pharmaceuticals,17,canada/pharmaceuticals/IDBiomedical,True
+CANP5,Neurochem,Canada,Pharmaceuticals,14,canada/pharmaceuticals/neurochem,True
+CANP7,Patheon,Canada,Pharmaceuticals,1,canada/pharmaceuticals/patheon,True
+CANP8,QLT,Canada,Pharmaceuticals,4,canada/pharmaceuticals/QLT; canada/retailers/QLT 10-k; canada/retailers/QLT_cdn_gaap_supplement,True
+CANR1,Forzani,Canada,Retailers,12,canada/retailers/2003FebForzani; canada/retailers/2004Febforzani_MDA,True
+CANR2,Hudson's Bay Company,Canada,Retailers,67,canada/retailers/hudsonbay,True
+CANR3,Indigo,Canada,Retailers,23,canada/retailers/indigoannuals; canada/retailers/indigointerimMD&A,True
+CANR4,Lasenza,Canada,Retailers,41,canada/retailers/lasenza,True
+CANR5,Sears,Canada,Retailers,26,canada/retailers/SearsCan,True
+UKB1,Acambis,United Kingdom,Biotech,18,uk/biotech/acambisannualwithOFR,True
+UKB10,Xenova Group,United Kingdom,Biotech,19,,False
+UKB2,Alizyme,United Kingdom,Biotech,6,uk/biotech/alizymewithfinancialreview,True
+UKB3,Antisoma,United Kingdom,Biotech,23,uk/biotech/AntisomaannualwithoutOFR,True
+UKB4,Axis-Shield,United Kingdom,Biotech,20,uk/biotech/axisshieldannual2003,True
+UKB5,Cambridge Antibody Technology Group,United Kingdom,Biotech,28,uk/biotech/CAT_Annual_Report_2003_fin; uk/biotech/CATform20-F,True
+UKB6,Celltech Group,United Kingdom,Biotech,40,,False
+UKB7,Cobra Biomanufactoring,United Kingdom,Biotech,23,uk/biotech/Cobra_Annual_03,True
+UKB8,Pharmagene,United Kingdom,Biotech,24,uk/biotech/pharmageneannualwithFR,True
+UKB9,Protherics,United Kingdom,Biotech,10,uk/biotech/Protherics_financial_review,True
+UKBM1,Aggregate,United Kingdom,Building materials,62,uk/building_materials/aggregate,True
+UKBM2,BPB,United Kingdom,Building materials,77,uk/building_materials/bpb,True
+UKBM3,Hanson,United Kingdom,Building materials,110,uk/building_materials/Hanson,True
+UKBM4,Marshalls,United Kingdom,Building materials,31,uk/building_materials/marshalls,True
+UKBM5,Pilkington,United Kingdom,Building materials,50,uk/building_materials/pilkingtonpart1; uk/building_materials/pilkingtonpart2; uk/building_materials/pilkingtonreportaccounts2003finalreport11june,True
+UKBM6,RMC Group,United Kingdom,Building materials,43,uk/building_materials/RMCGroup,True
+UKBM7,Ultraframe,United Kingdom,Building materials,27,uk/building_materials/ultraframe; uk/building_materials/ultraframeopandfinrev,True
+UKFP1,Associated British Foods,United Kingdom,Food processors,39,uk/food_processors/ABfoodannual03,True
+UKFP10,Uniq,United Kingdom,Food processors,76,uk/food_processors/UniqOFRonly2003,True
+UKFP2,Cadbury Schweppes,United Kingdom,Food processors,105,uk/food_processors/CadburySchweppesannualreivew2003; uk/food_processors/CadburywithOFR2003,True
+UKFP3,Dairy Crest Group,United Kingdom,Food processors,24,uk/food_processors/dairycrestwithOFR2003,True
+UKFP4,Express Diaries,United Kingdom,Food processors,27,uk/food_processors/arla2003withofr,True
+UKFP5,Geest,United Kingdom,Food processors,40,uk/food_processors/geestannual2003withOFR,True
+UKFP6,Northern Foods,United Kingdom,Food processors,75,uk/food_processors/northernfoodswithFR2003; uk/food_processors/northernfoodswithOFR2003,True
+UKFP7,Robert Wiseman Diaries,United Kingdom,Food processors,10,uk/food_processors/RobertWDairieswithFR2003,True
+UKFP8,Tate and Lyle,United Kingdom,Food processors,79,uk/food_processors/tate&lylewithOFR2003,True
+UKFP9,Unilever,United Kingdom,Food processors,87,uk/food_processors/unileverwithOFR2003,True
+UKP1,Alliance Unichem,United Kingdom,Pharmaceuticals,52,uk/pharmaceuticals/allianceannual03,True
+UKP2,AstraZeneca,United Kingdom,Pharmaceuticals,1,uk/pharmaceuticals/Astrazeneca,True
+UKP3,AstraZeneca,United Kingdom,Pharmaceuticals,1,uk/pharmaceuticals/Astrazeneca,True
+UKP3,Galen Holdings,United Kingdom,Pharmaceuticals,14,uk/pharmaceuticals/Galen_AR_2003,True
+UKP4,GlaxoSmithKline,United Kingdom,Pharmaceuticals,81,uk/pharmaceuticals/GSK,True
+UKP5,GW Pharmaceuticals,United Kingdom,Pharmaceuticals,5,uk/pharmaceuticals/GW_Pharms,True
+UKP6,Shire Pharmaceuticals,United Kingdom,Pharmaceuticals,10,uk/pharmaceuticals/shireUS10K; uk/pharmaceuticals/shirepharm,True
+UKP7,Skyepharma,United Kingdom,Pharmaceuticals,17,uk/pharmaceuticals/SKYEPHARME_AR_2003,True
+UKR1,Boots Group,United Kingdom,Retailers,74,uk/retailers/bootsannual03,True
+UKR10,Ted Baker,United Kingdom,Retailers,20,uk/retailers/tedbakerAnnualreport20032004,True
+UKR11,The Body Shop International,United Kingdom,Retailers,39,uk/retailers/bodyshop,True
+UKR12,The Peacock Group,United Kingdom,Retailers,38,uk/retailers/Peacocks_AR_03,True
+UKR13,WH Smith Group,United Kingdom,Retailers,42,uk/retailers/WHSMITHAnnualReport2003,True
+UKR2,French Connection Group,United Kingdom,Retailers,35,uk/retailers/fcukannual03,True
+UKR3,GUS,United Kingdom,Retailers,104,uk/retailers/GUS,True
+UKR4,Kingfisher,United Kingdom,Retailers,50,uk/retailers/kingfisherFULLannual03; uk/retailers/kingfisherannualreview03,True
+UKR5,Marks and Spencer,United Kingdom,Retailers,54,uk/retailers/marksandspencerannual03,True
+UKR6,Matalan,United Kingdom,Retailers,20,uk/retailers/matalanannual03,True
+UKR7,Mothercare,United Kingdom,Retailers,35,uk/retailers/mothercareannual03,True
+UKR8,Next,United Kingdom,Retailers,19,uk/retailers/NEXTannual03,True
+UKR9,N Brown Group,United Kingdom,Retailers,23,uk/retailers/brownNannual03,True
+USB1,Biogen Idec,United States,Biotech,38,us/biotech/biogen10K2003; us/biotech/biogenannual2003,True
+USB10,Neurocrine Biosciences,United States,Biotech,32,us/biotech/neurocrine10K,True
+USB11,Pro Pharmaceuticals,United States,Biotech,15,,False
+USB12,Tularik,United States,Biotech,18,us/biotech/TULARIK10K,True
+USB13,Viropharma,United States,Biotech,21,us/biotech/Viropharma10K,True
+USB14,Viropharma,United States,Biotech,1,us/biotech/Viropharma10K,True
+USB2,Genentech,United States,Biotech,59,us/biotech/Genentech10K,True
+USB3,Gilead Sciences,United States,Biotech,24,,False
+USB4,Immunogen,United States,Biotech,31,us/biotech/immunogen10K,True
+USB5,Intermune,United States,Biotech,35,us/biotech/INTERMUNE10K,True
+USB6,Millennium,United States,Biotech,30,us/biotech/millennium10K,True
+USB7,Millipore Corp.,United States,Biotech,39,us/biotech/MILLIPORE10K,True
+USB8,Myriad Genetics,United States,Biotech,15,us/biotech/myriadannualwithMD&A,True
+USB9,Neose Technologies,United States,Biotech,17,us/biotech/NEOSE 2003 ANNUAL REPORT; us/biotech/NEOSE 2003 ANNUAL REPORT with MD&A,True
+USBM1,Florida Rock Industries,United States,Building materials,22,us/building_materials/FloridaRock,True
+USBM3,Martin Marietta Material,United States,Building materials,25,us/building_materials/martin,True
+USBM4,Masco Corporation,United States,Building materials,55,us/building_materials/Masco10-K2003withMD&A; us/building_materials/MascoAnnualReport2003,True
+USBM5,Vulcan Materials,United States,Building materials,25,us/building_materials/Vulcan,True
+USFP1,American Italian Pasta,United States,Food processors,25,us/food_processors/Americanitalianpastaannualn10K,True
+USFP10,Sysco Corporation,United States,Food processors,35,us/food_processors/syscoannual03,True
+USFP11,Wm. Wrigley Jr. Company,United States,Food processors,29,us/food_processors/WrigleyAnnual03withMD&A,True
+USFP2,Bunge,United States,Food processors,87,us/food_processors/BungewithMD&A03,True
+USFP3,Chiquita International,United States,Food processors,31,us/food_processors/chiquitaannual,True
+USFP4,Dean Foods,United States,Food processors,66,us/food_processors/deanfoodsannualwithMD&A,True
+USFP5,Del Monte Foods,United States,Food processors,46,us/food_processors/delmontewithMD&A,True
+USFP6,Kraft Foods,United States,Food processors,74,us/food_processors/kraft03annualr,True
+USFP7,Sara Lee,United States,Food processors,72,us/food_processors/saraleeannual03,True
+USFP8,SmithField Foods,United States,Food processors,50,us/food_processors/smithfield,True
+USFP9,Standex International,United States,Food processors,29,,False
+USP1,Allergan,United States,Pharmaceuticals,1,us/pharmaceuticals/allergan10K,True
+USP10,Pfizer,United States,Pharmaceuticals,56,us/pharmaceuticals/pfizer,True
+USP11,Pharmaceutical Product Development,United States,Pharmaceuticals,1,,False
+USP12,Pharmion Corp.,United States,Pharmaceuticals,25,us/pharmaceuticals/PHARMIONCORP10K,True
+USP2,Amylin Pharmaceuticals,United States,Pharmaceuticals,1,,False
+USP3,Bristol Myers Squibb,United States,Pharmaceuticals,91,us/pharmaceuticals/BMS10K; us/pharmaceuticals/BristolMSannual03,True
+USP4,Cephalon,United States,Pharmaceuticals,1,,False
+USP5,Eli Lilly and Company,United States,Pharmaceuticals,1,us/pharmaceuticals/lilly10K; us/pharmaceuticals/lillyannualreport03,True
+USP6,Idexx Laboratories,United States,Pharmaceuticals,1,us/pharmaceuticals/IDEXXannual03; us/pharmaceuticals/idexx10K,True
+USP7,Johnson & Johnson,United States,Pharmaceuticals,52,us/pharmaceuticals/jnj_2003annual,True
+USP8,Merck,United States,Pharmaceuticals,33,us/pharmaceuticals/merck2003_ar_financials; us/pharmaceuticals/merck2003ar,True
+USP9,Mylan Laboratories,United States,Pharmaceuticals,36,,False
+USR1,AnnTaylor Stores,United States,Retailers,9,us/retailers/anntaylor10K; us/retailers/anntaylorannual03,True
+USR10,Shopko Stores,United States,Retailers,33,us/retailers/shopkoannual03,True
+USR11,The TJX Companies,United States,Retailers,53,us/retailers/TJX10K,True
+USR2,Ambercrombie & Fitch,United States,Retailers,21,us/retailers/abercrombieannual03,True
+USR3,Brookstone,United States,Retailers,17,,False
+USR4,Footlocker,United States,Retailers,38,us/retailers/footlockerannual03,True
+USR5,GAP,United States,Retailers,32,us/retailers/Gapannual03,True
+USR6,JC Penney,United States,Retailers,45,us/retailers/JCPenneyannual03MD&Aonly; us/retailers/JCpenneyannual03Editorialonly,True
+USR7,Kohls Corporation,United States,Retailers,38,,False
+USR8,Limited Brands,United States,Retailers,29,us/retailers/limitedannual03,True
+USR9,SAKS,United States,Retailers,43,us/retailers/saks10K,True
