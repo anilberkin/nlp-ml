@@ -39,15 +39,30 @@ def tokenize_for_topics(text: str) -> list[str]:
     return [_STEMMER.stem(w) for w in words if w not in ENGLISH_STOP_WORDS and len(w) > 2]
 
 
+class NoVocabularyError(ValueError):
+    """The documents contain no words left after cleaning, so no topics can be fitted."""
+
+
 def _vectorizer(n_docs: int) -> CountVectorizer:
-    return CountVectorizer(analyzer=lambda doc: doc, min_df=2 if n_docs >= 10 else 1,
-                           max_df=0.95)
+    # Pruning rare and very common words only makes sense for a reasonably large corpus.
+    small = n_docs < 20
+    return CountVectorizer(analyzer=lambda doc: doc, min_df=1 if small else 2,
+                           max_df=1.0 if small else 0.95)
+
+
+def _fit_counts(tokens: list[list[str]]):
+    vec = _vectorizer(len(tokens))
+    try:
+        return vec, vec.fit_transform(tokens)
+    except ValueError as exc:  # "empty vocabulary" / "no terms remain"
+        raise NoVocabularyError(
+            "no usable words in the documents after cleaning (are the .txt files empty or"
+            " not English?)") from exc
 
 
 def fit_lda(docs: list[str] | list[list[str]], k: int, random_state: int = 1) -> LdaResult:
     tokens = [d if isinstance(d, list) else tokenize_for_topics(d) for d in docs]
-    vec = _vectorizer(len(tokens))
-    dtm = vec.fit_transform(tokens)
+    vec, dtm = _fit_counts(tokens)
     lda = LatentDirichletAllocation(n_components=k, max_iter=10, learning_method="online",
                                     random_state=random_state)
     doc_topic = lda.fit_transform(dtm)

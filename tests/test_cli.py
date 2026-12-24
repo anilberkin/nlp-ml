@@ -60,3 +60,88 @@ def test_classify_bundled_level3_target(tmp_path, monkeypatch):
                  "locus_of_causality", "--models", "nb", "--quick", "--out", str(out)])
     assert code == 0
     assert (out / "results.csv").exists()
+
+
+def _one_line_error(capsys, argv, needle):
+    assert main(argv) == 2
+    err = capsys.readouterr().err
+    assert needle in err and "Traceback" not in err
+    return err
+
+
+def test_class_with_one_example_is_a_one_line_error(capsys, tmp_path):
+    path = tmp_path / "tiny.csv"
+    rows = [{"text": f"sales grew {i}", "label": "a"} for i in range(10)]
+    rows.append({"text": "drug trial", "label": "c"})
+    pd.DataFrame(rows).to_csv(path, index=False)
+    _one_line_error(capsys, ["classify", "--data", str(path), "--quick", "--out",
+                             str(tmp_path / "o")], "'c' has 1 example")
+
+
+def test_user_csv_saved_by_excel_in_cp1252_is_read(tmp_path):
+    path = tmp_path / "excel.csv"
+    words = {"a": "sales revenue customers growth £", "b": "clinical trial drug patients"}
+    lines = ["text,label"] + [f"{words[k]} {i},{k}" for k in "ab" for i in range(15)]
+    path.write_bytes("\r\n".join(lines).encode("cp1252"))
+    assert main(["classify", "--data", str(path), "--models", "nb", "--quick",
+                 "--out", str(tmp_path / "o")]) == 0
+
+
+def _tiny_training(tmp_path):
+    root = tmp_path / "training"
+    root.mkdir()
+    words = {"a": "sales revenue customers", "b": "clinical trial drug"}
+    for level, name in ((1, "training_level1_performance.csv"),
+                        (2, "training_level2_attribution.csv")):
+        pd.DataFrame([{"statement_id": f"{k}{i}", "setting": "intra", "text": f"{w} {i}",
+                       "label": k} for k, w in words.items() for i in range(6)]).to_csv(
+            root / name, index=False)
+    pd.DataFrame([{"statement_id": f"{k}{i}", "setting": "intra", "text": f"{w} {i}",
+                   "locus_of_causality": k} for k, w in words.items() for i in range(6)]).to_csv(
+        root / "training_level3_characteristics.csv", index=False)
+    return root
+
+
+@pytest.mark.parametrize("argv,needle", [
+    (["classify", "--models", "xgb"], "unknown model 'xgb'"),
+    (["classify", "--models", "nb,transformer"], "on its own"),
+    (["classify", "--level", "3", "--target", "locus"], "unknown target 'locus'"),
+    (["classify", "--level", "1", "--target", "locus_of_causality"], "--target only applies"),
+    (["topics", "--k-grid", "2,x"], "--k-grid"),
+])
+def test_mistyped_arguments_are_one_line_errors(capsys, monkeypatch, tmp_path, argv, needle):
+    monkeypatch.setenv("MDANLP_TRAINING_DIR", str(_tiny_training(tmp_path)))
+    try:
+        _one_line_error(capsys, [*argv, "--out", str(tmp_path / "o")], needle)
+    except SystemExit as exc:  # argparse errors exit 2 with a usage line
+        assert exc.code == 2
+        assert needle in capsys.readouterr().err
+
+
+def test_topics_on_a_tiny_corpus_runs(tmp_path):
+    corpus = tmp_path / "c"
+    corpus.mkdir()
+    (corpus / "one.txt").write_text("Sales grew in our retail stores.", encoding="utf-8")
+    assert main(["topics", "--corpus", str(corpus), "--k-grid", "2,3",
+                 "--out", str(tmp_path / "o")]) == 0
+
+
+def test_topics_on_empty_documents_is_a_one_line_error(capsys, tmp_path):
+    corpus = tmp_path / "c"
+    corpus.mkdir()
+    (corpus / "empty.txt").write_text("", encoding="utf-8")
+    _one_line_error(capsys, ["topics", "--corpus", str(corpus), "--out", str(tmp_path / "o")],
+                    "no usable words")
+
+
+@pytest.mark.parametrize("argv", [["classify"], ["topics"], ["build-data"]])
+def test_missing_bundled_data_explains_how_to_get_it(capsys, monkeypatch, tmp_path, argv):
+    monkeypatch.setenv("MDANLP_DATA_DIR", str(tmp_path / "no-data"))
+    monkeypatch.delenv("MDANLP_TRAINING_DIR", raising=False)
+    _one_line_error(capsys, [*argv, "--out", str(tmp_path / "o")], "git clone")
+
+
+def test_help_cites_the_2023_paper(capsys):
+    with pytest.raises(SystemExit):
+        main(["--help"])
+    assert "(2023)" in capsys.readouterr().out

@@ -97,7 +97,13 @@ def _issues(raw: pd.DataFrame, statements: pd.DataFrame) -> pd.DataFrame:
     missing = statements[raw["effect_text"].isna()]
     for sid in missing["statement_id"]:
         rows.append((sid, "", None, "effect text not recorded in the source file"))
-    return pd.DataFrame(rows, columns=["statement_id", "dimension_code", "value", "issue"])
+    counts = statements["statement_id"].value_counts()
+    for sid, n in counts[counts > 1].sort_index().items():
+        rows.append((sid, "", None, (f"statement_id appears {n} times (duplicate rows in the"
+                                     " source file); use the row order to tell them apart")))
+    out = pd.DataFrame(rows, columns=["statement_id", "dimension_code", "value", "issue"])
+    out["value"] = out["value"].astype("Int64")
+    return out
 
 
 def _companies(statements: pd.DataFrame, company_map: pd.DataFrame) -> pd.DataFrame:

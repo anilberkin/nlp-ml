@@ -57,3 +57,25 @@ def test_load_corpus_reads_every_file(tmp_path):
 def test_note_rows_without_company_code_are_dropped(mini_xlsx):
     df = load_raw_statements(mini_xlsx)
     assert not df["company"].str.contains("Deleted").any()
+
+
+def _xlsx(tmp_path, rows):
+    from conftest import HEADER
+
+    path = tmp_path / "rows.xlsx"
+    with pd.ExcelWriter(path) as w:
+        pd.DataFrame(rows, columns=[h or "" for h in HEADER]).to_excel(
+            w, sheet_name="Raw Data", index=False)
+    return path
+
+
+def test_effect_text_written_on_a_later_row_fills_the_whole_effect(tmp_path):
+    from conftest import _row
+
+    path = _xlsx(tmp_path, [
+        _row("Galen", "UKP1", "UK", "A7", "B7-1", None, "Prices."),
+        _row("Galen", "UKP1", "UK", "A7", "B7-2", "Sales fell.", "Volumes."),
+        _row("Galen", "UKP1", "UK", "A8", "B8-1", None, "Weather."),
+    ])
+    df = load_raw_statements(path)
+    assert list(df["effect_text"].fillna("")) == ["Sales fell.", "Sales fell.", ""]

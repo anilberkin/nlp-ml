@@ -1,4 +1,4 @@
-"""Text cleaning and the preprocessing used in Berkin et al. (2022).
+"""Text cleaning and the preprocessing used in Berkin et al. (2023).
 
 Paper preprocessing: spaCy tokenisation; drop stop words, punctuation, whitespace, digits and
 number-like tokens; Porter-stem the rest (NLTK). Each step runs once.

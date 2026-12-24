@@ -1,4 +1,4 @@
-"""Re-run the three-level analysis of Berkin, Aerts & Van Caneghem (2022) with the full grids.
+"""Re-run the three-level analysis of Berkin, Aerts & Van Caneghem (2023) with the full grids.
 
 Takes several hours on a laptop (random forests with up to 1000 trees are the slow part).
 Results go to docs/results/paper_mode/ and are compared with the paper in docs/reproduction.md.

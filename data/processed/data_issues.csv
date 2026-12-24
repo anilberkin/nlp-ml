@@ -1,826 +1,825 @@
 ﻿statement_id,dimension_code,value,issue
-AUSP2-0-0,A01,0.0,value not defined in the 2010 codebook for A01
-AUSP4-0-0,A01,0.0,value not defined in the 2010 codebook for A01
-AUSB6-0-0,A01,0.0,value not defined in the 2010 codebook for A01
-AUSP2-0-0,A02,0.0,value not defined in the 2010 codebook for A02
-AUSP4-0-0,A02,0.0,value not defined in the 2010 codebook for A02
-AUSB6-0-0,A02,0.0,value not defined in the 2010 codebook for A02
-USR1-A3-B3-1,A03,4.0,value not defined in the 2010 codebook for A03
-UKB3-A3-B3-1,A03,4.0,value not defined in the 2010 codebook for A03
-USB1-A22-B22-1,A03,4.0,value not defined in the 2010 codebook for A03
-USB1-A22-B22-2,A03,4.0,value not defined in the 2010 codebook for A03
-USR3-A6-B6-1,A03,4.0,value not defined in the 2010 codebook for A03
-USR3-A6-B6-2,A03,4.0,value not defined in the 2010 codebook for A03
-AUSP2-0-0,A03,0.0,value not defined in the 2010 codebook for A03
-AUSR5-A3-B3-1,A03,4.0,value not defined in the 2010 codebook for A03
-AUSR5-A3-B3-2,A03,4.0,value not defined in the 2010 codebook for A03
-AUSR5-A6-B6-1,A03,4.0,value not defined in the 2010 codebook for A03
-AUSR5-A6-B6-2,A03,4.0,value not defined in the 2010 codebook for A03
-AUSR5-A6-B6-3,A03,4.0,value not defined in the 2010 codebook for A03
-AUSR5-A8-B8-1,A03,4.0,value not defined in the 2010 codebook for A03
-AUSR5-A8-B8-2,A03,4.0,value not defined in the 2010 codebook for A03
-AUSR5-A8-B8-3,A03,4.0,value not defined in the 2010 codebook for A03
-AUSP4-0-0,A03,0.0,value not defined in the 2010 codebook for A03
-CANR2-A25-B25-1,A03,4.0,value not defined in the 2010 codebook for A03
-CANR2--B25-2,A03,4.0,value not defined in the 2010 codebook for A03
-USR7-A18-B18-1,A03,4.0,value not defined in the 2010 codebook for A03
-USR7-A18-B18-2,A03,4.0,value not defined in the 2010 codebook for A03
-CANBM2-A2-B2-1,A03,4.0,value not defined in the 2010 codebook for A03
-CANBM2-A2-B2-2,A03,4.0,value not defined in the 2010 codebook for A03
-CANBM2-A2-B2-3,A03,4.0,value not defined in the 2010 codebook for A03
-USB9-A9-B9,A03,4.0,value not defined in the 2010 codebook for A03
-UKB8-A8-B8-1,A03,4.0,value not defined in the 2010 codebook for A03
-USFP8-A8-B8-1,A03,4.0,value not defined in the 2010 codebook for A03
-USFP8-A9-B9-1,A03,4.0,value not defined in the 2010 codebook for A03
-USFP8-A9-B9-2,A03,4.0,value not defined in the 2010 codebook for A03
-USFP8-A9-B9-3,A03,4.0,value not defined in the 2010 codebook for A03
-AUSB6-0-0,A03,0.0,value not defined in the 2010 codebook for A03
-CANP1-A15-B15-1,A04,3.0,value not defined in the 2010 codebook for A04
-CANP1-A15-B15-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP1-A1-B1-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP1-A1-B1-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP1-A1-B1-3,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP1-A21-B21,A04,3.0,value not defined in the 2010 codebook for A04
-USB1-A19-B19,A04,3.0,value not defined in the 2010 codebook for A04
-USB1-A3-B3-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKBM2-A39-B39,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP2-A10-B10-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP2-A54-B54-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP2-A54-B54-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP2-A54-B54-3,A04,3.0,value not defined in the 2010 codebook for A04
-CANFP1-A6-B6-1,A04,3.0,value not defined in the 2010 codebook for A04
-CANFP1-A6-B6-2,A04,3.0,value not defined in the 2010 codebook for A04
-AUSP2-0-0,A04,0.0,value not defined in the 2010 codebook for A04
-AUSR3-A8-B8-1,A04,3.0,value not defined in the 2010 codebook for A04
-AUSR3-A8-B8-2,A04,3.0,value not defined in the 2010 codebook for A04
-AUSR3-A13-B13,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP3-A1-B1-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP3-A1-B1-2,A04,3.0,value not defined in the 2010 codebook for A04
-AUSR5-A15-B15,A04,3.0,value not defined in the 2010 codebook for A04
-AUSP4-0-0,A04,0.0,value not defined in the 2010 codebook for A04
-UKR2-A2-B2-1,A04,3.0,value not defined in the 2010 codebook for A04
-USR5-A8-B8-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP5-A15-B15-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP5-A15-B15-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP5-A15-B15-3,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP5-A23-B23-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP5-A23-B23-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP5-A28-B28,A04,3.0,value not defined in the 2010 codebook for A04
-UKFP5-A27-B27,A04,3.0,value not defined in the 2010 codebook for A04
-USB3-A14-B14-1,A04,3.0,value not defined in the 2010 codebook for A04
-USB3-A15-B15-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A11-B11-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A11-B11-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A50-B50-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A50-B50-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A51-B51,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A52-B52,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A53-B53-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A53-B53-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A54-B54-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A54-B54-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A54-B54-3,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A58-B58,A04,3.0,value not defined in the 2010 codebook for A04
-UKR3-A63-B63,A04,3.0,value not defined in the 2010 codebook for A04
-CANB4-A3-B3-1,A04,3.0,value not defined in the 2010 codebook for A04
-USR6-A2-B2-1,A04,3.0,value not defined in the 2010 codebook for A04
-USR6-A2-B2-2,A04,3.0,value not defined in the 2010 codebook for A04
-USR6-A7-B7-1,A04,3.0,value not defined in the 2010 codebook for A04
-USR6-A7-B7-2,A04,3.0,value not defined in the 2010 codebook for A04
-USR6-A12-B12-1,A04,3.0,value not defined in the 2010 codebook for A04
-USR6-A12-B12-2,A04,3.0,value not defined in the 2010 codebook for A04
-USR6-A12-B12-3,A04,3.0,value not defined in the 2010 codebook for A04
-USR6-A12-B12-4,A04,3.0,value not defined in the 2010 codebook for A04
-USR6-A12-B12-5,A04,3.0,value not defined in the 2010 codebook for A04
-UKR4-A27-B27,A04,3.0,value not defined in the 2010 codebook for A04
-UKR4-A28-B28-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR4-A28-B28-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKR4-A29-B29-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR4-A29-B29-2,A04,3.0,value not defined in the 2010 codebook for A04
-USR7-A17-B17-4,A04,3.0,value not defined in the 2010 codebook for A04
-USR7-A17-B17-1,A04,3.0,value not defined in the 2010 codebook for A04
-USR7-A17-B17-3,A04,3.0,value not defined in the 2010 codebook for A04
-USR7-A17-B17-2,A04,3.0,value not defined in the 2010 codebook for A04
-USR7-A12-B12-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR5-A15-B15-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR5-A15-B15-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKR5-A15-B15-3,A04,3.0,value not defined in the 2010 codebook for A04
-UKR5-A15-B15-4,A04,3.0,value not defined in the 2010 codebook for A04
-UKR5-A24-B24-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR5-A24-B24-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKR5-A25-B25-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR5-A25-B25-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKR5-A25-B25-3,A04,3.0,value not defined in the 2010 codebook for A04
-USBM4-A20-B20,A04,3.0,value not defined in the 2010 codebook for A04
-CANBM2-A8-B8-1,A04,3.0,value not defined in the 2010 codebook for A04
-CANBM2-A9-B9-1,A04,3.0,value not defined in the 2010 codebook for A04
-CANBM2-A10-B10,A04,3.0,value not defined in the 2010 codebook for A04
-USP8-A16-B16-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR7-A17-B17-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKR7-A17-B17-2,A04,3.0,value not defined in the 2010 codebook for A04
-AUSFP5-A8-B8-1,A04,3.0,value not defined in the 2010 codebook for A04
-AUSFP5-A8-B8-2,A04,3.0,value not defined in the 2010 codebook for A04
-AUSFP5-A8-B8-3,A04,3.0,value not defined in the 2010 codebook for A04
-AUSFP5-A9-B9-1,A04,3.0,value not defined in the 2010 codebook for A04
-AUSFP5-A9-B9-2,A04,3.0,value not defined in the 2010 codebook for A04
-AUSFP5-A9-B9-3,A04,3.0,value not defined in the 2010 codebook for A04
-AUSFP5-A15-B15-1,A04,3.0,value not defined in the 2010 codebook for A04
-AUSFP5-A15-B15-2,A04,3.0,value not defined in the 2010 codebook for A04
-USB9-A10-B10,A04,3.0,value not defined in the 2010 codebook for A04
-UKBM5-A18-B18-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKBM5-A18-B18-2,A04,3.0,value not defined in the 2010 codebook for A04
-UKBM5-A28-B28-1,A04,3.0,value not defined in the 2010 codebook for A04
-UKBM5-A28-B28-2,A04,3.0,value not defined in the 2010 codebook for A04
-AUSBM9-A24-B24,A04,3.0,value not defined in the 2010 codebook for A04
-CANFP8-A14-B14-1,A04,3.0,value not defined in the 2010 codebook for A04
-CANFP8-A14-B14-2,A04,3.0,value not defined in the 2010 codebook for A04
-CANFP8-A24-B24,A04,3.0,value not defined in the 2010 codebook for A04
-USR10-A13-B13-1,A04,4.0,value not defined in the 2010 codebook for A04
-USR10-A13-B13-2,A04,4.0,value not defined in the 2010 codebook for A04
-USR10-A13-B13-3,A04,4.0,value not defined in the 2010 codebook for A04
-AUSB6-0-0,A04,0.0,value not defined in the 2010 codebook for A04
-USR11-A1-B1-1,A04,3.0,value not defined in the 2010 codebook for A04
-USR11-A1-B1-2,A04,3.0,value not defined in the 2010 codebook for A04
-USR11-A1-B1-3,A04,3.0,value not defined in the 2010 codebook for A04
-USR11-A1-B1-4,A04,3.0,value not defined in the 2010 codebook for A04
-USR11-A17-B17-1,A04,3.0,value not defined in the 2010 codebook for A04
-USR11-A17-B17-2,A04,3.0,value not defined in the 2010 codebook for A04
-USR11-A17-B17-3,A04,3.0,value not defined in the 2010 codebook for A04
-USR11-A22-B22-1,A04,4.0,value not defined in the 2010 codebook for A04
-USR11-A22-B22-2,A04,4.0,value not defined in the 2010 codebook for A04
-USB13-A3-B3-1,A04,3.0,value not defined in the 2010 codebook for A04
-USB13-A8-B8-1,A04,3.0,value not defined in the 2010 codebook for A04
-USB13-A2-B2-1,A04,3.0,value not defined in the 2010 codebook for A04
-USB13-A1-B1-1,A04,3.0,value not defined in the 2010 codebook for A04
-AUSP2-0-0,A05,0.0,value not defined in the 2010 codebook for A05
-USFP4-A3-B3-1,A05,3.0,value not defined in the 2010 codebook for A05
-USFP4-A4-B4-1,A05,3.0,value not defined in the 2010 codebook for A05
-USFP4-A4-B4-2,A05,3.0,value not defined in the 2010 codebook for A05
-AUSP4-0-0,A05,0.0,value not defined in the 2010 codebook for A05
-USB6-A11-B11-2,A05,3.0,value not defined in the 2010 codebook for A05
-AUSB6-0-0,A05,0.0,value not defined in the 2010 codebook for A05
-AUSP2-0-0,B10,0.0,value not defined in the 2010 codebook for B10
-AUSP4-0-0,B10,0.0,value not defined in the 2010 codebook for B10
-AUSB6-0-0,B10,0.0,value not defined in the 2010 codebook for B10
-AUSP2-0-0,B11,0.0,value not defined in the 2010 codebook for B11
-AUSP4-0-0,B11,0.0,value not defined in the 2010 codebook for B11
-UKBM3-A34-B34-7,B11,3.0,value not defined in the 2010 codebook for B11
-USR8-A8-B8-2,B11,3.0,value not defined in the 2010 codebook for B11
-AUSB6-0-0,B11,0.0,value not defined in the 2010 codebook for B11
-UKFP10-A14-B14-1,B11,3.0,value not defined in the 2010 codebook for B11
-AUSP2-0-0,B12,0.0,value not defined in the 2010 codebook for B12
-AUSP4-0-0,B12,0.0,value not defined in the 2010 codebook for B12
-AUSB6-0-0,B12,0.0,value not defined in the 2010 codebook for B12
-UKB1-A7-B7-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM1-A8-B8-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM1-A8-B8-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM1-A9-B9-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKB2-A3-B3-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKB2-A4-B4-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP1-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP1-A1-B1-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP1-A1-B1-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP1-A2-B2-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP1-A2-B2-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP1-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP1-A3-B3-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP1-A9-B9-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP1-A11-B11-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP1-A12-B12-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANP1-A18-B18-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB3-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB3-A1-B1-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKB3-A6-B6-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB3-A6-B6-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKB3-A8-B8-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB3-A8-B8-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKB3-A8-B8-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKB3-A8-B8-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP1-A20-B20-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP1-A21-B21,B13,3.0,value not defined in the 2010 codebook for B13
-AUSP1-A16-B16-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKB4-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB4-A11-B11-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB1-A9-B9-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB1-A9-B9-3,B13,3.0,value not defined in the 2010 codebook for B13
-USB1-A9-B9-4,B13,3.0,value not defined in the 2010 codebook for B13
-USB1-A12-B12-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB1-A21-B21,B13,3.0,value not defined in the 2010 codebook for B13
-USB1-A9-B9-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB1-A15-B15-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANP3-A14-B14-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANP3-A16-B16-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANP3-A16-B16-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANP3-A21-B21-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANP3-A21-B21-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANP3-A21-B21-5,B13,3.0,value not defined in the 2010 codebook for B13
-CANP3-A26-B26-5,B13,3.0,value not defined in the 2010 codebook for B13
-CANP3-A26-B26-6,B13,3.0,value not defined in the 2010 codebook for B13
-CANP3-A27-B27-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANP3-A28-B28-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A34-B34-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A5-B5-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A5-B5-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A5-B5-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A10-B10-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A10-B10-5,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A12-B12-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A13-B13-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A16-B16-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A25-B25-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A33-B33-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A34-B34-5,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A34-B34-6,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A35-B35-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR1-A35-B35-3,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM2-A4-B4-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM2-A4-B4-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM2-A21-B20-3,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM2-A30-B30-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM2-A2-B2-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM2-A9-B9-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM2-A10-B10-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM2-A11-B11-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM2-A25-B25-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM2-A33-B33,B13,3.0,value not defined in the 2010 codebook for B13
-USR3-A1-B1-3,B13,3.0,value not defined in the 2010 codebook for B13
-USR3-A1-B1-4,B13,3.0,value not defined in the 2010 codebook for B13
-USR3-A2-B2-3,B13,3.0,value not defined in the 2010 codebook for B13
-USR3-A2-B2-4,B13,3.0,value not defined in the 2010 codebook for B13
-USR3-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR3-A3-B3-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR3-A6-B6-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP2-A2-B2-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP2-A6-B6-4,B13,3.0,value not defined in the 2010 codebook for B13
-USFP2-A7-B7-6,B13,3.0,value not defined in the 2010 codebook for B13
-USFP2-A28-B28-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP2-A33-B33-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP2-A34-B34-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSFP2-A4-B4-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A17-B17-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A23-B23-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A32-B32-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A36-B361,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A39-B392,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A44-B441,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A44-B442,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A48-B48-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A51-B51,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A52-B52,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP2-A53-B53-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKB5-A10-B10-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB5-A10-B10-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKB5-A13-B13-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB5-A13-B13-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKB5-A16-B16-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP1-A5-B5-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANB1-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB6-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB6-A2-B2-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSP2-0-0,B13,0.0,value not defined in the 2010 codebook for B13
-USFP3-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP3-A8-B8-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP3-A8-B8-5,B13,3.0,value not defined in the 2010 codebook for B13
-USFP3-A8-B8-6,B13,3.0,value not defined in the 2010 codebook for B13
-USFP3-A8-B8-7,B13,3.0,value not defined in the 2010 codebook for B13
-USFP3-A11-B11-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP3-A11-B11-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP3-A11-B11-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP3-A12-B12-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP3-A12-B12-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP3-A12-B12-3,B13,3.0,value not defined in the 2010 codebook for B13
-AUSR5-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSR5-A18-B18-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP4-A15-B15-6,B13,3.0,value not defined in the 2010 codebook for B13
-USFP4-A18-B18-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP5-A1-B1-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP5-A3-B3-5,B13,3.0,value not defined in the 2010 codebook for B13
-USFP5-A5-B5-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP5-A12-B12-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANB2-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANB2-A2-B2-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANB2-A2-B2-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANB2-A2-B2-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANB2-A2-B2-5,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP3-A1-B1-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP3-A23-B23-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP3-A23-B23-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP3-A23-B23-5,B13,3.0,value not defined in the 2010 codebook for B13
-AUSP4-0-0,B13,0.0,value not defined in the 2010 codebook for B13
-USR4-A11-B11-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANB3-A1-B1-5,B13,3.0,value not defined in the 2010 codebook for B13
-CANB3-A4-B4-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANB3-A6-B6-7,B13,3.0,value not defined in the 2010 codebook for B13
-CANB3-A6-B6-8,B13,3.0,value not defined in the 2010 codebook for B13
-CANB3-A8-B8-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANB3-A6-B6-6,B13,3.0,value not defined in the 2010 codebook for B13
-UKP3-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR5-A4-B4-5,B13,3.0,value not defined in the 2010 codebook for B13
-USR5-A5-B5-4,B13,3.0,value not defined in the 2010 codebook for B13
-USR5-A11-B11-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP5-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP5-A1-B1-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP5-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP5-A21-B21-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB2-A27-B27-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB2-A18-B18-3,B13,3.0,value not defined in the 2010 codebook for B13
-USB2-A20-B20-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB2-A21-B21-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB2-A21-B21-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB2-A21-B21-3,B13,3.0,value not defined in the 2010 codebook for B13
-USB2-A12-B21-4,B13,3.0,value not defined in the 2010 codebook for B13
-USB2-A29-B29,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A9-B9-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A10-B10-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A13-B13-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A13-B13-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A17-B17-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A18-B18-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A20-B20-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A20-B20-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A21-B21-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A31-B31-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP4-A13-B13-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB3-A10-B10-3,B13,3.0,value not defined in the 2010 codebook for B13
-USB3-A17-B17-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB3-A18-B18-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKP4-A17-B17-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKP4-A18-B18-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKP4-A18-B18-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKP4-A19-B19-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKP4-A19-B19-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKP4-A38-B38-3,B13,3.0,value not defined in the 2010 codebook for B13
-AUSFP4-A10-B10-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A6-B6-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A7-B7-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A12-B12-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A14-B14-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A14-B14-5,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A18-B18-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A19-B19-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A31-B31-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A31-B31-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A34-B34,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A41-B41,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A43-B43,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A46-B46-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A47-B47,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A47-B47-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A47-B47-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A47-B47-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A48-B48-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A48-B48-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A54-B54-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR3-A63-B63,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM3-A34-B34-7,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A1-B1-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A1-B1-5,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A1-B1-6,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A4-B4-5,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A6-B6-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A8-B8-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A9-B9-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A9-B9-5,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A15-B15-5,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A18-B18-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A24-B24,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A1-B1-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A12-B12-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANR2-A1-B1-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANP4-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANP4-A3-B3-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANP4-A4-B4-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANP4-A10-B10-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB4-A6-B6-6,B13,3.0,value not defined in the 2010 codebook for B13
-CANB4-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANB4-A2-B2-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANB4-A9-B9-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM7-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM7-A1-B1-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM7-A2-B2-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM7-A11-B11-4,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM7-A16-B16-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM7-A1-B1-3,B13,3.0,value not defined in the 2010 codebook for B13
-USR6-A8-B8-5,B13,3.0,value not defined in the 2010 codebook for B13
-USR6-A9-B9-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR6-A13-B13-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR6-A4-B4-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR6-A8-B8-4,B13,3.0,value not defined in the 2010 codebook for B13
-USR6-A11-B11-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR6-A12-B12-3,B13,3.0,value not defined in the 2010 codebook for B13
-USR6-A12-B12-4,B13,3.0,value not defined in the 2010 codebook for B13
-USR7-A11-B11-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR7-A3-B3-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR7-A8-B8-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR7-A8-B8-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR7-A8-B8-3,B13,3.0,value not defined in the 2010 codebook for B13
-USR7-A11-B11-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR7-A12-B12-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A21-B21-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A18-B18-5,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A2-B2-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A3-B3-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A3-B3-7,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A12-B12-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A14-B14-4,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A17-B17-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A18-B18-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A18-B18-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A19-B19-4,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A20-B20-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A20-B20-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A20-B20-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A21-B21-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A22-B22-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP6-A22-B22-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A27-B27-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A4-B4-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A4-B4-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A5-B5-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A6-B6-6,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A10-B10-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A10-B10-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A10-B10-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A11-B11-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A11-B11-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A11-B11-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A13-B13-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A13-B13-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A13-B13-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A14-B14-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A15-B15-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A16-B16-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A17-B17-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A17-B17-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A18-B18-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A25-B25-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A28-B28-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM1-A30-B30-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANR4-A20-B20-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANR4-A20-B20-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANR4-A20-B20-4,B13,3.0,value not defined in the 2010 codebook for B13
-USR8-A8-B8-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR8-A7-B7-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR8-A8-B8-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR8-A11-B11-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR8-A11-B11-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR8-A12-B12-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP6-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP6-A3-B3-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP6-A5-B5-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP6-A5-B5-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR5-A10-B10-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR5-A13-B13-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR5-A13-B13-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR5-A13-B13-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKR5-A16-B16-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR5-A17-B17-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR5-A18-B18-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR5-A19-B19-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR5-A19-B19-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR5-A27-B27-1,B13,3.0,value not defined in the 2010 codebook for B13
-USBM3-A4-B4-1,B13,3.0,value not defined in the 2010 codebook for B13
-USBM4-A14-B14-3,B13,3.0,value not defined in the 2010 codebook for B13
-USBM4-A18-B18-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM2-A5-B5-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSP6-A20-B20-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSP6-A29-B29-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSP6-A29-B29-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSP6-A29-B29-3,B13,3.0,value not defined in the 2010 codebook for B13
-AUSP6-A29-B29-5,B13,3.0,value not defined in the 2010 codebook for B13
-USP8-A9-B9-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP8-A4-B4-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSB3-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP7-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP7-A1-B1-5,B13,3.0,value not defined in the 2010 codebook for B13
-USB6-A1-B1-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKR7-A7-B7-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR7-A11-B11-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR7-A11-B11-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR7-A12-B12-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKR7-A12-B12-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKR7-A12-B12-5,B13,3.0,value not defined in the 2010 codebook for B13
-UKR7-A12-B12-6,B13,3.0,value not defined in the 2010 codebook for B13
-UKR7-A14-B14-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP9-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP9-A2-B2-3,B13,3.0,value not defined in the 2010 codebook for B13
-USP9-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP9-A3-B3-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB8-A2-B2-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR9-A2-B2-3,B13,3.0,value not defined in the 2010 codebook for B13
-USB9-A8-B8-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB9-A4-B4-4,B13,3.0,value not defined in the 2010 codebook for B13
-USB9-A7-B7-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A3-B3-2,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A3-B3-4,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A3-B3-5,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A5-B5-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A5-B5-4,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A8-B8-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A8-B8-2,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A8-B8-3,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A15-B15-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A20-B20-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A21-B21-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A22-B22-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A23-B23-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP10-A24-B24-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB8-A3-B3-3,B13,3.0,value not defined in the 2010 codebook for B13
-USP12-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP12-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP12-A6-B6-1,B13,3.0,value not defined in the 2010 codebook for B13
-USP12-A6-B6-2,B13,3.0,value not defined in the 2010 codebook for B13
-USP12-A11-B11-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM5-A8-B8-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM5-A20-B20-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB11-A6-B6-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB11-A7-B7-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKB9-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A5-B5-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A8-B8-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A8-B8-3,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A16-B16-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A18-B18-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A18-B18-3,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A19-B19-4,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A20-B20-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A20-B20-3,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A21-B21-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A21-B21-3,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A22-B22-1,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A24-B24,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A25-B25,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A19-B19-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSBM9-A20-B20-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM6-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKBM6-A6-B6-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM3-A4-B4-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM3-A4-B4-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM3-A4-B4-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM3-A4-B4-5,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM3-A4-B4-6,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM3-A8-B8-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANBM3-A9-B9-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR9-A10-B10-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR9-A13-B13-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR9-A19-B19-3,B13,3.0,value not defined in the 2010 codebook for B13
-USR9-A21-B21-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A4-B4-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A4-B4-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A4-B4-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A4-B4-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A5-B5-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A5-B5-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A5-B5-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A5-B5-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A6-B6-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A14-B14-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A14-B14-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A18-B18-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A18-B18-3,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A20-B20-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A26-B26,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A20-B20-1,B13,3.0,value not defined in the 2010 codebook for B13
-CANFP8-A8-B8-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A1-B1-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A14-B14-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A14-B14-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A14-B14-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A16-B16-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A16-B16-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A16-B16-4,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A19-B19-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A19-B19-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A19-B19-4,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A20-B20-4,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A22-B22-4,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A23-B23-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A23-B23-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A24-B24-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A26-B26-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A26-B26-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP7-A26-B26-4,B13,3.0,value not defined in the 2010 codebook for B13
-CANR5-A2-B2-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANR5-A14-B14-2,B13,3.0,value not defined in the 2010 codebook for B13
-CANR5-A17-B17-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKP7-A9-B9-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP8-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP8-A12-B12-2,B13,3.0,value not defined in the 2010 codebook for B13
-AUSB6-0-0,B13,0.0,value not defined in the 2010 codebook for B13
-USFP9-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP9-A5-B5-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP9-A6-B6-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP9-A9-B9-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP10-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP10-A3-B3-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP8-A30-B30-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR10-A15-B15-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR10-A15-B15-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR11-A6-B6-1,B13,3.0,value not defined in the 2010 codebook for B13
-USR11-A1-B1-4,B13,3.0,value not defined in the 2010 codebook for B13
-USR11-A8-B8-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR11-A11-B11-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR11-A20-B20-2,B13,3.0,value not defined in the 2010 codebook for B13
-USR11-A21-B21-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP9-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP9-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP9-A18-B18-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP9-A27-B27-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP9-A29-B29-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP9-A58-B58,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP10-A22-B22-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP10-A23-B23-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKFP10-A23-B23-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A9-B9-3,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A6-B6-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A7-B7-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A7-B7-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A7-B7-3,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A7-B7-4,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A7-B7-6,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A9-B9-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A9-B9-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A6-B6-2,B13,3.0,value not defined in the 2010 codebook for B13
-USB13-A10-B10-1,B13,3.0,value not defined in the 2010 codebook for B13
-USB14-A12-B12,B13,3.0,value not defined in the 2010 codebook for B13
-USBM5-A8-B8-1,B13,3.0,value not defined in the 2010 codebook for B13
-USBM5-A2-B2-4,B13,3.0,value not defined in the 2010 codebook for B13
-USBM5-A12-B12-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKR13-A14-B14-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKR13-A18-B18-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A1-B1-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A1-B1-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A1-B1-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A2-B2-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A2-B2-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A2-B2-6,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A3-B3-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A3-B3-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A6-B6-1,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A6-B6-2,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A6-B6-3,B13,3.0,value not defined in the 2010 codebook for B13
-USFP11-A6-B6-4,B13,3.0,value not defined in the 2010 codebook for B13
-UKB10-A3-B3-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB10-A4-B4-1,B13,3.0,value not defined in the 2010 codebook for B13
-UKB10-A4-B4-2,B13,3.0,value not defined in the 2010 codebook for B13
-UKB10-A4-B4-3,B13,3.0,value not defined in the 2010 codebook for B13
-UKB1-A3-B3-1,B14,3.0,value not defined in the 2010 codebook for B14
-USFP1-A9-B9-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANP1-A15-B15-2,B14,4.0,value not defined in the 2010 codebook for B14
-UKB3-A6-B6-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKB3-A6-B6-3,B14,3.0,value not defined in the 2010 codebook for B14
-UKB3-A11-B11-1,B14,3.0,value not defined in the 2010 codebook for B14
-USB1-A4-B4-1,B14,3.0,value not defined in the 2010 codebook for B14
-USB1-A7-B7-1,B14,3.0,value not defined in the 2010 codebook for B14
-USB1-A9-B9-2,B14,3.0,value not defined in the 2010 codebook for B14
-USB1-A20-B20,B14,3.0,value not defined in the 2010 codebook for B14
-USB1-A21-B21,B14,3.0,value not defined in the 2010 codebook for B14
-USB1-A22-B22-1,B14,3.0,value not defined in the 2010 codebook for B14
-USB1-A22-B22-2,B14,3.0,value not defined in the 2010 codebook for B14
-USB1-A13-B13-1,B14,3.0,value not defined in the 2010 codebook for B14
-USB1-A15-B15-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKR1-A34-B34-4,B14,3.0,value not defined in the 2010 codebook for B14
-UKR1-A34-B34-5,B14,3.0,value not defined in the 2010 codebook for B14
-UKR1-A34-B34-6,B14,3.0,value not defined in the 2010 codebook for B14
-UKR1-A35-B35-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKR1-A35-B35-2,B14,3.0,value not defined in the 2010 codebook for B14
-AUSBM2-A25-B25-1,B14,3.0,value not defined in the 2010 codebook for B14
-AUSBM2-A30-B30-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR3-A3-B3-2,B14,3.0,value not defined in the 2010 codebook for B14
-USFP2-A29-B29-3,B14,3.0,value not defined in the 2010 codebook for B14
-USFP2-A28-B28-2,B14,3.0,value not defined in the 2010 codebook for B14
-USFP2-A29-B29-1,B14,3.0,value not defined in the 2010 codebook for B14
-USFP2-A33-B33-3,B14,3.0,value not defined in the 2010 codebook for B14
-USFP2-A34-B34-2,B14,3.0,value not defined in the 2010 codebook for B14
-UKFP2-A6-B6-2,B14,3.0,value not defined in the 2010 codebook for B14
-UKFP2-A7-B7-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKFP2-A36-B362,B14,3.0,value not defined in the 2010 codebook for B14
-UKFP2-A48-B48-4,B14,3.0,value not defined in the 2010 codebook for B14
-CANFP1-A1-B1-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANFP1-A6-B6-2,B14,3.0,value not defined in the 2010 codebook for B14
-UKB6-A17-B17-3,B14,3.0,value not defined in the 2010 codebook for B14
-UKB6-A18-B18-3,B14,3.0,value not defined in the 2010 codebook for B14
-AUSP2-0-0,B14,0.0,value not defined in the 2010 codebook for B14
-USFP3-A4-B4-2,B14,3.0,value not defined in the 2010 codebook for B14
-USFP3-A8-B8-6,B14,3.0,value not defined in the 2010 codebook for B14
-USFP3-A9-B9-1,B14,3.0,value not defined in the 2010 codebook for B14
-USFP3-A13-B13-1,B14,3.0,value not defined in the 2010 codebook for B14
-AUSR2-A1-B1-1,B14,3.0,value not defined in the 2010 codebook for B14
-AUSR2-A2-B2-1,B14,3.0,value not defined in the 2010 codebook for B14
-AUSR3-A8-B8-1,B14,3.0,value not defined in the 2010 codebook for B14
-AUSP4-0-0,B14,0.0,value not defined in the 2010 codebook for B14
-USBM1-A9-B9,B14,3.0,value not defined in the 2010 codebook for B14
-USR5-A4-B4-3,B14,3.0,value not defined in the 2010 codebook for B14
-USR5-A9-B9-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKFP5-A25-B25,B14,3.0,value not defined in the 2010 codebook for B14
-USB2-A27-B27-1,B14,3.0,value not defined in the 2010 codebook for B14
-USB2-A25-B25-2,B14,3.0,value not defined in the 2010 codebook for B14
-USB2-A29-B29,B14,3.0,value not defined in the 2010 codebook for B14
-CANFP4-A9-B9-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANFP4-A38-B38-3,B14,3.0,value not defined in the 2010 codebook for B14
-USB3-A10-B10-3,B14,3.0,value not defined in the 2010 codebook for B14
-USB3-A19-B19-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKR3-A6-B6-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKR3-A14-B14-5,B14,3.0,value not defined in the 2010 codebook for B14
-UKR3-A46-B46-2,B14,3.0,value not defined in the 2010 codebook for B14
-UKR3-A47-B47-2,B14,3.0,value not defined in the 2010 codebook for B14
-UKR3-A48-B48-3,B14,3.0,value not defined in the 2010 codebook for B14
-UKBM3-A40-B40-2,B14,3.0,value not defined in the 2010 codebook for B14
-UKBM3-A41-B41-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANR2-A21-B21-3,B14,3.0,value not defined in the 2010 codebook for B14
-CANR2-A6-B6-2,B14,3.0,value not defined in the 2010 codebook for B14
-CANR2-A7-B7-5,B14,3.0,value not defined in the 2010 codebook for B14
-CANR2-A15-B15-5,B14,3.0,value not defined in the 2010 codebook for B14
-CANR2-A20-B20-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANR2-A24-B24,B14,3.0,value not defined in the 2010 codebook for B14
-CANP4-A5-B5-1,B14,4.0,value not defined in the 2010 codebook for B14
-CANB4-A2-B2-2,B14,3.0,value not defined in the 2010 codebook for B14
-AUSBM7-A11-B11-4,B14,3.0,value not defined in the 2010 codebook for B14
-USR6-A8-B8-5,B14,3.0,value not defined in the 2010 codebook for B14
-USR6-A13-B13-2,B14,3.0,value not defined in the 2010 codebook for B14
-USR6-A12-B12-5,B14,3.0,value not defined in the 2010 codebook for B14
-USR6-A17-B17,B14,3.0,value not defined in the 2010 codebook for B14
-USR7-A11-B11-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR7-A18-B18-2,B14,3.0,value not defined in the 2010 codebook for B14
-CANBM1-A4-B4-2,B14,3.0,value not defined in the 2010 codebook for B14
-CANBM1-A4-B4-3,B14,3.0,value not defined in the 2010 codebook for B14
-USR8-A10-B10-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKR5-A20-B20-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKR5-A31-B31,B14,3.0,value not defined in the 2010 codebook for B14
-CANBM2-A5-B5-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKR7-A12-B12-3,B14,3.0,value not defined in the 2010 codebook for B14
-USP9-A12-B12-1,B14,4.0,value not defined in the 2010 codebook for B14
-USB8-A6-B6-1,B14,3.0,value not defined in the 2010 codebook for B14
-AUSFP5-A5-B5-3,B14,3.0,value not defined in the 2010 codebook for B14
-AUSFP5-A12-B12,B14,3.0,value not defined in the 2010 codebook for B14
-USB9-A4-B4-4,B14,3.0,value not defined in the 2010 codebook for B14
-USB9-A5-B5-1,B14,3.0,value not defined in the 2010 codebook for B14
-USB9-A7-B7-1,B14,3.0,value not defined in the 2010 codebook for B14
-USB9-A10-B10,B14,3.0,value not defined in the 2010 codebook for B14
-UKFP6-A7-B7-2,B14,3.0,value not defined in the 2010 codebook for B14
-AUSB4-A3-B3-3,B14,3.0,value not defined in the 2010 codebook for B14
-UKB8-A9-B9-2,B14,3.0,value not defined in the 2010 codebook for B14
-USB11-A5-B5-3,B14,3.0,value not defined in the 2010 codebook for B14
-AUSBM9-A19-B19-2,B14,3.0,value not defined in the 2010 codebook for B14
-CANBM3-A2-B2-3,B14,3.0,value not defined in the 2010 codebook for B14
-CANBM3-A4-B4-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANBM3-A4-B4-2,B14,3.0,value not defined in the 2010 codebook for B14
-CANBM3-A4-B4-3,B14,3.0,value not defined in the 2010 codebook for B14
-CANBM3-A6-B6-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR9-A18-B18-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANFP8-A26-B26,B14,3.0,value not defined in the 2010 codebook for B14
-USFP7-A10-B10-1,B14,3.0,value not defined in the 2010 codebook for B14
-USFP7-A5-B5-1,B14,3.0,value not defined in the 2010 codebook for B14
-USFP7-A6-B6-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANR5-A5-B5-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANR5-A11-B11-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANR5-A16-B16-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR10-A6-B6-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR10-A7-B7-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR10-A8-B8-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR10-A9-B9-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR10-A10-B10-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR10-A11-B11-2,B14,3.0,value not defined in the 2010 codebook for B14
-USFP8-A4-B4-2,B14,3.0,value not defined in the 2010 codebook for B14
-USFP8-A9-B9-1,B14,3.0,value not defined in the 2010 codebook for B14
-USFP8-A9-B9-2,B14,3.0,value not defined in the 2010 codebook for B14
-USFP8-A9-B9-3,B14,3.0,value not defined in the 2010 codebook for B14
-AUSB6-0-0,B14,0.0,value not defined in the 2010 codebook for B14
-CANBM5-A10-B10-1,B14,3.0,value not defined in the 2010 codebook for B14
-CANBM5-A11-B11-1,B14,3.0,value not defined in the 2010 codebook for B14
-USFP9-A1-B1-1,B14,3.0,value not defined in the 2010 codebook for B14
-USFP9-A5-B5-1,B14,3.0,value not defined in the 2010 codebook for B14
-USFP9-A8-B8-2,B14,3.0,value not defined in the 2010 codebook for B14
-USFP9-A10-B10-2,B14,3.0,value not defined in the 2010 codebook for B14
-UKR11-A8-B8-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR11-A7-B7-4,B14,3.0,value not defined in the 2010 codebook for B14
-USR11-A11-B11-1,B14,3.0,value not defined in the 2010 codebook for B14
-USR11-A13-B13-3,B14,3.0,value not defined in the 2010 codebook for B14
-USR11-A22-B22-2,B14,3.0,value not defined in the 2010 codebook for B14
-UKBM7-A13-B13-2,B14,3.0,value not defined in the 2010 codebook for B14
-UKFP10-A14-B14-1,B14,3.0,value not defined in the 2010 codebook for B14
-UKFP10-A31-B31-1,B14,3.0,value not defined in the 2010 codebook for B14
-USB13-A6-B6-1,B14,3.0,value not defined in the 2010 codebook for B14
-USB13-A7-B7-4,B14,3.0,value not defined in the 2010 codebook for B14
-USB13-A7-B7-6,B14,3.0,value not defined in the 2010 codebook for B14
-USB13-A6-B6-2,B14,3.0,value not defined in the 2010 codebook for B14
-USB14-A12-B12,B14,3.0,value not defined in the 2010 codebook for B14
-USBM5-A12-B12-2,B14,3.0,value not defined in the 2010 codebook for B14
-USFP11-A6-B6-2,B14,3.0,value not defined in the 2010 codebook for B14
-UKB10-A4-B4-2,B14,3.0,value not defined in the 2010 codebook for B14
-AUSP2-0-0,B15,0.0,value not defined in the 2010 codebook for B15
-AUSP4-0-0,B15,0.0,value not defined in the 2010 codebook for B15
-AUSB6-0-0,B15,0.0,value not defined in the 2010 codebook for B15
+AUSP2-0-0,A01,0,value not defined in the 2010 codebook for A01
+AUSP4-0-0,A01,0,value not defined in the 2010 codebook for A01
+AUSB6-0-0,A01,0,value not defined in the 2010 codebook for A01
+AUSP2-0-0,A02,0,value not defined in the 2010 codebook for A02
+AUSP4-0-0,A02,0,value not defined in the 2010 codebook for A02
+AUSB6-0-0,A02,0,value not defined in the 2010 codebook for A02
+USR1-A3-B3-1,A03,4,value not defined in the 2010 codebook for A03
+UKB3-A3-B3-1,A03,4,value not defined in the 2010 codebook for A03
+USB1-A22-B22-1,A03,4,value not defined in the 2010 codebook for A03
+USB1-A22-B22-2,A03,4,value not defined in the 2010 codebook for A03
+USR3-A6-B6-1,A03,4,value not defined in the 2010 codebook for A03
+USR3-A6-B6-2,A03,4,value not defined in the 2010 codebook for A03
+AUSP2-0-0,A03,0,value not defined in the 2010 codebook for A03
+AUSR5-A3-B3-1,A03,4,value not defined in the 2010 codebook for A03
+AUSR5-A3-B3-2,A03,4,value not defined in the 2010 codebook for A03
+AUSR5-A6-B6-1,A03,4,value not defined in the 2010 codebook for A03
+AUSR5-A6-B6-2,A03,4,value not defined in the 2010 codebook for A03
+AUSR5-A6-B6-3,A03,4,value not defined in the 2010 codebook for A03
+AUSR5-A8-B8-1,A03,4,value not defined in the 2010 codebook for A03
+AUSR5-A8-B8-2,A03,4,value not defined in the 2010 codebook for A03
+AUSR5-A8-B8-3,A03,4,value not defined in the 2010 codebook for A03
+AUSP4-0-0,A03,0,value not defined in the 2010 codebook for A03
+CANR2-A25-B25-1,A03,4,value not defined in the 2010 codebook for A03
+CANR2--B25-2,A03,4,value not defined in the 2010 codebook for A03
+USR7-A18-B18-1,A03,4,value not defined in the 2010 codebook for A03
+USR7-A18-B18-2,A03,4,value not defined in the 2010 codebook for A03
+CANBM2-A2-B2-1,A03,4,value not defined in the 2010 codebook for A03
+CANBM2-A2-B2-2,A03,4,value not defined in the 2010 codebook for A03
+CANBM2-A2-B2-3,A03,4,value not defined in the 2010 codebook for A03
+USB9-A9-B9,A03,4,value not defined in the 2010 codebook for A03
+UKB8-A8-B8-1,A03,4,value not defined in the 2010 codebook for A03
+USFP8-A8-B8-1,A03,4,value not defined in the 2010 codebook for A03
+USFP8-A9-B9-1,A03,4,value not defined in the 2010 codebook for A03
+USFP8-A9-B9-2,A03,4,value not defined in the 2010 codebook for A03
+USFP8-A9-B9-3,A03,4,value not defined in the 2010 codebook for A03
+AUSB6-0-0,A03,0,value not defined in the 2010 codebook for A03
+CANP1-A15-B15-1,A04,3,value not defined in the 2010 codebook for A04
+CANP1-A15-B15-2,A04,3,value not defined in the 2010 codebook for A04
+UKFP1-A1-B1-1,A04,3,value not defined in the 2010 codebook for A04
+UKFP1-A1-B1-2,A04,3,value not defined in the 2010 codebook for A04
+UKFP1-A1-B1-3,A04,3,value not defined in the 2010 codebook for A04
+UKFP1-A21-B21,A04,3,value not defined in the 2010 codebook for A04
+USB1-A19-B19,A04,3,value not defined in the 2010 codebook for A04
+USB1-A3-B3-1,A04,3,value not defined in the 2010 codebook for A04
+UKBM2-A39-B39,A04,3,value not defined in the 2010 codebook for A04
+UKFP2-A10-B10-1,A04,3,value not defined in the 2010 codebook for A04
+UKFP2-A54-B54-1,A04,3,value not defined in the 2010 codebook for A04
+UKFP2-A54-B54-2,A04,3,value not defined in the 2010 codebook for A04
+UKFP2-A54-B54-3,A04,3,value not defined in the 2010 codebook for A04
+CANFP1-A6-B6-1,A04,3,value not defined in the 2010 codebook for A04
+CANFP1-A6-B6-2,A04,3,value not defined in the 2010 codebook for A04
+AUSP2-0-0,A04,0,value not defined in the 2010 codebook for A04
+AUSR3-A8-B8-1,A04,3,value not defined in the 2010 codebook for A04
+AUSR3-A8-B8-2,A04,3,value not defined in the 2010 codebook for A04
+AUSR3-A13-B13,A04,3,value not defined in the 2010 codebook for A04
+UKFP3-A1-B1-1,A04,3,value not defined in the 2010 codebook for A04
+UKFP3-A1-B1-2,A04,3,value not defined in the 2010 codebook for A04
+AUSR5-A15-B15,A04,3,value not defined in the 2010 codebook for A04
+AUSP4-0-0,A04,0,value not defined in the 2010 codebook for A04
+UKR2-A2-B2-1,A04,3,value not defined in the 2010 codebook for A04
+USR5-A8-B8-1,A04,3,value not defined in the 2010 codebook for A04
+UKFP5-A15-B15-1,A04,3,value not defined in the 2010 codebook for A04
+UKFP5-A15-B15-2,A04,3,value not defined in the 2010 codebook for A04
+UKFP5-A15-B15-3,A04,3,value not defined in the 2010 codebook for A04
+UKFP5-A23-B23-1,A04,3,value not defined in the 2010 codebook for A04
+UKFP5-A23-B23-2,A04,3,value not defined in the 2010 codebook for A04
+UKFP5-A28-B28,A04,3,value not defined in the 2010 codebook for A04
+UKFP5-A27-B27,A04,3,value not defined in the 2010 codebook for A04
+USB3-A14-B14-1,A04,3,value not defined in the 2010 codebook for A04
+USB3-A15-B15-1,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A11-B11-1,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A11-B11-2,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A50-B50-1,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A50-B50-2,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A51-B51,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A52-B52,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A53-B53-1,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A53-B53-2,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A54-B54-1,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A54-B54-2,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A54-B54-3,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A58-B58,A04,3,value not defined in the 2010 codebook for A04
+UKR3-A63-B63,A04,3,value not defined in the 2010 codebook for A04
+CANB4-A3-B3-1,A04,3,value not defined in the 2010 codebook for A04
+USR6-A2-B2-1,A04,3,value not defined in the 2010 codebook for A04
+USR6-A2-B2-2,A04,3,value not defined in the 2010 codebook for A04
+USR6-A7-B7-1,A04,3,value not defined in the 2010 codebook for A04
+USR6-A7-B7-2,A04,3,value not defined in the 2010 codebook for A04
+USR6-A12-B12-1,A04,3,value not defined in the 2010 codebook for A04
+USR6-A12-B12-2,A04,3,value not defined in the 2010 codebook for A04
+USR6-A12-B12-3,A04,3,value not defined in the 2010 codebook for A04
+USR6-A12-B12-4,A04,3,value not defined in the 2010 codebook for A04
+USR6-A12-B12-5,A04,3,value not defined in the 2010 codebook for A04
+UKR4-A27-B27,A04,3,value not defined in the 2010 codebook for A04
+UKR4-A28-B28-1,A04,3,value not defined in the 2010 codebook for A04
+UKR4-A28-B28-2,A04,3,value not defined in the 2010 codebook for A04
+UKR4-A29-B29-1,A04,3,value not defined in the 2010 codebook for A04
+UKR4-A29-B29-2,A04,3,value not defined in the 2010 codebook for A04
+USR7-A17-B17-4,A04,3,value not defined in the 2010 codebook for A04
+USR7-A17-B17-1,A04,3,value not defined in the 2010 codebook for A04
+USR7-A17-B17-3,A04,3,value not defined in the 2010 codebook for A04
+USR7-A17-B17-2,A04,3,value not defined in the 2010 codebook for A04
+USR7-A12-B12-1,A04,3,value not defined in the 2010 codebook for A04
+UKR5-A15-B15-1,A04,3,value not defined in the 2010 codebook for A04
+UKR5-A15-B15-2,A04,3,value not defined in the 2010 codebook for A04
+UKR5-A15-B15-3,A04,3,value not defined in the 2010 codebook for A04
+UKR5-A15-B15-4,A04,3,value not defined in the 2010 codebook for A04
+UKR5-A24-B24-1,A04,3,value not defined in the 2010 codebook for A04
+UKR5-A24-B24-2,A04,3,value not defined in the 2010 codebook for A04
+UKR5-A25-B25-1,A04,3,value not defined in the 2010 codebook for A04
+UKR5-A25-B25-2,A04,3,value not defined in the 2010 codebook for A04
+UKR5-A25-B25-3,A04,3,value not defined in the 2010 codebook for A04
+USBM4-A20-B20,A04,3,value not defined in the 2010 codebook for A04
+CANBM2-A8-B8-1,A04,3,value not defined in the 2010 codebook for A04
+CANBM2-A9-B9-1,A04,3,value not defined in the 2010 codebook for A04
+CANBM2-A10-B10,A04,3,value not defined in the 2010 codebook for A04
+USP8-A16-B16-1,A04,3,value not defined in the 2010 codebook for A04
+UKR7-A17-B17-1,A04,3,value not defined in the 2010 codebook for A04
+UKR7-A17-B17-2,A04,3,value not defined in the 2010 codebook for A04
+AUSFP5-A8-B8-1,A04,3,value not defined in the 2010 codebook for A04
+AUSFP5-A8-B8-2,A04,3,value not defined in the 2010 codebook for A04
+AUSFP5-A8-B8-3,A04,3,value not defined in the 2010 codebook for A04
+AUSFP5-A9-B9-1,A04,3,value not defined in the 2010 codebook for A04
+AUSFP5-A9-B9-2,A04,3,value not defined in the 2010 codebook for A04
+AUSFP5-A9-B9-3,A04,3,value not defined in the 2010 codebook for A04
+AUSFP5-A15-B15-1,A04,3,value not defined in the 2010 codebook for A04
+AUSFP5-A15-B15-2,A04,3,value not defined in the 2010 codebook for A04
+USB9-A10-B10,A04,3,value not defined in the 2010 codebook for A04
+UKBM5-A18-B18-1,A04,3,value not defined in the 2010 codebook for A04
+UKBM5-A18-B18-2,A04,3,value not defined in the 2010 codebook for A04
+UKBM5-A28-B28-1,A04,3,value not defined in the 2010 codebook for A04
+UKBM5-A28-B28-2,A04,3,value not defined in the 2010 codebook for A04
+AUSBM9-A24-B24,A04,3,value not defined in the 2010 codebook for A04
+CANFP8-A14-B14-1,A04,3,value not defined in the 2010 codebook for A04
+CANFP8-A14-B14-2,A04,3,value not defined in the 2010 codebook for A04
+CANFP8-A24-B24,A04,3,value not defined in the 2010 codebook for A04
+USR10-A13-B13-1,A04,4,value not defined in the 2010 codebook for A04
+USR10-A13-B13-2,A04,4,value not defined in the 2010 codebook for A04
+USR10-A13-B13-3,A04,4,value not defined in the 2010 codebook for A04
+AUSB6-0-0,A04,0,value not defined in the 2010 codebook for A04
+USR11-A1-B1-1,A04,3,value not defined in the 2010 codebook for A04
+USR11-A1-B1-2,A04,3,value not defined in the 2010 codebook for A04
+USR11-A1-B1-3,A04,3,value not defined in the 2010 codebook for A04
+USR11-A1-B1-4,A04,3,value not defined in the 2010 codebook for A04
+USR11-A17-B17-1,A04,3,value not defined in the 2010 codebook for A04
+USR11-A17-B17-2,A04,3,value not defined in the 2010 codebook for A04
+USR11-A17-B17-3,A04,3,value not defined in the 2010 codebook for A04
+USR11-A22-B22-1,A04,4,value not defined in the 2010 codebook for A04
+USR11-A22-B22-2,A04,4,value not defined in the 2010 codebook for A04
+USB13-A3-B3-1,A04,3,value not defined in the 2010 codebook for A04
+USB13-A8-B8-1,A04,3,value not defined in the 2010 codebook for A04
+USB13-A2-B2-1,A04,3,value not defined in the 2010 codebook for A04
+USB13-A1-B1-1,A04,3,value not defined in the 2010 codebook for A04
+AUSP2-0-0,A05,0,value not defined in the 2010 codebook for A05
+USFP4-A3-B3-1,A05,3,value not defined in the 2010 codebook for A05
+USFP4-A4-B4-1,A05,3,value not defined in the 2010 codebook for A05
+USFP4-A4-B4-2,A05,3,value not defined in the 2010 codebook for A05
+AUSP4-0-0,A05,0,value not defined in the 2010 codebook for A05
+USB6-A11-B11-2,A05,3,value not defined in the 2010 codebook for A05
+AUSB6-0-0,A05,0,value not defined in the 2010 codebook for A05
+AUSP2-0-0,B10,0,value not defined in the 2010 codebook for B10
+AUSP4-0-0,B10,0,value not defined in the 2010 codebook for B10
+AUSB6-0-0,B10,0,value not defined in the 2010 codebook for B10
+AUSP2-0-0,B11,0,value not defined in the 2010 codebook for B11
+AUSP4-0-0,B11,0,value not defined in the 2010 codebook for B11
+UKBM3-A34-B34-7,B11,3,value not defined in the 2010 codebook for B11
+USR8-A8-B8-2,B11,3,value not defined in the 2010 codebook for B11
+AUSB6-0-0,B11,0,value not defined in the 2010 codebook for B11
+UKFP10-A14-B14-1,B11,3,value not defined in the 2010 codebook for B11
+AUSP2-0-0,B12,0,value not defined in the 2010 codebook for B12
+AUSP4-0-0,B12,0,value not defined in the 2010 codebook for B12
+AUSB6-0-0,B12,0,value not defined in the 2010 codebook for B12
+UKB1-A7-B7-1,B13,3,value not defined in the 2010 codebook for B13
+UKBM1-A8-B8-1,B13,3,value not defined in the 2010 codebook for B13
+UKBM1-A8-B8-2,B13,3,value not defined in the 2010 codebook for B13
+UKBM1-A9-B9-3,B13,3,value not defined in the 2010 codebook for B13
+UKB2-A3-B3-2,B13,3,value not defined in the 2010 codebook for B13
+UKB2-A4-B4-1,B13,3,value not defined in the 2010 codebook for B13
+USFP1-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+USFP1-A1-B1-2,B13,3,value not defined in the 2010 codebook for B13
+USFP1-A1-B1-3,B13,3,value not defined in the 2010 codebook for B13
+USFP1-A2-B2-2,B13,3,value not defined in the 2010 codebook for B13
+USFP1-A2-B2-3,B13,3,value not defined in the 2010 codebook for B13
+USFP1-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+USFP1-A3-B3-2,B13,3,value not defined in the 2010 codebook for B13
+USFP1-A9-B9-1,B13,3,value not defined in the 2010 codebook for B13
+USFP1-A11-B11-1,B13,3,value not defined in the 2010 codebook for B13
+USFP1-A12-B12-1,B13,3,value not defined in the 2010 codebook for B13
+CANP1-A18-B18-1,B13,3,value not defined in the 2010 codebook for B13
+UKB3-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+UKB3-A1-B1-2,B13,3,value not defined in the 2010 codebook for B13
+UKB3-A6-B6-1,B13,3,value not defined in the 2010 codebook for B13
+UKB3-A6-B6-3,B13,3,value not defined in the 2010 codebook for B13
+UKB3-A8-B8-1,B13,3,value not defined in the 2010 codebook for B13
+UKB3-A8-B8-2,B13,3,value not defined in the 2010 codebook for B13
+UKB3-A8-B8-3,B13,3,value not defined in the 2010 codebook for B13
+UKB3-A8-B8-4,B13,3,value not defined in the 2010 codebook for B13
+UKFP1-A20-B20-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP1-A21-B21,B13,3,value not defined in the 2010 codebook for B13
+AUSP1-A16-B16-2,B13,3,value not defined in the 2010 codebook for B13
+UKB4-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+UKB4-A11-B11-2,B13,3,value not defined in the 2010 codebook for B13
+USB1-A9-B9-2,B13,3,value not defined in the 2010 codebook for B13
+USB1-A9-B9-3,B13,3,value not defined in the 2010 codebook for B13
+USB1-A9-B9-4,B13,3,value not defined in the 2010 codebook for B13
+USB1-A12-B12-1,B13,3,value not defined in the 2010 codebook for B13
+USB1-A21-B21,B13,3,value not defined in the 2010 codebook for B13
+USB1-A9-B9-1,B13,3,value not defined in the 2010 codebook for B13
+USB1-A15-B15-1,B13,3,value not defined in the 2010 codebook for B13
+CANP3-A14-B14-1,B13,3,value not defined in the 2010 codebook for B13
+CANP3-A16-B16-1,B13,3,value not defined in the 2010 codebook for B13
+CANP3-A16-B16-2,B13,3,value not defined in the 2010 codebook for B13
+CANP3-A21-B21-2,B13,3,value not defined in the 2010 codebook for B13
+CANP3-A21-B21-4,B13,3,value not defined in the 2010 codebook for B13
+CANP3-A21-B21-5,B13,3,value not defined in the 2010 codebook for B13
+CANP3-A26-B26-5,B13,3,value not defined in the 2010 codebook for B13
+CANP3-A26-B26-6,B13,3,value not defined in the 2010 codebook for B13
+CANP3-A27-B27-1,B13,3,value not defined in the 2010 codebook for B13
+CANP3-A28-B28-1,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A34-B34-4,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A5-B5-1,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A5-B5-3,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A5-B5-4,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A10-B10-3,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A10-B10-5,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A12-B12-2,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A13-B13-1,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A16-B16-2,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A25-B25-1,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A33-B33-1,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A34-B34-5,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A34-B34-6,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A35-B35-2,B13,3,value not defined in the 2010 codebook for B13
+UKR1-A35-B35-3,B13,3,value not defined in the 2010 codebook for B13
+AUSBM2-A4-B4-1,B13,3,value not defined in the 2010 codebook for B13
+AUSBM2-A4-B4-2,B13,3,value not defined in the 2010 codebook for B13
+AUSBM2-A21-B20-3,B13,3,value not defined in the 2010 codebook for B13
+AUSBM2-A30-B30-1,B13,3,value not defined in the 2010 codebook for B13
+UKBM2-A2-B2-2,B13,3,value not defined in the 2010 codebook for B13
+UKBM2-A9-B9-3,B13,3,value not defined in the 2010 codebook for B13
+UKBM2-A10-B10-1,B13,3,value not defined in the 2010 codebook for B13
+UKBM2-A11-B11-4,B13,3,value not defined in the 2010 codebook for B13
+UKBM2-A25-B25-1,B13,3,value not defined in the 2010 codebook for B13
+UKBM2-A33-B33,B13,3,value not defined in the 2010 codebook for B13
+USR3-A1-B1-3,B13,3,value not defined in the 2010 codebook for B13
+USR3-A1-B1-4,B13,3,value not defined in the 2010 codebook for B13
+USR3-A2-B2-3,B13,3,value not defined in the 2010 codebook for B13
+USR3-A2-B2-4,B13,3,value not defined in the 2010 codebook for B13
+USR3-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+USR3-A3-B3-2,B13,3,value not defined in the 2010 codebook for B13
+USR3-A6-B6-2,B13,3,value not defined in the 2010 codebook for B13
+USFP2-A2-B2-3,B13,3,value not defined in the 2010 codebook for B13
+USFP2-A6-B6-4,B13,3,value not defined in the 2010 codebook for B13
+USFP2-A7-B7-6,B13,3,value not defined in the 2010 codebook for B13
+USFP2-A28-B28-2,B13,3,value not defined in the 2010 codebook for B13
+USFP2-A33-B33-3,B13,3,value not defined in the 2010 codebook for B13
+USFP2-A34-B34-2,B13,3,value not defined in the 2010 codebook for B13
+AUSFP2-A4-B4-3,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A17-B17-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A23-B23-2,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A32-B32-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A36-B361,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A39-B392,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A44-B441,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A44-B442,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A48-B48-4,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A51-B51,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A52-B52,B13,3,value not defined in the 2010 codebook for B13
+UKFP2-A53-B53-2,B13,3,value not defined in the 2010 codebook for B13
+UKB5-A10-B10-1,B13,3,value not defined in the 2010 codebook for B13
+UKB5-A10-B10-2,B13,3,value not defined in the 2010 codebook for B13
+UKB5-A13-B13-1,B13,3,value not defined in the 2010 codebook for B13
+UKB5-A13-B13-4,B13,3,value not defined in the 2010 codebook for B13
+UKB5-A16-B16-3,B13,3,value not defined in the 2010 codebook for B13
+CANFP1-A5-B5-1,B13,3,value not defined in the 2010 codebook for B13
+CANB1-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+UKB6-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+UKB6-A2-B2-2,B13,3,value not defined in the 2010 codebook for B13
+AUSP2-0-0,B13,0,value not defined in the 2010 codebook for B13
+USFP3-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+USFP3-A8-B8-3,B13,3,value not defined in the 2010 codebook for B13
+USFP3-A8-B8-5,B13,3,value not defined in the 2010 codebook for B13
+USFP3-A8-B8-6,B13,3,value not defined in the 2010 codebook for B13
+USFP3-A8-B8-7,B13,3,value not defined in the 2010 codebook for B13
+USFP3-A11-B11-1,B13,3,value not defined in the 2010 codebook for B13
+USFP3-A11-B11-2,B13,3,value not defined in the 2010 codebook for B13
+USFP3-A11-B11-3,B13,3,value not defined in the 2010 codebook for B13
+USFP3-A12-B12-1,B13,3,value not defined in the 2010 codebook for B13
+USFP3-A12-B12-2,B13,3,value not defined in the 2010 codebook for B13
+USFP3-A12-B12-3,B13,3,value not defined in the 2010 codebook for B13
+AUSR5-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+AUSR5-A18-B18-3,B13,3,value not defined in the 2010 codebook for B13
+USFP4-A15-B15-6,B13,3,value not defined in the 2010 codebook for B13
+USFP4-A18-B18-3,B13,3,value not defined in the 2010 codebook for B13
+USFP5-A1-B1-2,B13,3,value not defined in the 2010 codebook for B13
+USFP5-A3-B3-5,B13,3,value not defined in the 2010 codebook for B13
+USFP5-A5-B5-2,B13,3,value not defined in the 2010 codebook for B13
+USFP5-A12-B12-1,B13,3,value not defined in the 2010 codebook for B13
+CANB2-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+CANB2-A2-B2-2,B13,3,value not defined in the 2010 codebook for B13
+CANB2-A2-B2-3,B13,3,value not defined in the 2010 codebook for B13
+CANB2-A2-B2-4,B13,3,value not defined in the 2010 codebook for B13
+CANB2-A2-B2-5,B13,3,value not defined in the 2010 codebook for B13
+CANFP3-A1-B1-4,B13,3,value not defined in the 2010 codebook for B13
+CANFP3-A23-B23-3,B13,3,value not defined in the 2010 codebook for B13
+CANFP3-A23-B23-4,B13,3,value not defined in the 2010 codebook for B13
+CANFP3-A23-B23-5,B13,3,value not defined in the 2010 codebook for B13
+AUSP4-0-0,B13,0,value not defined in the 2010 codebook for B13
+USR4-A11-B11-2,B13,3,value not defined in the 2010 codebook for B13
+CANB3-A1-B1-5,B13,3,value not defined in the 2010 codebook for B13
+CANB3-A4-B4-2,B13,3,value not defined in the 2010 codebook for B13
+CANB3-A6-B6-7,B13,3,value not defined in the 2010 codebook for B13
+CANB3-A6-B6-8,B13,3,value not defined in the 2010 codebook for B13
+CANB3-A8-B8-3,B13,3,value not defined in the 2010 codebook for B13
+CANB3-A6-B6-6,B13,3,value not defined in the 2010 codebook for B13
+UKP3-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+USR5-A4-B4-5,B13,3,value not defined in the 2010 codebook for B13
+USR5-A5-B5-4,B13,3,value not defined in the 2010 codebook for B13
+USR5-A11-B11-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP5-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP5-A1-B1-2,B13,3,value not defined in the 2010 codebook for B13
+UKFP5-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP5-A21-B21-2,B13,3,value not defined in the 2010 codebook for B13
+USB2-A27-B27-1,B13,3,value not defined in the 2010 codebook for B13
+USB2-A18-B18-3,B13,3,value not defined in the 2010 codebook for B13
+USB2-A20-B20-1,B13,3,value not defined in the 2010 codebook for B13
+USB2-A21-B21-1,B13,3,value not defined in the 2010 codebook for B13
+USB2-A21-B21-2,B13,3,value not defined in the 2010 codebook for B13
+USB2-A21-B21-3,B13,3,value not defined in the 2010 codebook for B13
+USB2-A12-B21-4,B13,3,value not defined in the 2010 codebook for B13
+USB2-A29-B29,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A9-B9-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A10-B10-2,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A13-B13-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A13-B13-3,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A17-B17-3,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A18-B18-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A20-B20-2,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A20-B20-4,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A21-B21-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A31-B31-2,B13,3,value not defined in the 2010 codebook for B13
+CANFP4-A13-B13-2,B13,3,value not defined in the 2010 codebook for B13
+USB3-A10-B10-3,B13,3,value not defined in the 2010 codebook for B13
+USB3-A17-B17-1,B13,3,value not defined in the 2010 codebook for B13
+USB3-A18-B18-1,B13,3,value not defined in the 2010 codebook for B13
+UKP4-A17-B17-1,B13,3,value not defined in the 2010 codebook for B13
+UKP4-A18-B18-1,B13,3,value not defined in the 2010 codebook for B13
+UKP4-A18-B18-2,B13,3,value not defined in the 2010 codebook for B13
+UKP4-A19-B19-1,B13,3,value not defined in the 2010 codebook for B13
+UKP4-A19-B19-2,B13,3,value not defined in the 2010 codebook for B13
+UKP4-A38-B38-3,B13,3,value not defined in the 2010 codebook for B13
+AUSFP4-A10-B10-1,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A6-B6-1,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A7-B7-1,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A12-B12-1,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A14-B14-4,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A14-B14-5,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A18-B18-2,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A19-B19-1,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A31-B31-1,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A31-B31-2,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A34-B34,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A41-B41,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A43-B43,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A46-B46-2,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A47-B47,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A47-B47-2,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A47-B47-3,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A47-B47-4,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A48-B48-2,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A48-B48-3,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A54-B54-1,B13,3,value not defined in the 2010 codebook for B13
+UKR3-A63-B63,B13,3,value not defined in the 2010 codebook for B13
+UKBM3-A34-B34-7,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A1-B1-4,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A1-B1-5,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A1-B1-6,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A4-B4-5,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A6-B6-2,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A8-B8-2,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A9-B9-4,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A9-B9-5,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A15-B15-5,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A18-B18-1,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A24-B24,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A1-B1-2,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A12-B12-2,B13,3,value not defined in the 2010 codebook for B13
+CANR2-A1-B1-3,B13,3,value not defined in the 2010 codebook for B13
+CANP4-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+CANP4-A3-B3-2,B13,3,value not defined in the 2010 codebook for B13
+CANP4-A4-B4-2,B13,3,value not defined in the 2010 codebook for B13
+CANP4-A10-B10-2,B13,3,value not defined in the 2010 codebook for B13
+USB4-A6-B6-6,B13,3,value not defined in the 2010 codebook for B13
+CANB4-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+CANB4-A2-B2-2,B13,3,value not defined in the 2010 codebook for B13
+CANB4-A9-B9-1,B13,3,value not defined in the 2010 codebook for B13
+AUSBM7-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+AUSBM7-A1-B1-2,B13,3,value not defined in the 2010 codebook for B13
+AUSBM7-A2-B2-2,B13,3,value not defined in the 2010 codebook for B13
+AUSBM7-A11-B11-4,B13,3,value not defined in the 2010 codebook for B13
+AUSBM7-A16-B16-2,B13,3,value not defined in the 2010 codebook for B13
+AUSBM7-A1-B1-3,B13,3,value not defined in the 2010 codebook for B13
+USR6-A8-B8-5,B13,3,value not defined in the 2010 codebook for B13
+USR6-A9-B9-2,B13,3,value not defined in the 2010 codebook for B13
+USR6-A13-B13-1,B13,3,value not defined in the 2010 codebook for B13
+USR6-A4-B4-1,B13,3,value not defined in the 2010 codebook for B13
+USR6-A8-B8-4,B13,3,value not defined in the 2010 codebook for B13
+USR6-A11-B11-1,B13,3,value not defined in the 2010 codebook for B13
+USR6-A12-B12-3,B13,3,value not defined in the 2010 codebook for B13
+USR6-A12-B12-4,B13,3,value not defined in the 2010 codebook for B13
+USR7-A11-B11-2,B13,3,value not defined in the 2010 codebook for B13
+USR7-A3-B3-2,B13,3,value not defined in the 2010 codebook for B13
+USR7-A8-B8-1,B13,3,value not defined in the 2010 codebook for B13
+USR7-A8-B8-2,B13,3,value not defined in the 2010 codebook for B13
+USR7-A8-B8-3,B13,3,value not defined in the 2010 codebook for B13
+USR7-A11-B11-1,B13,3,value not defined in the 2010 codebook for B13
+USR7-A12-B12-1,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A21-B21-2,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A18-B18-5,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A2-B2-2,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A3-B3-3,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A3-B3-7,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A12-B12-3,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A14-B14-4,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A17-B17-2,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A18-B18-1,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A18-B18-2,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A19-B19-4,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A20-B20-1,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A20-B20-2,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A20-B20-3,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A21-B21-1,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A22-B22-3,B13,3,value not defined in the 2010 codebook for B13
+USFP6-A22-B22-4,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A27-B27-4,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A4-B4-2,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A4-B4-3,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A5-B5-1,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A6-B6-6,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A10-B10-1,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A10-B10-2,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A10-B10-3,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A11-B11-1,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A11-B11-2,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A11-B11-3,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A13-B13-2,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A13-B13-3,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A13-B13-4,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A14-B14-3,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A15-B15-1,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A16-B16-2,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A17-B17-1,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A17-B17-3,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A18-B18-1,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A25-B25-1,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A28-B28-3,B13,3,value not defined in the 2010 codebook for B13
+CANBM1-A30-B30-1,B13,3,value not defined in the 2010 codebook for B13
+CANR4-A20-B20-2,B13,3,value not defined in the 2010 codebook for B13
+CANR4-A20-B20-3,B13,3,value not defined in the 2010 codebook for B13
+CANR4-A20-B20-4,B13,3,value not defined in the 2010 codebook for B13
+USR8-A8-B8-2,B13,3,value not defined in the 2010 codebook for B13
+USR8-A7-B7-1,B13,3,value not defined in the 2010 codebook for B13
+USR8-A8-B8-1,B13,3,value not defined in the 2010 codebook for B13
+USR8-A11-B11-1,B13,3,value not defined in the 2010 codebook for B13
+USR8-A11-B11-2,B13,3,value not defined in the 2010 codebook for B13
+USR8-A12-B12-3,B13,3,value not defined in the 2010 codebook for B13
+CANFP6-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP6-A3-B3-2,B13,3,value not defined in the 2010 codebook for B13
+CANFP6-A5-B5-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP6-A5-B5-2,B13,3,value not defined in the 2010 codebook for B13
+UKR5-A10-B10-2,B13,3,value not defined in the 2010 codebook for B13
+UKR5-A13-B13-1,B13,3,value not defined in the 2010 codebook for B13
+UKR5-A13-B13-2,B13,3,value not defined in the 2010 codebook for B13
+UKR5-A13-B13-4,B13,3,value not defined in the 2010 codebook for B13
+UKR5-A16-B16-1,B13,3,value not defined in the 2010 codebook for B13
+UKR5-A17-B17-2,B13,3,value not defined in the 2010 codebook for B13
+UKR5-A18-B18-1,B13,3,value not defined in the 2010 codebook for B13
+UKR5-A19-B19-1,B13,3,value not defined in the 2010 codebook for B13
+UKR5-A19-B19-2,B13,3,value not defined in the 2010 codebook for B13
+UKR5-A27-B27-1,B13,3,value not defined in the 2010 codebook for B13
+USBM3-A4-B4-1,B13,3,value not defined in the 2010 codebook for B13
+USBM4-A14-B14-3,B13,3,value not defined in the 2010 codebook for B13
+USBM4-A18-B18-3,B13,3,value not defined in the 2010 codebook for B13
+CANBM2-A5-B5-1,B13,3,value not defined in the 2010 codebook for B13
+AUSP6-A20-B20-1,B13,3,value not defined in the 2010 codebook for B13
+AUSP6-A29-B29-1,B13,3,value not defined in the 2010 codebook for B13
+AUSP6-A29-B29-2,B13,3,value not defined in the 2010 codebook for B13
+AUSP6-A29-B29-3,B13,3,value not defined in the 2010 codebook for B13
+AUSP6-A29-B29-5,B13,3,value not defined in the 2010 codebook for B13
+USP8-A9-B9-1,B13,3,value not defined in the 2010 codebook for B13
+USP8-A4-B4-1,B13,3,value not defined in the 2010 codebook for B13
+AUSB3-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP7-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP7-A1-B1-5,B13,3,value not defined in the 2010 codebook for B13
+USB6-A1-B1-4,B13,3,value not defined in the 2010 codebook for B13
+UKR7-A7-B7-1,B13,3,value not defined in the 2010 codebook for B13
+UKR7-A11-B11-1,B13,3,value not defined in the 2010 codebook for B13
+UKR7-A11-B11-2,B13,3,value not defined in the 2010 codebook for B13
+UKR7-A12-B12-3,B13,3,value not defined in the 2010 codebook for B13
+UKR7-A12-B12-4,B13,3,value not defined in the 2010 codebook for B13
+UKR7-A12-B12-5,B13,3,value not defined in the 2010 codebook for B13
+UKR7-A12-B12-6,B13,3,value not defined in the 2010 codebook for B13
+UKR7-A14-B14-1,B13,3,value not defined in the 2010 codebook for B13
+USP9-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+USP9-A2-B2-3,B13,3,value not defined in the 2010 codebook for B13
+USP9-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+USP9-A3-B3-2,B13,3,value not defined in the 2010 codebook for B13
+USB8-A2-B2-2,B13,3,value not defined in the 2010 codebook for B13
+UKR9-A2-B2-3,B13,3,value not defined in the 2010 codebook for B13
+USB9-A8-B8-1,B13,3,value not defined in the 2010 codebook for B13
+USB9-A4-B4-4,B13,3,value not defined in the 2010 codebook for B13
+USB9-A7-B7-1,B13,3,value not defined in the 2010 codebook for B13
+USP10-A3-B3-2,B13,3,value not defined in the 2010 codebook for B13
+USP10-A3-B3-4,B13,3,value not defined in the 2010 codebook for B13
+USP10-A3-B3-5,B13,3,value not defined in the 2010 codebook for B13
+USP10-A5-B5-1,B13,3,value not defined in the 2010 codebook for B13
+USP10-A5-B5-4,B13,3,value not defined in the 2010 codebook for B13
+USP10-A8-B8-1,B13,3,value not defined in the 2010 codebook for B13
+USP10-A8-B8-2,B13,3,value not defined in the 2010 codebook for B13
+USP10-A8-B8-3,B13,3,value not defined in the 2010 codebook for B13
+USP10-A15-B15-1,B13,3,value not defined in the 2010 codebook for B13
+USP10-A20-B20-1,B13,3,value not defined in the 2010 codebook for B13
+USP10-A21-B21-1,B13,3,value not defined in the 2010 codebook for B13
+USP10-A22-B22-1,B13,3,value not defined in the 2010 codebook for B13
+USP10-A23-B23-1,B13,3,value not defined in the 2010 codebook for B13
+USP10-A24-B24-1,B13,3,value not defined in the 2010 codebook for B13
+UKB8-A3-B3-3,B13,3,value not defined in the 2010 codebook for B13
+USP12-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+USP12-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+USP12-A6-B6-1,B13,3,value not defined in the 2010 codebook for B13
+USP12-A6-B6-2,B13,3,value not defined in the 2010 codebook for B13
+USP12-A11-B11-1,B13,3,value not defined in the 2010 codebook for B13
+UKBM5-A8-B8-1,B13,3,value not defined in the 2010 codebook for B13
+UKBM5-A20-B20-1,B13,3,value not defined in the 2010 codebook for B13
+USB11-A6-B6-1,B13,3,value not defined in the 2010 codebook for B13
+USB11-A7-B7-2,B13,3,value not defined in the 2010 codebook for B13
+UKB9-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A5-B5-1,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A8-B8-2,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A8-B8-3,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A16-B16-1,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A18-B18-2,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A18-B18-3,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A19-B19-4,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A20-B20-2,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A20-B20-3,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A21-B21-1,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A21-B21-3,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A22-B22-1,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A24-B24,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A25-B25,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A19-B19-2,B13,3,value not defined in the 2010 codebook for B13
+AUSBM9-A20-B20-4,B13,3,value not defined in the 2010 codebook for B13
+UKBM6-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+UKBM6-A6-B6-2,B13,3,value not defined in the 2010 codebook for B13
+CANBM3-A4-B4-1,B13,3,value not defined in the 2010 codebook for B13
+CANBM3-A4-B4-2,B13,3,value not defined in the 2010 codebook for B13
+CANBM3-A4-B4-3,B13,3,value not defined in the 2010 codebook for B13
+CANBM3-A4-B4-5,B13,3,value not defined in the 2010 codebook for B13
+CANBM3-A4-B4-6,B13,3,value not defined in the 2010 codebook for B13
+CANBM3-A8-B8-1,B13,3,value not defined in the 2010 codebook for B13
+CANBM3-A9-B9-1,B13,3,value not defined in the 2010 codebook for B13
+USR9-A10-B10-1,B13,3,value not defined in the 2010 codebook for B13
+USR9-A13-B13-2,B13,3,value not defined in the 2010 codebook for B13
+USR9-A19-B19-3,B13,3,value not defined in the 2010 codebook for B13
+USR9-A21-B21-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A4-B4-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A4-B4-2,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A4-B4-3,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A4-B4-4,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A5-B5-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A5-B5-2,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A5-B5-3,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A5-B5-4,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A6-B6-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A14-B14-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A14-B14-2,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A18-B18-2,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A18-B18-3,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A20-B20-2,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A26-B26,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A20-B20-1,B13,3,value not defined in the 2010 codebook for B13
+CANFP8-A8-B8-3,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A1-B1-3,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A14-B14-1,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A14-B14-2,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A14-B14-3,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A16-B16-2,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A16-B16-3,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A16-B16-4,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A19-B19-2,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A19-B19-3,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A19-B19-4,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A20-B20-4,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A22-B22-4,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A23-B23-1,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A23-B23-3,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A24-B24-1,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A26-B26-2,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A26-B26-3,B13,3,value not defined in the 2010 codebook for B13
+USFP7-A26-B26-4,B13,3,value not defined in the 2010 codebook for B13
+CANR5-A2-B2-2,B13,3,value not defined in the 2010 codebook for B13
+CANR5-A14-B14-2,B13,3,value not defined in the 2010 codebook for B13
+CANR5-A17-B17-3,B13,3,value not defined in the 2010 codebook for B13
+UKP7-A9-B9-3,B13,3,value not defined in the 2010 codebook for B13
+USFP8-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+USFP8-A12-B12-2,B13,3,value not defined in the 2010 codebook for B13
+AUSB6-0-0,B13,0,value not defined in the 2010 codebook for B13
+USFP9-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+USFP9-A5-B5-1,B13,3,value not defined in the 2010 codebook for B13
+USFP9-A6-B6-3,B13,3,value not defined in the 2010 codebook for B13
+USFP9-A9-B9-3,B13,3,value not defined in the 2010 codebook for B13
+USFP10-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+USFP10-A3-B3-3,B13,3,value not defined in the 2010 codebook for B13
+UKFP8-A30-B30-1,B13,3,value not defined in the 2010 codebook for B13
+UKR10-A15-B15-1,B13,3,value not defined in the 2010 codebook for B13
+UKR10-A15-B15-2,B13,3,value not defined in the 2010 codebook for B13
+USR11-A6-B6-1,B13,3,value not defined in the 2010 codebook for B13
+USR11-A1-B1-4,B13,3,value not defined in the 2010 codebook for B13
+USR11-A8-B8-2,B13,3,value not defined in the 2010 codebook for B13
+USR11-A11-B11-2,B13,3,value not defined in the 2010 codebook for B13
+USR11-A20-B20-2,B13,3,value not defined in the 2010 codebook for B13
+USR11-A21-B21-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP9-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP9-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP9-A18-B18-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP9-A27-B27-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP9-A29-B29-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP9-A58-B58,B13,3,value not defined in the 2010 codebook for B13
+UKFP10-A22-B22-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP10-A23-B23-1,B13,3,value not defined in the 2010 codebook for B13
+UKFP10-A23-B23-2,B13,3,value not defined in the 2010 codebook for B13
+USB13-A9-B9-3,B13,3,value not defined in the 2010 codebook for B13
+USB13-A6-B6-1,B13,3,value not defined in the 2010 codebook for B13
+USB13-A7-B7-1,B13,3,value not defined in the 2010 codebook for B13
+USB13-A7-B7-2,B13,3,value not defined in the 2010 codebook for B13
+USB13-A7-B7-3,B13,3,value not defined in the 2010 codebook for B13
+USB13-A7-B7-4,B13,3,value not defined in the 2010 codebook for B13
+USB13-A7-B7-6,B13,3,value not defined in the 2010 codebook for B13
+USB13-A9-B9-1,B13,3,value not defined in the 2010 codebook for B13
+USB13-A9-B9-2,B13,3,value not defined in the 2010 codebook for B13
+USB13-A6-B6-2,B13,3,value not defined in the 2010 codebook for B13
+USB13-A10-B10-1,B13,3,value not defined in the 2010 codebook for B13
+USB14-A12-B12,B13,3,value not defined in the 2010 codebook for B13
+USBM5-A8-B8-1,B13,3,value not defined in the 2010 codebook for B13
+USBM5-A2-B2-4,B13,3,value not defined in the 2010 codebook for B13
+USBM5-A12-B12-2,B13,3,value not defined in the 2010 codebook for B13
+UKR13-A14-B14-1,B13,3,value not defined in the 2010 codebook for B13
+UKR13-A18-B18-2,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A1-B1-1,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A1-B1-2,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A1-B1-3,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A2-B2-1,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A2-B2-2,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A2-B2-6,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A3-B3-2,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A3-B3-3,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A6-B6-1,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A6-B6-2,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A6-B6-3,B13,3,value not defined in the 2010 codebook for B13
+USFP11-A6-B6-4,B13,3,value not defined in the 2010 codebook for B13
+UKB10-A3-B3-1,B13,3,value not defined in the 2010 codebook for B13
+UKB10-A4-B4-1,B13,3,value not defined in the 2010 codebook for B13
+UKB10-A4-B4-2,B13,3,value not defined in the 2010 codebook for B13
+UKB10-A4-B4-3,B13,3,value not defined in the 2010 codebook for B13
+UKB1-A3-B3-1,B14,3,value not defined in the 2010 codebook for B14
+USFP1-A9-B9-1,B14,3,value not defined in the 2010 codebook for B14
+CANP1-A15-B15-2,B14,4,value not defined in the 2010 codebook for B14
+UKB3-A6-B6-1,B14,3,value not defined in the 2010 codebook for B14
+UKB3-A6-B6-3,B14,3,value not defined in the 2010 codebook for B14
+UKB3-A11-B11-1,B14,3,value not defined in the 2010 codebook for B14
+USB1-A4-B4-1,B14,3,value not defined in the 2010 codebook for B14
+USB1-A7-B7-1,B14,3,value not defined in the 2010 codebook for B14
+USB1-A9-B9-2,B14,3,value not defined in the 2010 codebook for B14
+USB1-A20-B20,B14,3,value not defined in the 2010 codebook for B14
+USB1-A21-B21,B14,3,value not defined in the 2010 codebook for B14
+USB1-A22-B22-1,B14,3,value not defined in the 2010 codebook for B14
+USB1-A22-B22-2,B14,3,value not defined in the 2010 codebook for B14
+USB1-A13-B13-1,B14,3,value not defined in the 2010 codebook for B14
+USB1-A15-B15-1,B14,3,value not defined in the 2010 codebook for B14
+UKR1-A34-B34-4,B14,3,value not defined in the 2010 codebook for B14
+UKR1-A34-B34-5,B14,3,value not defined in the 2010 codebook for B14
+UKR1-A34-B34-6,B14,3,value not defined in the 2010 codebook for B14
+UKR1-A35-B35-1,B14,3,value not defined in the 2010 codebook for B14
+UKR1-A35-B35-2,B14,3,value not defined in the 2010 codebook for B14
+AUSBM2-A25-B25-1,B14,3,value not defined in the 2010 codebook for B14
+AUSBM2-A30-B30-1,B14,3,value not defined in the 2010 codebook for B14
+USR3-A3-B3-2,B14,3,value not defined in the 2010 codebook for B14
+USFP2-A29-B29-3,B14,3,value not defined in the 2010 codebook for B14
+USFP2-A28-B28-2,B14,3,value not defined in the 2010 codebook for B14
+USFP2-A29-B29-1,B14,3,value not defined in the 2010 codebook for B14
+USFP2-A33-B33-3,B14,3,value not defined in the 2010 codebook for B14
+USFP2-A34-B34-2,B14,3,value not defined in the 2010 codebook for B14
+UKFP2-A6-B6-2,B14,3,value not defined in the 2010 codebook for B14
+UKFP2-A7-B7-1,B14,3,value not defined in the 2010 codebook for B14
+UKFP2-A36-B362,B14,3,value not defined in the 2010 codebook for B14
+UKFP2-A48-B48-4,B14,3,value not defined in the 2010 codebook for B14
+CANFP1-A1-B1-1,B14,3,value not defined in the 2010 codebook for B14
+CANFP1-A6-B6-2,B14,3,value not defined in the 2010 codebook for B14
+UKB6-A17-B17-3,B14,3,value not defined in the 2010 codebook for B14
+UKB6-A18-B18-3,B14,3,value not defined in the 2010 codebook for B14
+AUSP2-0-0,B14,0,value not defined in the 2010 codebook for B14
+USFP3-A4-B4-2,B14,3,value not defined in the 2010 codebook for B14
+USFP3-A8-B8-6,B14,3,value not defined in the 2010 codebook for B14
+USFP3-A9-B9-1,B14,3,value not defined in the 2010 codebook for B14
+USFP3-A13-B13-1,B14,3,value not defined in the 2010 codebook for B14
+AUSR2-A1-B1-1,B14,3,value not defined in the 2010 codebook for B14
+AUSR2-A2-B2-1,B14,3,value not defined in the 2010 codebook for B14
+AUSR3-A8-B8-1,B14,3,value not defined in the 2010 codebook for B14
+AUSP4-0-0,B14,0,value not defined in the 2010 codebook for B14
+USBM1-A9-B9,B14,3,value not defined in the 2010 codebook for B14
+USR5-A4-B4-3,B14,3,value not defined in the 2010 codebook for B14
+USR5-A9-B9-1,B14,3,value not defined in the 2010 codebook for B14
+UKFP5-A25-B25,B14,3,value not defined in the 2010 codebook for B14
+USB2-A27-B27-1,B14,3,value not defined in the 2010 codebook for B14
+USB2-A25-B25-2,B14,3,value not defined in the 2010 codebook for B14
+USB2-A29-B29,B14,3,value not defined in the 2010 codebook for B14
+CANFP4-A9-B9-1,B14,3,value not defined in the 2010 codebook for B14
+CANFP4-A38-B38-3,B14,3,value not defined in the 2010 codebook for B14
+USB3-A10-B10-3,B14,3,value not defined in the 2010 codebook for B14
+USB3-A19-B19-1,B14,3,value not defined in the 2010 codebook for B14
+UKR3-A6-B6-1,B14,3,value not defined in the 2010 codebook for B14
+UKR3-A14-B14-5,B14,3,value not defined in the 2010 codebook for B14
+UKR3-A46-B46-2,B14,3,value not defined in the 2010 codebook for B14
+UKR3-A47-B47-2,B14,3,value not defined in the 2010 codebook for B14
+UKR3-A48-B48-3,B14,3,value not defined in the 2010 codebook for B14
+UKBM3-A40-B40-2,B14,3,value not defined in the 2010 codebook for B14
+UKBM3-A41-B41-1,B14,3,value not defined in the 2010 codebook for B14
+CANR2-A21-B21-3,B14,3,value not defined in the 2010 codebook for B14
+CANR2-A6-B6-2,B14,3,value not defined in the 2010 codebook for B14
+CANR2-A7-B7-5,B14,3,value not defined in the 2010 codebook for B14
+CANR2-A15-B15-5,B14,3,value not defined in the 2010 codebook for B14
+CANR2-A20-B20-1,B14,3,value not defined in the 2010 codebook for B14
+CANR2-A24-B24,B14,3,value not defined in the 2010 codebook for B14
+CANP4-A5-B5-1,B14,4,value not defined in the 2010 codebook for B14
+CANB4-A2-B2-2,B14,3,value not defined in the 2010 codebook for B14
+AUSBM7-A11-B11-4,B14,3,value not defined in the 2010 codebook for B14
+USR6-A8-B8-5,B14,3,value not defined in the 2010 codebook for B14
+USR6-A13-B13-2,B14,3,value not defined in the 2010 codebook for B14
+USR6-A12-B12-5,B14,3,value not defined in the 2010 codebook for B14
+USR6-A17-B17,B14,3,value not defined in the 2010 codebook for B14
+USR7-A11-B11-1,B14,3,value not defined in the 2010 codebook for B14
+USR7-A18-B18-2,B14,3,value not defined in the 2010 codebook for B14
+CANBM1-A4-B4-2,B14,3,value not defined in the 2010 codebook for B14
+CANBM1-A4-B4-3,B14,3,value not defined in the 2010 codebook for B14
+USR8-A10-B10-1,B14,3,value not defined in the 2010 codebook for B14
+UKR5-A20-B20-1,B14,3,value not defined in the 2010 codebook for B14
+UKR5-A31-B31,B14,3,value not defined in the 2010 codebook for B14
+CANBM2-A5-B5-1,B14,3,value not defined in the 2010 codebook for B14
+UKR7-A12-B12-3,B14,3,value not defined in the 2010 codebook for B14
+USP9-A12-B12-1,B14,4,value not defined in the 2010 codebook for B14
+USB8-A6-B6-1,B14,3,value not defined in the 2010 codebook for B14
+AUSFP5-A5-B5-3,B14,3,value not defined in the 2010 codebook for B14
+AUSFP5-A12-B12,B14,3,value not defined in the 2010 codebook for B14
+USB9-A4-B4-4,B14,3,value not defined in the 2010 codebook for B14
+USB9-A5-B5-1,B14,3,value not defined in the 2010 codebook for B14
+USB9-A7-B7-1,B14,3,value not defined in the 2010 codebook for B14
+USB9-A10-B10,B14,3,value not defined in the 2010 codebook for B14
+UKFP6-A7-B7-2,B14,3,value not defined in the 2010 codebook for B14
+AUSB4-A3-B3-3,B14,3,value not defined in the 2010 codebook for B14
+UKB8-A9-B9-2,B14,3,value not defined in the 2010 codebook for B14
+USB11-A5-B5-3,B14,3,value not defined in the 2010 codebook for B14
+AUSBM9-A19-B19-2,B14,3,value not defined in the 2010 codebook for B14
+CANBM3-A2-B2-3,B14,3,value not defined in the 2010 codebook for B14
+CANBM3-A4-B4-1,B14,3,value not defined in the 2010 codebook for B14
+CANBM3-A4-B4-2,B14,3,value not defined in the 2010 codebook for B14
+CANBM3-A4-B4-3,B14,3,value not defined in the 2010 codebook for B14
+CANBM3-A6-B6-1,B14,3,value not defined in the 2010 codebook for B14
+USR9-A18-B18-1,B14,3,value not defined in the 2010 codebook for B14
+CANFP8-A26-B26,B14,3,value not defined in the 2010 codebook for B14
+USFP7-A10-B10-1,B14,3,value not defined in the 2010 codebook for B14
+USFP7-A5-B5-1,B14,3,value not defined in the 2010 codebook for B14
+USFP7-A6-B6-1,B14,3,value not defined in the 2010 codebook for B14
+CANR5-A5-B5-1,B14,3,value not defined in the 2010 codebook for B14
+CANR5-A11-B11-1,B14,3,value not defined in the 2010 codebook for B14
+CANR5-A16-B16-1,B14,3,value not defined in the 2010 codebook for B14
+USR10-A6-B6-1,B14,3,value not defined in the 2010 codebook for B14
+USR10-A7-B7-1,B14,3,value not defined in the 2010 codebook for B14
+USR10-A8-B8-1,B14,3,value not defined in the 2010 codebook for B14
+USR10-A9-B9-1,B14,3,value not defined in the 2010 codebook for B14
+USR10-A10-B10-1,B14,3,value not defined in the 2010 codebook for B14
+USR10-A11-B11-2,B14,3,value not defined in the 2010 codebook for B14
+USFP8-A4-B4-2,B14,3,value not defined in the 2010 codebook for B14
+USFP8-A9-B9-1,B14,3,value not defined in the 2010 codebook for B14
+USFP8-A9-B9-2,B14,3,value not defined in the 2010 codebook for B14
+USFP8-A9-B9-3,B14,3,value not defined in the 2010 codebook for B14
+AUSB6-0-0,B14,0,value not defined in the 2010 codebook for B14
+CANBM5-A10-B10-1,B14,3,value not defined in the 2010 codebook for B14
+CANBM5-A11-B11-1,B14,3,value not defined in the 2010 codebook for B14
+USFP9-A1-B1-1,B14,3,value not defined in the 2010 codebook for B14
+USFP9-A5-B5-1,B14,3,value not defined in the 2010 codebook for B14
+USFP9-A8-B8-2,B14,3,value not defined in the 2010 codebook for B14
+USFP9-A10-B10-2,B14,3,value not defined in the 2010 codebook for B14
+UKR11-A8-B8-1,B14,3,value not defined in the 2010 codebook for B14
+USR11-A7-B7-4,B14,3,value not defined in the 2010 codebook for B14
+USR11-A11-B11-1,B14,3,value not defined in the 2010 codebook for B14
+USR11-A13-B13-3,B14,3,value not defined in the 2010 codebook for B14
+USR11-A22-B22-2,B14,3,value not defined in the 2010 codebook for B14
+UKBM7-A13-B13-2,B14,3,value not defined in the 2010 codebook for B14
+UKFP10-A14-B14-1,B14,3,value not defined in the 2010 codebook for B14
+UKFP10-A31-B31-1,B14,3,value not defined in the 2010 codebook for B14
+USB13-A6-B6-1,B14,3,value not defined in the 2010 codebook for B14
+USB13-A7-B7-4,B14,3,value not defined in the 2010 codebook for B14
+USB13-A7-B7-6,B14,3,value not defined in the 2010 codebook for B14
+USB13-A6-B6-2,B14,3,value not defined in the 2010 codebook for B14
+USB14-A12-B12,B14,3,value not defined in the 2010 codebook for B14
+USBM5-A12-B12-2,B14,3,value not defined in the 2010 codebook for B14
+USFP11-A6-B6-2,B14,3,value not defined in the 2010 codebook for B14
+UKB10-A4-B4-2,B14,3,value not defined in the 2010 codebook for B14
+AUSP2-0-0,B15,0,value not defined in the 2010 codebook for B15
+AUSP4-0-0,B15,0,value not defined in the 2010 codebook for B15
+AUSB6-0-0,B15,0,value not defined in the 2010 codebook for B15
 ,,,"company code UKP3 is used for 2 company names: AstraZeneca, Galen Holdings"
 ,,,"company AstraZeneca has 2 company codes: UKP2, UKP3"
 ,,,"company Viropharma has 2 company codes: USB13, USB14"
 UKB1-A3-B3-1,,,effect text not recorded in the source file
-UKB1-A7-B7-2,,,effect text not recorded in the source file
 UKB1-A12-B12,,,effect text not recorded in the source file
 UKBM1-A18-B18-1,,,effect text not recorded in the source file
 UKBM1-A18-B18-2,,,effect text not recorded in the source file
@@ -853,27 +852,15 @@ UKBM1-A23-B23-1,,,effect text not recorded in the source file
 UKBM1-A23-B23-2,,,effect text not recorded in the source file
 USP1-A1-B1-1,,,effect text not recorded in the source file
 USP2-A1-B1-1,,,effect text not recorded in the source file
-CANP1-A14-B14-4,,,effect text not recorded in the source file
-CANP1-A14-B14-3,,,effect text not recorded in the source file
-CANP1-A14-B14-5,,,effect text not recorded in the source file
 UKB3-A11-B11-1,,,effect text not recorded in the source file
 UKP2-A1-B1-1,,,effect text not recorded in the source file
-UKB4-A5-B5-3,,,effect text not recorded in the source file
-UKB4-A6-B6-2,,,effect text not recorded in the source file
 USB1-A19-B19,,,effect text not recorded in the source file
-USB1-A9-B9-2,,,effect text not recorded in the source file
-USB1-A9-B9-3,,,effect text not recorded in the source file
-USB1-A9-B9-4,,,effect text not recorded in the source file
-USB1-A9-B9-5,,,effect text not recorded in the source file
-USB1-A15-B15-2,,,effect text not recorded in the source file
 USB1-A17-B17,,,effect text not recorded in the source file
 USB1-A18-B18,,,effect text not recorded in the source file
 USB1-A20-B20,,,effect text not recorded in the source file
 USB1-A21-B21,,,effect text not recorded in the source file
 USB1-A22-B22-1,,,effect text not recorded in the source file
 USB1-A22-B22-2,,,effect text not recorded in the source file
-CANP3-A13-B13-2,,,effect text not recorded in the source file
-CANP3-A18-B18-2,,,effect text not recorded in the source file
 UKR1-A34-B34-4,,,effect text not recorded in the source file
 UKR1-A26-B26-1,,,effect text not recorded in the source file
 UKR1-A26-B26-2,,,effect text not recorded in the source file
@@ -899,17 +886,10 @@ UKR1-A35-B35-3,,,effect text not recorded in the source file
 UKR1-A36-B36,,,effect text not recorded in the source file
 AUSBM2-A4-B4-1,,,effect text not recorded in the source file
 AUSBM2-A4-B4-2,,,effect text not recorded in the source file
-AUSBM2-A21-B20-3,,,effect text not recorded in the source file
-AUSBM2-A27-B26-2,,,effect text not recorded in the source file
-UKBM2-A33-B32-2,,,effect text not recorded in the source file
 UKBM2-A37-B37,,,effect text not recorded in the source file
 UKBM2-A38-B38-1,,,effect text not recorded in the source file
 UKBM2-A38-B38-2,,,effect text not recorded in the source file
 UKBM2-A39-B39,,,effect text not recorded in the source file
-AUSBM3-A16-B16-3,,,effect text not recorded in the source file
-AUSBM3-A15-B15-2,,,effect text not recorded in the source file
-AUSBM3-A15-B15-3,,,effect text not recorded in the source file
-USP3-A33-B33-3,,,effect text not recorded in the source file
 USR3-A6-B6-1,,,effect text not recorded in the source file
 USR3-A6-B6-2,,,effect text not recorded in the source file
 USFP2-A29-B29-3,,,effect text not recorded in the source file
@@ -1000,8 +980,6 @@ USFP2-A33-B33-3,,,effect text not recorded in the source file
 USFP2-A34-B34-1,,,effect text not recorded in the source file
 USFP2-A34-B34-2,,,effect text not recorded in the source file
 AUSFP2-A3-B3-1,,,effect text not recorded in the source file
-UKFP2-A6-B6-2,,,effect text not recorded in the source file
-UKFP2-A31-B31-2,,,effect text not recorded in the source file
 UKFP2-A53-B53-1,,,effect text not recorded in the source file
 UKFP2-A51-B51,,,effect text not recorded in the source file
 UKFP2-A52-B52,,,effect text not recorded in the source file
@@ -1054,10 +1032,6 @@ AUSP2-0-0,,,effect text not recorded in the source file
 AUSR3-A11-B11,,,effect text not recorded in the source file
 AUSR3-A13-B13,,,effect text not recorded in the source file
 AUSR3-A12-B12,,,effect text not recorded in the source file
-AUSP3-A10-B10-2,,,effect text not recorded in the source file
-AUSP3-A10-B10-3,,,effect text not recorded in the source file
-UKFP3-A2-B2-2,,,effect text not recorded in the source file
-UKFP3-A4-B4-2,,,effect text not recorded in the source file
 AUSR5-A3-B3-1,,,effect text not recorded in the source file
 AUSR5-A3-B3-2,,,effect text not recorded in the source file
 AUSR5-A4-B4-1,,,effect text not recorded in the source file
@@ -1084,10 +1058,6 @@ AUSR5-A14-B14,,,effect text not recorded in the source file
 AUSR5-A15-B15,,,effect text not recorded in the source file
 AUSR5-A8-B8-3,,,effect text not recorded in the source file
 USP5-A1-B1-1,,,effect text not recorded in the source file
-CANFP3-A12-B12-5,,,effect text not recorded in the source file
-CANFP3-A12-B12-2,,,effect text not recorded in the source file
-CANFP3-A12-B12-3,,,effect text not recorded in the source file
-CANFP3-A12-B12-4,,,effect text not recorded in the source file
 AUSP4-0-0,,,effect text not recorded in the source file
 UKFP4-A12-B12,,,effect text not recorded in the source file
 USBM1-A9-B9,,,effect text not recorded in the source file
@@ -1104,7 +1074,6 @@ CANR1-A6-B6-2,,,effect text not recorded in the source file
 CANR1-A6-B6-3,,,effect text not recorded in the source file
 CANR1-A7-B7,,,effect text not recorded in the source file
 UKR2-A10-B10-1,,,effect text not recorded in the source file
-UKR2-A11-B11-7,,,effect text not recorded in the source file
 USR5-A14-B14-1,,,effect text not recorded in the source file
 USR5-A14-B14-2,,,effect text not recorded in the source file
 USR5-A14-B14-3,,,effect text not recorded in the source file
@@ -1113,7 +1082,6 @@ USR5-A13-B13-2,,,effect text not recorded in the source file
 USR5-A13-B13-3,,,effect text not recorded in the source file
 UKFP5-A26-B26-3,,,effect text not recorded in the source file
 UKFP5-A26-B26-4,,,effect text not recorded in the source file
-UKFP5-A13-B13,,,effect text not recorded in the source file
 UKFP5-A22-B22,,,effect text not recorded in the source file
 UKFP5-A23-B23-1,,,effect text not recorded in the source file
 UKFP5-A23-B23-2,,,effect text not recorded in the source file
@@ -1124,8 +1092,6 @@ UKFP5-A29-B29,,,effect text not recorded in the source file
 UKFP5-A26-B26-1,,,effect text not recorded in the source file
 UKFP5-A26-B26-2,,,effect text not recorded in the source file
 UKFP5-A27-B27,,,effect text not recorded in the source file
-USB2-A4-B4-2,,,effect text not recorded in the source file
-USB2-A22-B22-2,,,effect text not recorded in the source file
 USB2-A28-B28,,,effect text not recorded in the source file
 USB2-A29-B29,,,effect text not recorded in the source file
 USB2-A30-B30,,,effect text not recorded in the source file
@@ -1133,7 +1099,6 @@ CANFP4-A37-B37-2,,,effect text not recorded in the source file
 CANFP4-A35-B35-7,,,effect text not recorded in the source file
 CANFP4-A35-B35-8,,,effect text not recorded in the source file
 CANFP4-A37-B37-1,,,effect text not recorded in the source file
-CANFP4-A14-B14-2,,,effect text not recorded in the source file
 CANFP4-A34-B34-1,,,effect text not recorded in the source file
 CANFP4-A34-B34-2,,,effect text not recorded in the source file
 CANFP4-A36-B36-1,,,effect text not recorded in the source file
@@ -1149,8 +1114,6 @@ CANFP4-A35-B35-1,,,effect text not recorded in the source file
 CANFP4-A35-B35-2,,,effect text not recorded in the source file
 CANFP4-A35-B35-3,,,effect text not recorded in the source file
 CANFP4-A35-B35-4,,,effect text not recorded in the source file
-AUSFP4-A8-B8-3,,,effect text not recorded in the source file
-AUSFP4-A8-B8-2,,,effect text not recorded in the source file
 UKR3-A49-B49-1,,,effect text not recorded in the source file
 UKR3-A49-B49-2,,,effect text not recorded in the source file
 UKR3-A50-B50-1,,,effect text not recorded in the source file
@@ -1177,22 +1140,13 @@ UKR3-A62-B62-2,,,effect text not recorded in the source file
 UKR3-A63-B63,,,effect text not recorded in the source file
 UKR3-A64-B64,,,effect text not recorded in the source file
 UKR3-A60-B60,,,effect text not recorded in the source file
-UKP5-A3-B3-3,,,effect text not recorded in the source file
-AUSBM6-A15-B15-2,,,effect text not recorded in the source file
-CANR2-A1-B1-4,,,effect text not recorded in the source file
-CANR2-A1-B1-5,,,effect text not recorded in the source file
-CANR2-A1-B1-6,,,effect text not recorded in the source file
-CANR2-A21-B21-3,,,effect text not recorded in the source file
 CANR2-A22-B22,,,effect text not recorded in the source file
 CANR2-A23-B23,,,effect text not recorded in the source file
 CANR2-A24-B24,,,effect text not recorded in the source file
 CANR2-A25-B25-1,,,effect text not recorded in the source file
 CANR2--B25-2,,,effect text not recorded in the source file
-CANR2-A1-B1-2,,,effect text not recorded in the source file
 USP6-A1-B1-1,,,effect text not recorded in the source file
 USB4-A21-B21,,,effect text not recorded in the source file
-CANB4-A4-B4-2,,,effect text not recorded in the source file
-CANB4-A9-B9-2,,,effect text not recorded in the source file
 USB5-A22-B22-1,,,effect text not recorded in the source file
 AUSBM7-A1-B1-1,,,effect text not recorded in the source file
 AUSBM7-A1-B1-2,,,effect text not recorded in the source file
@@ -1249,11 +1203,6 @@ AUSBM7-A21-B21-1,,,effect text not recorded in the source file
 AUSBM7-A21-B21-2,,,effect text not recorded in the source file
 AUSBM7-A22-B22,,,effect text not recorded in the source file
 AUSBM7-A1-B1-3,,,effect text not recorded in the source file
-USR6-A8-B8-5,,,effect text not recorded in the source file
-USR6-A9-B9-2,,,effect text not recorded in the source file
-USR6-A13-B13-2,,,effect text not recorded in the source file
-USR6-A6-B6-4,,,effect text not recorded in the source file
-USR6-A5-B5-5,,,effect text not recorded in the source file
 USR6-A17-B17,,,effect text not recorded in the source file
 UKR4-A26-B26-1,,,effect text not recorded in the source file
 UKR4-A26-B26-2,,,effect text not recorded in the source file
@@ -1267,13 +1216,11 @@ UKR4-A29-B29-2,,,effect text not recorded in the source file
 UKR4-A30-B30,,,effect text not recorded in the source file
 USR7-A17-B17-4,,,effect text not recorded in the source file
 USR7-A17-B17-1,,,effect text not recorded in the source file
-USR7-A11-B11-2,,,effect text not recorded in the source file
 USR7-A13-B13-1,,,effect text not recorded in the source file
 USR7-A13-B13-2,,,effect text not recorded in the source file
 USR7-A17-B17-3,,,effect text not recorded in the source file
 USR7-A13-B13-3,,,effect text not recorded in the source file
 USR7-A17-B17-2,,,effect text not recorded in the source file
-USR7-A4-B4-4,,,effect text not recorded in the source file
 USR7-A12-B12-1,,,effect text not recorded in the source file
 USR7-A14-B14-1,,,effect text not recorded in the source file
 USR7-A14-B14-2,,,effect text not recorded in the source file
@@ -1283,9 +1230,6 @@ USR7-A16-B16-2,,,effect text not recorded in the source file
 USR7-A16-B16-3,,,effect text not recorded in the source file
 USR7-A18-B18-1,,,effect text not recorded in the source file
 USR7-A18-B18-2,,,effect text not recorded in the source file
-USFP6-A21-B21-2,,,effect text not recorded in the source file
-USFP6-A22-B22-5,,,effect text not recorded in the source file
-USFP6-A18-B18-5,,,effect text not recorded in the source file
 CANBM1-A27-B27-4,,,effect text not recorded in the source file
 CANBM1-A1-B1-1,,,effect text not recorded in the source file
 CANBM1-A1-B1-2,,,effect text not recorded in the source file
@@ -1371,13 +1315,8 @@ CANBM1-A33-B33-3,,,effect text not recorded in the source file
 CANBM1-A3-B3-3,,,effect text not recorded in the source file
 CANBM1-A14-B14-4,,,effect text not recorded in the source file
 CANBM1-A26-B26-1,,,effect text not recorded in the source file
-USR8-A8-B8-2,,,effect text not recorded in the source file
 USR8-A15-B15-1,,,effect text not recorded in the source file
 CANFP6-A23-B23,,,effect text not recorded in the source file
-UKBM4-A7-B7-4,,,effect text not recorded in the source file
-UKBM4-A7-B7-5,,,effect text not recorded in the source file
-UKBM4-A3-B3-1,,,effect text not recorded in the source file
-USBM3-A6-B6-2,,,effect text not recorded in the source file
 USBM3-A8-B8-1,,,effect text not recorded in the source file
 USBM3-A9-B9-1,,,effect text not recorded in the source file
 USBM3-A10-B10-1,,,effect text not recorded in the source file
@@ -1391,14 +1330,12 @@ USBM4-A23-B23-2,,,effect text not recorded in the source file
 USBM4-A24-B24-1,,,effect text not recorded in the source file
 USBM4-A24-B24-2,,,effect text not recorded in the source file
 CANBM2-A10-B10,,,effect text not recorded in the source file
-UKR6-A4-B4-2,,,effect text not recorded in the source file
 USB6-A22-B22-2,,,effect text not recorded in the source file
 UKR7-A17-B17-1,,,effect text not recorded in the source file
 UKR7-A17-B17-2,,,effect text not recorded in the source file
 UKR7-A18-B18-1,,,effect text not recorded in the source file
 UKR7-A18-B18-2,,,effect text not recorded in the source file
 UKR7-A19-B19,,,effect text not recorded in the source file
-AUSFP5-A4-B4-4,,,effect text not recorded in the source file
 AUSFP5-A8-B8-1,,,effect text not recorded in the source file
 AUSFP5-A8-B8-2,,,effect text not recorded in the source file
 AUSFP5-A8-B8-3,,,effect text not recorded in the source file
@@ -1416,24 +1353,14 @@ AUSFP5-A15-B15-1,,,effect text not recorded in the source file
 AUSFP5-A15-B15-2,,,effect text not recorded in the source file
 USB9-A9-B9,,,effect text not recorded in the source file
 USB9-A10-B10,,,effect text not recorded in the source file
-USB10-A12-B12-6,,,effect text not recorded in the source file
-USB10-A12-B12-7,,,effect text not recorded in the source file
-USB10-A12-B12-4,,,effect text not recorded in the source file
-USB10-A12-B12-5,,,effect text not recorded in the source file
-USB10-A12-B12-8,,,effect text not recorded in the source file
-UKFP6-A14-B14,,,effect text not recorded in the source file
 CANB11-A1-B1-1,,,effect text not recorded in the source file
 CANP7-A1-B1-1,,,effect text not recorded in the source file
 USP11-A1-B1-1,,,effect text not recorded in the source file
 UKB8-A11-B11-1,,,effect text not recorded in the source file
 UKB8-A11-B11-2,,,effect text not recorded in the source file
-UKB8-A5-B5-2,,,effect text not recorded in the source file
 UKB8-A10-B10,,,effect text not recorded in the source file
-USP12-A1-B1-2,,,effect text not recorded in the source file
-USP12-A14-B14-2,,,effect text not recorded in the source file
 UKBM5-A28-B28-1,,,effect text not recorded in the source file
 UKBM5-A28-B28-2,,,effect text not recorded in the source file
-AUSBM8-A2-B2-2,,,effect text not recorded in the source file
 AUSBM9-A22-B22-1,,,effect text not recorded in the source file
 AUSBM9-A22-B22-2,,,effect text not recorded in the source file
 AUSBM9-A23-B23,,,effect text not recorded in the source file
@@ -1453,12 +1380,6 @@ UKBM6-A27-B27-3,,,effect text not recorded in the source file
 UKBM6-A28-B28-2,,,effect text not recorded in the source file
 UKBM6-A28-B28-1,,,effect text not recorded in the source file
 UKFP7-A15-B15,,,effect text not recorded in the source file
-CANBM3-A2-B2-7,,,effect text not recorded in the source file
-CANFP8-A3-B3-2,,,effect text not recorded in the source file
-CANFP8-A15-B15-2,,,effect text not recorded in the source file
-CANFP8-A15-B15-3,,,effect text not recorded in the source file
-CANFP8-A20-B20-2,,,effect text not recorded in the source file
-CANFP8-A20-B20-3,,,effect text not recorded in the source file
 CANFP8-A23-B23,,,effect text not recorded in the source file
 CANFP8-A24-B24,,,effect text not recorded in the source file
 CANFP8-A25-B25,,,effect text not recorded in the source file
@@ -1467,7 +1388,6 @@ CANFP8-A27-B27-1,,,effect text not recorded in the source file
 CANFP8-A27-B27-2,,,effect text not recorded in the source file
 CANFP8-A27-B27-3,,,effect text not recorded in the source file
 CANR5-A1-B1-1,,,effect text not recorded in the source file
-AUSFP6-A7-B7-2,,,effect text not recorded in the source file
 USR10-A14-B14-3,,,effect text not recorded in the source file
 USR10-A13-B13-1,,,effect text not recorded in the source file
 USR10-A13-B13-2,,,effect text not recorded in the source file
@@ -1506,19 +1426,11 @@ USFP9-A13-B13-1,,,effect text not recorded in the source file
 USFP9-A14-B14-1,,,effect text not recorded in the source file
 USFP9-A14-B14-2,,,effect text not recorded in the source file
 USFP9-A14-B14-3,,,effect text not recorded in the source file
-USFP10-A1-B1-3,,,effect text not recorded in the source file
-UKFP8-A13-B13-2,,,effect text not recorded in the source file
 UKR10-A17-B17-1,,,effect text not recorded in the source file
 UKR10--B17-2,,,effect text not recorded in the source file
 UKR10-A16-B16,,,effect text not recorded in the source file
-USR11-A2-B2-4,,,effect text not recorded in the source file
-USR11-A2-B2-2,,,effect text not recorded in the source file
-USR11-A2-B2-3,,,effect text not recorded in the source file
-USR11-A13-B13-5,,,effect text not recorded in the source file
 USR11-A22-B22-1,,,effect text not recorded in the source file
 USR11-A22-B22-2,,,effect text not recorded in the source file
-USB12-A8-B8-3,,,effect text not recorded in the source file
-UKBM7-A4-B4-3,,,effect text not recorded in the source file
 UKFP9-A59-B59-1,,,effect text not recorded in the source file
 UKFP9-A59-B59-2,,,effect text not recorded in the source file
 UKFP9-A59-B59-3,,,effect text not recorded in the source file
@@ -1533,7 +1445,6 @@ UKFP9-A61-B61-4,,,effect text not recorded in the source file
 UKFP9-A62-B62,,,effect text not recorded in the source file
 UKFP9-A63-B63-1,,,effect text not recorded in the source file
 UKFP9-A63-B63-2,,,effect text not recorded in the source file
-USB13-A9-B9-3,,,effect text not recorded in the source file
 USB14-A12-B12,,,effect text not recorded in the source file
 USBM5-A12-B12-1,,,effect text not recorded in the source file
 USBM5-A12-B12-2,,,effect text not recorded in the source file
@@ -1557,3 +1468,6 @@ UKB10-A7-B7-1,,,effect text not recorded in the source file
 UKB10-A8-B8-1,,,effect text not recorded in the source file
 UKB10-A9-B9-1,,,effect text not recorded in the source file
 UKB10-A10-B10,,,effect text not recorded in the source file
+AUSBM3-A7-B7-1,,,statement_id appears 2 times (duplicate rows in the source file); use the row order to tell them apart
+USBM4-A21-B21-1,,,statement_id appears 2 times (duplicate rows in the source file); use the row order to tell them apart
+USBM4-A21-B21-2,,,statement_id appears 2 times (duplicate rows in the source file); use the row order to tell them apart
