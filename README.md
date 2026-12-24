@@ -17,7 +17,7 @@ The repository contains:
 - **`mdanlp`**, a small Python package and command-line tool. It reproduces the paper ("paper mode") and lets you run the same analyses on your own reports.
 - **Optional modern methods.** These are transformer classifiers and BERTopic, which you can compare with the paper's models on the same data.
 
-The original 2020 notebook cited in the paper, [`ML_Comparison.ipynb`](ML_Comparison.ipynb), is kept unchanged at its original location.
+The notebook cited in the paper, [`ML_Comparison.ipynb`](ML_Comparison.ipynb), is now a revised version that runs on the bundled data; the original 2020 notebook is kept unchanged in [`legacy/ML_Comparison.ipynb`](legacy/ML_Comparison.ipynb).
 
 ---
 
@@ -168,8 +168,8 @@ src/mdanlp/          the package: codebook, io, preprocess, classify, label, top
 notebooks/           worked examples
 scripts/             one-off import of the original files; full paper reproduction
 docs/                reproduction results, design notes
-ML_Comparison.ipynb  original 2020 notebook cited in the paper (unchanged)
-legacy/              other original notebooks, kept for the record
+ML_Comparison.ipynb  the notebook cited in the paper, revised to run on the bundled data
+legacy/              the original 2020 notebooks (incl. ML_Comparison.ipynb), kept for the record
 ```
 
 ## How to cite
