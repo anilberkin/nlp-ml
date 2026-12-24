@@ -23,6 +23,7 @@ import pandas as pd
 import sklearn
 from imblearn.over_sampling import SMOTE
 from imblearn.pipeline import Pipeline
+from sklearn.calibration import CalibratedClassifierCV
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.svm import SVC
 
@@ -38,8 +39,32 @@ TASKS: dict[str, int] = {"performance": 1, "attribution": 2,
 LEVEL_PASS = {"performance": "performance", "attribution": "with_attribution"}
 
 DEFAULT_SETTINGS = {"C": 1, "kernel": "linear", "max_features": None, "ngram_range": (1, 2)}
-LABEL_SETTINGS: dict[str, dict] = {task: dict(DEFAULT_SETTINGS) for task in TASKS}
-EXPECTED_ACCURACY: dict[str, float | None] = {task: None for task in TASKS}
+# Chosen by scripts/choose_label_settings.py (5-fold CV on all training statements);
+# see docs/results/label_settings.csv.
+LABEL_SETTINGS: dict[str, dict] = {
+    "performance": {"C": 8, "kernel": "rbf", "max_features": None, "ngram_range": (1, 2)},
+    "attribution": {"C": 8, "kernel": "rbf", "max_features": 5000, "ngram_range": (1, 2)},
+    "effect_nature": {"C": 12, "kernel": "linear", "max_features": None, "ngram_range": (1, 2)},
+    "effect_valence": {"C": 8, "kernel": "rbf", "max_features": None, "ngram_range": (1, 2)},
+    "effect_expression": {"C": 8, "kernel": "linear", "max_features": None, "ngram_range": (1, 2)},
+    "effect_level": {"C": 8, "kernel": "rbf", "max_features": None, "ngram_range": (1, 2)},
+    "antecedent_direction": {"C": 1, "kernel": "rbf", "max_features": 1500, "ngram_range": (1, 1)},
+    "antecedent_expression": {"C": 8, "kernel": "rbf", "max_features": 5000, "ngram_range": (1, 2)},
+    "explanation_nature": {"C": 64, "kernel": "rbf", "max_features": 5000, "ngram_range": (1, 2)},
+    "locus_of_causality": {"C": 1, "kernel": "linear", "max_features": 5000, "ngram_range": (1, 2)},
+}
+EXPECTED_ACCURACY: dict[str, float | None] = {
+    "performance": 0.86,
+    "attribution": 0.81,
+    "effect_nature": 0.94,
+    "effect_valence": 0.89,
+    "effect_expression": 0.91,
+    "effect_level": 0.9,
+    "antecedent_direction": 0.92,
+    "antecedent_expression": 0.88,
+    "explanation_nature": 0.78,
+    "locus_of_causality": 0.86,
+}
 
 
 def _silent(*_args) -> None:
@@ -58,8 +83,12 @@ def cache_dir() -> Path:
     return base / f"{__version__}-sklearn{sklearn.__version__}-{digest.hexdigest()[:12]}"
 
 
-def build_model(labels: list[str], settings: dict) -> Pipeline:
-    """TF-IDF + (SMOTE as in the paper, if binary and imbalanced) + SVM with probabilities."""
+def build_model(labels: list[str], settings: dict, calibrated: bool = True) -> Pipeline:
+    """TF-IDF + (SMOTE as in the paper, if binary and imbalanced) + SVM.
+
+    ``calibrated=True`` wraps the SVM in ``CalibratedClassifierCV`` (5-fold, one model) so it
+    gives probabilities, used as the confidence; ``False`` gives the plain SVM for tuning.
+    """
     steps = [("tfidf", TfidfVectorizer(stop_words="english", strip_accents="unicode",
                                        max_features=settings["max_features"],
                                        ngram_range=tuple(settings["ngram_range"])))]
@@ -68,8 +97,11 @@ def build_model(labels: list[str], settings: dict) -> Pipeline:
         k = max(1, min(5, min(counts.values()) - 1))
         steps.append(("smote", SMOTE(sampling_strategy=SMOTE_RATIO, k_neighbors=k,
                                      random_state=0)))
-    steps.append(("clf", SVC(C=settings["C"], kernel=settings["kernel"], probability=True,
-                             random_state=0)))
+    svm = SVC(C=settings["C"], kernel=settings["kernel"], random_state=0)
+    if calibrated:
+        smallest = min(counts.values())
+        svm = CalibratedClassifierCV(svm, ensemble=False, cv=max(2, min(5, smallest)))
+    steps.append(("clf", svm))
     return Pipeline(steps)
 
 
