@@ -39,6 +39,7 @@ Install from the cloned folder as shown: the data lives in the repository, not i
 Then try:
 
 ```bash
+mdanlp label --text "Revenue increased by 12% thanks to strong demand in Asia."   # code a statement
 mdanlp classify --level 3 --target locus_of_causality --quick   # internal vs external causes
 mdanlp topics --k 10                                             # topics in the 180 MD&A texts
 mdanlp build-data                                                # rebuild the Excel/CSV dataset
@@ -99,6 +100,40 @@ mdanlp classify --data my_sentences.csv --text-col sentence --label-col code
 
 For topic modeling, a corpus folder may be laid out as `<country>/<industry>/<file>.txt`. Those folder names then become columns in the output, so you can compare topics across groups.
 
+## Label your own statements
+
+Ready-trained classifiers code new statements the way the paper did. Give them statements that are already cut out of the reports, one per row; they do not split whole reports into statements.
+
+```bash
+mdanlp label --text "Revenue increased by 12% thanks to strong demand in Asia."     # typed directly
+mdanlp label --data my_statements.xlsx --text-col statement                       # a file (.xlsx or .csv)
+mdanlp label --data my_statements.xlsx --level 1                                  # one level only
+mdanlp label --data my_statements.xlsx --level 3 --target B4                      # one characteristic
+mdanlp label --data new.csv --train-data my_coded.csv --label-col code            # your own coding scheme
+```
+
+- **Levels:** `--level 1` performance vs non-performance, `--level 2` with vs without attribution, `--level 3` the eight characteristics (A1–A4 for the effect, B1–B4 for its cause). The default, `--level all`, runs the paper's chain: Level 2 only for statements Level 1 calls performance, Level 3 only for those Level 2 calls attributional.
+- **Output:** a copy of your file in `outputs/label-<date-time>/` (or `--out`) with two columns per classifier: `pred_<task>`, the label, and `pred_<task>_confidence`, the model's probability for that label (0–1). Your file is never changed.
+- **First run:** the classifiers are trained once on all training statements (about 4 minutes) and kept in `~/.cache/mdanlp` (or `MDANLP_CACHE_DIR`). Later runs take seconds. After a package or scikit-learn update they are retrained automatically; `--retrain` forces it.
+- **From Python:** `from mdanlp.label import label_statements; label_statements(["..."], level="all")`. See [`notebooks/05_label_statements.ipynb`](notebooks/05_label_statements.ipynb).
+
+**How far to trust the labels.** Expected accuracy is the 5-fold cross-validated accuracy on the paper's training statements (support vector machine, settings in [`docs/results/label_settings.csv`](docs/results/label_settings.csv)):
+
+| Classifier | Paper code | Expected accuracy |
+|---|---|---|
+| Performance vs non-performance | Level 1 | 0.86 |
+| With vs without attribution | Level 2 | 0.81 |
+| Nature of effect (revenue, expenses, income) | A1 | 0.94 |
+| Valence of effect (positive vs negative/unchanged) | A2 | 0.89 |
+| Effect quantitative vs qualitative | A3 | 0.91 |
+| Level of effect (segment vs company) | A4 | 0.90 |
+| Direction of cause–effect | B1 | 0.92 |
+| Cause quantitative vs qualitative | B2 | 0.88 |
+| Nature of cause (causal vs accounting/technical) | B3 | 0.78 |
+| Locus of causality (internal vs external) | B4 | 0.86 |
+
+Treat the labels as a first pass: check statements with low confidence (for example below 0.7) by hand. The classifiers learned from 2003 annual reports of companies in four English-speaking countries; on recent reports or other sectors, accuracy may be lower. In chain mode, errors add up: a statement Level 1 misses never reaches Levels 2 and 3.
+
 ## Modern methods (optional)
 
 ```bash
@@ -129,7 +164,7 @@ The notebooks in [`notebooks/`](notebooks/) walk through the data, topic modelin
 data/raw/            original inputs (MD&A texts, coding file, company-to-text map)
 data/processed/      generated, user-friendly dataset (Excel + CSV)
 data/training/       training sets for the paper's three classification levels
-src/mdanlp/          the package: codebook, io, preprocess, classify, topics, pdf, modern, cli
+src/mdanlp/          the package: codebook, io, preprocess, classify, label, topics, pdf, modern, cli
 notebooks/           worked examples
 scripts/             one-off import of the original files; full paper reproduction
 docs/                reproduction results, design notes
