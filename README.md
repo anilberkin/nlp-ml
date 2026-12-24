@@ -1,5 +1,146 @@
-The data and code provided in this repository were used in the following research papers. If you use this dataset or code in your work, please cite:
+# nlp-ml: machine learning for performance explanations in management commentary
 
-Berkin, A., Aerts, W., & Van Caneghem, T. (2022). Feasibility analysis of machine learning for performance-related attributional statements. International Journal of Accounting Information Systems, 47, 100597. https://doi.org/10.1016/j.accinf.2022.100597
+This repository holds the **data and code** of
 
-Aerts, W., & Tarca, A. (2010). Financial performance explanations and institutional setting. Accounting and Business Research, 40(5), 421–450. https://doi.org/10.1080/00014788.2010.9995322
+> Berkin, A., Aerts, W., & Van Caneghem, T. (2023). Feasibility analysis of machine learning for
+> performance-related attributional statements. *International Journal of Accounting Information
+> Systems*, 48, 100597. https://doi.org/10.1016/j.accinf.2022.100597
+
+The paper builds on the hand-coded corpus of
+
+> Aerts, W., & Tarca, A. (2010). Financial performance explanations and institutional setting.
+> *Accounting and Business Research*, 40(5), 421–450. https://doi.org/10.1080/00014788.2010.9995322
+
+The repository contains:
+
+- **The data.** It has 180 MD&A / operating-review texts from 2003 annual reports: listed companies in Australia, Canada, the UK and the US, in five industries. It also has 5,400 hand-coded attributional statements and the training sets for all three classification levels of the paper.
+- **`mdanlp`**, a small Python package and command-line tool. It reproduces the paper ("paper mode") and lets you run the same analyses on your own reports.
+- **Optional modern methods.** These are transformer classifiers and BERTopic, which you can compare with the paper's models on the same data.
+
+The original 2020 notebook cited in the paper, [`ML_Comparison.ipynb`](ML_Comparison.ipynb), is kept unchanged at its original location.
+
+---
+
+## Quick start
+
+You need Python 3.10 or newer.
+
+```bash
+git clone https://github.com/anilberkin/nlp-ml.git
+cd nlp-ml
+python -m venv .venv
+# Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
+pip install -e .
+python -m spacy download en_core_web_sm
+```
+
+Then try:
+
+```bash
+mdanlp classify --level 3 --target locus_of_causality --quick   # internal vs external causes
+mdanlp topics --k 10                                             # topics in the 180 MD&A texts
+mdanlp build-data                                                # rebuild the Excel/CSV dataset
+```
+
+Each command writes its results to `outputs/<command>-<date-time>/`. Run `mdanlp <command> --help` to see all options.
+
+**Only want the data?** Open [`data/processed/attribution_statements.xlsx`](data/processed/attribution_statements.xlsx) in Excel. You don't need to install anything.
+
+---
+
+## The data
+
+| What | Where | Size |
+|---|---|---|
+| MD&A texts, 2003 | `data/raw/mda_sections/<country>/<industry>/*.txt` | 180 files (AU 40, CA 35, UK 54, US 51) |
+| Coded statements, readable | `data/processed/attribution_statements.xlsx` / `.csv` | 5,400 rows, 173 companies |
+| Codebook | `data/processed/codebook.csv` (and a sheet in the Excel file) | 11 dimensions, 32 codes |
+| Companies and their texts | `data/processed/companies.csv` | 173 companies, 156 linked to a text |
+| Level 1 training set | `data/training/training_level1_performance.csv` | 1,261 statements |
+| Level 2 training set | `data/training/training_level2_attribution.csv` | 1,205 statements |
+| Level 3 training set | `data/training/training_level3_characteristics.csv` | 4,681 statements (2,587 intra / 2,094 inter) |
+| Original coding file | `data/raw/Sentence Level Raw Data - MDA.xlsx` | as used in the paper |
+
+In the coded data, **one row is one explained effect linked to one explanation**. For example, "Operating profit rose 17% *reflecting good performance in household products* and *improved trading conditions*" is two rows. Each row is coded on the Aerts & Tarca (2010) scheme:
+
+- A01–A05 describe the effect: nature, valence, time, quantitative/qualitative, and level.
+- B10–B15 describe the explanation: explicitness, direction, time, quantitative/qualitative, causal or accounting-technical, and locus of causality.
+
+[`data/README.md`](data/README.md) is the full data dictionary. It describes every column, how the training sets were built, and known issues in the source data.
+
+## Paper mode
+
+```bash
+mdanlp classify                       # all three levels, intra- and inter-sentential, 5 models
+mdanlp classify --level 1 --setting intra --models nb,svm
+python scripts/reproduce_paper.py     # the full run behind docs/reproduction.md (several hours)
+```
+
+Paper mode does what section 3 of the paper describes:
+- **Preprocessing:** spaCy tokenisation, stop-word, punctuation and number removal, and Porter stemming.
+- **Features:** TF-IDF on unigrams and bigrams.
+- **Models:** Naive Bayes, logistic regression, SVM, random forest and decision tree.
+- **Tuning and evaluation:** each model is tuned with 10-fold grid search on an 85/15 train-test split.
+- **Imbalance:** SMOTE is applied when the class imbalance ratio exceeds 4.5:1.
+
+The hyperparameter grids are the ones listed in the paper's footnotes 12–19. Add `--quick` for small grids and 3-fold cross-validation; this takes seconds instead of hours.
+
+[`docs/reproduction.md`](docs/reproduction.md) puts our re-run next to the paper's Tables 5 and 6 and explains the differences.
+
+## Your own data
+
+```bash
+mdanlp pdf2text my_reports/ my_texts/                       # PDFs -> .txt (keeps subfolders)
+mdanlp topics --corpus my_texts/ --k-grid 4,6,10,20         # chooses k by topic coherence
+mdanlp classify --data my_sentences.csv --text-col sentence --label-col code
+```
+
+For topic modeling, a corpus folder may be laid out as `<country>/<industry>/<file>.txt`. Those folder names then become columns in the output, so you can compare topics across groups.
+
+## Modern methods (optional)
+
+```bash
+pip install -e ".[modern]"            # PyTorch (CPU), transformers, BERTopic
+mdanlp classify --level 3 --target locus_of_causality --models transformer
+mdanlp topics --method bertopic
+```
+
+- **Classifier:** fine-tunes `distilroberta-base` on the same train-test split as paper mode, so the scores are directly comparable. To use a finance-specific model instead, call `mdanlp.modern.train_transformer(..., model_name="ProsusAI/finbert")`. A GPU is used when available.
+- **BERTopic:** reports the same C_v coherence score as LDA.
+
+## Use from Python
+
+```python
+from mdanlp.io import load_training, load_raw_statements, load_corpus
+from mdanlp.classify import run_task
+
+df = load_training(3, dimension="locus_of_causality", setting="intra")
+result = run_task(df["text"].tolist(), df["label"].tolist(), models=["nb", "svm"], quick=True)
+print(result.results)
+```
+
+The notebooks in [`notebooks/`](notebooks/) walk through the data, topic modeling, paper-mode classification and the modern methods.
+
+## Repository map
+
+```
+data/raw/            original inputs (MD&A texts, coding file, company-to-text map)
+data/processed/      generated, user-friendly dataset (Excel + CSV)
+data/training/       training sets for the paper's three classification levels
+src/mdanlp/          the package: codebook, io, preprocess, classify, topics, pdf, modern, cli
+notebooks/           worked examples
+scripts/             one-off import of the original files; full paper reproduction
+docs/                reproduction results, design notes
+ML_Comparison.ipynb  original 2020 notebook cited in the paper (unchanged)
+legacy/              other original notebooks, kept for the record
+```
+
+## How to cite
+
+If you use the data or code, please cite **both** papers above. [`CITATION.cff`](CITATION.cff) has the details; GitHub's "Cite this repository" button reads it.
+
+## License
+
+- **Code:** MIT ([`LICENSE`](LICENSE)).
+- **Coded data and training sets:** CC BY 4.0 ([`DATA_LICENSE.md`](DATA_LICENSE.md)).
+- **MD&A texts:** these are excerpts from public 2003 annual reports, and copyright remains with the companies. They are shared for research use.

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the article below and Aerts & Tarca (2010)."
+title: "nlp-ml: data and code for machine learning of performance-related attributional statements"
+type: software
+authors:
+  - family-names: Berkin
+    given-names: Anil
+version: 2.0.0
+license: MIT
+repository-code: "https://github.com/anilberkin/nlp-ml"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Berkin
+      given-names: Anil
+    - family-names: Aerts
+      given-names: Walter
+    - family-names: Van Caneghem
+      given-names: Tom
+  title: "Feasibility analysis of machine learning for performance-related attributional statements"
+  journal: "International Journal of Accounting Information Systems"
+  volume: 48
+  start: 100597
+  year: 2023
+  doi: 10.1016/j.accinf.2022.100597
+references:
+  - type: article
+    authors:
+      - family-names: Aerts
+        given-names: Walter
+      - family-names: Tarca
+        given-names: Ann
+    title: "Financial performance explanations and institutional setting"
+    journal: "Accounting and Business Research"
+    volume: 40
+    issue: 5
+    start: 421
+    end: 450
+    year: 2010
+    doi: 10.1080/00014788.2010.9995322
