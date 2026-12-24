@@ -34,9 +34,23 @@ Also in this repository: the 180 MD&A texts ([`data/raw/mda_sections/`](data/raw
 
 Ready-trained classifiers code new statements the way the paper did. Give them statements that are already taken out of the reports, **one statement per row** in an Excel or CSV file.
 
-**In your browser, nothing to install:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anilberkin/nlp-ml/blob/main/notebooks/label_in_your_browser.ipynb) Click *Runtime → Run all*, upload your file, and download it again with the codes added. The first run takes about 6–8 minutes. Your file is processed on Google's servers.
+### The easy way: in your browser, nothing to install
 
-**On your own computer** (Python 3.10 or newer):
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anilberkin/nlp-ml/blob/main/notebooks/label_in_your_browser.ipynb)
+
+The button opens the classifiers in **Google Colab**, a free Google service that runs the code in your web browser on Google's computers. You only need a Google account; no programming and no installation.
+
+1. **Prepare your file.** Make an Excel file (`.xlsx`) with your statements in a column called `text`, one statement per row. Other columns (company, year, ...) are fine; they are kept.
+2. **Open it.** Click the *Open in Colab* button above and sign in with your Google account.
+3. **Run it.** In the menu, click *Runtime → Run all*. If Colab warns that the notebook is not from Google, click *Run anyway*.
+4. **Upload.** After a few minutes a *Choose files* button appears below the step *Upload your file*. Choose your Excel file.
+5. **Download.** When it is done, your browser downloads the same file with the codes added. The first run takes about 6–8 minutes, because Colab installs the tools and trains the classifiers each time.
+
+**Your data:** the uploaded file is processed on Google's servers. Statements from public annual reports are normally no problem; don't upload material your institution keeps off Google services.
+
+### On your own computer
+
+For people who use Python (3.10 or newer):
 
 ```bash
 git clone https://github.com/anilberkin/nlp-ml.git
