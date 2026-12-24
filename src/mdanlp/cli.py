@@ -55,16 +55,24 @@ def _k_grid(value: str) -> tuple[int, ...]:
     return grid
 
 
-def _read_user_csv(path: Path):
-    """Read a CSV whatever its encoding (Excel on Windows saves cp1252 by default)."""
+def _read_user_csv(path: Path, dtype=str):
+    """Read a CSV whatever its encoding (Excel on Windows saves cp1252 by default) and its
+    separator (Excel in Belgium, the Netherlands, France, ... uses ';')."""
     import io
 
     import pandas as pd
 
     from mdanlp.textio import decode_bytes
 
-    return pd.read_csv(io.StringIO(decode_bytes(path.read_bytes())), dtype=str,
-                       keep_default_na=False)
+    text = decode_bytes(path.read_bytes())
+    header = text.split("\n", 1)[0]
+    sep = ";" if header.count(";") > header.count(",") else ","
+    try:
+        return pd.read_csv(io.StringIO(text), sep=sep, dtype=dtype,
+                           keep_default_na=dtype is not str)
+    except (pd.errors.ParserError, pd.errors.EmptyDataError) as exc:
+        raise UserError(f"could not read {path} as a CSV file ({str(exc).strip()}); check "
+                        "for unclosed quotes, or save it as .xlsx") from None
 
 
 def _check_models(models: list[str]) -> None:
@@ -197,20 +205,45 @@ def cmd_classify(args) -> None:
     print(f"results in {out}")
 
 
+_EXCEL = (".xlsx", ".xlsm", ".xls")
+
+
 def _read_table(path: Path):
+    """A user's table, keeping numbers and dates as they are (only the text is used)."""
     import pandas as pd
 
-    if path.suffix.lower() in (".xlsx", ".xlsm", ".xls"):
-        return pd.read_excel(path, dtype=str)
-    return _read_user_csv(path)
+    if path.suffix.lower() in _EXCEL:
+        try:
+            return pd.read_excel(path)
+        except (ImportError, ValueError, OSError) as exc:
+            raise UserError(f"could not read {path} as an Excel file ({exc}); open it in "
+                            "Excel and save it as .xlsx") from None
+    return _read_user_csv(path, dtype=None)
 
 
-def _write_table(df, path: Path) -> None:
+def _write_table(df, path: Path) -> Path:
+    """Write as .xlsx (for any Excel input) or CSV; returns the path actually written."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    if path.suffix.lower() in (".xlsx", ".xlsm", ".xls"):
-        df.to_excel(path.with_suffix(".xlsx"), index=False)
+    if path.suffix.lower() in _EXCEL:
+        path = path.with_suffix(".xlsx")
+        df.to_excel(path, index=False)
     else:
         df.to_csv(path, index=False, encoding="utf-8-sig")
+    return path
+
+
+def _label_out(args) -> Path:
+    """Output file for ``label --data``: --out may be a file or a folder."""
+    src = Path(args.data)
+    name = f"{src.stem}_labelled{src.suffix}"
+    if args.out is None:
+        return _out(args, "label") / name
+    out = Path(args.out)
+    if out.is_dir() or not out.suffix:
+        out = out / name
+    if out.resolve() == src.resolve() or out.with_suffix(".xlsx").resolve() == src.resolve():
+        raise UserError("--out would overwrite your input file; choose another name")
+    return out
 
 
 def cmd_label(args) -> None:
@@ -219,7 +252,7 @@ def cmd_label(args) -> None:
     from mdanlp import label
 
     if bool(args.data) == bool(args.text):
-        raise UserError("give either --data or --text (not both): --data FILE for a file, "
+        raise UserError("give either --data or --text, exactly one: --data FILE for a file, "
                         "--text \"...\" for a typed statement")
     targets = _target(args, levels=("3", "all"))
     if args.data:
@@ -228,6 +261,7 @@ def cmd_label(args) -> None:
             raise UserError(f"column {args.text_col!r} not in {args.data} "
                             f"(has {list(table.columns)}); use --text-col")
         texts = table[args.text_col].tolist()
+        out_path = _label_out(args)
     else:
         table = pd.DataFrame({"statement": args.text})
         texts = args.text
@@ -237,10 +271,20 @@ def cmd_label(args) -> None:
         for col in (args.text_col, args.label_col):
             if col not in train.columns:
                 raise UserError(f"column {col!r} not in {args.train_data}")
-        train = train[train[args.label_col].fillna("") != ""]
+        train = train.assign(**{args.label_col: train[args.label_col].fillna("").astype(str)
+                                .str.strip()})
+        train = train[(train[args.label_col] != "")
+                      & ~train[args.text_col].map(label._blank)]
+        if train[args.label_col].nunique() < 2:
+            raise UserError(f"{args.train_data} needs at least two different codes in "
+                            f"{args.label_col!r} to train a classifier")
         _check_classes(train[args.label_col].tolist())
         print(f"training on {len(train)} statements from {args.train_data}...", flush=True)
-        model = label.train_custom(train[args.text_col].tolist(), train[args.label_col].tolist())
+        try:
+            model = label.train_custom(train[args.text_col].tolist(),
+                                       train[args.label_col].tolist())
+        except ValueError as exc:
+            raise UserError(f"could not train on {args.train_data}: {exc}") from None
         res = label.predict(model, texts)
         preds = pd.DataFrame({f"pred_{args.label_col}": res["label"],
                               f"pred_{args.label_col}_confidence": res["confidence"]})
@@ -254,22 +298,19 @@ def cmd_label(args) -> None:
         known = {t: a for t, a in label.EXPECTED_ACCURACY.items()
                  if a is not None and f"pred_{t}" in preds.columns}
         if known:
-            print("expected accuracy (tested on the paper's data): "
+            print("expected accuracy (cross-validated on the training statements): "
                   + ", ".join(f"{t} {a:.2f}" for t, a in known.items()))
     result = pd.concat([table.reset_index(drop=True), preds], axis=1)
 
     if args.data:
-        src = Path(args.data)
-        out = args.out or _out(args, "label") / f"{src.stem}_labelled{src.suffix}"
-        _write_table(result, Path(out))
-        print(f"wrote {len(result)} rows to {out}")
+        written = _write_table(result, out_path)
+        print(f"wrote {len(result)} rows to {written}")
     else:
         shown = result.copy()
         shown["statement"] = shown["statement"].str.slice(0, 60)
         print(shown.T.to_string(header=False))
         if args.out:
-            _write_table(result, Path(args.out))
-            print(f"wrote {args.out}")
+            print(f"wrote {_write_table(result, Path(args.out))}")
 
 
 def build_parser() -> argparse.ArgumentParser:

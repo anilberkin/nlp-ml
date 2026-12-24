@@ -204,3 +204,57 @@ def test_label_with_own_training_data(tiny_training, tmp_path):
     assert main(["label", "--data", str(src), "--train-data", str(train), "--label-col", "code",
                  "--out", str(out)]) == 0
     assert list(pd.read_csv(out)["pred_code"]) == ["a", "b"]
+
+
+def test_label_excel_keeps_numbers_and_dates(tiny_training, tmp_path):
+    src = tmp_path / "mine.xlsx"
+    pd.DataFrame({"firm_id": [1001, 1002], "year_end": pd.to_datetime(["2003-12-31"] * 2),
+                  "text": [PERF, "headquarters located office"]}).to_excel(src, index=False)
+    out = tmp_path / "out.xlsx"
+    assert main(["label", "--data", str(src), "--level", "1", "--out", str(out)]) == 0
+    res = pd.read_excel(out)
+    assert pd.api.types.is_integer_dtype(res["firm_id"])
+    assert pd.api.types.is_datetime64_any_dtype(res["year_end"])
+
+
+def test_label_own_training_with_one_class_is_one_line_error(capsys, tiny_training, tmp_path):
+    train = tmp_path / "coded.csv"
+    pd.DataFrame({"text": [f"sales {i}" for i in range(6)],
+                  "code": ["a"] * 5 + [" "]}).to_csv(train, index=False)
+    _one_line_error(capsys, ["label", "--text", PERF, "--train-data", str(train),
+                             "--label-col", "code"], "at least two")
+
+
+def test_label_semicolon_csv_is_read(tiny_training, tmp_path):
+    src = tmp_path / "be.csv"
+    src.write_text(f"id;text\n1;{PERF}\n2;headquarters located office\n", encoding="utf-8")
+    out = tmp_path / "out.csv"
+    assert main(["label", "--data", str(src), "--level", "1", "--out", str(out)]) == 0
+    assert "pred_performance" in out.read_text(encoding="utf-8-sig").splitlines()[0]
+
+
+def test_label_broken_csv_is_one_line_error(capsys, tiny_training, tmp_path):
+    src = tmp_path / "broken.csv"
+    src.write_text('text,id\n"unclosed quote,1\nmore,2\n', encoding="utf-8")
+    _one_line_error(capsys, ["label", "--data", str(src)], "could not read")
+
+
+def test_label_out_folder_writes_inside(tiny_training, tmp_path):
+    src = tmp_path / "mine.csv"
+    pd.DataFrame({"text": [PERF]}).to_csv(src, index=False)
+    folder = tmp_path / "results"
+    folder.mkdir()
+    assert main(["label", "--data", str(src), "--level", "1", "--out", str(folder)]) == 0
+    assert (folder / "mine_labelled.csv").exists()
+
+
+def test_label_refuses_to_overwrite_input(capsys, tiny_training, tmp_path):
+    src = tmp_path / "mine.csv"
+    pd.DataFrame({"text": [PERF]}).to_csv(src, index=False)
+    _one_line_error(capsys, ["label", "--data", str(src), "--out", str(src)], "overwrite")
+
+
+def test_label_old_xls_is_one_line_error(capsys, tiny_training, tmp_path):
+    src = tmp_path / "old.xls"
+    src.write_bytes(b"\xd0\xcf\x11\xe0 not really an xls")
+    _one_line_error(capsys, ["label", "--data", str(src)], ".xlsx")

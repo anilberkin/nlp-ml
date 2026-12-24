@@ -117,20 +117,22 @@ mdanlp label --data new.csv --train-data my_coded.csv --label-col code          
 - **First run:** the classifiers are trained once on all training statements (about 4 minutes) and kept in `~/.cache/mdanlp` (or `MDANLP_CACHE_DIR`). Later runs take seconds. After a package or scikit-learn update they are retrained automatically; `--retrain` forces it.
 - **From Python:** `from mdanlp.label import label_statements; label_statements(["..."], level="all")`. See [`notebooks/05_label_statements.ipynb`](notebooks/05_label_statements.ipynb).
 
-**How far to trust the labels.** Expected accuracy is the 5-fold cross-validated accuracy on the paper's training statements (support vector machine, settings in [`docs/results/label_settings.csv`](docs/results/label_settings.csv)):
+**How far to trust the labels.** Expected accuracy is 5-fold cross-validated on the paper's training statements, with statements that share their opening words (the same effect with a different cause) kept in one fold, so near-duplicates don't inflate it (settings and details in [`docs/results/label_settings.csv`](docs/results/label_settings.csv)). Compare it with the second number, the accuracy of always guessing the most common class, and look at the last column: where one class is rare, the classifier misses many of its statements.
 
-| Classifier | Paper code | Expected accuracy |
-|---|---|---|
-| Performance vs non-performance | Level 1 | 0.86 |
-| With vs without attribution | Level 2 | 0.81 |
-| Nature of effect (revenue, expenses, income) | A1 | 0.94 |
-| Valence of effect (positive vs negative/unchanged) | A2 | 0.89 |
-| Effect quantitative vs qualitative | A3 | 0.91 |
-| Level of effect (segment vs company) | A4 | 0.90 |
-| Direction of cause–effect | B1 | 0.92 |
-| Cause quantitative vs qualitative | B2 | 0.88 |
-| Nature of cause (causal vs accounting/technical) | B3 | 0.78 |
-| Locus of causality (internal vs external) | B4 | 0.86 |
+| Classifier | Paper code | Expected accuracy | Always guessing the most common class | Rarer class found |
+|---|---|---|---|---|
+| Performance vs non-performance | Level 1 | 0.86 | 0.50 | 81% of *performance* |
+| With vs without attribution | Level 2 | 0.80 | 0.50 | 78% of *with attribution* |
+| Nature of effect (revenue, expenses, income) | A1 | 0.92 | 0.42 | 89% of *expenses* |
+| Valence of effect (positive vs negative/unchanged) | A2 | 0.82 | 0.60 | 74% of *negative or unchanged* |
+| Effect quantitative vs qualitative | A3 | 0.86 | 0.73 | 63% of *qualitative* |
+| Level of effect (segment vs company) | A4 | 0.83 | 0.51 | 84% of *segment* |
+| Direction of cause–effect | B1 | 0.91 | 0.87 | 41% of *opposite direction* |
+| Cause quantitative vs qualitative | B2 | 0.85 | 0.83 | 28% of *quantitative* |
+| Nature of cause (causal vs accounting/technical) | B3 | 0.76 | 0.64 | 61% of *accounting technical* |
+| Locus of causality (internal vs external) | B4 | 0.86 | 0.78 | 53% of *external* |
+
+**Counting the rare class?** For B1 (opposite direction), B2 (quantitative causes) and B4 (external causes), the classifier finds only about 30–50% of the rarer class, so counts of those statements will be too low. Check or hand-code them.
 
 Treat the labels as a first pass: check statements with low confidence (for example below 0.7) by hand. The classifiers learned from 2003 annual reports of companies in four English-speaking countries; on recent reports or other sectors, accuracy may be lower. In chain mode, errors add up: a statement Level 1 misses never reaches Levels 2 and 3.
 
