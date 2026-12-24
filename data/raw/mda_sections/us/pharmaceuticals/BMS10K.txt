@@ -1,0 +1,59 @@
+Management’s Discussion and Analysis of Financial 
+Condition and Results of Operations—Outlook for 2004” below. 
+In addition to patents and regulatory forms of exclusivity, the Company also holds intellectual property in the form of trademarks, on 
+products such as EXCEDRIN, ENFAMIL, THERAGRAN, KERI and BUFFERIN. Trademarks have no effect on market exclusivity for a 
+product, but are considered to have marketing value. Worldwide, all of the Company’s important products are sold under trademarks 
+that are considered in the aggregate to be of material importance. Trademark protection continues in some countries as long as used; in 
+other countries, as long as registered. Registration is for fixed terms and can be renewed indefinitely. 
+Specific aspects of the law governing market exclusivity for pharmaceuticals vary from country to country. The following summarizes 
+key exclusivity rules in markets representing significant Company sales: 
+United States 
+A company seeking to market an innovative pharmaceutical in the United States must file a complete set of safety and efficacy data to 
+the FDA. The type of application filed depends on whether the drug is a chemical (a small molecule) or a biological product (a large 
+molecule). If the innovative pharmaceutical is a chemical, the company files a NDA. If the medicine is a biological product, a Biologics 
+License Application is filed. The type of application filed affects regulatory exclusivity rights. 
+A competitor seeking to launch a generic substitute of a chemical innovative drug in the United States must file an Abbreviated New 
+Drug Application (ANDA) with the FDA. In the ANDA, the generic manufacturer needs to demonstrate only “bioequivalence” 
+between the generic substitute and the approved NDA drug. The ANDA relies upon the safety and efficacy data previously filed by 
+the innovator in its NDA. 
+Medicines approved under an NDA can receive several types of regulatory data protection. An innovative chemical pharmaceutical 
+(also known as a new chemical entity) is entitled to five years of regulatory data protection, during which an ANDA cannot be filed 
+with the FDA. If an innovator’s patent is challenged, as described below, the generic manufacturer may file its ANDA after the fourth 
+year of the five-year data protection period. A pharmaceutical drug product that contains an active ingredient that has been previously 
+approved in an NDA, but is approved in a new formulation or for a new indication on the basis of new clinical trials, receives three 
+years of data protection. Finally, an NDA that is designated as an Orphan Drug, which is a drug that gains an indication for treatment 
+of a condition that occurs only rarely in the United States, can receive seven years of exclusivity for the orphan indication. During this 
+time period neither NDAs nor ANDAs for the same drug product can be approved for the same orphan use. 
+Because a significant portion of patent life can be lost during the time it takes to obtain regulatory approval, the innovator can extend 
+one patent to compensate the innovator for the lost patent term, at least in part. More specifically, the innovator may identify one 
+patent, which claims the product or its approved method of use, and, depending on a number of factors, may extend the expiration of 
+that patent. There are two limits to these extensions. First, the maximum a patent can be extended is 5 years, and second, the extension 
+cannot cause the patent to be in effect for more than 14 years from the date of NDA approval. 
+A company may also earn six months of additional exclusivity for a drug where specific clinical trials are conducted at the written 
+request of the FDA to study the use of the medicine to treat pediatric patients, and submission to the FDA is made prior to the loss of 
+basic exclusivity. This six-month period extends all forms of exclusivity (patent and regulatory) that are listed with the FDA at the time 
+the studies are completed and submitted to the FDA. 
+17 
+ 2004.  EDGAR Online, Inc.
+
+ 2004.  EDGAR Online, Inc.
+
+Currently, generic versions of biological products cannot be approved under U.S. law; however, the FDA is taking steps toward 
+allowing generic versions of biologics, and these laws could change in the near future. Competitors seeking approval of biological 
+products must file their own safety and efficacy data. 
+Beyond the minimum period of regulatory exclusivity provided by U.S. law, many (but not all) innovative drugs are also covered by 
+patents held by the NDA sponsor. 
+The innovator company is required to list certain of its patents covering the medicine with the FDA in what is commonly known as the 
+Orange Book. Absent a successful patent challenge, the FDA cannot approve an ANDA until after the innovator’s listed patents 
+expire. However, after the innovator has marketed its product for four years, a generic manufacturer may file an ANDA and allege that 
+one or more of the patents listed in the Orange Book under an innovator’s NDA is either invalid or not infringed. This allegation is 
+commonly known as a “Paragraph IV certification.” The innovator then must choose whether to file suit against the generic 
+manufacturer to protect its patents. If one or more of the NDA-listed patents are successfully challenged, or if the innovator chooses 
+not to sue, the first filer of a Paragraph IV certification may be entitled to a 180-day period of market exclusivity as against all other 
+generic manufacturers. From time to time ANDAs, including Paragraph IV certifications, are filed with respect to certain of the 
+Company’s products. The Company evaluates these ANDAs on a case-by-case basis and, where warranted, files suit against the 
+generic manufacturer to protect its patent rights. 
+Several recent developments in the United States have increased the likelihood of generic challenges to innovators’ intellectual 
+property, and thus, increased the risk of loss of innovators’ market exclusivity. First, generic companies have increasingly sought to 
+challenge innovators’ basic patents covering major pharmaceutical products. For a discussion of one such litigation related to patent 
+challenges by generic companies, see “

@@ -1,0 +1,1583 @@
+Management’s Discussion and Analysis of Financial Condition and Results of Operations.” These
+forward−looking statements involve risks and uncertainties that could cause our actual results to differ materially from those expressed or implied in the
+forward−looking statements. The risks discussed in “Risk Factors,” among other things, should be considered in evaluating our prospects and future financial
+performance. We undertake no obligation to publicly release any revisions to these forward−looking statements or to reflect events or circumstances after the
+date of this document.
+ Item 1.    Business
+Overview
+Tularik Inc. seeks to discover and develop a broad range of novel and superior orally available medicines that act through the regulation of gene expression.
+Building on our scientific strengths, we intend to become a world−class pharmaceutical company. Our broad scientific platform addresses many human diseases
+that represent attractive potential commercial markets. We have diversified our drug discovery and development efforts not only across a large number of
+diseases, but also across multiple targets and drug candidates for these diseases. We currently focus on three therapeutic areas: cancer, immunology and
+metabolic disease. We were incorporated in California in 1991 and reincorporated in Delaware in 1997. Net losses were $105.1 million in 2003, $93.8 million in
+2002 and $48.6 million in 2001.
+1
+
+Table of Contents
+The following table represents the current status of our drug discovery and development efforts:
+Regulation of Gene Expression
+Gene Expression.    The human body is composed of specialized cells that perform different functions and are organized into tissues and organs. All cells in the
+human body contain the same set of approximately 40,000 genes, referred to as the human genome. Approximately 10% of the total number of genes are
+activated, or expressed, in an individual human cell, and different subsets of genes are activated in distinct cell types. Most genes direct the production of specific
+proteins through a two−step decoding process, resulting in the production of approximately 10,000 different proteins in a typical cell. Proteins, such as hormones,
+enzymes and receptors, carry out critical biological functions. Gene activation is known as gene expression, and the selective activation of different subsets of
+genes in distinct cell types is referred to as differential gene expression. All functions of cells, tissues and organs are controlled by differential gene expression.
+As an example, cells in the pancreas known as beta cells make large amounts of the insulin protein, which is secreted and which circulates throughout the body,
+regulating glucose metabolism. The exclusive production of insulin by these cells reflects the fact that its encoding gene, the insulin gene, is expressed only in
+these specialized cells. In all other cells of the body, while the insulin gene is present, it is not expressed. Differential gene expression results in the carefully
+controlled, or regulated, production of functional proteins, such as insulin.
+Regulation of Gene Expression.    Central to the process of differential gene expression are the regulatory elements of genes that are responsible for determining
+when and where in the body a gene is expressed, or switched on. The regulatory elements of genes operate by interacting with a specialized category of proteins
+called transcription factors, which are responsible for turning the genes on and off. In addition, the activities of transcription factors are themselves controlled by
+a network of gene regulation pathways composed of proteins.
+2
+
+Table of Contents
+Transcription factors and the other proteins in this network of gene regulation pathways represent potential targets for therapeutic intervention, or drug discovery
+targets, because of their potential to switch genes on and off. These protein targets reside inside the cell.
+The Role of Gene Regulation in Disease.    When one or more steps in a normal cellular pathway is upset or blocked, disrupting the normal balance or function of
+essential proteins, disease may occur. This disruption can occur because of an intrinsic defect, a harmful environmental stimulus or a combination of both.
+Intrinsic defects arise from mutations in particular genes, which can either affect the level of gene expression or alter the protein that is produced. Inappropriate
+gene regulation, resulting in overexpression or underexpression of a protein or group of proteins, plays an important role in numerous diseases, including
+cardiovascular disease, inflammation, immune disorders and metabolic diseases such as obesity and diabetes. Furthermore, infectious agents, such as bacteria and
+viruses, rely on gene regulation to survive and proliferate in the human body.
+The Tularik Advantage
+We are a pioneer in the application of gene regulation biology to drug discovery. Our drug discovery platform is directed toward the discovery of gene regulating
+pathways and orally available drugs that act on these pathways. We believe that our understanding of gene regulation, the strength of our scientific and
+management team and the efficiencies captured through our integrated drug discovery and development platform place us in a leading position to discover,
+develop and commercialize novel, orally available drugs.
+Advantages of Gene Regulation Approach.    Approaches to drug discovery that seek drug targets through the random sequencing of portions of the human
+genome generally do not lead to an understanding of the relevance of discovered genes as drug targets. Similarly, the identification of genes or proteins without
+an understanding of the pathways by which they operate may not permit identification of the optimal point of pharmaceutical intervention. In contrast, our
+approach, which involves both the discovery of gene function and the determination of the optimal target for effective therapeutic intervention, is designed to
+permit the identification of multiple targets within a pathway or subpathway that regulates genes. The potential to regulate the part of the pathway that causes a
+specific disease without impacting other parts of the same pathway that perform other functions may allow us to develop drugs that have fewer side effects than
+existing treatments. In addition, we believe that understanding the mechanism of action of drug candidates that act by the regulation of gene expression may
+allow us to select clinical indications and design clinical trials that have more predictable results than has typically been the case. Finally, gene regulation is
+fundamental to the development or progression of most diseases and, therefore, has broad applicability.
+Integrated Drug Discovery and Development Platform.    We have developed a drug discovery and development infrastructure that we believe positions us to
+become a leading pharmaceutical company. Our drug discovery and development expertise includes molecular biology, high−throughput and virtual screening,
+biochemistry, structural biology, chemistry, pharmacology, pre−clinical and clinical testing, biometrics and regulatory affairs. Our management team has
+extensive drug discovery and development experience with large pharmaceutical companies. To complement our internal capabilities, we collaborate with
+world−renowned scientists and clinicians and with leading pharmaceutical companies. We believe that our integration of biology, chemistry, pharmacology and
+clinical development enhances our ability to find novel gene regulating drugs and that our drug discovery and development efforts are highly efficient and
+productive. To date, we have:
+•
+identified numerous novel proteins or targets that regulate the expression of disease−causing genes;
+•
+established more than 165 automated drug testing systems, known as high−throughput screening assays, that mimic the diseases addressed by our
+programs;
+•
+conducted more than 82 million drug screens using our library of more than 1,000,000 distinct, small molecule compounds or natural product
+extracts;
+•
+identified drug candidates in all three of our therapeutic areas that are undergoing pre−clinical testing consisting of animal studies designed to
+determine the feasibility of human testing in clinical trials; and
+3
+
+Table of Contents
+•
+identified six drug candidates that are currently undergoing clinical testing in humans: we have initiated human testing designed to determine
+superiority over existing therapies, known as pivotal trials, of one anti−cancer drug candidate; we have initiated human testing designed to determine
+efficacy, known as Phase 2 clinical trials, in multiple indications for another anti−cancer drug candidate, a drug candidate for the treatment of immune
+disorders and a drug candidate for the treatment of type 2 diabetes; a partner, Eli Lilly and Company, has initiated Phase 2 clinical trials of a drug
+candidate for heart diseases; and we have initiated human testing designed to determine safety, known as Phase 1 clinical trials, of a drug candidate
+for the treatment of obesity.
+Pre−clinical Milestones.    We expect to file investigational new drug, or IND, applications with the United States Food and Drug Administration, or FDA, on
+two of our lead compounds per year over the next several years, including 2004. We have more than 25 drug leads in three different therapeutic areas, with
+advanced lead compounds in each of our three therapeutic areas. Each of these advanced lead compounds has shown activity in animal models of the relevant
+disease and represents a new approach to treatment.
+Attractive Commercial Opportunities.    Our three therapeutic areas offer potential opportunities to develop drugs for many therapeutic indications. The
+significant unmet medical and quality−of−life needs for these diseases represent attractive potential commercial markets. We intend to commercialize drugs
+independently and through collaborations with pharmaceutical partners and, to date, we have retained significant rights to independently market products
+resulting from most of our programs. The breadth of our current activities and the potential for the application of our platform to additional diseases reduce the
+risks associated with drug discovery, development and commercialization.
+Our Strategy
+Our objective is to build a world−class pharmaceutical company that discovers, develops and commercializes novel and superior medicines that act through the
+regulation of gene expression. The key elements of our scientific and business strategy to achieve our objective are:
+Emphasize scientific excellence across our multidisciplinary drug discovery and development platform.    We intend to build on the excellence in biology
+embodied in our target discovery, assay development and screening capabilities by continuing to integrate high quality efforts in structural biology, chemistry,
+pharmacology and pre−clinical and clinical development. We plan to add management and technical expertise at each stage of our growth. Important components
+of our strategy include entering into collaborations with leading pharmaceutical companies and internally developing and in−licensing state−of−the−art
+technologies as needed.
+Focus on diseases representing attractive market opportunities with significant unmet medical needs.    Our drug discovery efforts generally target diseases that
+represent attractive commercial opportunities and that are underserved by available therapeutic alternatives. Shortcomings of currently available treatments may
+include limited efficacy, side effects or method of delivery. In particular, we believe that orally available drugs that treat disease with a high degree of specificity
+without these shortcomings will have strong commercial potential.
+Develop orally available small molecule drugs.    Our drug discovery and development efforts generally focus on orally available small molecule drugs. Small
+molecules are ideally suited for penetrating cells to reach the gene regulatory mechanisms that are within the cell to stimulate or inhibit the function of targets.
+The major commercial advantage of small molecule therapeutics is the potential for oral administration. In addition, these drugs can be manufactured by
+conventional methods, resulting in lower manufacturing costs and higher margins than for other types of drugs, such as protein therapeutics.
+Increase likelihood of commercial success through diversification.    To reduce the risks inherent in drug discovery and development and our reliance on any one
+of our programs, we have diversified our drug discovery
+4
+
+Table of Contents
+and development efforts by pursuing a large number of diseases and multiple targets and drug candidates for these diseases. Where appropriate, we will pursue
+drug candidates that act through mechanisms of action other than through the regulation of gene expression and/or that are not orally available small molecule
+drugs.
+Sustain a pipeline of drug candidates and accelerate drug development.    We expect our productive and efficient drug discovery and development platform,
+coupled with the breadth of our programs, to consistently yield a large number of drug candidates. We subject each drug candidate to rigorous pre−clinical
+scrutiny and determine its mechanism of action before we enter clinical trials. This enables us to obtain the best drug candidate for each indication and to focus
+financial resources only on drug candidates that we believe are the most likely to become approved drugs. We may be able to accelerate approval and
+commercialization by developing a detailed understanding of our products’ characteristics, which may enable us to select optimal clinical indications and design
+the most appropriate clinical trials. We intend to augment our internal discovery and development efforts by obtaining licenses to promising clinical candidates,
+although we have not been successful in these efforts to date.
+Retain most attractive commercial rights.    We intend to build a world−class pharmaceutical company with the objective of bringing to market novel and
+superior medicines. We expect to maximize the value of our drug candidate pipeline by retaining certain commercial rights, especially in geographies where we
+can develop and market drugs independently. We have retained worldwide rights to five compounds from our programs that are currently in the clinic. In North
+America, we intend to develop a focused sales force to market products to specialty physicians. We intend to seek corporate collaborations or joint ventures to
+develop drugs to be prescribed by general practice physicians or a large number of specialists. In addition, we intend to continue to selectively collaborate with
+pharmaceutical and biotechnology companies to accelerate product commercialization in Asia and possibly Europe. Currently, pursuant to collaboration
+agreements, three corporate partners fund portions of our research directed to metabolic disease, oncology targets and a class of targets (GPCRs) that has
+produced a number of successful drugs.
+Product Development
+Our drug discovery and development system is broadly applicable to a wide range of diseases. We have applied this system to diseases that represent attractive
+potential markets with significant patient populations that are underserved by current therapeutic products. Our pipeline includes two anti−cancer drug
+candidates, one drug candidate for the treatment of immune disorders, one anti−diabetic drug candidate and one anti−obesity drug candidate in clinical testing,
+pre−clinical drug candidates in all three of our therapeutic areas and more than 25 drug leads. In addition, Eli Lilly and Company has in clinical testing a drug
+candidate that we discovered. The following table summarizes key information about our programs:
+Program
+Pre−clinical/Clinical Status
+Key Achievements
+Cancer
+T67
+Phase 2/3
+Discovered at Tularik, T67 is an anti−cancer drug candidate that binds
+irreversibly to the same protein targeted by the cancer drugs Taxol ® and
+vincristine. We initiated a Phase 2/3 clinical trial of T67 for the
+treatment of hepatocellular carcinoma (HCC), or liver cancer, in 2003.
+T607
+Phase 2
+Discovered at Tularik, T607 is an analog of T67 that may have
+advantages over T67 because it has a reduced ability to enter the brain.
+We commenced a Phase 2 clinical trial program of T607 in 2002. T607
+is being evaluated in patients with gastric cancer and esophageal cancer.
+5
+
+Table of Contents
+Program
+Pre−clinical/Clinical Status
+Key Achievements
+Metabolic Diseases
+Diabetes: T131
+Phase 2
+T131 is an orally active small molecule drug candidate that binds to the
+same protein targeted by the insulin sensitizing drugs Actos® and
+Avandia®. We commenced a Phase 2 clinical trial of T131 in patients
+with type 2 diabetes in 2003.
+Obesity: T71
+Phase 1
+T71 is an orally active small molecule drug candidate that has shown
+activity in animal models predictive of anti−obesity efficacy. We
+commenced a Phase 1 clinical trial of T71 in overweight and obese
+volunteers in February 2004.
+Lipid disorders
+IND candidate
+We have identified a series of lead compounds that improve cholesterol
+profile in animals and discovered regulatory pathways involved in
+cholesterol metabolism.
+Immunology
+Immune disorders: T487
+Phase 2
+Discovered by Tularik in collaboration with ChemoCentryx, Inc., T487
+is an orally active small molecule drug candidate that targets a protein
+involved in the inflammatory response. We commenced a Phase 2
+clinical trial program of T487 in patients with moderate to severe
+psoriasis in 2003. We intend to commence a Phase 2 clinical trial
+program of T487 in patients with moderate to severe rheumatoid
+arthritis in the first quarter of 2004.
+Inflammation
+IND
+candidate
+We have discovered a series of compounds that inhibit expression of
+inflammatory response genes in animals. In addition, we have elucidated
+key gene regulation pathways and discovered numerous proteins
+involved in inflammatory gene regulation.
+Partnered
+Heart Diseases
+Phase 2
+Eli Lilly and Company initiated a Phase 2 clinical trial with an orally
+available Factor Xa inhibitor for the prevention and treatment of heart
+diseases in 2003. Factor Xa is a coagulation factor that is essential for
+the formation of thrombin, a protein that produces fibrin, leading to
+coagulation and blood clots.
+None of our programs are expected to generate commercially available drugs until at least 2006.
+Clinical Programs
+We currently have five drug candidates in clinical development: two in our cancer program, one in our immunology program and two in our metabolic disease
+program. The anti−cancer drug candidates are T67 and T607, the immune disorders drug candidate is T487 and the metabolic disease candidates are T131 and
+T71. In
+addition, an oral Factor Xa inhibitor, being developed by our corporate partner Eli Lilly and Company, is
+6
+
+Table of Contents
+currently in Phase 2 clinical trials for the prevention and treatment of heart diseases. The compound was a product of our multi−year collaboration with Eli Lilly
+and Company that was established to design and optimize inhibitors of Factor Xa using Tularik’s computer−aided molecular design (CAMD) technology, as well
+as to investigate other potential anti−thrombotic targets.
+Cancer
+T67.    T67 is our most advanced oncology drug candidate. T67 binds irreversibly to tubulin, the building block of microtubules, which are essential to cell
+division. T67 disrupts microtubule function, causing cancer cells to die and potentially resulting in tumor shrinkage. This concept has been proven clinically by
+other anti−cancer agents, such as Taxol and vincristine, which also bind to tubulin. However, unlike these agents, T67 targets tubulin through a unique
+mechanism involving irreversible binding.
+We initiated a Phase 2/3 clinical trial in patients with HCC, or liver cancer, in 2003. The primary endpoint of this pivotal study is patient survival. According to
+the World Health Organization, liver cancer is the third leading cause of cancer death worldwide. Approximately one million new cases of liver cancer are
+reported annually, according to a presentation at a recent National Institutes of Health conference. Currently, there is no effective therapy for liver cancer, making
+it an attractive commercial opportunity. In 2003, the FDA approved T67 for the FDA’s fast track program.
+T607.    T607 is an analog of T67 and similarly targets tubulin through a unique mechanism involving irreversible binding. Animal studies indicate that T607 is
+distinct from T67 because T607 has a reduced ability to enter the brain, which may make it suitable for the treatment of different tumor types than T67. We are
+conducting Phase 2 clinical trials in gastric cancer and esophageal cancer.
+Metabolic Diseases
+Diabetes:  T131.    Type 2 diabetes is a chronic, progressively debilitating disease and, according to the American Diabetes Association, represents 90% of the
+total population of people with diabetes. Its prevalence is increasing as a function of the aging population and the increase in obesity. Type 2 diabetes usually
+develops after the age of 40 and is characterized by the body’s inability to respond to insulin. Recently, a new class of drugs has been introduced that permits
+type 2 diabetics to make better use of the insulin produced by their bodies or taken by injection. Drugs in this class, including Actos and Avandia, have proven to
+be effective for the treatment of type 2 diabetes but have also been associated with undesirable side effects, such as weight gain, fluid retention and anemia. T131
+is an orally active small molecule drug candidate that binds to the same protein targeted by the insulin sensitizing drugs Actos and Avandia. We believe that
+T131 may not have the undesirable side effects associated with currently available drugs, which limit the number of eligible patients and increase the costs
+associated with monitoring for adverse effects after initiation of treatment. We are conducting Phase 2 clinical trials of T131 in patients with type 2 diabetes.
+Obesity:  T71.    Body weight is determined and regulated by a variety of genetic and environmental factors. Weight change is influenced by eating behavior and
+by energy utilization as determined by exercise and metabolic rate. According to the National Institutes of Health, obesity increases the risk of serious human
+diseases, including type 2 diabetes, coronary artery disease and hypertension. There is a large, unmet need for a treatment for obesity. T71 is an orally active
+small molecule drug candidate that binds to a central nervous system target. In animal models, T71 decreased appetite and increased metabolic rate. We are
+conducting Phase 1 clinical trials of T71 in overweight and obese volunteers.
+Immunology
+Immune Disorders: T487.    While our immune response plays a beneficial role in protecting us from bacterial and viral infections, inappropriate immune
+responses can cause diseases or lead to conditions such as
+7
+
+Table of Contents
+allergy, asthma, type 1 diabetes and multiple sclerosis, as well as rheumatoid arthritis, inflammatory bowel disease and psoriasis. We seek to develop orally
+administered drugs that work in a new way to selectively inhibit cells that mediate undesirable immune responses. We have focused on inhibiting certain
+receptors that regulate trafficking and migration of the cells of the immune system. T487 is an orally active small molecule drug candidate that targets a protein
+involved in the inflammatory response. T487 was discovered by Tularik in collaboration with ChemoCentryx, Inc. We are conducting Phase 2 clinical trials of
+T487 in patients with moderate to severe psoriasis. We plan to commence a Phase 2 clinical trial of T487 in patients with moderate to severe rheumatoid arthritis
+in the first quarter of 2004.
+Pre−clinical Programs
+Metabolic Diseases
+Lipid Disorders.    Cardiovascular disease is the leading cause of death in the developed world according to the National Institutes of Health. The most clinically
+significant diseases, angina and myocardial infarction, are causally related to elevated levels of low−density lipoprotein, or LDL, cholesterol or low levels of
+high−density lipoprotein, or HDL, cholesterol in the blood stream. The risk of death begins to increase when LDL cholesterol levels rise above 126 mg/dl or
+when HDL cholesterol levels drop below 35mg/dl. The risk of disease progressively worsens with more pronounced changes in these lipoproteins. To date,
+statins are the most successful drugs for lowering LDL cholesterol levels. Despite the success of statins, there is a significant patient population, particularly
+those individuals having low HDL cholesterol, with or without substantially elevated LDL cholesterol, for which these drugs alone are insufficient to achieve the
+desired efficacy. We believe that a drug that increases HDL cholesterol may show improved efficacy relative to the current agents in selected patients.
+Our scientists have extended the understanding of the mechanisms responsible for the body’s metabolism of triglycerides, or fat, and cholesterol. These scientists
+have studied an important receptor involved in the process of regulating HDL cholesterol blood levels. We have identified compounds that elevate HDL
+cholesterol levels in animal models.
+We have a research collaboration with Professors Michael Brown and Joseph Goldstein of the University of Texas Southwestern Medical School at Dallas to
+develop a detailed understanding of the intracellular events controlling cholesterol metabolism. Professors Brown and Goldstein won a Nobel Prize for their work
+in this area. We have been collaborating with Professors Brown and Goldstein since October 1992 and have the exclusive right to license the results of their
+research in this area.
+Obesity.    We have a robust program that currently is focused upon multiple pathways involved in obesity. One of the pathways we are evaluating involves a
+family of proteins thought to play a role in regulating satiety. Another pathway we are evaluating involves a protein that may play a role in the metabolism of fat.
+For each of these pathways, our scientists have discovered a series of compounds that block the activity of a promising target within this family of proteins.
+Compounds from both of these series have been shown to reduce body weight gain in animal models of obesity.
+Diabetes.    Our program targeting type 2 diabetes is pursuing pathways involved in the proper production and utilization of insulin. One of the pathways we are
+researching is involved in the body’s ability to enhance the release of insulin. Another pathway involves a protein that may play a role in treating insulin
+resistance. For each of these pathways, our scientists have discovered a series of compounds that improve the control of blood sugar in animal models of type 2
+diabetes.
+Immunology
+Inflammation.    Under normal circumstances, inflammation is an important defense response to injury and infection. An early step in the inflammatory response
+is the recruitment of white blood cells, or leukocytes, from
+8
+
+Table of Contents
+the circulatory system to damaged or infected tissue. Excessive or prolonged accumulation of leukocytes can lead to inflammatory conditions, including
+rheumatoid arthritis, inflammatory bowel disease, psoriasis, multiple sclerosis and asthma. Inflammatory messengers act by binding to specific cell surface
+receptors that, in turn, set off signaling events culminating in the expression of many inflammatory response genes. The crucial roles played by particular
+inflammatory messengers in several inflammatory disease states have been clearly demonstrated by studies utilizing antibodies and soluble receptors that
+neutralize the activities of particular inflammatory messengers. The efficacy demonstrated by Enbrel ®, a soluble inflammatory messenger receptor, has validated
+this concept for the treatment of rheumatoid arthritis. We believe that an orally available drug of comparable efficacy would represent a competitive advantage
+over drugs that must be injected, such as Enbrel®.
+Several key inflammatory response genes are regulated by a single transcription factor, NF−kB. Our scientists have discovered numerous novel regulatory
+proteins in the gene regulation pathways leading from the receptors for particular inflammatory messengers and have elucidated their roles in NF−kB activation.
+On the basis of these discoveries, our scientists are recognized as leaders in this field of research. Based upon this research, our scientists have determined that
+some of these regulatory proteins appear to be exclusively dedicated to NF−kB activation and the inflammatory response and therefore represent ideal drug
+discovery targets. We are engaged in the pre−clinical development of a series of compounds that inhibit one of the key components involved in NF−kB
+activation and have demonstrated oral activity in animal models of inflammation. We believe that our discoveries and the expertise we have developed in this
+disease area place us in a leading position to identify the next generation of important anti−inflammatory drugs.
+Oncogene Discovery Program
+Our Oncogene Discovery Program focuses on the identification of novel cancer genes. To date, Tularik scientists have discovered more than 30 amplified
+oncogenes using Representational Difference Analysis (RDA) or related microarray technology. These approaches work by sampling DNA from healthy and
+diseased cells from the same person and rapidly comparing the two samples to identify over−replicated genes potentially involved in cancer. Unlike other genetic
+approaches, our strategy does not require either prior hereditary clues or an extensive sample collection from high−risk families that have a history of disease.
+Prior to the time we obtained a license to this technology, RDA was utilized to isolate two tumor suppressor genes, BRCA2 and PTEN. We envision that these
+proprietary approaches will allow us to identify virtually all remaining amplified oncogenes in the next few years.
+Most of the oncogenes identified thus far encode targets suitable for small molecule intervention and/or cell−surface targets suitable for antibody development.
+We intend to devote our internal drug discovery efforts to small molecule therapeutics. We entered into a collaboration with Amgen Inc. in May 2003 to
+collaborate on the discovery, development and commercialization of therapeutics aimed at oncology targets. Under the collaboration, Amgen will select
+oncology targets identified by Tularik, and the companies will jointly embark on multiple drug discovery and development programs over a five−year period. We
+also have a collaboration with Medarex, Inc. to develop human antibodies against three of our cancer gene targets. We will share clinical development costs and
+commercialization rights equally with Medarex. See “Corporate Collaborations—Ongoing Collaborations” below.
+Drug Discovery and Development
+We believe that our integrated drug discovery and development platform places us in a leading position to discover, develop and commercialize novel, orally
+available drugs. We continually seek to identify and apply novel technologies and methods to our multi−faceted drug discovery effort.
+9
+
+Table of Contents
+Target Identification and Validation
+A key focus of our scientists is to establish a link between specific genes and diseases. Following the identification of such a link, we seek to identify and
+characterize important proteins and regulatory pathways responsible for the expression of these genes. Our ability to identify multiple targets within a gene
+regulatory pathway or subpathway that regulates genes increases the likelihood that we will be able to identify the optimal target for therapeutic intervention.
+Our scientists use a combination of biochemical, molecular biological and genetic approaches to discover novel regulatory proteins. Once a regulatory protein
+has been identified, we clone and express the gene that encodes that protein. Cloning the regulatory protein allows us to conduct target validation, which is the
+biological evaluation of the protein’s specific function in the disease process. We evaluate the physiological function of potential drug targets that we discover by
+manipulating their expression in cells, by mapping the pathways by which they interact with other regulatory proteins to regulate genes and by understanding the
+cell types in which they are expressed. This information can be critical to assessing the suitability of a gene regulatory protein as a target for pharmaceutical
+intervention.
+In our target discovery efforts, we also search publicly available genome databases, including data derived from the Human Genome Project. In the cancer area,
+we seek to discover novel cancer genes using RDA or related microarray technology. Some of these cancer genes may be targets for small molecule intervention.
+Where the target validation process indicates that a particular regulatory protein may not be the most appropriate molecular target for assay development, we use
+cellular and molecular biology studies to identify other proteins involved in the same biochemical pathway(s) that may be better molecular targets for drug
+discovery and therapeutic intervention. The target validation process also provides us with opportunities to discover additional components of the cellular
+pathway that may lead to identification of additional drug discovery targets.
+Primary Assays
+We use primary assays specific to each target or program to rapidly search our compound screening library for chemical structures that hold promise for further
+study, or hits. We design and implement two main types of primary assays, as described below. We performed high−throughput screening with approximately 47
+assays in 2003.
+Biochemical Assays.    Our scientists use the results of target identification efforts to craft specialized biochemical assays in which one or more target proteins are
+reconstituted in a system that closely mimics their native environment. At this stage, we adapt the assay to an automated format to allow for high−throughput
+screening. Biochemical assays provide several advantages in the search for new drugs. In a biochemical assay, the components and mechanism of action of the
+drug candidates are already known. This precision minimizes inaccurate results and false−positive readings, thereby accelerating the discovery process.
+Additionally, the identification of lead compounds using biochemical assays bypasses the potential problems of false−negative readings associated with the
+ability of a compound to penetrate a cell or the intrinsic ability of cells to break down chemicals before they reach a target. Once hits are identified, these
+properties can be subsequently manipulated through chemistry. Since biochemical assays are usually highly amenable to high−throughput screening, results can
+be obtained rapidly and reproduced consistently.
+Cell−based Assays.    High−throughput screening using intact cell−based assays complements and extends our biochemical screening capabilities. A major
+advantage of cell−based assays over biochemical assays is that cell−based assays allow analysis of sample activity in an environment similar to the one in which
+a drug would act. In addition, the toxicity of the drug and its ability to penetrate into the cell can be assessed. In contrast to biochemical assays, where the target
+protein for a drug is known, cell−based assays offer an additional opportunity to discover drugs interacting with novel, previously unknown, target proteins.
+10
+
+Table of Contents
+High−throughput Screening
+We have developed innovative hardware and software systems to automate the entire drug screening process, from the preparation of solutions of the test
+substances for screening to the analysis of the data generated from the assays. In our automated screening facilities, we can annually generate more than 20
+million sample evaluations in our assays. In 2003, we performed more than 17 million of these sample evaluations. Our automated systems can be configured to
+run a wide variety of assay formats. Our data management system stores the data for hundreds of thousands of samples, each tested in dozens of assays. This
+relationally integrated system manages sample inventories through a bar code system, configures plates for a wide variety of experiments and coordinates the
+screening of large numbers of plates across multiple assays. The data management system electronically recalls and presents data in formats that allow rapid
+recognition of active compounds or extracts. This gives each of our scientists the ability to analyze the results for a given assay within the context of the entire
+drug discovery database, including the results of all past screening assays.
+Virtual screening is the process by which computers calculate the theoretical binding affinity between a very large number of possible chemical structures and the
+active site of cellular receptors or enzymes for which the molecular structure has been solved. We added virtual screening to our capabilities in 2001 with the
+acquisition of the CAMD unit of Protherics PLC, now known as Tularik Ltd. Through this transaction, we acquired proprietary computational chemistry software
+and a team of experienced software designers, as well as computational chemists and medicinal chemists. The key aspect of the CAMD technology is a set of
+proprietary computational software tools that facilitate the identification of novel compounds. The use of virtual screening to complement our high−throughput
+screening capabilities may accelerate the discovery of high−quality leads against our validated targets.
+Screening Library
+Access to large libraries of highly diverse molecular structures is an important aspect of our drug discovery efforts. We currently have a library of more than
+1,000,000 synthetic compounds or natural product extracts. This library includes individual synthetic compounds, combinatorial chemical libraries that contain
+synthetic compounds incorporating desirable molecular features and also includes a natural product collection of independent samples derived from microbial,
+plant and marine sources. This library is supplemented with chemical libraries provided by our collaborators for specific programs.
+Secondary Assays
+Secondary assays are designed to eliminate those “hits” that lack potency or specificity, or have unwanted characteristics. If a compound survives the secondary
+assay screening process, it is then subjected to further testing and, ultimately, chemistry optimization. Generally, hits with promising results in animal models
+and desirable chemical characteristics become lead compounds.
+Lead Optimization
+Regardless of whether a lead compound is obtained from biochemical or cell−based assays, the pharmaceutical properties of that compound must be improved
+before clinical development. This is the process of lead optimization.
+Chemistry.    We carry out traditional structure−activity relationship studies of potential lead compounds and conduct lead optimization utilizing chemistry
+techniques to synthesize new analogs of a lead compound with improved properties. Our natural products chemists handle the separation, isolation and structure
+elucidation of bioactive components derived from our natural product extracts. In addition, we have computational chemistry capabilities, including molecular
+modeling, to support lead optimization.
+11
+
+Table of Contents
+We complement this activity with directed combinatorial chemistry, which enables the rapid synthesis of thousands of chemical analogs of lead compounds. We
+believe that the continued development of combinatorial chemistry technology will streamline the ability of our chemists to improve upon promising lead
+compounds and facilitate the expansion of our proprietary screening library.
+Structural Biology.    Structural biology techniques aid in drug design and optimization by providing molecular “snapshots” that allow scientists to visualize the
+interactions between a drug or lead and its protein target. These interactions are analogous to the fit between a lock and a key. Nuclear magnetic resonance,
+spectroscopy and X−ray crystallography comprise the essential techniques of structural biology. We have established state−of−the−art laboratories that allow us
+to readily utilize these powerful tools for lead optimization. Utilizing structural information, chemists can design and synthesize new analogs of lead compounds
+that are likely to have a better fit with the target protein, and hence have greater potency. We are applying structural biology broadly and have ongoing efforts in
+many of our drug discovery programs.
+Pharmacology and Pre−clinical Development
+We believe that the rapid characterization and optimization of lead compounds identified in high−throughput screening will generate high quality pre−clinical
+development candidates. Our Pharmacology and Pre−clinical Development groups facilitate lead optimization by characterizing lead compounds with respect to
+the pharmacokinetic profile, potency, efficacy and selectivity. The generation of proof−of−principle data in animals and the establishment of standard
+pharmacological models with which to assess lead compounds represent integral components of lead optimization. As programs move through the lead
+optimization stage, our Pharmacology and Pre−clinical Development groups perform the necessary studies, including toxicology, for IND application
+submissions.
+Clinical Development
+We have assembled a team of experts in drug development to design and implement clinical trials and to analyze the data derived from these studies. The Clinical
+Development group possesses expertise in clinical research, clinical pharmacology, biostatistics and data management, drug safety and surveillance and
+regulatory affairs.
+Research and Development Expenses
+Our research and development expenses were $123.7 million in 2003, $108.8 million in 2002 and $91.2 million in 2001.
+Corporate Collaborations
+To assist in product commercialization and fund research and development activities, we have established and will continue to pursue collaborations with
+selected pharmaceutical and biotechnology companies. We currently have three research stage collaborations that provide research funding: one with Amgen Inc.
+relating to oncology targets, one with the pharmaceutical division of Japan Tobacco Inc. relating to metabolic diseases and one with Sankyo Co., Ltd. to jointly
+discover and develop human therapeutics that act on a class of targets known as orphan G−protein coupled receptors (GPCRs). In addition, we have a
+collaboration with Medarex, Inc. to develop human antibodies against three of our cancer gene targets. We received $22.4 million, $21.4 million and $18.4
+million in research payments for 2003, 2002 and 2001, respectively, from these corporate collaborations as well as other terminated collaborations.
+See “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Overview” for additional details relating to funding received to
+date and future funding payable under existing corporate collaboration agreements. In addition, we have a number of scientific collaborations with academic and
+medical
+12
+
+Table of Contents
+institutions and biotechnology companies under which we have in−licensed technology. We intend to pursue further collaborations as appropriate.
+The table below summarizes the economic rights currently held by us and our corporate collaborators and additional details relating to specific corporate
+collaboration agreements.
+Research Area
+Ongoing
+Corporate
+Collaborator
+Economic Rights Holder
+North America
+Europe
+Asia
+Cancer
+T67
+—
+Tularik
+Tularik
+Tularik
+T607
+—
+Tularik
+Tularik
+Tularik
+Cancer gene discovery:
+Certain oncology targets
+Amgen
+Amgen
+Amgen
+Amgen
+(Royalties to
+Tularik)
+(Royalties to
+Tularik)
+(Royalties to
+Tularik)
+3 antibody targets
+Medarex
+Profit split
+Profit split
+Profit split
+Immunology
+Immune disorders
+—
+Tularik
+(Royalties to
+ChemoCentryx)
+Tularik
+(Royalties to
+ChemoCentryx)
+Tularik
+(Royalties to
+ChemoCentryx)
+Inflammation
+Tularik
+Tularik
+Tularik
+Metabolic Disease
+Lipid disorders
+—
+Tularik
+Tularik
+Tularik
+Diabetes
+—
+Tularik
+Tularik
+Tularik
+Obesity
+—
+Tularik
+Tularik
+Tularik
+Metabolic diseases:
+Certain targets
+The pharmaceutical
+division of Japan
+Tobacco
+Profit split
+Profit split
+Profit split
+Class of targets known as GPCRs:
+Certain targets
+Sankyo
+Profit split
+Profit split
+Sankyo
+Heart Diseases
+—
+Lilly
+Lilly
+Lilly
+Ongoing Collaborations
+Amgen Inc. (Oncology)
+In May 2003, we entered into an agreement with Amgen to collaborate on the discovery, development and commercialization of therapeutics aimed at oncology
+targets. Under the collaboration, Amgen will select oncology targets identified by Tularik, and the companies will jointly embark on multiple drug discovery and
+development programs over a five−year period. Amgen has exclusive worldwide commercialization rights to Amgen products resulting from the collaboration,
+with Tularik retaining an option to certain co−promotion rights in the United States on a product−by−product basis.
+The terms of the collaboration include milestones payable to Tularik of up to $21.0 million per target, $50.0 million in committed research funding over a
+five−year period and royalties on net commercial sales of Amgen products resulting from the collaboration. Either party may terminate the agreement upon a
+material breach by the other party that has not been cured. Through December 31, 2003, Amgen has made payments of $10.4 million to us for research funding
+and milestones. In June 2003, Amgen purchased $35.0 million worth of newly
+13
+
+Table of Contents
+issued Tularik common stock at $10 per share. Over the next three years, subject to certain closing conditions, Amgen is obligated to purchase an additional
+$40.0 million in newly issued Tularik common stock at then market prices.
+The pharmaceutical division of Japan Tobacco (Metabolic Diseases)
+In June 2000, we entered into a collaborative agreement with the pharmaceutical division of Japan Tobacco for the discovery, development and
+commercialization of products against certain targets for the treatment of metabolic diseases. We are responsible for basic research and high−throughput
+screening, while Japan Tobacco shares responsibility for medicinal chemistry and pre−clinical development. For purposes of the collaboration, we formed a
+wholly owned subsidiary, Tularik Pharmaceutical Company, which is focused on discovering small molecule, orally available drug candidates useful to treat or
+prevent metabolic diseases. The subsidiary is located in South San Francisco, California.
+In connection with the collaboration, Japan Tobacco has made payments of $62.0 million to us, as of December 31, 2003. Expenses incurred in conjunction with
+the development and commercialization of any compound identified by the subsidiary will be shared equally by Tularik and Japan Tobacco. We and Japan
+Tobacco will also share equally all profit and/or revenues from the commercialization of any compound identified by the subsidiary during the collaboration. We
+retain exclusive marketing and sales rights in the United States and Canada. Japan Tobacco retains exclusive marketing and sales rights in Japan and Korea.
+Japan Tobacco and Tularik jointly determine marketing strategy in other countries. The marketing and sales rights shall continue until the later of the expiration
+of all patent rights covering the product or the date at which the product no longer generates sales revenue.
+We have been notified that Japan Tobacco will terminate the research support for this collaboration on May 31, 2004. The parties are negotiating revised terms
+for a research collaboration of reduced scope that includes several of the targets being pursued by the existing collaboration. Our ability to successfully complete
+this negotiation is uncertain. The development portion of the collaboration will continue irrespective of the results of this negotiation. Each party may elect to
+terminate its co−development obligations with respect to, and profit sharing interest in, a given collaboration product upon prior written notice to the other party.
+In such case, the other party may continue to develop and commercialize such product at its expense, subject to an obligation to pay a royalty on sales of such
+product to the party that terminated its co−development and co−promotion of such product. Either party may terminate the agreement at any time upon a material
+breach by the other party of its obligations under the agreement. Japan Tobacco and we have agreed not to conduct research on targets that are the subject of the
+collaboration, or develop compounds against these targets, independently or with any commercial third party, prior to the termination of the collaboration.
+Following termination of the collaboration, Japan Tobacco and we will jointly own rights in intellectual property relating to compounds created during the
+collaboration. The parties have agreed to maintain the confidentiality of information produced during the collaboration.
+Sankyo (Certain GPCR Targets)
+In June 2002, we entered into a collaboration with Sankyo to jointly discover and develop human therapeutics that act on a class of targets known as orphan
+G−protein coupled receptors (GPCRs). Both Sankyo and we are responsible for high−throughput screening, medicinal chemistry and development of resulting
+compounds. Under the agreement, Tularik received a $2.0 million cash payment in recognition of its contribution of five GPCR targets to the collaboration.
+Sankyo selected one of these five targets for further research at the end of the first year of the collaboration. Sankyo will support Tularik’s research and
+pre−clinical development activities relating to compounds with activity against this target for up to four years. In addition, Sankyo exercised its right to expand
+the collaboration by supporting research for one year on up to four other targets. Sankyo may terminate the agreement at the end of each year if intellectual
+property considerations prevent the collaboration with respect to the target selected for development. Either party may terminate the agreement at
+14
+
+Table of Contents
+any time upon a material breach by the other party. Sankyo and we have agreed not to conduct research on targets that are the subject of the collaboration, or
+develop compounds against these targets, independently or with any commercial third party, prior to the termination of the collaboration. Sankyo has agreed not
+to conduct research on targets that were formerly the subject of the collaboration for a period that ranges from two to seven years following the termination of the
+collaboration. Following termination of the collaboration, Sankyo and we will jointly own rights in intellectual property created during the collaboration. The
+parties have agreed to maintain the confidentiality of information produced during the collaboration.
+The parties will share equally all clinical development costs and profits in the United States and Europe on compounds resulting from the collaboration. We are
+entitled to milestone payments that could total $12.5 million per compound and royalty payments as these compounds progress through clinical trials to
+registration outside of the United States and Europe. The obligation to pay royalties will expire upon the later of expiration of intellectual property rights
+covering the product or ten years following the first commercial sale of the product in each country. Sankyo has made a total of $8.7 million in research
+payments through December 31, 2003.
+Medarex (Antibodies against Three Cancer Genes)
+As part of the cancer gene discovery program, in January 2002, we announced a collaboration with Medarex to develop human antibodies against three of our
+cancer targets. Medarex is responsible for performing and funding all research and pre−clinical development activities prior to Phase 1 clinical trials, while both
+Medarex and we will share equally clinical development costs and commercialization rights on a worldwide basis. However, either party may elect to terminate
+its participation in the co−promotion of products upon prior written notice to the other party, in which case the other party may exclusively commercialize a
+product subject to the payment of milestones that could total $8.5 million for the first product against a given target, $7.5 million for the second product against
+that same target and $6.5 million for each additional product against that same target and royalty payments to the party that elects not to participate in
+co−promotion. We have not received any milestone or royalty payments to date. The obligation to pay milestones and royalty payments will expire upon the later
+of expiration of intellectual property rights covering the product or ten years following the first commercial sale of the product in each country. Either party may
+terminate the agreement at any time upon a material breach by the other party or in connection with the other party’s bankruptcy. During the collaboration,
+Medarex and we have agreed not to develop human antibodies against the targets that are the subject of the collaboration, independently or with any commercial
+third party. Following termination of the collaboration, Medarex and we will jointly own rights in intellectual property created during the collaboration. The
+parties have agreed to maintain the confidentiality of information produced during the collaboration.
+Under the terms of a related stock purchase agreement, Medarex purchased 100,036 shares of our common stock in January 2002 at $49.98 per share for an
+aggregate purchase price of $5.0 million.
+Other Agreements
+Cold Spring Harbor Laboratory (Representational Difference Analysis)
+Amplicon Corporation had been the exclusive licensee of the rights of Cold Spring Harbor Laboratory in RDA, and we acquired these rights held by Amplicon
+when we acquired Amplicon in 1997. In connection with our acquisition of Amplicon, we established a research collaboration with Cold Spring Harbor
+Laboratory. As part of this collaboration, Dr. Michael Wigler of Cold Spring Harbor Laboratory supervises research using RDA to search for tumor suppressor
+genes and DNA sequences that are amplified in cancer. In addition, we may elect to obtain licenses under inventions made under the research collaboration. We
+intend to utilize the results of this research collaboration and new discoveries from Dr. Wigler’s laboratory to develop proprietary technologies for drug
+discovery. Either party may terminate the research collaboration for breach. We may terminate the agreement, and our exclusive license to Representational
+Difference Analysis, at any time following notice. Cold Spring Harbor Laboratory may not terminate the agreement, other than for breach. We are obligated to
+make
+15
+
+Table of Contents
+annual payments to Cold Spring Harbor Laboratory during the term of the research collaboration. We have paid $5.1 million to date under this collaboration.
+Eli Lilly and Company (Heart Diseases)
+As part of our acquisition of the CAMD unit of Protherics PLC, we acquired rights under a research collaboration with Lilly relating to the treatment of blood
+clots. We were primarily responsible for computer−aided molecular design of compounds, and Lilly was primarily responsible for development of these
+compounds. The research portion of the Lilly collaboration concluded in December 2001. However, Lilly is advancing a compound with activity against a target
+associated with the treatment of blood clots through its clinical development process. Lilly may cease development of this compound at any time. In addition to
+$5.0 million in success milestone payments received through December 31, 2003 related to this compound, we are entitled to milestone payments as Lilly
+continues to advance this compound through the clinical development process. These payments could total $25.0 million in the aggregate. We are entitled to
+additional payments for other compounds against this target should any compounds progress through clinical trials to registration. Royalties are payable from
+Lilly on sales of products emerging from the collaboration. The obligation to pay milestones and royalty payments will expire upon the later of expiration of
+intellectual property rights covering the product or ten years following the first commercial sale of the product in each country. Tularik Ltd., our United Kingdom
+subsidiary, has agreed not to conduct research on compounds to treat blood clots, independently or with any commercial third party, prior to the termination of
+the collaboration. Following termination of the collaboration, Lilly is permitted to use technology created during the collaboration. The parties have agreed to
+maintain the confidentiality of information produced during the collaboration. Lilly paid a total of $2.2 million in research payments to Protherics PLC and us
+during the collaboration.
+Patents and Other Proprietary Rights
+We will be able to protect our proprietary rights from unauthorized use by third parties only to the extent that our proprietary rights are covered by valid and
+enforceable patents, trademarks and copyrights or are effectively maintained as trade secrets. Accordingly, patents and other proprietary rights are essential
+elements of our business. Our policy is to file patent applications and to protect technology, inventions and improvements to inventions that are commercially
+important to the development of our business. We seek patent protection in the United States and in certain foreign countries for the genes we discover, as well as
+therapeutic products and processes, drug screening methodologies, transgenic animals, diagnostics and other inventions based on these genes. We may also seek
+patent protection for technologies we use to discover and characterize genes or that we use to develop our drug candidates. Our commercial success will depend
+in part on obtaining this patent protection. As of February 1, 2004, we held more than 105 U.S. patents and had approximately 100 patent applications pending
+before the United States Patent and Trademark Office. For some of our discoveries, corresponding non−U.S. patent protection has been received or is pending.
+Aspects of all of our product candidates that are in clinical trials are covered by issued patents and/or pending applications in the U.S. and in foreign countries
+that we consider to be important commercial opportunities. Based on the subject matter claimed therein, our patents can be categorized as compound−related,
+including patents covering product candidates, research−related, including patents covering gene sequences and assay methodologies, or diagnostic−related,
+including patents covering methods of diagnosing disease states and methods of selecting appropriate treatment regimens for disease states. Of the more than 105
+U.S. patents that we hold, approximately 31 patents are compound−related, having expiration dates between 2016 and 2021, more than 70 patents are
+research−related, having expiration dates between 2012 and 2020, and approximately four patents are diagnostic−related, having expiration dates in 2019.
+Subject to possible patent−term extension, the entitlement for which and the term of which we cannot predict, patent protection in the U.S. covering the
+compounds for our T67 and T607 product candidates will expire in 2016 and 2019, respectively. In addition, for T131, T487 and T71, our other product
+candidates that are in clinical trials, patent applications are pending, but no patents have yet issued. Until such time as we generate product revenues, we will not
+rely on any one patent, or any series of related patents, for protection of a material portion of our business. Although third parties may challenge our rights to, or
+the scope
+16
+
+Table of Contents
+or validity of, our patents, to date, we have not received any communications from third parties challenging our patents or patent applications covering our
+product candidates.
+We also rely upon trade secret rights to protect our technologies, including those that may be used to discover and characterize genes and that may be used to
+develop novel drug candidates. We seek trade secret protection, in part, through confidentiality and proprietary information agreements.
+We are a party to various license agreements that give us rights to use technologies in our research and development processes. These licenses (both exclusive
+and non−exclusive) may require us to pay royalties based on product sales.
+Competition
+We face, and will continue to face, intense competition from organizations such as large pharmaceutical and biotechnology companies, as well as academic and
+research institutions and government agencies. Our major competitors include fully integrated pharmaceutical companies that have extensive drug discovery
+efforts and are developing novel small molecule pharmaceuticals. We face significant competition from organizations that are pursuing the same or similar
+technologies, including the discovery of targets that regulate genes, as the technologies used by us in our drug discovery efforts and from organizations that are
+pursuing pharmaceuticals that are competitive with our potential products.
+Many of these companies and institutions, either alone or together with their collaborative partners, have substantially greater financial resources and larger
+research and development staffs than we do. In addition, many of these competitors, either alone or together with their collaborative partners, have significantly
+greater experience than we do in:
+•
+drug discovery;
+•
+developing products;
+•
+undertaking pre−clinical testing and clinical trials;
+•
+obtaining FDA and other regulatory approvals of products; and
+•
+manufacturing, marketing, distributing and selling products.
+Accordingly, our competitors may succeed in obtaining patent protection, receiving FDA approval or commercializing products before we do. If we commence
+commercial product sales, we will be competing against companies with greater manufacturing, marketing, distributing and selling capabilities, areas in which
+we have limited or no experience.
+In addition, any drug candidate that we successfully develop may compete with existing therapies that have long histories of safe and effective use. Competition
+may also arise from:
+•
+other drug development technologies and methods of preventing or reducing the incidence of disease;
+•
+new small molecules; or
+•
+other classes of therapeutic agents.
+Developments by others may render our drug candidates or technologies obsolete or noncompetitive. We face and will continue to face intense competition from
+other companies for collaborative arrangements with pharmaceutical and biotechnology companies, for establishing relationships with academic and research
+institutions and for licenses to proprietary technology. These competitors, either alone or with their collaborative partners, may succeed in developing
+technologies or products that are more effective than ours.
+17
+
+Table of Contents
+Our ability to compete successfully will depend, in part, on our ability to:
+•
+develop proprietary products;
+•
+develop and maintain products that reach the market first, are technologically superior to and/or are of lower cost than other products in the market;
+•
+attract and retain scientific and product development personnel;
+•
+obtain patent or other proprietary protection for our products and technologies;
+•
+obtain required regulatory approvals; and
+•
+manufacture, market, distribute and sell any products that we develop.
+Government Regulation
+The manufacturing and marketing of our potential products and our ongoing research and development activities are subject to extensive regulation by numerous
+governmental authorities in the United States and other countries. Before marketing in the United States, any drug developed by us must undergo rigorous
+pre−clinical testing and clinical trials and an extensive regulatory clearance process implemented by the FDA under the United States Food, Drug and Cosmetic
+Act. The FDA regulates, among other things, the development, testing, manufacture, safety, efficacy, record−keeping, labeling, storage, approval, advertising,
+promotion, sale and distribution of biopharmaceutical products. None of our drug candidates has been approved for sale in the United States or any foreign
+market. The regulatory review and approval process, which includes pre−clinical testing and clinical trials of each drug candidate, is lengthy, expensive and
+uncertain. Securing FDA approval requires the submission of extensive pre−clinical and clinical data and supporting information to the FDA for each indication
+to establish a drug candidate’s safety and efficacy. The approval process takes many years, requires the expenditure of substantial resources, involves
+post−marketing surveillance and may involve ongoing requirements for post−marketing studies. Before commencing clinical investigations in humans, we must
+submit to, and receive approval from, the FDA of an IND application. We expect to rely on some of our collaborative partners to file IND applications and
+generally direct the regulatory approval process for some of our products. The steps required before a drug may be marketed in the U.S. include:
+•
+preclinical laboratory tests, animal studies and formulation studies;
+•
+submission to the FDA of an IND for human clinical testing, which must become effective before human clinical trials may commence;
+•
+adequate and well−controlled clinical trials to establish the safety and efficacy of the drug for each indication;
+•
+submission to the FDA of a new drug application, or NDA;
+•
+satisfactory completion of an FDA inspection of the manufacturing facility or facilities at which the drug is produced to assess compliance with
+current good manufacturing practices; and
+•
+FDA review and approval of the NDA.
+Pre−clinical tests include laboratory evaluation of product chemistry, toxicity and formulation, as well as animal studies. The results of the pre−clinical tests,
+together with manufacturing information and analytical data, are submitted to the FDA as part of an IND. An IND will automatically become effective 30 days
+after receipt by the FDA, unless before that time the FDA raises concerns or questions about issues such as the conduct of the trials as outlined in the IND. In that
+case, the IND sponsor and the FDA must resolve any outstanding FDA concerns or questions before clinical trials can proceed. We cannot be sure that
+submission of an IND will result in the FDA allowing clinical trials to commence.
+18
+
+Table of Contents
+Clinical trials involve the administration of the investigational drug to human subjects under the supervision of qualified investigators. Clinical trials are
+conducted under protocols detailing the objectives of the study, the parameters to be used in monitoring safety and the effectiveness criteria to be evaluated. Each
+protocol must be submitted to the FDA as part of the IND.
+Clinical trials typically are conducted in three sequential phases, but the phases may overlap or be combined. Each trial must be reviewed and approved by an
+independent ethics committee or institutional review board before it can begin. Phase 1 usually involves the initial introduction of the investigational drug into
+healthy volunteers to evaluate its safety, dosage tolerance, pharmacokinetics and, if possible, to gain an early indication of its effectiveness. Phase 2 usually
+involves trials in a limited patient population to:
+•
+evaluate dosage tolerance and appropriate dosage;
+•
+identify possible adverse effects and safety risks; and
+•
+evaluate preliminarily the efficacy of the drug for specific indications.
+Phase 3 trials usually further evaluate clinical efficacy and test further for safety by using the drug in its final form in an expanded patient population. We cannot
+guarantee that Phase 1, Phase 2 or Phase 3 testing will be completed successfully within any specified period of time, if at all. Furthermore, we or the FDA may
+suspend clinical trials at any time on various grounds, including a finding that the subjects or patients are being exposed to an unacceptable health risk.
+Clinical testing must meet requirements for institutional review board oversight, informed consent and good clinical practices. Clinical testing must be conducted
+under FDA oversight. Before receiving FDA clearance to market a product, we must demonstrate that the product is safe and effective on the patient population
+that will be treated. If regulatory clearance of a product is granted, this clearance will be limited to those disease states and conditions for which the product is
+useful, as demonstrated through clinical studies. Marketing or promoting a drug for an unapproved indication is generally prohibited. Furthermore, clearance may
+entail ongoing requirements for post−marketing studies. Even if this regulatory clearance is obtained, a marketed product, its manufacturer and its manufacturing
+facilities are subject to continual review and periodic inspections by the FDA. Discovery of previously unknown problems with a product, manufacturer or
+facility may result in restrictions on this product, manufacturer or facility, including costly recalls or withdrawal of the product from the market.
+The length of time necessary to complete clinical trials varies significantly and may be difficult to predict. Clinical results are frequently susceptible to varying
+interpretations that may delay, limit or prevent regulatory approvals. Additional factors that can cause delay or termination of our clinical trials, or cause the costs
+of these trials to increase, include:
+•
+slow patient enrollment due to the nature of the protocol, the proximity of patients to clinical sites, the eligibility criteria for the study, competition
+with clinical trials for other drug candidates or other factors;
+•
+inadequately trained or insufficient personnel at the study site to assist in overseeing and monitoring clinical trials;
+•
+delays in approvals from a study site’s institutional review board;
+•
+longer treatment time required to demonstrate effectiveness or determine the appropriate product dose;
+•
+lack of sufficient supplies of the drug candidate;
+•
+adverse medical events or side effects in treated patients; and
+•
+lack of effectiveness of the drug candidate being tested.
+19
+
+Table of Contents
+Any drug is likely to produce some toxicities or undesirable side effects in animals and in humans when administered at sufficiently high doses and/or for
+sufficiently long periods of time. Unacceptable toxicities or side effects may occur at any dose level at any time in the course of studies in animals designed to
+identify unacceptable effects of a drug candidate, known as toxicological studies, or in clinical trials of our potential products. The appearance of any
+unacceptable toxicity or side effect could cause us or regulatory authorities to interrupt, limit, delay or abort the development of any of our drug candidates and
+could ultimately prevent their marketing clearance by the FDA or foreign regulatory authorities for any or all targeted indications.
+The FDA’s fast track program is intended to facilitate the development and expedite the review of drug candidates intended for the treatment of serious or
+life−threatening diseases and that demonstrate the potential to address unmet medical needs for these conditions. Under this program, the FDA can, for example,
+review portions of an NDA for a fast track product before the entire application is complete, thus potentially beginning the review process at an earlier time. Our
+lead program, T67 for the treatment of HCC, has received fast track designation, and we may seek to have other current or future drug candidates designated as
+fast track products, with the goal of reducing the development and review time.
+We cannot guarantee that the FDA will grant any of our requests for fast track designation, that any fast track designation would affect the time of review or that
+the FDA will approve the NDA submitted for any of our drug candidates, whether or not fast track designation is granted. Additionally, FDA approval of a fast
+track product can include restrictions on the product’s use or distribution (such as permitting use only for specified medical procedures or limiting distribution to
+physicians or facilities with special training or experience). Approval of fast track products can be conditioned on additional clinical studies after approval.
+FDA procedures also provide priority review of NDAs submitted for drugs that, compared to currently marketed products, offer a significant improvement in the
+treatment, diagnosis or prevention of a disease. The FDA seeks to review NDAs that are granted priority status more quickly than NDAs given standard status.
+According to the FDA’s website, the FDA’s current goal is to act on 90% of priority NDAs within six months of receipt. Although the FDA historically has not
+met these goals, the agency has made significant improvements in the timeliness of the review process. We anticipate seeking priority review of T67, and may do
+so with regard to some of our other current or future drug candidates. We cannot guarantee that the FDA will grant priority review status in any instance, that
+priority review status would affect the time of review or that the FDA will approve the NDA submitted for any of our drug candidates, whether or not priority
+review status is granted.
+All of our contract manufacturers and we are also required to comply with the applicable FDA current good manufacturing practice regulations. Good
+manufacturing practices include requirements relating to quality control and quality assurance as well as the corresponding maintenance of records and
+documentation. Manufacturing facilities are subject to inspection by the FDA. These facilities must be approved before we can use them in commercial
+manufacturing of our products. Our contract manufacturers or we may not be able to comply with the applicable good manufacturing practices and FDA or other
+regulatory requirements. If our contract manufacturers or we fail to comply, our business, financial condition and results of operations may be materially
+adversely affected.
+Outside the United States, our ability to market a product is contingent upon receiving a marketing authorization from the appropriate regulatory authorities. The
+requirements governing the conduct of clinical trials, marketing authorization, pricing and reimbursement vary widely from country to country. At present,
+foreign marketing authorizations are applied for at a national level, although within the European Community registration procedures are available to companies
+wishing to market a product in more than one EC member state. If the regulatory authority is satisfied that adequate evidence of safety, quality and efficacy has
+been presented, a marketing authorization will be granted. This foreign regulatory approval process involves all of the risks associated with FDA approval
+discussed above.
+20
+
+Table of Contents
+Employees
+As of December 31, 2003, we had 406 full−time employees, including 36 full−time employees at Cumbre Inc., our majority−owned subsidiary. Of our total
+workforce, 364 were engaged in research and development activities, and 42 were engaged in general and administration functions. None of our employees is
+represented by a collective bargaining agreement, nor have we experienced work stoppages. We believe that our relations with our employees are good. Our
+future success is substantially dependent on the performance of our senior management and key scientific personnel and our continuing ability to attract and
+retain highly qualified scientific and managerial personnel.
+Executive Officers and Directors
+The following table sets forth the names, ages and positions of our executive officers and directors as of December 31, 2003:
+Name
+Age
+Position
+David V. Goeddel, Ph.D.
+52
+Chief Executive Officer and Director
+Jack M. Anthony
+58
+Senior Vice President, Business and Commercial Development
+A. Grant Heidrich, III
+51
+Chairman of the Board of Directors
+Edward W. Holmes, M.D.
+63
+Director
+Michael D. Levy, M.D.
+42
+Vice President, Development and Chief Medical Officer
+Edward R. McCracken
+60
+Director
+Steven L. McKnight, Ph.D.
+54
+Director
+Andrew J. Perlman, M.D., Ph.D.
+56
+Executive Vice President
+William J. Rieflin
+43
+Executive Vice President, Administration, General Counsel, Secretary and
+Acting Chief Financial Officer
+Terry J. Rosen, Ph.D.
+44
+Executive Vice President, Operations
+Craig A. P. D. Saxton, M.D.
+61
+Director
+David V. Goeddel, Ph.D. co−founded Tularik in November 1991 and has served as a member of the Board of Directors since Tularik’s inception and as Chief
+Executive Officer since April 1996. From March 1996 to December 1997, Dr. Goeddel served as President of Tularik, and from January 1993 to March 1996, Dr.
+Goeddel served as our Vice President, Research. Dr. Goeddel was the first scientist hired by Genentech, Inc., a biotechnology company, and from 1978 to 1993
+served in various positions, including Genentech Fellow, Staff Scientist and Director of Molecular Biology. Dr. Goeddel’s pioneering work in the field of gene
+cloning and expression of human proteins has been the basis for five significant marketed therapeutics developed by Genentech, including human insulin, human
+growth hormone, interferon−alpha, interferon−gamma and tissue plasminogen activator. Based on his contributions in gene cloning and expression of human
+proteins, Dr. Goeddel was elected to the National Academy of Sciences and the American Academy of Arts and Sciences. Dr. Goeddel holds a Ph.D. in
+Biochemistry from the University of Colorado.
+Jack M. Anthony has served as our Senior Vice President, Business and Commercial Development since November 2002. Prior to joining Tularik, Mr. Anthony
+served as Vice President of Global Business Development at FibroGen, Inc., a biopharmaceutical company, from August 1998 until November 2002. Prior to
+joining FibroGen, Mr. Anthony served as the Executive Vice President of Marketing and Business Development at Cell Therapeutics, Inc, a biotechnology
+company, from April 1996 until August 1998. Previously, he held senior management positions at Nektar Therapeutics (f/k/a Inhale Therapeutic Systems, Inc.),
+Applied Immune Sciences, Inc. and Baxter Healthcare Corporation.
+21
+
+Table of Contents
+A. Grant Heidrich, III has served as a member of the Board of Directors since November 1991 and as Chairman since February 2000. Mr. Heidrich joined
+Mayfield, a venture capital fund, in 1982 and is currently a partner emeritus of Mayfield. Mr. Heidrich is a member of the Board of Directors of Millennium
+Pharmaceuticals, Inc. Mr. Heidrich holds an M.B.A. from Columbia University Graduate School of Business.
+Edward W. Holmes, M.D. has served as a member of our Board of Directors since September 2002. Dr. Holmes has been the Vice Chancellor for Health
+Sciences and Dean of the School of Medicine of the University of California, San Diego (UCSD) since September 2000. Prior to joining UCSD, Dr. Holmes was
+the Dean of the School of Medicine, Vice Chancellor for Academic Affairs and the Walter Kempner Professor of Medicine and Genetics at Duke University
+from January 1999 to September 2000. Before that, Dr. Holmes served at Stanford University, where he was the Joseph Grant Professor in the School of
+Medicine, the Senior Associate Dean for Research, Vice President for Translational Medicine and Clinical Research and Special Counselor to the President of
+the University on Biomedical Research. Prior to Stanford, he served as Chair of the Department of Medicine and the Frank Wister Thomas Professor of Medicine
+and Genetics at the University of Pennsylvania. Dr. Holmes began his career in academia in 1974 as a Howard Hughes Medical Investigator and an Assistant
+Professor of Medicine and Biochemistry at Duke University, rising through the ranks to become the Chief of the Division of Endocrinology, Metabolism and
+Genetics and the James B. Wyngaarden Professor of Medicine. Dr. Holmes is currently active on the NIH Scientific Boundaries Panel, the Scientific Advisory
+Board of GlaxoSmithKline and the National Diabetes and Digestive and Kidney Diseases Advisory Council of the National Institute of Health. He has been
+elected to membership in the American Society for Clinical Investigation and the Association of American Physicians and he is a Fellow of the American
+Association for the Advancement of Science and a member of the Institute of Medicine of the National Academy of Sciences. He holds a Doctor of Medicine
+degree from the University of Pennsylvania.
+Michael D. Levy, M.D. has served as our Vice President, Development and Chief Medical Officer since January 2001. Dr. Levy joined Tularik from Glaxo
+Wellcome Inc., a pharmaceutical company, where he was Senior Vice President, Research & Development and Chief Medical Officer, responsible for the R&D
+facility in Toronto, Canada. Dr. Levy joined Glaxo Wellcome in 1988. Dr. Levy received his M.A. and medical licensure degrees from Cambridge University,
+U.K. He undertook postgraduate training at Cambridge University and The Mayo Clinic. He is a Fellow and Member of the Faculty of Pharmaceutical Medicine
+of the Royal College of Physicians (U.K.).
+Edward R. McCracken has served as a member of the Board of Directors since August 1993. From 1984 to 1998, Mr. McCracken served as Chief Executive
+Officer of Silicon Graphics, Inc., a computer products and services company. Prior to joining Silicon Graphics, Mr. McCracken spent 16 years with
+Hewlett−Packard Company, a computer company, where he worked in a variety of senior management positions. Mr. McCracken serves on the board of National
+Semiconductor Corporation. Mr. McCracken holds an M.B.A. from Stanford University.
+Steven L. McKnight, Ph.D. co−founded Tularik in November 1991 and has served as a member of the Board of Directors since the Company’s inception. From
+September 1992 to September 1995, Dr. McKnight served as Director, Biology of the Company. Dr. McKnight has been a part−time employee of, or a consultant
+to, the Company since January 1996. He is currently Professor and Chairman of the Department of Biochemistry at the University of Texas Southwestern
+Medical Center, where he has served since 1995. Previously, Dr. McKnight was an investigator at the Howard Hughes Medical Institute at the Carnegie
+Institution of Washington. Dr. McKnight is recognized as one of the world leaders in gene regulation based in part on his discovery of leucine zipper proteins.
+Dr. McKnight is a member of the National Academy of Sciences and the American Association of Arts and Sciences. Dr. McKnight serves on the Board of
+Directors of Cumbre. Dr. McKnight holds a Ph.D. in Biology from the University of Virginia.
+Andrew J. Perlman, M.D., Ph.D. has served as our Executive Vice President since October 2002. Between February 2002 and October 2002, Dr. Perlman was
+Chief Executive Officer of Affymax, Inc. Previously, Dr.
+22
+
+Table of Contents
+Perlman served as our Executive Vice President between September 1999 and February 2002. From November 1997 to September 1999, Dr. Perlman served as
+our Vice President, Medical Research and Corporate Development. From January 1993 to November 1997, Dr. Perlman served as our Vice President of Medical
+Research. Prior to joining Tularik, Dr. Perlman held senior clinical research positions at Genentech. Previously, Dr. Perlman served as a faculty member in the
+Department of Medicine at Stanford University. Dr. Perlman serves on the Board of Directors of Cumbre. Dr. Perlman holds an M.D. and a Ph.D. in Physiology
+from New York University.
+William J. Rieflin has served as our Executive Vice President, Administration, General Counsel and Secretary since January 2001 and was appointed Acting
+Chief Financial Officer in February 2003. Prior to January 2001, he served as our Vice President, General Counsel and Secretary since August 1996. From May
+1992 to July 1996, Mr. Rieflin worked at AMSCO International, Inc., a medical device company, serving in various positions, including Vice President−Human
+Resources, General Counsel and Secretary. Previously, Mr. Rieflin was an associate at the law firm of Sidley & Austin. Mr. Rieflin serves on the Board of
+Directors of Cumbre. Mr. Rieflin holds a J.D. from Stanford Law School and an M.B.A. from the University of Chicago Graduate School of Business.
+Terry J. Rosen, Ph.D. has served as our Executive Vice President, Operations since January 2001. Immediately prior to that time, he served as our Vice
+President, Research Operations since October 1996. From June 1996 to October 1996, Dr. Rosen served as our Vice President, Medicinal Chemistry and from
+October 1993 to June 1996, as our Director, Medicinal Chemistry. Prior to joining Tularik, Dr. Rosen worked at Pfizer Inc, a pharmaceutical company, and
+Abbott Laboratories, a pharmaceutical company. Dr. Rosen holds a Ph.D. in Organic Chemistry from the University of California, Berkeley.
+Craig A. P. D. Saxton, M.D. has served as a member of the Board of Directors since September 2001. From 1976 to 2001, Dr. Saxton served in a variety of
+positions with Pfizer, most recently as Executive Vice President, Central Research and Vice President of Pfizer Inc. Dr. Saxton joined the Central Research
+Division of Pfizer in Sandwich, U.K. as a Medical Advisor in 1976. After several positions of increasing responsibility within the Clinical Research Division at
+Sandwich, he relocated to New York, where he was appointed Senior Associate Medical Director of International Pharmaceuticals in 1981. He was named Vice
+President, Medical Director of the International Division in 1982. In 1988, Dr. Saxton moved to the Central Research Division in Groton, where he was
+appointed Senior Vice President of Clinical Research and Development, becoming Executive Vice President of the division in 1993. Dr. Saxton serves as a
+director of Neurogen Corporation. Dr. Saxton earned his M.D. in 1965 from Leeds University.
+Our executive officers are appointed by our Board of Directors and serve until their successors are elected or appointed. There are no family relationships among
+any of our directors or executive officers. No director has a contractual right to serve as a member of our Board of Directors.
+Available Information
+We maintain a website at www.tularik.com; however, information found on our website is not incorporated by reference into this report. We make available free
+of charge on or through our website our annual report on Form 10−K, quarterly reports on Form 10−Q, current reports on Form 8−K and amendments to those
+reports filed or furnished pursuant to Section 13(a) or 15(d) of the Exchange Act as soon as reasonably practicable after we electronically file such material with,
+or furnish it to, the Securities and Exchange Commission (“SEC”).
+23
+
+Table of Contents
+RISK FACTORS
+Investing in our common stock involves a high degree of risk. In addition to the other information in this annual report on Form 10−K, you should carefully
+consider the risks described below before purchasing our common stock. If any of the following risks actually occurs, our business could be materially harmed,
+and our financial condition and results of operations could be materially and adversely affected. As a result, the trading price of our common stock could
+decline, and you might lose all or part of your investment. The risks and uncertainties described below are not the only ones facing us. Additional risks and
+uncertainties, not presently known to us, or that we currently see as immaterial, may also harm our business. If any of these additional risks and uncertainties
+occurs, the trading price of our common stock could decline, and you might lose all or part of your investment.
+If we continue to incur operating losses for a period longer than anticipated, we may be unable to continue our operations.
+We have generated operating losses since we began operations in November 1991. Net losses were $105.1 million in 2003, $93.8 million in 2002 and $48.6
+million in 2001. The extent of our future losses and the timing of potential profitability are highly uncertain, and we may never achieve profitable operations. We
+have been engaged in discovering and developing drugs since inception, which has required, and will continue to require, significant research and development
+expenditures. To date, we have no products that have generated any revenue. As of December 31, 2003, we had an accumulated deficit of approximately $378.2
+million. Even if we succeed in developing a commercial product, we expect to incur losses for at least the next several years, and we expect that our losses will
+increase as we expand our research and development activities. These losses, among other things, have had and will have an adverse effect on our stockholders’
+equity and working capital. If the time required to generate product revenues and achieve profitability is longer than anticipated, we may not be able to continue
+our operations. We do not anticipate that we will generate product revenues until at least 2006, and we do not anticipate that we will achieve profitability for at
+least several years after generating significant product revenues. If we fail to obtain the necessary capital, we will not be able to fund our operations.
+Because our product candidates are in an early stage of development, there is a high risk of failure.
+We have no products that have received regulatory approval for commercial sale. All of our product candidates, except T67, are in early stages of development,
+and we face the risks of failure inherent in developing drugs based on new technologies. Except for T67, none of our product candidates has advanced beyond
+Phase 2 clinical trials. In addition, none of our prospective products, including T67, are expected to receive regulatory approval and be commercially available
+until at least 2006.
+In addition, to compete effectively, our products must be easy to use, cost−effective and economical to manufacture on a commercial scale. We may not achieve
+any of these objectives, and, as a result, we may be unable to successfully market and sell our current or future product candidates. In addition, any of our
+products may not attain market acceptance. Also, third parties may develop superior products or have proprietary rights that preclude us from marketing or
+profiting from our products.
+At any time, we may decide not to continue the development of a product candidate or not to commercialize a product candidate. For example, two of our drug
+candidates, T67 and T607, operate in a similar manner. Based on results at any stage of clinical trials, we may decide to discontinue development of one or both
+of these compounds. Additionally, even if clinical results are favorable for both compounds, we may decide to commercialize only one of these compounds. We
+have decided not to pursue T607 against HCC and ovarian cancer at this time.
+24
+
+Table of Contents
+The progress and results of our animal and human testing are uncertain.
+Pre−clinical testing and clinical development are long, expensive and uncertain processes. It may take us several years to complete our testing of a product
+candidate, and failure can occur at any stage of testing. Interim results of trials do not necessarily predict final results, and acceptable results in early trials may
+not be repeated in later trials. Success in pre−clinical testing and early clinical trials does not ensure that later clinical trials will be successful. For example, a
+single partial response or even a small number of partial responses in cancer patients is not necessarily indicative of success in demonstrating efficacy in Phase 2
+and Phase 3 clinical testing. A number of companies in the pharmaceutical industry, including biotechnology companies, have suffered significant setbacks in
+advanced clinical trials after encouraging results in earlier trials.
+Commercialization of our product candidates depends upon successful completion of clinical trials. We must provide the FDA and foreign regulatory authorities
+with pre−clinical and clinical data that demonstrates the safety and efficacy of our products before they can be approved for commercial sale.
+Any clinical trial may fail to produce results satisfactory to the FDA. Pre−clinical and clinical data can be interpreted in different ways, which could delay, limit
+or prevent regulatory approval. Negative or inconclusive results or adverse medical events during a clinical trial could cause a clinical trial to be repeated or a
+program to be terminated. For example, during 2002, we terminated Phase 2 clinical trials of our anti−cytomegalovirus drug candidate, T611, and our
+anti−cancer drug candidate, T64. Additionally, we have decided not to pursue T607 against HCC and ovarian cancer at this time, even though in clinical trials we
+saw partial responses in patients with both of these tumor types.
+In addition, the FDA could determine that the design of a clinical trial is inadequate to produce reliable results and require us to revamp the design of the clinical
+trial or terminate the clinical trial altogether. If we need to revamp a clinical trial or perform more or larger clinical trials than planned, our financial results will
+be harmed.
+In March 2003, we initiated a Phase 2/3 clinical trial for T67 that will enroll approximately 750 first−line HCC patients. This trial is likely to take several years to
+complete and contemplates early termination if safety or efficacy data on the first 100 patients is unsatisfactory. The FDA has informed us that if trial results
+satisfy certain criteria, this one trial could support an application to market T67 for HCC, but additional trials may be necessary. Additionally, the FDA has
+informed us that it will require additional pre−clinical testing of T67 prior to regulatory approval, and we are in the process of performing this additional testing.
+Any setbacks in our T67 program could cause a substantial decline in our stock price.
+We do not know whether our existing or any future clinical trials will demonstrate safety and efficacy sufficient to obtain the requisite regulatory approvals or
+will result in marketable products. Our failure to adequately demonstrate the safety and efficacy of our products under development will prevent receipt of FDA
+approval and, ultimately, commercialization of our product candidates.
+For additional information concerning the testing of our prospective products, see “Business—Government Regulation.”
+Delays in clinical testing could result in increased costs to us.
+Significant delays in clinical testing could materially impact our product development costs. We do not know whether planned clinical trials will begin on time,
+will need to be revamped or will be completed on schedule, or at all. Clinical trials can be delayed for a variety of reasons, including delays in obtaining
+regulatory approval to commence a study, delays in reaching agreement on acceptable terms with prospective clinical sites and delays occurring at a prospective
+clinical site such as holdups in obtaining institutional review board approval to conduct a study. In addition, we may experience delays in recruiting subjects to
+participate in a study
+25
+
+Table of Contents
+or decide that we need additional or longer trials to demonstrate effectiveness or to determine the appropriate product dose. We may also experience difficulties
+obtaining sufficient quantities of a particular drug candidate for use in a clinical trial in a timely fashion or manufacturing−related safety and stability issues with
+our clinical trial supplies.
+Further, we typically rely on third−party clinical investigators to conduct our clinical trials and other third−party organizations to oversee the operations of such
+trials and to perform data collection and analysis. As a result, we may face additional delaying factors outside our control if these parties do not perform their
+obligations in a timely, complete or accurate manner.
+While we have not yet experienced delays that have materially impacted our clinical trials or product development costs, delays of this sort could occur for the
+reasons identified above or for other reasons. If we have delays in testing or approvals, our product development costs will increase. For example, we may need
+to make additional payments to third−party investigators and organizations to retain their services or we may need to pay recruitment incentives. If the delays are
+significant, our financial results and the commercial prospects for our product candidates will be harmed, and our ability to become profitable will be delayed.
+Since there is a narrow therapeutic window between efficacy and toxicity in certain anti−cancer drugs, clinical trials may be terminated at an early
+stage, and the development of the product candidate may be discontinued.
+Two of our five current clinical candidates, T67 and T607, are cytotoxic agents directed to the treatment of cancer. Anti−cancer drugs of this type generally have
+a narrow therapeutic window between efficacy and toxicity. Because cancer patients are often critically ill and anti−cancer drugs can be extremely toxic to
+humans, drug−related deaths and very serious side effects may occur in clinical trials. If unacceptable toxicity is observed in clinical trials, the trials may be
+terminated at an early stage so that we can conduct further preclinical research or the development of the product candidate may be completely discontinued,
+despite favorable pre−clinical or early clinical results.
+Because we must obtain regulatory approval to market our products in the United States and foreign jurisdictions, we cannot predict whether or when
+we will be permitted to commercialize our products.
+The pharmaceutical industry is subject to stringent regulation by a wide range of authorities. We cannot predict whether regulatory clearance will be obtained for
+any product we develop. A pharmaceutical product cannot be marketed in the United States until it has completed rigorous pre−clinical testing and clinical trials
+and an extensive regulatory clearance process implemented by the FDA. Satisfaction of regulatory requirements typically takes many years, is dependent upon
+the type, complexity and novelty of the product and requires the expenditure of substantial resources. Of particular significance are the requirements covering
+research and development, testing, manufacturing, quality control, labeling and promotion of drugs for human use.
+Before commencing clinical trials in humans in the United States, we must submit an investigational new drug application, or IND application, to the FDA.
+Clinical trials are subject to oversight by institutional review boards and the FDA and:
+•
+must be conducted in conformance with the FDA’s good clinical practices and other applicable regulations;
+•
+must meet requirements for institutional review board oversight;
+•
+must meet requirements for informed consent;
+•
+are subject to continuing FDA oversight;
+•
+may require large numbers of test subjects; and
+26
+
+Table of Contents
+•
+may be suspended by us or the FDA at any time if it is believed that the subjects participating in these trials are being exposed to unacceptable health
+risks or if the FDA finds deficiencies in the IND or the conduct of these trials.
+While we have stated that we intend to file two INDs per year over the next several years, this is only a statement of intent, and we may not be able to do so
+because we may not be able to identify suitable product candidates. In addition, the FDA may not permit us to proceed with clinical trials under any IND in a
+timely manner, or at all.
+Before receiving FDA clearance to market a product, we must demonstrate that the product is safe and effective in the patient population that will be treated.
+Delays or rejections of regulatory clearances may be encountered based upon additional government regulation from future legislation or administrative action or
+changes in FDA policy during the period of product development, clinical trials and FDA regulatory review. Failure to comply with applicable FDA or other
+applicable regulatory requirements may result in criminal prosecution, civil penalties, recall or seizure of products, total or partial suspension of production or
+injunction, as well as other regulatory action against our potential products or us. Additionally, we have limited experience in conducting and managing the
+clinical trials necessary to obtain regulatory approval.
+Outside the United States, our ability to market a product is contingent upon receiving a marketing authorization from the appropriate regulatory authorities. This
+foreign regulatory approval process includes all of the risks associated with FDA clearance described above.
+For additional information concerning regulatory approval of our prospective products, see “Business—Government Regulation.”
+Failure to attract, retain and motivate skilled personnel and cultivate relationships with leading clinicians and scientists will delay our product
+development programs and our research and development efforts.
+We had approximately 406 employees as of December 31, 2003, including employees of our majority−owned subsidiary, Cumbre Inc. Our success depends on
+our continued ability to attract, retain and motivate highly qualified management, clinical and scientific personnel and on our ability to develop and maintain
+important relationships with leading clinicians and scientists. Following the departure of our then chief financial officer, Corinne H. Lyle, in February 2003 to
+pursue other opportunities, we have been engaged in a search to recruit a new chief financial officer. We may not be able to fill that position in the near future.
+Competition for skilled personnel is intense. In particular, our product development programs depend on our ability to attract and retain highly skilled chemists
+and clinical development personnel. Currently, we do not have employment contracts with any of our management, scientific or development personnel. In
+addition, we do not carry any “key person” insurance. We are highly dependent on certain of our management, scientific and development personnel. In
+particular, the loss of the services of David V. Goeddel, our chief executive officer, could impede significantly the achievement of our research and development
+objectives, our relationships with existing and potential collaborators and the development of our product candidates. We also rely on the expertise and services
+of certain leading clinicians and scientists to act as consultants, clinical study investigators and/or advisory board members. If we fail to obtain, and in some cases
+maintain, productive and collaborative relationships with certain clinicians and scientists, our product development programs and our research and development
+efforts may be delayed. We do not know if we will be able to attract, retain or motivate personnel or cultivate or maintain key relationships.
+The drug discovery methods we employ are relatively new and may not lead to the development of drugs.
+The drug discovery methods we employ based upon the regulation of gene expression are relatively new. We do not know if these methods will lead to the
+discovery of commercially viable drugs. Our two cancer product candidates undergoing clinical testing do not act by the regulation of gene expression. There is
+limited
+27
+
+Table of Contents
+scientific understanding generally relating to the regulation of gene expression and the role of genes in complex diseases, and relatively few products based on
+gene discoveries have been developed and commercialized by drug manufacturers. Even if we are successful in identifying the pathways that cells use to control
+the expression of genes associated with specific diseases, these discoveries may not lead to the development of drugs. Furthermore, our drug discovery efforts are
+focused on a number of target genes whose functions have not yet been fully identified. As a result, the safety and efficacy of drugs that alter the expression of
+these genes have not yet been established. Therefore, drugs we identify that alter the expression of our target genes may prove to be unsafe or ineffectual and, as
+a result, our research and development activities may not result in any commercially viable products.
+Currently, all of our corporate collaborations have terms of five years or less and include provisions that allow the other party to terminate on short
+notice in certain circumstances. If we cannot maintain our key current corporate collaborations and enter into new corporate collaborations, our
+product development could be delayed.
+We rely, to a significant extent, on our corporate collaborators to provide funding in support of our research and to jointly conduct some research and
+pre−clinical testing functions. Currently we are dependent on active collaborations with Amgen, Sankyo and the pharmaceutical division of Japan Tobacco. The
+collaboration agreement with Amgen may be terminated by either party upon a material breach by the other party which has not been cured. The collaboration
+agreement with Sankyo provides that Sankyo may terminate the agreement at the end of each year if intellectual property considerations prevent the collaboration
+from working with the targets being pursued in the collaboration. Either party may terminate the agreement at any time upon a material breach by the other party.
+The research support for the collaboration with Japan Tobacco was terminated effective on May 31, 2004, the end of the fourth year of the five−year research
+collaboration. The parties are negotiating revised terms for a research collaboration of reduced scope that includes several of the targets being pursued by the
+existing collaboration. Our ability to successfully complete this negotiation is uncertain. The development portion of the collaboration may be terminated by
+either party upon a material breach by the other party. In each of the Sankyo and Japan Tobacco collaborations each party may elect to terminate its
+co−development obligations with respect to, and profit−sharing interest in, a given collaboration product, with immediate effect upon written notice to the other
+party. In the Amgen collaboration, Amgen may elect to terminate development of a given collaboration product with immediate effect upon written notice to
+Tularik.
+If any of our corporate collaborators were to breach or terminate their agreement with us or otherwise fail to conduct the collaborative activities successfully and
+in a timely manner, the pre−clinical or clinical development or commercialization of the affected product candidates or research programs could be delayed or
+terminated. We cannot control the amount and timing of resources our corporate collaborators devote to our programs or potential products. In addition, we
+expect to rely on our corporate collaborators for commercialization of some of our products.
+The continuation of any of our partnered drug discovery and development programs may be dependent on the periodic renewal of our corporate collaborations.
+All of our corporate collaborations have terms of five or fewer years, which is less than the period required for the discovery, clinical development and
+commercialization of most drugs. Certain of our corporate collaboration agreements provide that, upon expiration of a specified period after commencement of
+the agreement, the corporate collaborator has the right to terminate the agreement on short notice, and may permit termination without cause. Our collaboration
+with Merck & Co., Inc. was terminated by Merck in March 1999, our collaboration with Sumitomo Pharmaceuticals Co., Ltd. expired in January 2000, our
+collaboration with Taisho Pharmaceutical Co., Ltd. was terminated by Taisho in March 2000, our collaboration with Knoll AG was terminated in October 2001,
+our collaboration with the pharmaceutical division of Japan Tobacco on obesity expired in September 2001, our collaboration with the pharmaceutical division of
+Japan Tobacco on lipid disorders was terminated in April 2002, our collaboration with the Roche Bioscience division of Syntex (U.S.A.) LLC relating to
+inflammation expired in July 2003 and the research portion of our collaboration with Eli Lilly and Company relating to the treatment of blood clots expired in
+28
+
+Table of Contents
+December 2001. Our existing corporate collaboration agreements also may terminate before the full term of the collaborations. Moreover, we may not be able to
+renew our current collaborations on acceptable terms, if at all. If funding from one or more of our corporate collaborations was reduced or terminated, we would
+be required to devote additional internal resources to product development or scale back or terminate some development programs or seek alternative corporate
+collaborators.
+There have been a significant number of business combinations among large pharmaceutical companies that have resulted in a reduced number of potential future
+corporate collaborators. If business combinations involving our corporate collaborators were to occur, the effect could be to diminish, terminate or cause delays
+in one or more of our corporate collaborations.
+We may not be able to negotiate additional corporate collaborations on acceptable terms, if at all, and these collaborations may not be successful. Our quarterly
+operating results may fluctuate significantly depending on the initiation of new corporate collaboration agreements or the termination or expiration of existing
+corporate collaboration agreements.
+We may not have the resources required to realize the value from our commercialization rights, and if we do not realize value from our
+commercialization rights, we may not achieve our commercial objectives.
+If we do not effectively exploit the commercialization rights we have retained, we may not achieve profitability. In most of our corporate collaborations to date,
+we have retained various commercialization rights for the development and marketing of pharmaceutical products, including rights in specified geographical
+regions. For a description of programs for which we have retained commercialization rights, see “Business—Corporate Collaborations”. We may take advantage
+of these currently retained rights directly or may exploit retained rights through collaborations with others. The value of these rights, if any, will be largely
+derived from our ability, directly or with collaborators, to develop and commercialize drugs, whose success is also uncertain.
+The exploitation of retained commercialization rights requires sufficient capital; technological, product development, manufacturing and regulatory expertise and
+resources; and marketing and sales personnel. We may not be able to develop or obtain these resources in sufficient quantity, or of sufficient quality, to enable us
+to achieve our objectives. To the extent that we are required to rely on third parties for these resources, failure to establish and maintain our relationships will
+affect our ability to realize value from our retained commercialization rights. If we seek to commercialize products for which we have retained rights through
+joint ventures or collaborations, we may be required to relinquish material rights on terms that may not be favorable to us. We do not know whether we will be
+able to enter into any agreements on acceptable terms, if at all, or whether we will be able to realize any value from our retained commercialization rights.
+If our competitors are better able to attract qualified personnel or collaborators; develop, license or acquire proprietary technology that is superior to
+our technology; or develop and market products that are more effective than our product candidates, our commercial opportunity will be reduced or
+eliminated.
+Our commercial opportunity will be reduced or eliminated if our competitors develop and market products that are more effective, have fewer side effects or are
+less expensive than our product candidates. With respect to our drug discovery programs, other companies have product candidates in clinical trials to treat each
+of the diseases for which we are seeking to discover and develop product candidates. These competing potential drugs are further advanced in development than
+are any of our potential products and may result in effective, commercially successful products. Even if we, alone or with our collaborators, are successful in
+developing effective drugs, our products may not compete effectively with these competing products or other successful products. Our competitors may succeed
+in developing and marketing products that are more effective or easier to use than those that we may develop, alone or with our collaborators, or that are
+marketed before any products we develop are marketed.
+29
+
+Table of Contents
+Our competitors include fully integrated pharmaceutical companies and biotechnology companies with large drug and target discovery efforts as well as
+universities and public and private research institutions. We estimate that we have at least 20 competitors in the cancer area, including Bristol−Myers Squibb.
+Competition for T67 and T607 could include approved tubulin binding drugs, such as Taxol, Taxotere ®, navelbine, vincristine and vinblastine, and Thymitaq®, a
+systemic chemotherapy, and ADI−PEG 20, an argininedeiminase conjugated to polyethylene glycol, that are in Phase 3 testing for HCC, and a raf kinase
+inhibitor in Phase 2 testing. We estimate that we have at least 20 competitors in the immune disorders area, including Novartis. There are several drugs approved
+for the treatment of rheumatoid arthritis and/or psoriasis, such as Enbrel ®, Remicade® and Raptiva®, and many therapies in development, such as P38 map kinase
+inhibitors, that could compete with T487. We estimate that we have at least 15 competitors in the metabolic diseases area, including GlaxoSmithKline. There are
+a number of drugs in development that target PPARgamma (peroxisome proliferator−activated receptor gamma), as does our drug candidate T131, and there are
+two compounds targeting PPARgamma already on the market (Actos and Avandia). Competition for T71 includes approved compounds Xenical ® and Meridia®
+and a number of drugs in development, such as rimonabant, axokine and a neuropeptide Y 5 antagonist, all of which are in Phase 3 trials for the treatment of
+obesity. In addition, companies pursuing different but related fields, such as gene therapy, represent substantial competition.
+Many of the organizations competing with us have substantially greater capital resources, larger research and development staffs and facilities, greater experience
+in drug development and in obtaining regulatory approvals and greater marketing capabilities than we do. In addition, these organizations also compete with us
+to:
+•
+attract qualified personnel;
+•
+attract parties for acquisitions, joint ventures or other collaborations; and
+•
+license technology that is competitive with or required to commercialize the technology we are practicing.
+For additional information regarding the competition we face, see “Business—Competition”
+Because it is difficult and costly to protect our proprietary rights, we cannot ensure their protection.
+Our commercial success will depend, in part, on obtaining patent protection on our products and successfully defending these patents against third−party
+challenges. The patent positions of pharmaceutical and biotechnology companies can be highly uncertain and involve complex legal and factual questions. No
+consistent policy regarding the breadth of claims allowed in biotechnology patents has emerged to date. Accordingly, we cannot predict with certainty the
+breadth of claims allowed in our patents and other companies’ patents.
+The degree of future protection for our proprietary rights is uncertain because legal means afford only limited protection and may not adequately protect our
+rights or permit us to gain or keep our competitive advantage. For example:
+•
+we might not have been the first to make the inventions covered by each of our pending patent applications and issued patents;
+•
+we might not have been the first to file patent applications for these inventions;
+•
+others may independently develop similar or alternative technologies or duplicate any of our technologies;
+•
+it is possible that none of our pending patent applications will result in issued patents;
+•
+any patents issued to us or our collaborators may not provide a basis for commercially viable products or may not provide us with any competitive
+advantages or may be challenged by third parties;
+•
+we may not develop additional proprietary technologies that are patentable; or
+•
+the patents of others may have an adverse effect on our ability to do business.
+30
+
+Table of Contents
+As of February 1, 2004, we held more than 105 U.S. patents and had approximately 100 patent applications pending before the United States Patent and
+Trademark Office. For some of our discoveries, corresponding non− U.S. patent protection has been received or is pending. Aspects of all of our product
+candidates that are in clinical trials are covered by issued patents and/or pending applications in the U.S. and in foreign countries that we consider to be important
+commercial opportunities. Based on the subject matter claimed therein, our patents can be categorized as compound−related, including patents covering product
+candidates, research−related, including patents covering gene sequences and assay methodologies, or diagnostic−related, including patents covering methods of
+diagnosing disease states and methods of selecting appropriate treatment regimens for disease states. Of the more than 105 U.S. patents that we hold,
+approximately 31 patents are compound−related, having expiration dates between 2016 and 2021, more than 70 patents are research−related, having expiration
+dates between 2012 and 2020, and approximately four patents are diagnostic−related, having expiration dates in 2019. Subject to possible patent term extension,
+the entitlement for which and the term of which we cannot predict, patent protection in the U.S. covering the compounds for our T67 and T607 product
+candidates will expire in 2016 and 2019, respectively. In addition, for T131, T487 and T71, our other product candidates that are in clinical trials, patent
+applications are pending, but no patents have yet issued. Although third parties may challenge our rights to, or the scope or validity of, our patents, to date we
+have not received any communications from third parties challenging our patents or patent applications covering our product candidates.
+We are a party to various license agreements that give us rights to use specified technologies in our research and development processes. If we are not able to
+continue to license any such technology on commercially reasonable terms, our product development and research may be delayed. In addition, we generally do
+not control the patent prosecution of in−licensed technology and, accordingly, are unable to exercise the same degree of control over this type of intellectual
+property as we exercise over our internally developed technology.
+We rely on trade secrets to protect technology where we believe patent protection is not appropriate or obtainable. However, trade secrets are difficult to protect.
+While we require employees, academic collaborators and consultants to enter into confidentiality agreements, we may not be able to adequately protect our trade
+secrets or other proprietary information.
+Our research and development collaborators may have rights to publish data and other information in which we have rights. In addition, we sometimes engage
+individuals or entities to conduct research that may be relevant to our business. The ability of these individuals or entities to publish or otherwise publicly
+disclose data and other information generated during the course of their research is subject to certain contractual limitations. The nature of the limitations
+depends on various factors, including the type of research being conducted, the ownership of the data and information and the nature of the individual or entity.
+In most cases, these individuals or entities are, at the least, precluded from publicly disclosing our confidential information and are only allowed to disclose other
+data or information generated during the course of the research after we have been afforded an opportunity to consider whether patent and/or other proprietary
+protection should be sought. If we do not apply for patent protection prior to such publication or if we cannot otherwise maintain the confidentiality of our
+technology and other confidential information, then our ability to receive patent protection or protect our proprietary information will be imperiled. See
+“Business—Patents and Other Proprietary Rights.”
+Third−party claims of intellectual property infringement would require us to spend significant time and money and could prevent us from developing
+or commercializing our products.
+Our commercial success depends in part on not infringing the patents and proprietary rights of other parties and not breaching any licenses that we have entered
+into with regard to our technologies and products. Because others may have filed, and in the future are likely to file, patent applications covering genes, gene
+products, therapeutic products or other technologies of interest to us that are similar or identical to ours, patent applications or issued patents of others may have
+priority over our patent applications or issued patents. When third−party patent applications or patents have priority over our patent applications or patents, we
+may not be able to obtain patent protection or we may lose patent protection that we have already received. Our inability to obtain patent
+31
+
+Table of Contents
+protection or to maintain patent protection that we have received may result in us having to obtain a license to continue to use certain technologies or to continue
+to manufacture or market the affected products and processes. We are aware of third−party patents in the biopharmaceutical area with broad claims that, if valid,
+could affect a wide variety of pharmaceuticals, including T67, T607, T131, T487, T71 and other product candidates that we are pursuing. In addition, patent
+holders sometimes send communications to a number of companies in related fields suggesting possible infringement, and we, like other biotechnology
+companies, have received this type of communication, including with respect to some of the third−party patents mentioned above. With respect to the claims
+raised by such third−party communications regarding our product candidates, we either: believe that our activities do not infringe the patents at issue; believe that
+such third−party patents are invalid; or, because such third−party patents are the subject of current litigation proceedings with other parties, do not know if such
+third−party patents are valid. However, it is possible that a judge or jury will disagree with our conclusions regarding non−infringement or invalidity, and we
+could incur substantial costs in litigation if we are required to defend against patent suits brought by third parties or if we initiate these suits. Invalidity, in
+particular, is difficult to establish, in part because in the United States, issued patents enjoy a presumption of validity that can be rebutted only by clear and
+convincing evidence of invalidity. Any legal action against our collaborators or us claiming damages and seeking to enjoin commercial activities relating to the
+affected products and processes could, in addition to subjecting us to potential liability for damages, require our collaborators or us to obtain a license to continue
+to manufacture or market the affected products and processes. It is not known whether any license required under any of these patents would be made available
+on commercially acceptable terms, if at all. Failure to obtain such licenses could materially and adversely affect our ability to develop, commercialize and sell
+our products. We believe that there may be significant litigation in the industry regarding patent and other intellectual property rights. If we become involved in
+litigation, it could consume a substantial portion of our management and financial resources and we may not prevail in any such litigation.
+Furthermore, our commercial success will depend, in part, on our ability to continue to conduct research to identify additional product candidates in current
+indications of interest or opportunities in other indications. Some of these activities may involve the use of genes, gene products, screening technologies and
+other research tools that are covered by third−party patents. A court decision has indicated that the exemption from patent infringement afforded by 35 U.S.C.
+271(e)(1) does not encompass all research and development activities associated with product development. In some instances, we may be required to obtain
+licenses to such third−party patents to conduct our research and development activities, including activities that may have already occurred. It is not known
+whether any license required under any of these patents would be made available on commercially acceptable terms, if at all. Failure to obtain such licenses could
+materially and adversely affect our ability to maintain a pipeline of potential product candidates and to bring new products to market. If we are required to defend
+against patent suits brought by third parties relating to third−party patents that may be relevant to our research activities, or if we initiate such suits, we could
+incur substantial costs in litigation. Moreover, an adverse result from any legal action in which we are involved could subject us to damages and/or prevent us
+from conducting some of our research and development activities. Even if we believe that our activities do not infringe any third−party patents or that such
+third−party patents are invalid, it is possible that a judge or jury would disagree with our conclusions regarding non−infringement or invalidity, and that we could
+incur substantial costs in litigation if we are required to defend against patent suits brought by third parties or if we initiate such suits.
+Even if regulatory authorities approve our products or product candidates for the treatment of the diseases we are targeting, the market may not accept
+our products or our products may not be commercially successful, and we may be unable to achieve profitability.
+Even if our product development efforts are successful and the requisite regulatory approvals are obtained, we may not be able to commercialize our product
+candidates. Our profitability will depend on the market’s acceptance and the commercial success of our product candidates.
+We anticipate that the annual cost of our drug candidates for the treatment under each of the diseases for which we are seeking approval will be significant. These
+costs will vary for different diseases based on the
+32
+
+Table of Contents
+dosage and method of administration. Accordingly, we may decide not to market any of our drug candidates for an approved disease because we believe that it
+may not be commercially successful.
+In addition, our products may not gain market acceptance among physicians, patients, healthcare payors and the medical community. Market acceptance of and
+demand for our products and product candidates will depend on many factors, including the following:
+•
+cost of treatment;
+•
+pricing and availability of alternative products;
+•
+ability to obtain third−party coverage or reimbursement for our products or product candidates to treat a particular disease;
+•
+relative convenience and ease of administration; and
+•
+prevalence and severity of adverse side effects associated with treatment.
+If any of our products do not achieve market acceptance or are not commercially successful, we may not achieve profitability.
+If we do not progress in our programs as anticipated, our stock price could decrease.
+For planning purposes, we estimate the timing of a variety of clinical, regulatory and other milestones, such as when a certain product candidate will enter
+clinical development, when a clinical trial will be completed or when an application for regulatory approval will be filed. Our estimates are based on present facts
+and a variety of assumptions. Many of the underlying assumptions are outside of our control. If such milestones are not achieved when we expect them to be,
+investors could be disappointed and our stock price could decrease.
+We rely on third parties to conduct clinical trials for our drug candidates and those third parties may not perform satisfactorily.
+We do not have the ability to independently conduct clinical trials for drug candidates, and we rely on third parties such as contract research organizations,
+medical institutions and clinical investigators to perform this function. We expect that our Phase 2/3 trial for the treatment of HCC with T67 will involve as many
+as 100 clinical sites and other logistical complexities. We are relying on contract research organizations to manage this trial. If third parties in this trial or others
+do not perform satisfactorily or meet expected deadlines, our clinical trials may be extended or delayed. We may not be able to locate any necessary replacements
+or enter into favorable agreements with them, if at all. In some cases, we may not be able to obtain regulatory approvals for our drug candidates and therefore
+may not be able to successfully commercialize our drug candidates for targeted diseases.
+If we are unable to contract with third parties to manufacture our products in sufficient quantities and at an acceptable cost, we may be unable to meet
+demand for our products and lose potential revenues.
+Completion of our clinical trials and commercialization of our product candidates require access to, or development of, facilities to manufacture a sufficient
+supply of our product candidates in compliance with regulatory requirements. We depend on our collaborators or third parties for the manufacture of compounds
+for pre−clinical, clinical and commercial purposes in their manufacturing facilities that comply with the FDA’s current good manufacturing practices, or cGMP,
+regulations. Our products may be in competition with other products for access to these facilities. Consequently, our products may be subject to manufacturing
+delays if collaborators or outside contractors give other products greater priority than our products. Problems with any of our contractors’ manufacturing
+processes could result in a failure to produce adequate supplies or acceptable products, which could cause delays in research and clinical testing, recall of
+products previously shipped or inability to supply products at all. In addition, changes to manufacturing processes, standards or cGMP
+33
+
+Table of Contents
+regulations could cause delays. For these and other reasons, our collaborators or third parties may not be able to manufacture our products in a cost−effective or
+timely manner. If not performed in a timely manner, the clinical trial development of our product candidates or their submission for regulatory approval could be
+delayed, and our ability to deliver products on a timely basis could be impaired or precluded. We may not be able to enter into any necessary third−party
+manufacturing arrangements on acceptable terms, if at all. Our current dependence upon others for the manufacture of our products may adversely affect our
+future profit margin and our ability to commercialize products on a timely and competitive basis. We do not intend to develop or acquire facilities for the
+manufacture of product candidates for clinical trials or commercial purposes in the foreseeable future.
+If we are unable to create sales, marketing and distribution capabilities or enter into agreements with third parties to perform these functions, we will
+not be able to commercialize products.
+We currently have no sales, marketing or distribution capability. In order to commercialize any products, we must internally develop sales, marketing and
+distribution capabilities or make arrangements with a third party to perform these services. We intend to market some products directly and rely on relationships
+with one or more pharmaceutical companies with established distribution systems and direct sales forces to market other products. To market any of our products
+directly, we must develop a marketing and sales force with technical expertise and with supporting distribution capabilities. We may not be able to establish
+in−house sales and distribution capabilities or relationships with third parties. To the extent that we enter into co−promotion or other licensing arrangements, our
+product revenues are likely to be lower than if we directly marketed and sold our products, and any revenues we receive will depend upon the efforts of third
+parties, which efforts may not be successful and are outside of our control.
+Our ability to generate revenues will be diminished if we fail to obtain acceptable prices or an adequate level of reimbursement for our products from
+third−party payors.
+The continuing efforts of government and third−party payors to contain or reduce the costs of health care through various means will limit our commercial
+opportunity. For example, in some foreign markets, pricing and profitability of prescription pharmaceuticals are subject to government control. In the United
+States, we expect that there will continue to be a number of federal and state proposals to implement similar government control. In addition, increasing emphasis
+on managed care in the United States will continue to put pressure on the pricing of pharmaceutical products. Cost control initiatives could decrease the price that
+any of our collaborators or we would receive for any products in the future. Further, cost control initiatives could adversely affect our collaborators’ ability to
+commercialize our products and our ability to realize revenues from this commercialization.
+Our ability to commercialize pharmaceutical products, alone or with collaborators, may depend in part on the extent to which reimbursement for the products will
+be available from:
+•
+government and health administration authorities;
+•
+private health insurers; and
+•
+other third−party payors.
+Significant uncertainty exists as to the reimbursement status of newly approved health care products. Third−party payors, including Medicare, are challenging the
+prices charged for medical products and services. Government and other third−party payors increasingly are attempting to contain health care costs by limiting
+both coverage and the level of reimbursement for new drugs and by refusing, in some cases, to provide coverage for uses of approved products for disease
+indications for which the FDA has not granted labeling approval. Third−party insurance coverage may not be available to patients for any products we discover
+and develop, alone or with collaborators. If government and other third−party payors do not provide adequate coverage and reimbursement levels for our
+products, the market acceptance of these products may be reduced.
+34
+
+Table of Contents
+Some of our advisors and directors have affiliations that may present conflicts of interest that may be adverse to your best interests.
+A. Grant Heidrich, III, chairman of our Board of Directors, also serves on the board of directors of Millennium Pharmaceuticals, Inc. Millennium has publicly
+disclosed that it is pursuing programs that are competitive with, and may have scientific overlap with, our programs. Edward W. Holmes, M.D., a member of our
+Board of Directors, also serves on the scientific advisory board of GlaxoSmithKline, which is pursuing programs that compete with our programs. Additionally,
+members of our Board of Directors and management serve on the boards of directors of privately held companies that may have programs that are competitive,
+and may have scientific overlap, with our programs. As a result of these potential conflicts of interests, these advisors or directors may act in a manner that
+advances their best interests and not necessarily our best interests or those of our stockholders.
+Because our collaboration agreements may allow our collaborators to develop competitive products, conflicts may arise with our collaborators that may
+result in the withdrawal of support for our product candidates.
+If conflicts of interest arise between us and our corporate or academic collaborators or scientific advisors, they may act in their own self−interest and not in the
+interest of our stockholders. Some of our corporate or academic collaborators are conducting multiple product development efforts within each disease area on
+which they collaborate with us. For example, we understand that Japan Tobacco is independently developing drug candidates within the metabolic disease area
+and Amgen and Medarex are both independently developing drug candidates within the cancer area. These drug candidates may be competitive with those
+resulting from our collaborations with these companies. Generally, in each of our collaborations, we have agreed not to conduct independently, or with a third
+party, any research that is competitive with the research conducted under our collaborations. Our collaborations may have the effect of limiting the areas of
+research that we may pursue, either alone or with others. Our collaborators, however, may develop, either alone or with others, products in related fields that are
+competitive with the products or potential products that are the subject of these collaborations. Competing products, either developed by the collaborators or to
+which the collaborators have rights, may result in their withdrawal of some or all support for our product candidates.
+Conflicts may arise between us and our majority−owned subsidiary, Cumbre Inc.
+We have a majority−owned subsidiary, Cumbre, in which minority equity interests are held by third parties. In addition, we may establish additional subsidiaries
+in the future in which the subsidiary sells minority equity interests to third parties. Conflicts may arise between us and Cumbre, including with respect to: the
+allocation of business opportunities; the sharing of rights, technologies and other resources; and the fiduciary duties owed by officers and directors who provide
+services to both us and Cumbre. If Cumbre decides to pursue commercial opportunities that are competitive with our own, Cumbre may succeed in developing
+and marketing products that are more effective or easier to use than those that we may develop or that are marketed before any products we develop are
+marketed.
+If we fail to obtain the capital necessary to fund our operations, we will be unable to successfully develop products.
+Additional financing will be required in the future to fund operations. We do not know whether additional financing will be available when needed, or that, if
+available, we will obtain financing on terms favorable to our stockholders or us. Together with our majority−owned subsidiary, Cumbre, we used $212.1 million
+of cash in operating activities during the three−year period ended December 31, 2003. We expect our operating and capital spending to increase in the future as
+we expand operations to support the development of new and existing drug candidates. The extent of any actual increases in operating or capital spending will
+depend on the clinical success of our drug candidates.
+35
+
+Table of Contents
+We believe that our existing cash and investment securities and anticipated cash flow from existing collaborations will be sufficient to support our current
+operating plan through the first quarter of 2006. We have based this estimate on assumptions that may prove to be wrong. Our future capital requirements depend
+on many factors that affect our research, development, collaboration and sales and marketing activities. See “Management’s Discussion and Analysis of Financial
+Condition and Results of Operations—Liquidity and Capital Resources.”
+Raising additional capital by issuing securities or through collaboration and licensing arrangements would cause dilution to existing stockholders or
+require us to relinquish rights to our technologies or product candidates.
+We may raise additional financing through public or private equity offerings, debt financings or additional corporate collaboration and licensing arrangements.
+To the extent that we raise additional capital by issuing equity securities, our stockholders may experience dilution. In connection with our collaboration
+agreement with Amgen, subject to certain closing conditions, Amgen is obligated to purchase $40.0 million in newly issued Tularik common stock over the next
+three years, which will result in dilution to our existing stockholders. To the extent that we raise additional funds through collaboration and licensing
+arrangements, it will be necessary to relinquish some rights to our technologies or product candidates and we may grant licenses on terms that are not favorable
+to us. If adequate funds are not available, we will not be able to continue developing our products and we may not become profitable.
+If product liability lawsuits are successfully brought against us, we may incur substantial liabilities and may be required to limit commercialization of
+our products.
+The testing and marketing of medical products entail an inherent risk of product liability. Although we are not aware of any historical or anticipated product
+liability claims, if we cannot successfully defend ourselves against product liability claims, we may incur substantial liabilities or be required to limit
+commercialization of our products. We currently carry product liability insurance that covers our clinical trials up to a $5.0 million annual aggregate limit. Our
+inability to obtain sufficient product liability insurance at an acceptable cost to protect against potential product liability claims could prevent or inhibit the
+commercialization of pharmaceutical products we develop, alone or with corporate collaborators, or otherwise materially and adversely affect our financial
+position. We or our corporate collaborators may not be able to obtain such insurance at a reasonable cost, if at all. While under various circumstances we are
+entitled to be indemnified against losses by our corporate collaborators, indemnification may not be available or adequate should any claims arise.
+If we are unable to obtain or maintain our insurance coverage at a reasonable cost and with adequate coverage, our insurance may not cover any
+liability that may arise.
+We currently have insurance policies covering our business, property and product candidates currently in clinical development. However, insurance has become
+more difficult and costly to obtain and the coverage is narrower than what was previously available. In addition, any claim made against one of our insurance
+policies could adversely affect our ability to obtain or maintain future insurance coverage at a reasonable cost. If we are unable to obtain or maintain our
+insurance coverage at a reasonable cost and with adequate coverage, our insurance may not cover any liability that may arise.
+If our officers, directors and largest stockholders choose to act together, they may be able to control our management and operations, acting in their
+best interests and not necessarily those of other stockholders. Moreover, sales by these stockholders could depress our stock price.
+As of December 31, 2003, our directors, executive officers and holders of 5% or more of our outstanding common stock and their affiliates beneficially owned
+approximately 26.1% of our common stock. Accordingly, they collectively have the ability to influence significantly the election of all of our directors and to
+determine the
+36
+
+Table of Contents
+outcome of most corporate actions requiring stockholder approval. They may exercise this ability in a manner that advances their best interests and not
+necessarily those of other stockholders.
+As of December 31, 2003, Amgen Inc. owned 13,952,885 shares of our common stock, which represented approximately 21.0% of our outstanding common
+stock. These shares held by Amgen are eligible for resale in the public markets, subject to applicable securities laws, including Rule 144. Of these shares,
+3,500,000 shares are subject to a one−year holding period under Rule 144, and a one−year contractual lock−up, and may not be resold pursuant to Rule 144 prior
+to June 2004. To the extent that Amgen is deemed to be an “affiliate” of ours for purposes of the federal securities laws, Amgen’s ability to resell any of its
+shares in the public markets pursuant to Rule 144 would be subject to the volume and manner of sale restrictions and the notice requirement of Rule 144. In
+general, under Rule 144, Amgen’s sales in any three−month period could not exceed the greater of 1% of our outstanding shares or the average weekly trading
+volume of our common stock in the four weeks leading up to Amgen’s filing of a notice of intent to sell. In addition, we have entered into a registration rights
+agreement with Amgen under which Amgen may require us to register for resale all of these shares. If Amgen sells its shares pursuant to a registration statement,
+its sales of our common stock would not be subject to the Rule 144 limitations described above. In addition, if Amgen is deemed not to be an “affiliate” of ours,
+its sales of our common stock would not be subject to the Rule 144 limitations described above, other than with respect to 3,500,000 of the shares. In addition,
+for as long as Amgen owns 10% or more of our outstanding common stock, Amgen will be subject to the short swing trading provisions of Section 16 of the
+Securities Exchange Act of 1934, as amended. Depending on the circumstances, these provisions may provide some economic disincentive for Amgen to sell
+shares in the open market or otherwise. Any decision by any large stockholder, including Amgen, to sell substantial amounts of our stock could depress our stock
+price.
+Our stock price may be volatile, and your investment in our stock could decline in value.
+The market prices for securities of biotechnology companies, including our stock, have been highly volatile and may continue to be highly volatile in the future.
+During 2003, our common stock traded between $3.61 and $17.24. The following factors, in addition to other risk factors described in this filing, may have a
+significant impact on the market price of our common stock:
+•
+adverse results or delays in clinical trials;
+•
+market conditions for pharmaceutical and biotechnology stocks generally;
+•
+announcements of technological innovations or new commercial products by our competitors or us;
+•
+developments concerning proprietary rights, including patents;
+•
+developments concerning our collaborations;
+•
+publicity regarding actual or potential medical results relating to products under development by our competitors or us;
+•
+regulatory developments in the United States and foreign countries;
+•
+litigation;
+•
+economic and other external factors or other disasters, wars or crises; or
+•
+period−to−period fluctuations in financial results.
+If we use biological and hazardous materials in a manner that causes injury or violates laws, we may be liable for damages.
+Our research and development activities involve the controlled use of potentially harmful biological materials as well as hazardous materials, chemicals and
+various radioactive compounds. We cannot completely eliminate the risk of accidental contamination or injury from the use, storage, handling or disposal of
+these
+37
+
+Table of Contents
+materials. In the event of contamination or injury, we could be held liable for damages that result, and any liability could exceed our resources. We are subject to
+federal, state and local laws and regulations governing the use, storage, handling and disposal of these materials and specified waste products. The cost of
+compliance with these laws and regulations could be significant.
+Anti−takeover provisions in our charter documents and under Delaware law may make an acquisition of us more difficult and may prevent attempts by
+our stockholders to replace or remove our current management.
+Provisions of our amended and restated certificate of incorporation and bylaws, as well as provisions of Delaware law, could make it more difficult for a third
+party to acquire us, even if doing so would benefit our stockholders. In addition, these provisions may frustrate or prevent any attempts by our stockholders to
+replace or remove our current management by making it more difficult for stockholders to replace members of our Board of Directors. Because our Board of
+Directors is responsible for appointing the members of our management team, these provisions could in turn affect any attempt by our stockholders to replace
+current members of our management team. These provisions:
+•
+establish that members of the Board of Directors may be removed without cause upon the affirmative vote of stockholders owning at least two−thirds
+of our outstanding capital stock and removed for cause upon the affirmative vote of stockholders owning a majority of our outstanding capital stock;
+•
+authorize the issuance of “blank check” preferred stock that could be issued by our Board of Directors to increase the number of outstanding shares
+and thwart a takeover attempt;
+•
+limit who may call a special meeting of stockholders;
+•
+prohibit stockholder action by written consent, thereby requiring all stockholder actions to be taken at a meeting of our stockholders; and
+•
+establish advanced notice requirements for nominations for election to the Board of Directors or for proposing matters that can be acted upon at
+stockholder meetings.
+We adopted a stockholder rights plan that may discourage, delay or prevent a merger or acquisition that is beneficial to our stockholders.
+In December 2002, our Board of Directors adopted a stockholder rights plan that may have the effect of discouraging, delaying or preventing a merger or
+acquisition that is beneficial to our stockholders by diluting the ability of a potential acquiror to acquire us. Pursuant to the terms of the plan, when a person or
+group, except under certain circumstances, acquires 20% or more of our outstanding common stock or ten business days after commencement or announcement
+of a tender or exchange offer for 20% or more of our outstanding common stock, the rights (except those rights held by the person or group who has acquired or
+announced an offer to acquire 20% or more of our outstanding common stock) would generally become exercisable for shares of our common stock at a discount.
+Because the potential acquiror’s rights would not become exercisable for our shares of common stock at a discount, the potential acquiror would suffer
+substantial dilution and could lose its ability to acquire us. In addition, the existence of the plan itself could deter a potential acquiror from acquiring us. As a
+result, either by operation of the plan or by its potential deterrent effect, mergers and acquisitions of us that our stockholders may consider in their best interests
+may not occur.
+The financial results of Cumbre may impact our future operating results.
+The financial results of Cumbre, our majority−owned subsidiary, are consolidated with our own. In 2003, 2002 and 2001, Cumbre generated net losses of
+approximately $7.6 million, $6.5 million and $1.7 million, which represented approximately 7%, 7% and 3% of our consolidated net losses, respectively. While
+two of our executive officers are on the board of directors of Cumbre and another member of Cumbre’s board of directors is
+38
+
+Table of Contents
+on our Board of Directors, the operating goals of Cumbre are different from our goals. Cumbre is focused on building an infrastructure to support drug discovery,
+while we are using our existing drug discovery infrastructure to advance drug candidates through the development process. Cumbre’s capital expenditures and
+operating expenses are expected to grow at a faster rate than ours, which may have a significant impact on our future consolidated operating results. Cumbre’s
+expected faster growth relates to the costs required to build the infrastructure to support Cumbre’s drug discovery efforts. As of December 31, 2003, we owned
+approximately 52% of the outstanding shares of Cumbre’s capital stock and approximately 48% of Cumbre’s capital stock on a fully diluted, as converted basis
+(which assumes the exercise of warrants to purchase 76,000 shares of Cumbre’s capital stock, the exercise of options to purchase 1,746,717 shares of Cumbre’s
+common stock and the conversion of all of Cumbre’s preferred stock outstanding at December 31, 2003). Cumbre may issue additional options subsequent to
+December 31, 2003. These options may dilute our ownership interest in Cumbre.
+ Item 2.    Properties
+Our facilities consist of approximately 510,000 square feet of research and office space in the United States, the United Kingdom and Germany.
+We lease approximately 452,000 square feet in South San Francisco, California, of which approximately 189,000, 147,000 and 116,000 square feet are leased to
+us until 2021, 2013 and 2008, respectively. We have options to renew our leases for two additional periods of five years each on the 189,000−square−foot facility
+and the 147,000−square−foot facility and one additional period of five years on the 116,000−square−foot facility. In December 2001, we entered into a
+build−to−suit lease for three buildings in South San Francisco totaling approximately 282,000 square feet. In January 2003, we amended the lease such that
+approximately 189,000 square feet of the additional facilities became available in May 2003, and approximately 93,000 square feet will become available in three
+phases as described below. The first phase of approximately 46,600 square feet will become available in May 2005, and then the second and third phases of
+approximately 23,300 square feet each will become available in January 2006 and May 2006, respectively. In January 2004, we began paying ground lease rent
+that will continue until the first phase is completed in May 2005.
+In May 2001, our majority−owned subsidiary, Cumbre Inc., leased approximately 23,000 square feet of research and office space in Dallas, Texas. The lease
+expires in 2007 but could be extended by exercising two five−year renewal options. We are the guarantor of this lease until Cumbre achieves a net worth of $100
+million.
+We lease approximately 14,500 square feet of research and office space located at Greenlawn, New York until 2005. We lease approximately 6,000 square feet
+of space in Regensburg, Germany. Our lease in Germany is cancelable at anytime by providing one year’s advance notice. We lease approximately 14,000 square
+feet of research and office space in Macclesfield, United Kingdom. The lease term is for a period of 25 years, but we have the option to terminate after 15 years
+and again after 20 years with six months’ advance notice.
+ Item 3.    Legal Proceedings
+We are not a party to any material legal proceedings.
+ Item 4.    Submission of Matters to a Vote of Security Holders
+No matters were submitted to a vote of our security holders during the quarter ended December 31, 2003.
+39
+
+Table of Contents
+PART II
+ Item 5.    Market for the Registrant’s Common Equity and Related Stockholder Matters
+Our common stock has traded on the Nasdaq National Market under the symbol “TLRK” since December 10, 1999. As of February 27, 2004, there were
+approximately 275 holders of record of our common stock. The following table sets forth, for the periods indicated, the high and low bid quotations for our
+common stock as reported by the Nasdaq National Market:
+Common Stock
+High
+Low
+Year Ended December 31, 2002
+First Quarter
+$25.36
+$16.25
+Second Quarter
+$17.38
+$ 6.40
+Third Quarter
+$ 9.32
+$ 6.55
+Fourth Quarter
+$ 9.69
+$ 5.83
+Year Ended December 31, 2003
+First Quarter
+$ 7.58
+$ 3.61
+Second Quarter
+$11.90
+$ 4.50
+Third Quarter
+$12.24
+$ 8.84
+Fourth Quarter
+$17.24
+$ 9.83
+We have not paid cash dividends on our common stock, and we currently do not plan to pay any cash dividends in the foreseeable future.
+On June 27, 2003, we sold 3,500,000 shares of our common stock to Amgen Inc. at a price of $10.00 per share in a private placement. The shares were issued
+pursuant to an exemption from registration in reliance upon Section 4(2) of the Securities Act of 1933, as amended, and Regulation D thereunder.
+The information regarding securities authorized for issuance under equity compensation plans required by this item will be contained in our definitive Proxy
+Statement with respect to our 2004 Annual Meeting of Stockholders, to be filed with the Securities and Exchange Commission before April 30, 2004, under the
+caption “Equity Compensation Plan Information,” and is incorporated herein by reference.
+40
+
+Table of Contents
+ Item 6.    Selected Consolidated Financial Data
+The following Selected Consolidated Financial Data should be read in conjunction with “Item 7. Management’s Discussion and Analysis of Financial Condition
+and Results of Operations” and “

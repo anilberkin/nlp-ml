@@ -1,0 +1,690 @@
+Management’s Discussion and Analysis
+Overview
+The following is a discussion of the results of Maple Leaf Foods Inc. (“Maple Leaf Foods” or “the Company”) for the year ended
+December 31, 2003.
+Sales for the year of $5.0 billion were down 1% from $5.1 billion in 2002. Earnings from operations of $134.7 million decreased from
+$203.6 million last year. Included in earnings from operations in 2003 were restructuring costs of $17.7 million ($11.7 million after
+tax). Earnings from operations before these restructuring costs were $152.4 million. Net earnings of $35.1 million ($0.27 per share)
+were down from $84.7 million ($0.71 per share) last year. After excluding the impact of restructuring costs, net earnings for the year
+were $45.5 million ($0.36 per share), a decline of 46%. 
+The most prominent factor contributing to the year-over-year decline in earnings was an oversupply of protein in North American
+markets that persisted throughout 2003, abating somewhat towards the end of the year. This market condition had a pervasive,
+negative impact on the Company’s Protein Value Chain operations, affecting hog production, pork and poultry margins and
+international sales. Protein Value Chain earnings from operations, before restructuring costs, declined $39.3 million (29%), from
+$133.6 million in 2002 to $94.3 million in 2003. Several other factors also contributed to the year-over-year decline, most particularly
+market conditions in Japan and the rapid rise in the Canadian dollar during the year. On the positive side, significant progress was
+made in growing value-added pork and poultry sales with highly successful launches of innovative new products. Bakery Products
+Group earnings from operations, before restructuring costs, declined 17% to $58.1 million in 2003 from $70.0 million the previous
+year, as earnings were affected by a labour dispute at a bakery distribution centre and costs associated with integration of bakery
+operations in Atlantic Canada. 
+The following is a comparative analysis of earnings from operations before restructuring costs. Although not a GAAP defined
+measure, management of the Company believes this is the most appropriate basis on which to evaluate operating results, as
+restructuring costs are not representative of ongoing operations.
+($ millions)
+2003
+2002
+Change
+Meat Products Group
+$
+12.7
+$
+66.8
+(81)%
+Agribusiness Group
+81.6
+66.8
+22 %
+Protein Value Chain
+94.3
+133.6
+(29)%
+Bakery Products Group
+58.1
+70.0
+(17)%
+Operating Earnings before Restructuring Costs
+$ 152.4
+$ 203.6
+(25)%
+Pension Plan Wind-up: As discussed in the Company’s 2002 Management’s Discussion and Analysis, in the fourth quarter of 2002
+the Company reached a surplus sharing agreement with the beneficiaries of a defined benefit pension plan for hourly employees.
+Related to the wind-up of the pension plan, the Company recorded an $8.6 million pre-tax gain ($5.5 million after tax) in the fourth
+quarter of 2002, and further pre-tax gains totalling $9.5 million ($6.2 million after tax) in 2003 as liabilities were settled. The gains are
+included in the results for the Meat Products Group. The Company received cash of $27.3 million in the fourth quarter of 2003 upon
+substantial completion of the plan wind-up.
+Other Income (Expense): For the year, other expense of $1.4 million compared to $5.4 million of other income last year. This change
+relates primarily to gains on sales of real estate properties in 2002 that did not reoccur in 2003. In addition, $1.8 million in transaction
+costs related to the purchase of Maple Leaf Foods bakery assets by Canada Bread were expensed through earnings (2002:
+$3.4 million). Further details are provided in Note 14 to the Consolidated Financial Statements.
+Net Interest Expense: For 2003, net interest expense was $68.4 million compared to $56.3 million last year, primarily as a result of
+higher average debt levels and interest rates. The Company’s average effective cost of borrowing including interest rate hedges for
+2003 was 7.2% (2002: 6.7%). At the end of 2002, the Company issued US$200 million of debt in a private placement, repayable in
+five and seven year tranches. This debt bears interest rates that are higher than the debt that it replaced. In addition, later in 2003,
+the Company renegotiated the terms of its principal bank facility, resulting in a slightly higher interest cost due to market interest
+rate changes (see Note 7 to the Consolidated Financial Statements).
+Income Taxes: The Company’s effective tax rate was 35.2% in 2003 (2002: 36.0%). The Company’s tax rate is discussed in Note 16
+to the Consolidated Financial Statements.
+Restructuring Costs
+During the year, the Company recorded $17.7 million in restructuring costs ($11.7 million after tax). Of this amount, $7.4 million in
+the first quarter related primarily to the closing of a London, Ontario bakery and transfer of its production to other bakeries, increasing
+system capacity utilization and efficiencies due to higher throughput and lower fixed costs. In the fourth quarter, $10.3 million related
+to two principal decisions: the proposed closure of three feed mills in Atlantic Canada and final reorganization of meat processing
+operations in Moncton, New Brunswick.
+The Company reflects these costs as a separate component of operating earnings and discusses the results of operations before
+incurrence of these costs as they are not representative of ongoing underlying operations.
+
+28
+Maple Leaf Foods Inc.
+Management’s Discussion and Analysis cont’d
+Revised accounting rules issued during 2003 limit the quantum of costs that can be accrued to liabilities actually incurred in the period.
+As a result, restructuring costs associated with a single decision may now be required to be expensed in several periods. For example,
+decommissioning expenses related to the three feed mills will be expensed in a future period, when the mills are closed. The effect
+of this will be a greater frequency of smaller restructuring costs being charged to earnings and reflected as restructuring costs.
+Results of Operations
+The operations in the Meat Products Group and the Agribusiness Group comprise the Company’s Protein Value Chain operations,
+being the operations involved in producing animal protein products. These operations have a high degree of interaction between
+each other, and are strategically linked through the Company’s Vertical Coordination business model. Under this model, while each
+operation adopts an external customer focus, they are tightly coordinated to deliver superior performance where their operations
+intersect. Accordingly, the following discussions of the Meat Products Group and the Agribusiness Group results should be read in
+conjunction with one another.
+The sharp rise in the Canadian dollar negatively affected profitability within the Company’s Protein Value Chain operations in 2003,
+as the Canadian dollar appreciated by 17%. On a medium-term basis, the Company has the ability to pass on price changes and
+realign its costs in response to currency fluctuations. However, with such a sharp and significant short-term rise in currency value,
+it takes longer to realize the benefit of reduced supply costs for goods purchased in U.S. dollars, compared to the immediate
+reduction in revenues of certain products, which are directly linked to U.S. dollars. For the full year, management estimates the
+negative impact of the rapid rise in the Canadian dollar on earnings from operations within the Company’s Protein Value Chain
+operations was approximately $25 million compared to 2002, more than half of which was in the fourth quarter.
+Meat Products Group
+Branded value-added prepared meat products; fresh, frozen and branded value-added pork products; fresh, frozen and branded
+value-added chicken and turkey products; and global food marketing, distribution and trading
+Meat Products Group sales decreased 3% to $2.9 billion in 2003 from $3.0 billion in 2002, due primarily to weaker pork markets in
+2003, which led to significant declines in the price of pork to Japan and North America and closure late in 2002 of a beef kill operation
+in Atlantic Canada. The number of hogs processed by the Company declined marginally (0.1%) to 6.3 million hogs in 2003. Earnings
+from operations, before restructuring costs, decreased 81% to $12.7 million compared to $66.8 million in 2002. Included in 2003
+operating earnings was a gain from the wind-up of a pension plan (previously discussed) of $9.5 million ($8.6 million in 2002).
+The North American pork industry was affected by weak global protein markets as a result of a significant oversupply of protein in
+North America that put pressure on hog prices and compressed processing margins, leading to an unusual combination of lower
+than historical profitability in both production and processing margins. Management estimates the negative impact of weakness in
+North American pork markets during 2003 on earnings from operations was approximately $20 million compared to 2002. The
+Company’s sales are also significantly weighted toward exports to Japan, as compared to other North American processors. Market
+conditions in Japan, in addition to the oversupply of global proteins, put incremental pressure on export margins to that country.
+Although the Company has historically earned a high return on product sold into Japan, this was not the case in 2003, and was a
+compounding factor that contributed to the low Meat Products Group earnings. Management estimates the negative impact of
+weaker Japanese markets on the Company’s earnings from operations was approximately $20 million compared to 2002. Export
+markets began to improve late in the year as the global protein surplus began to decrease. 
+Distribution of fresh pork products increased in retail and food service channels, which are more profitable than commodity trading
+outlets, and new distribution was achieved for the Company’s Maple Leaf Medallion Naturally™ fresh pork products. Progress was
+made toward the goal of expansion to a second shift in Brandon, mostly in an ongoing process to gain environmental approvals.
+Timing of commencement of a second shift in the years ahead will be dependent on continued improvement in the mix of the
+Company’s fresh pork sales in the marketplace.
+For the first half of the year, fresh poultry margins were adversely impacted by the North American protein surplus which reduced
+prices for most protein products, including poultry. Market prices began to recover in the second half which, together with strong
+growth in branded Maple Leaf Prime Naturally™ fresh poultry, led to stronger margins in the second half of the year, and overall
+improved results for the full year. 
+Operating earnings in the Meat Products Group were adversely affected by operational restructuring in Atlantic Canada. Management
+estimates the negative impact of this restructuring on the Company’s earnings from operations was approximately $9 million
+compared to 2002. Beginning in 2002, the Company has been rationalizing its operations in Atlantic Canada by exiting beef
+processing, consolidating primary pork processing into a single location and right-sizing the facility manning levels and layouts to
+the remaining production volumes. The restructuring is anticipated to be complete in the first quarter of 2004. 
+In 2003, a single case of BSE was discovered in Western Canada. The Company’s processed meats operations were marginally
+adversely affected for a short time as Canadian consumers took advantage of temporarily lower beef prices and shifted consumption
+toward beef-based products. However, sales and margins improved as the year progressed due to strong wiener and bacon sales
+
+Annual Report 2003
+29
+and increased market penetration in the food service sector. In August, a line of five refrigerated pre-cooked roast products was
+launched which has surpassed expectations, and contributed strongly to earnings. 
+Early in 2004, the Company announced a global-first, meat traceback system based on “Nature’s Bar Code”, the DNA of the animal.
+The commercialization of this initiative will be piloted with pork products sold into Japan commencing in late 2004 and then made
+available in domestic and other international markets.
+Agribusiness Group
+Research, development and supply of quality livestock nutrition products and services; pet food; swine production; and animal 
+by-products recycling
+Agribusiness Group sales for the year declined 3% to $918.8 million compared to $943.9 million last year principally due to lower
+commodity prices, and the divestiture of a non-core operation in Atlantic Canada in the fourth quarter of 2002. Earnings from
+operations, before restructuring costs, increased 22% to $81.6 million from $66.8 million in 2002. Included in these earnings are
+gains from the sale of poultry quota of $11.8 million in 2003 (2002: $2.8 million). The Company sells poultry quota on an ongoing
+basis to poultry producers where it makes operational sense for the producer to own the quota and enter into a long-term supply
+agreement at fair value with the Company for feed and other products and services. Operating earnings were negatively impacted
+by significant losses in hog production operations but offset by improved earnings in the ancillary animal nutrition operations,
+including pet food, and rendering. 
+The Company’s hog production operations were negatively impacted in 2003 as a result of the sharp rise in the Canadian dollar that
+immediately reduced producer revenues, as hog prices are directly linked to the U.S. dollar. Grain prices are also partly linked to the
+U.S. dollar, but these prices reduced more slowly than the reduction in hog prices. During the year, the Company increased its
+economic ownership in hogs to 28% of the hogs it slaughters, from 13% at the end of 2002. As a result, the Company has economic
+interest in the equivalent of 1.8 million hogs (2002: 0.8 million hogs). In addition to the immediate loss of revenues, Canadian hog
+producers are now at a competitive disadvantage to their counterparts in the United States. The Company worked extensively to
+develop plans to adjust to this “New Normal” level of the Canadian dollar and to address the competitive issues around feed costs
+in Canada for the Company and its producer partners. In response to this fundamental shift in hog profitability in Canada, Maple
+Leaf Foods has taken a leadership role in working with producers to reduce costs, continue to improve hog performance, differentiate
+Canadian pork through initiatives such as DNA traceability, and has re-aligned hog supply contracts where necessary to adjust to
+the new reality of a higher Canadian dollar. 
+The Company’s rendering operations adapted quickly throughout the year to a rapidly changing industry model and heightened food
+safety concerns as a result of the BSE incidents in North America. Through segregating species by plant and developing alternative
+markets for products, business stability and earnings growth were achieved in 2003.
+During 2003, the Company finalized plans to construct a world-class $15 million feed mill in Moncton, New Brunswick, with an annual
+capacity of 225,000 tonnes of premium quality feed. When the mill is commissioned, expected within 15 months, three existing mills
+in the region will be closed and production consolidated into the new mill. As the Company has started this process of mill
+consolidation, associated restructuring costs were recorded in the third quarter of 2003. Future decommissioning costs will be
+charged to earnings as incurred when existing mills are closed. 
+Bakery Products Group
+Fresh, frozen and branded value-added bakery products, including frozen par-baked bakery products; and specialty pasta and sauces
+Bakery Products Group sales increased 6% to $1.3 billion in 2003 from $1.2 billion in 2002 as volumes and sales increased across
+all major product lines, although the Canadian equivalent of U.S. denominated sales decreased due to the appreciation of the
+Canadian dollar. Earnings from operations, before restructuring costs, decreased $11.9 million (17%) to $58.1 million, compared with
+$70.0 million in 2002. The decline in earnings was primarily due to $7.4 million in costs associated with a labour dispute at a bakery
+distribution centre in Quebec, that was settled in September. Excluding these costs, the Bakery Products Group would have
+recorded a 6% decrease in earnings compared to last year. The balance of the earnings decline was primarily attributable to costs
+associated with integrating bakeries and distribution routes in Atlantic Canada, partly offset by stronger underlying earnings from
+ongoing operations.
+Fresh product sales were driven by price increases and improvements in market share behind the success of innovations such as
+extended shelf life bread marketed under the Dempster’s Stays Fresh to the Last Slice™ brand. Frozen product sales increased as
+new in-store bakery and food service business was secured in both the United States and Canada. Grace Baking Company, a
+recently acquired artisan bread company located in California, extended sales of its partially-baked artisan bread products into
+Canada and new U.S. national retail accounts. The Company’s U.K. bakery operations experienced strong sales growth rates as
+bagel demand continues to grow in the U.K. The U.K. operations are operating very close to capacity and the Company is planning
+new capacity that will meet increasing customer demand and improve the quality of its product offerings.
+
+30
+Maple Leaf Foods Inc.
+Management’s Discussion and Analysis cont’d
+Early in 2004, the Company announced the opening of a new par-baked line in its Roanoke, Virginia bakery built to service the needs
+of a major food service operator’s locations in the Eastern United States.
+Throughout the year, wheat prices, which directly affect the cost of flour, were volatile and increased towards the end of the year.
+The appreciation of the Canadian dollar had a positive effect on flour prices for Canadian-based operations, but did not completely
+offset the wheat price increase. In response, price increases were announced and reflected at almost all customers by the end of
+the year, limiting the effect of these increased costs on the Company’s profitability. While flour costs have moderated somewhat,
+other factors such as energy, packaging materials and labour costs have also increased compared to last year, and although cost
+reduction initiatives can offset some of these impacts, the Company continues to pursue price increases in order to maintain
+acceptable gross margins.
+During the first quarter, the Company recorded a $7.4 million restructuring cost related to the closure of its bakery in London, Ontario
+and other operational restructuring.
+A significant consumer trend in the bakery industry is the growing popularity of “low-carb” diets, that emphasizes protein products
+at the expense of high carbohydrate items such as bread. The Company has not seen any material impacts on overall bread sales,
+but there has been a shift from traditional white bread toward higher value-added whole-grain breads, a trend that favours the
+Company’s product mix. Notwithstanding this, to benefit from these dietary trends, the Company is launching new “low-carb” bread
+offerings for consumers who wish to make this dietary choice.
+The Results of Operations discussion above contains management estimates of the impact of a number of factors on the
+Company’s earnings from operations compared to 2002. While these estimates are based on underlying assumptions and
+calculations which management considers to be reasonable, different underlying assumptions and calculations could
+produce significantly different estimates.
+Acquisitions
+In 2002, Canada Bread acquired the remaining 40% of the shares of Ben’s Limited in Atlantic Canada, to hold 100%.
+In 2002, Canada Bread acquired Olafson’s Baking Company Inc. (“Olafson’s”) of Delta, British Columbia. At December 31, 2003,
+consideration of $14.7 million had been paid. Additional consideration, up to a maximum of $7.0 million, may be payable depending
+on the attainment of certain financial targets. Olafson’s specializes in the production of premium value-added bakery products.
+In 2002, Maple Leaf Foods purchased Grace Baking Company (“Grace Bakery”) of San Francisco, California, and subsequently sold
+it to Canada Bread, with the other operations in its Bakery Products Group. Grace Baking is a leading U.S. producer of premium
+fresh and frozen artisan bread products.
+In July 2003, Canada Bread acquired Parisco Limited (“Parisco”) of Richmond Hill, Ontario for $6.2 million. Parisco is a leading
+producer of Belgian style waffles. 
+Details of assets and liabilities acquired in these acquisitions are set out in Note 18 and Note 19 to the Consolidated Financial Statements.
+Transactions with Canada Bread Company, Limited
+On December 27, 2002, Canada Bread purchased all of Maple Leaf Foods’ U.S. and U.K. bakery operations for $262.3 million,
+inclusive of debt of $10.7 million. Completing the integration of these organizations will enhance growth opportunities and transform
+Canada Bread from a Canadian baking company to a global baking company with significant capabilities across fresh, par-baked
+and artisan bread product lines. This transaction has been accounted for at book value, however, transaction costs of $1.8 million
+(2002: $3.4 million) were charged to earnings and have been included in other income (expense).
+On January 28, 2003, the Company purchased four million shares from Canada Bread treasury at $26.50 per share in a private
+placement transaction. Proceeds to Canada Bread from the financing of $106.0 million were used to pay down debt owing by Canada
+Bread to Maple Leaf Foods. 
+During the year, the Company purchased 2,068,400 common shares of Canada Bread on the market at an average cost of $25.65
+per share and a further 819,400 shares at $26.50 per share pursuant to several private agreements.
+These share purchases, aggregating $180.8 million, increased Maple Leaf Foods’ ownership of Canada Bread from 68.3% to 84.7%.
+The preliminary allocation of the purchase cost has created $43.8 million in goodwill. The Company has no plans or intentions to make
+an offer for all of the remaining outstanding shares; however, additional shares may be purchased depending on market conditions.
+Schneider Corporation Acquisition
+In September 2003, the Company signed an agreement to acquire Schneider Corporation (“Schneiders”), a Canadian leader in the
+branded premium processed meats and grocery products market, for US$378 million. For the year ended April 27, 2003, Schneiders
+had sales of $1.24 billion and earnings from operations of approximately $54 million. It employs approximately 5,000 people at 20
+facilities across Canada. The transaction requires Canadian Competition Bureau clearance in order to close. The Company
+anticipates the Competition Bureau review to be completed and the transaction to close by the end of March 2004. If the transaction
+
+Annual Report 2003
+31
+does not close, the Company may be required to pay $10 million to the vendor. The acquisition of Schneiders would transform the
+Meat Products Group as it significantly increases the mix of value-added products, resulting in higher margins and more predictable
+cash flow and earnings. The two companies have highly complementary businesses and brands that provide for significant growth
+opportunities for the combined operation, as well as synergies as overlapping functions are combined (see Note 22 to the
+Consolidated Financial Statements).
+Cash Flows
+Cash flow from operations for the year of $74.9 million compared to $195.8 million last year. The major positive components of cash
+flow from operations were net earnings of $35.1 million and proceeds from a pension plan wind-up of $27.3 million. The major use
+of cash flow from operations was an increase in working capital of $55.6 million. Non-cash items impacting cash flow from operations
+were depreciation of $100.9 million offset by an increase in the pension asset of $29.5 million. The pension plan wind-up is discussed
+above and in Note 17 to the Consolidated Financial Statements. The Company operates several defined contribution and defined
+benefit pension plans. Most of these plans are in a surplus position that requires the Company to reduce or eliminate Company
+contributions to the plan. These plan surpluses also give rise to non-cash pension income, which is reflected as a deduction from
+operating cash flow. Working capital investment increased by $55.6 million due to higher commodity prices, changes in the relative
+amounts sold under the Company’s accounts receivable securitization programs, lengthening terms on agribusiness accounts
+receivable and lower accruals for taxes payable compared to last year. 
+Capital expenditures for the year of $132.6 million compared to $92.2 million last year. The Company owns or leases approximately
+100 manufacturing facilities, and a supporting network of distribution facilities and offices. These facilities require a minimum level
+of maintenance spending to keep them in appropriate condition, and the Company also has a strategy of continued reinvestment
+in technology and processes in these facilities that ensures competitiveness and reduces the cost of production. Over time,
+management estimates that the current level of facilities would require approximately $60 million to $80 million of annual maintenance
+and investment capital. In addition to this, the Company will further invest in incremental production capacity where warranted.
+During 2003, the Company invested $45 million in incremental production capacity and process improvement projects and
+$14 million related to environmental air and water quality investments in the rendering business. Management anticipates that future
+capital expenditure needs can be funded by internally generated cash.
+Capital Resources and Liquidity
+The food industry segments that the Company operates in are generally characterized by high sales volumes and rapid turnover of
+inventories and accounts receivable. An exception to this is the agribusiness segment where credit granted to agricultural customers
+can have longer collection terms that are matched to crop and livestock cycles. In general, however, accounts receivable and
+inventory are readily convertible into cash. Investment in working capital is also affected by fluctuations in the prices of raw materials,
+seasonal and other market-related fluctuations. For example, although an increase or decrease in pork commodity prices may not
+affect pork processing margins, they can have a material effect on investment in working capital, primarily inventory and
+accounts receivable.
+Due to its diversity of operations, the Company has in the past consistently generated a strong base level of operating cash flow,
+even in periods of higher commodity prices, or in years such as 2003, when industry conditions put pressure on operating margins
+in the protein business. These operating cash flows provide a base of underlying liquidity which the Company supplements with
+credit facilities to provide both longer term funding and to finance fluctuations in working capital.
+The Company’s strategy related to liquidity is to diversify its credit facilities to reduce reliance upon any single source of credit and
+spread debt maturities over time to reduce refinancing risk. In order to ensure continued access to competitively priced credit, the
+Company’s policy is to maintain selected credit ratios and leverage at levels that provide access to investment grade credit. Based
+on this credit profile, Management does not foresee any material fluctuations in the availability of capital resources to the Company.
+During the year, the Company renegotiated its principal short-term bank facility. The original facility was an amortizing facility with
+a final maturity date of 2008. The new credit facility has a higher principal, and is due in full on October 3, 2005. The result of the
+renegotiation was to increase the amount of liquidity available to the Company in 2004 and 2005, and the increased principal amount
+will finance a part of the purchase price of the Schneiders acquisition (see Note 22 to the Consolidated Financial Statements).
+Taking into account the 2003 refinancing of its credit facilities, but excluding the financing related to Schneiders discussed below,
+the Company at December 31, 2003, had aggregate credit facilities, including subsidiary debt, of $1,269 million, of which $799 million
+was utilized (including $63 million in respect of letters of credit). Subsidiary debt facilities available amounted to $134 million, of
+which $110 million was utilized (including $7 million in respect of letters of credit) at year end. 
+
+32
+Maple Leaf Foods Inc.
+Management’s Discussion and Analysis cont’d
+To access competitively priced financing, and to further diversify its funding sources, the Company operates several accounts receivable
+financing programs. Under these programs, the Company has sold, with limited recourse, certain of its trade accounts receivable to
+financial institutions. At the year end, the Company had $187 million (2002: $195 million) outstanding under these facilities. 
+In 1999, the Company entered into agreements, including a conditional sales agreement (“CSA”), to finance $130 million of the
+construction cost of a new hog processing facility in Brandon, Manitoba. The Company is required to make quarterly payments
+under the terms of the agreement and, at maturity in October 2006, can elect to purchase the facility for $78 million. At December
+31, 2003, the Company had outstanding commitments of $114 million related to these agreements. Recently announced changes
+to Canadian accounting standards would require the re-characterization of this arrangement. Therefore, the Company anticipates
+that it will include the Brandon asset and a related liability on its balance sheet effective January 1, 2005, the date that the new rules
+are expected to be effective. Management does not anticipate that this new basis of accounting will have any material effect on the
+Company’s liquidity, credit quality or interest costs.
+As explained in Note 22 to the Consolidated Financial Statements, the Company has committed to purchase the shares of Schneiders
+for US$378 million. The Company will initially fund the acquisition price by using a combination of its existing unused credit facilities,
+a new $300 million short-term bank facility and existing debt of Schneiders. Shortly after the acquisition of Schneiders, management
+will assess the impact of the acquisition on the Company’s credit ratios, taking into account both recent earnings and the Schneiders
+contribution to cash flows, and will put in place a combination of new long-term debt and equity financing, sufficient to ensure that
+the Company maintains debt ratios that provide access to investment grade debt financing. To reduce liquidity risk, and to help
+secure competitively priced financing, the Company entered into an agreement with Ontario Teachers’ Pension Plan Board
+(“OTPPB”), a 38% shareholder of the Company, that allows the Company, at its option, to issue treasury shares to OTPPB up to a
+maximum of $150 million at any time within 12 months of closing of the transaction. Pricing of shares under this agreement would
+be at a 6% discount to the market trading price of the Company’s common shares prior to issue. The Company is not required to
+exercise the option and management does not intend to do so if competitively priced financing can be obtained in the equity market.
+The Company has $91.3 million of 6% convertible debentures outstanding at December 31, 2003. These debentures mature on
+December 31, 2005. The Company has the option to satisfy payment of principal and interest by the issuance of shares and
+accordingly the debentures are required to be treated as equity for accounting purposes. Recent changes in Canadian accounting
+standards will require these convertible debentures currently classified as equity (see Note 11 to the Consolidated Financial
+Statements) to be reclassified as a liability effective January 1, 2005.
+Management is of the opinion that its cash flow and sources of financing provide the Company with sufficient resources to finance
+ongoing business requirements and its planned capital expenditure program. Additional details concerning financing are set out in
+Note 7 to the Consolidated Financial Statements.
+The following table provides information about certain of the Company’s significant contractual obligations as at December 31, 2003.
+Payments due by fiscal year
+After
+(millions)
+Total
+2004
+2005
+2006
+2007
+2008
+2008
+Long-term debt
+$ 735.6
+$
+5.0
+$ 232.5
+$
+2.9
+$
+82.3
+$
+2.4
+$ 410.5
+Cross-currency swaps related to
+long-term debt
+28.7
+—
+—
+—
+13.8
+—
+14.9
+Lease obligations
+88.5
+31.1
+21.2
+14.2
+8.5
+6.9
+6.6
+Brandon CSA
+113.8
+13.0
+13.0
+87.8
+—
+—
+—
+Total contractual obligations
+$ 966.6
+$
+49.1
+$ 266.7
+$ 104.9
+$ 104.6
+$
+9.3 $ 432.06
+Derivatives
+As part of its business, the Company is exposed to market risks from changes in interest and foreign exchange rates and commodity
+prices (including wheat, feed grains and livestock). When considered appropriate, these exposures may be managed by the use of
+derivative financial instruments, including interest rate swaps, currency contracts, commodity futures and options. Information on
+the Company’s material year-end derivative hedge positions is set out in Note 8 to the Consolidated Financial Statements.
+Management hedges commodities and foreign exchange exposure when it determines that conditions are appropriate to mitigate
+risks and reduce the risk of loss from adverse changes in commodity prices or exchange rates. The Company attempts to closely
+match commodity contract terms with the underlying hedged exposure, and continually measures the effectiveness of the hedge
+in place.
+The Company either enters into interest rate swaps or has negotiated fixed interest rates on credit facilities such that the interest
+payment on a relatively high percentage of its outstanding debt is not exposed to fluctuations in interest rates. At December 31,
+2003, 72% (2002: 76%) of the Company’s exposure to interest rate fluctuations was hedged or fixed. 
+All hedging and derivative activity is in accordance with risk management policies that specify both the type of allowed derivatives,
+maximum trading exposures and the definition of allowable hedge activity. Counterparty risk is monitored and controlled carefully,
+and no derivative instruments may be entered into with a counterparty whose public credit rating is less than A credit quality.
+
+Annual Report 2003
+33
+During 2003, there were no material derivative gains or losses related to ineffectiveness of hedges and no material hedges were
+discontinued in 2003 as a result of it becoming probable that a forecasted transaction would not occur.
+The Company generally holds derivative contracts to maturity, as they are matched with the underlying commodity, interest rate or
+foreign exchange exposure. The financial impact, should the Company terminate and settle these arrangements, is disclosed in
+Note 8 to the Consolidated Financial Statements. There are no other obligations or liabilities under these arrangements that may
+require further funding by the Company.
+As noted above, during 2003, the Company entered into an agreement to purchase the shares of Schneiders. The purchase price
+is denominated in U.S. dollars. At December 31, 2003, the Company had hedged the foreign exchange risk on $290 million of the
+US$378 million purchase price, resulting in a total purchase price of Cdn$498 million based on the exchange rate at December 31,
+2003. Should the transaction not close as planned, the difference between the hedged exchange rate and the then market rate would
+be recognized immediately in earnings at that time, and the derivative position marked to market in each period that it remained
+outstanding. Further details related to derivative transactions are set out in Note 8 to the Consolidated Financial Statements.
+Risk Factors
+The Company operates in the food processing and agricultural sectors, and is therefore subject to risks and uncertainties related to
+these businesses that may have adverse effects on the Company’s results of operations and financial position.
+Food Safety and Consumer Health Risk: The Company is subject to risks that affect the food industry in general, including risks
+posed by food spoilage or contamination, consumer product liability, and the potential costs and disruptions of a product recall. The
+Company actively manages these risks by maintaining strict and rigorous controls and processes in its manufacturing facilities and
+distribution systems. The Company’s facilities are subject to audit by federal health agencies in Canada and similar institutions
+outside of Canada, and performs its own audits to ensure compliance with its internal standards, which are generally at or higher
+than regulatory agency standards. However, the Company cannot guarantee that compliance with procedures and regulations will
+necessarily mitigate the risks related to food safety.
+Livestock Risk: The Company is subject to risks related to health status of livestock both within and outside its Protein Value Chain.
+Livestock health problems could adversely affect production, supply of raw material to manufacturing facilities and consumer
+confidence. The Company monitors herd health status on a daily basis and has strict bio-security procedures and employee training
+programs throughout its hog production system. However, not all livestock procured by the Company may be subject to these
+processes, as hog and poultry livestock is also purchased from independent third parties, and the Company cannot guarantee that
+an outbreak of animal disease in Canada will not have a material adverse effect on the Company’s financial statements. 
+Maple Leaf Foods has developed a comprehensive internal contingency plan for dealing with animal disease occurrences, and has
+taken steps to encourage the Canadian government to enhance both the country’s prevention measures and preparedness plans.
+Credit Risk: The Company sells products, primarily feed and services, to the agricultural industry, and provides credit to customers
+in this sector. Terms of sale vary from relatively short credit terms to extended terms designed to match livestock marketing cycles.
+As the Company’s customers are exposed to market and other risk, credit provided in this segment has a higher degree of risk. The
+Company carefully monitors the level of credit made available to individual customers, and registers security where possible, but
+cannot completely eliminate the risk of extended credit to agricultural customers.
+Foreign Currencies: A significant amount of the Company’s revenues and costs are either denominated in or directly linked to other
+currencies (primarily U.S. dollars and Japanese Yen). Due to the diversity of the Company’s operations, normal fluctuations in these
+other currencies have relatively small impacts on the Company’s profitability due to (a) “natural hedges”, or offsetting currency
+exposures, for example when revenues and costs are both linked to other currencies or (b) an ability to change prices of its products
+to offset adverse currency movements. Usually, therefore, currency fluctuations would not be considered a material risk to the
+Company. However, in 2003, the Canadian dollar appreciated rapidly and materially against the U.S. dollar. As a result, revenues
+linked to U.S. dollars were immediately reduced while the Company’s ability to change prices or realize on natural hedges lagged
+the immediate currency changes. The effect of this sudden change in exchange rates therefore had an unusually large impact on
+the Company’s earnings, estimated by management to be approximately $25 million for the year. This impact is expected to reduce
+going forward as natural hedges are realized, prices are increased, or, where possible or necessary, costs reduced. 
+
+34
+Maple Leaf Foods Inc.
+Management’s Discussion and Analysis cont’d
+International Trade: The Company exports significant amounts of its products outside of Canada, and certain of its product lines are
+affected by global commodity prices. As such, the Company can be affected, both positively and adversely, by international
+events that affect the price of food commodities, or affect the free flow of food products between countries. Examples of such
+events are animal disease in other countries, trade actions and tariffs on food products, and government subsidies of competing
+agricultural products. This was the case, for example, when an outbreak of Bovine Spongiform Encephalopathy (“BSE”) in the U.K.
+and an outbreak of foot and mouth disease in Europe disrupted international trading patterns leading to the imposition of safeguard
+duties in Japan. 
+Change in Accounting Policies
+(a) Stock-Based Compensation
+The Company elected to adopt the fair value method of accounting for stock option awards prospectively as of January 1, 2003. In
+2003, the Company granted 2,742,000 stock options at a weighted average price of $10.34 per share. The fair value of these options
+using the Black-Scholes option pricing model is $5.8 million. This fair value is amortized to income over the vesting period and
+accordingly, in 2003, the Company charged $0.8 million to earnings.
+(b) Restructuring Costs
+The Company has applied the new accounting standards related to accounting for restructuring plans initiated after March 31, 2003
+as required by the CICA. These new standards allow recognition of a liability for an exit or disposal activity only when the liability is
+incurred and can be measured at fair value. Restructuring costs of $10.3 million recognized in the third quarter were recorded
+in accordance with these new rules. Previously, a commitment to an exit plan was sufficient to record a majority of the costs. Under
+the old rules, restructuring charges for an event would typically be recognized in the same accounting period in which a restructuring
+plan had been committed to. Management anticipates that in the future the effect of the new rules will be more frequent restructuring
+costs as a single restructuring plan may be reflected in earnings over a number of periods as the related liabilities are incurred.
+(c) Hedging Relationships
+New accounting rules for hedging relationships became effective on January 1, 2004. These guidelines established new criteria for
+what transactions qualify as hedging relationships. To qualify for hedge accounting, the hedging relationship must be appropriately
+documented at inception and there must be reasonable assurance, both at inception and throughout the term of the hedge, that the
+hedging relationship will be effective. Effectiveness requires a high correlation of changes in fair values or cash flows between the
+hedged item and the hedging item. The Company formally documented and reassessed all hedging relationships to determine if the
+new criteria were met on December 31, 2003. All of the hedging instruments and relationships used by the Company at December
+31, 2003 were determined to meet the criteria relative to hedge effectiveness, and these were the same types of instruments used,
+and hedging relationships identified, throughout 2003.
+To the extent that a designated hedge item is sold, extinguished or matures prior to the termination of the related derivative
+instrument, any realized or unrealized gain or loss on such derivative instrument is recognized in income.
+(d) Accounting for Asset Retirement Obligations
+Starting in 2004, new accounting rules require companies to record the fair value of an asset retirement obligation on the balance
+sheet as a liability (and corresponding asset) in the period in which the company incurs a legal obligation associated with the
+retirement of a long-lived asset. The resulting asset will be amortized through earnings over the life of the asset. The Company is
+assessing the impact of this standard.
+(e) Consolidation of Variable Interest Entities
+As described in Note 2(m) to the Consolidated Financial Statements, the CICA has issued new rules relating to consolidation of
+“Variable Interest Entities”. The new guidelines address the consolidation of variable interest entities, which are entities that have
+insufficient equity and/or their equity investors lack one or more specified essential characteristics of a controlling financial interest.
+The guideline also provides guidance for determining who, if anyone, should consolidate the variable interest entity. The Company’s
+hog processing facility in Brandon (as described in Note 20(a) to the Consolidated Financial Statements) which is currently accounted
+for as an operating lease, will be required to be recorded as an asset of the Company together with its related obligations, effective
+January 1, 2005.
+(f) Financial Instruments
+In January 2004, Canadian accounting rules changed to require obligations that may be settled, at the issuer’s option, by a variable
+number of the issuer’s own equity instruments to be presented as liabilities. Thus securities issued by an enterprise that give the
+issuer unrestricted rights to settle the principal amount in cash or in the equivalent value of its own equity instruments are no longer
+required to be presented as equity. This change will require the Company’s convertible debentures currently classified as equity (see
+Note 11 to the Consolidated Financial Statements) to be reclassified as a liability, effective January 1, 2005.
+
+Annual Report 2003
+35
+Critical Accounting Estimates
+The preparation of the Company’s consolidated financial statements requires management to make certain estimates and
+assumptions. The estimates and assumptions are based on the Company’s experience combined with management’s understanding
+of current facts and circumstances. These estimates may differ from actual results, and certain estimates are considered critical as
+they are both important to reflect the Company’s financial position and results of operations and require significant or complex
+judgement on the part of management. The following is a summary of certain accounting estimates or policies considered critical
+by the management of the Company.
+(a) 
+Goodwill
+Goodwill is tested for impairment annually and as part of this test the Company assesses the value of goodwill of its various reporting
+units. The Company’s goodwill was tested in the second quarter of 2003 and no impairment in the value had occurred.
+(b) 
+Accounts Receivable
+The Company provides for individual non-collectible or doubtful accounts, plus a general reserve calculated as a percent of certain
+outstanding accounts receivable. At December 31, 2003, $11 million (2002: $9 million) was reserved against accounts receivable.
+Estimation of recoverable amounts is based on management’s best estimate of a customer’s ability to settle its obligations, and
+actual amounts received may be affected by various factors, including industry conditions and changes in individual customer
+financial condition.
+(c) 
+Trade Merchandise Allowances 
+The Company provides for estimated payments to customers based on various trade programs and contracts, that includes
+payments upon attainment of certain sales volumes. 
+(d) 
+Employee Benefit Plans
+The cost of pensions and other retirement benefits earned by employees is actuarially determined using the projected benefit method
+prorated on service and management’s best estimate of expected plan investment performance (7.5%), salary escalation (4%),
+retirement ages of employees and expected health care costs. Discount rates (6%) used in actuarial calculations are based on 
+long-term interest rates and can have a material effect on the amount of plan liabilities. 
+The effect on the Company’s 2003 earnings of a decrease in selected assumptions, assuming no change in benefit levels, is as follows:
+Assumption
+Percentage Point Decrease
+Higher 2003 expense (millions)
+Discount rate
+0.50%
+$  2.9
+Expected return on assets 
+0.50%
+$  3.5
+Environment 
+Maple Leaf Foods is conscious of its environmental responsibilities. Each of its businesses operates within the framework of an
+environmental policy entitled “Our Environmental Commitment” that is approved by the Board of Directors’ Environment, Health and
+Safety Committee. The Company’s environmental program is monitored on a regular basis by the Committee, including compliance
+with regulatory requirements, the use of internal environmental specialists and independent, external environmental analyses. The
+Company continues to invest in environmental infrastructure related to water, waste and air emissions to ensure that environmental
+standards continue to be met or exceeded, while implementing procedures to minimize the impact of operations on the environment.
+Expenditures related to current environmental requirements are not expected to have a material effect on the financial position or
+earnings of the Company.
+
+36
+Maple Leaf Foods Inc.
+Management’s Discussion and Analysis cont’d
+Quarterly Financial Information
+The following is a summary of unaudited quarterly financial information for the two years ended December 31, 2003 and 2002 (millions
+of dollars except share amounts). 
+2003
+1st Qtr.
+2nd Qtr.
+3rd Qtr.
+4th Qtr.
+Total
+Sales
+$ 1,251.5
+$ 1,264.0
+$ 1,253.0
+$ 1,273.4
+$ 5,041.9
+Net earnings 
+6.0
+1.8
+0.3
+27.0
+35.1
+Net earnings per share (basic and diluted)
+$
+0.04
+$
+0.01
+$
+(0.01)
+$
+0.23
+$
+0.27
+Net earnings before restructuring costs
+$
+9.5
+$
+1.8
+$
+7.2
+$
+27.0
+$
+45.5
+Net earnings per share before restructuring costs
+$
+0.07
+$
+0.01
+$
+0.05
+$
+0.23
+$
+0.36
+Cash flow from operations (1)
+$
+(67.0)
+$
+1.9
+$
+30.5
+$
+109.5
+$
+74.9
+2002
+1st Qtr.
+2nd Qtr.
+3rd Qtr.
+4th Qtr.
+Total
+Sales
+$ 1,223.2 
+$ 1,279.6 
+$ 1,268.7
+$ 1,304.4
+$ 5,075.9
+Net earnings
+16.9
+22.6
+19.3
+25.9
+84.7
+Net earnings per share
+$
+0.14
+$
+0.19
+$
+0.16
+$
+0.22
+$
+0.71
+Cash flow from operations
+$
+(7.4)
+$
+78.9
+$
+37.9
+$
+86.4
+$
+195.8
+(1) Quarterly amounts have been changed where required to conform with full year presentation of cash flows.
+
+Annual Report 2003
+37
+Management’s Statement of Responsibility
+Auditors’ Report to the Shareholders
+Management recognizes its responsibility for conducting the Company’s affairs in the best interests of all its shareholders. The
+consolidated financial statements and related information in the annual report are the responsibility of management. The consolidated
+financial statements have been prepared in accordance with Canadian generally accepted accounting principles, which involve the
+use of judgement and estimates in applying the accounting principles selected. Other financial information in the annual report is
+consistent with that in the consolidated financial statements.
+The Company maintains systems of internal controls, which are designed to provide reasonable assurance that accounting records
+are reliable and to safeguard the Company’s assets. The Company’s independent auditors, KPMG LLP, Chartered Accountants, have
+audited and reported on the Company’s consolidated financial statements. Their opinion is based upon audits conducted by them
+in accordance with Canadian generally accepted auditing standards to obtain reasonable assurance that the consolidated financial
+statements are free of material misstatement.
+The Audit Committee of the Board of Directors, all of whom are independent of the Company or any of its affiliates, meets periodically
+with the independent external auditors, the internal auditors and management representatives to review the internal accounting
+controls, the consolidated quarterly and annual financial statements and other financial reporting matters. Both the internal and
+independent external auditors have unrestricted access to the Audit Committee. The Audit Committee reports its findings and makes
+recommendations to the Board of Directors.
+February 18, 2004
+M.H. McCain
+T.P. Muir
+M.H. Vels
+President and Chief Executive Officer
+Chief Financial Officer
+Executive Vice President, Finance
+We have audited the

@@ -1,0 +1,1671 @@
+Management’s
+Discussion and Analysis of Financial Condition and Results of Operations” contain forward-looking statements
+within the meaning of Section 27A of the Securities Act of 1933, and Section 21E of the Securities Act of 1934.
+Statements that are not historical facts, including statements about our beliefs or expectations, are forward-
+looking statements. These statements are based on our plans, estimates and projections at the time we make the
+statements, and you should not place undue reliance on them. In some cases, you can identify forward-looking
+statements by the use of forward-looking terms such as “may,” “will,” “should,” “expect,” “intend,” “plan,”
+“anticipate,” “believe,” “estimate,” “predict,” “potential,” or “continue” or the negative of these terms or
+other comparable terms.
+Forward-looking statements involve inherent risks and uncertainties. We caution you that a number of
+important factors could cause actual results to differ materially from those contained in or suggested by any
+forward-looking statement. These factors include, among others: the success of the integration of the businesses
+we acquired from H.J. Heinz Company (“Heinz”) in a timely and cost effective manner; the risk that we may
+incur liabilities as a result of the acquisition of these businesses that are currently unknown; costs related to the
+acquisition and integration of these businesses; the actions of the U.S., foreign and local governments; general
+economic and business conditions; weather conditions; energy costs and availability; crop yields; competition,
+including pricing and promotional spending levels by competitors; raw material costs and availability; fish
+availability and pricing; high leverage; product liability claims; changes in or the failure or inability to comply
+with, governmental regulations, including environmental regulations; foreign currency exchange and interest
+rate fluctuations; the loss of significant customers or a substantial reduction in orders from these customers; the
+timely introduction and market acceptance of new products; changes in business strategy or development plans;
+availability, terms and deployment of capital; ability to increase prices; disruption in relationships with our
+employees; industry trends, including changes in buying and inventory practices by customers; production
+capacity constraints and other economic, business, competitive and/or regulatory factors affecting our
+operations discussed below. See also “Factors That May Affect Our Future Results and Stock Price.”
+All forward-looking statements in this report on Form 10-K are qualified by these cautionary statements
+and are made only as of the date of this report. We undertake no obligation, other than as required by law, to
+update or revise publicly any forward-looking statements, whether as a result of new information, future events
+or otherwise.
+Helpful Information
+As used throughout this Form 10-K, unless the context otherwise requires, “DMFC” means Del Monte
+Foods Company, and “Del Monte” or “the Company” means DMFC and its consolidated subsidiaries. “DMC”
+means Del Monte Corporation, which refers to (i) for periods before the merger, a wholly-owned subsidiary of
+DMFC that merged with and into SKF Foods, Inc. (“SKF”) on December 20, 2002 and (ii) for periods after the
+merger, a wholly-owned subsidiary of DMFC, which represents the combined operations of pre-merger DMC
+and SKF. See below for further discussion of the merger. Del Monte’s fiscal year ends on the Sunday closest to
+April 30, and its fiscal quarters typically end on the Sunday closest to the end of July, October and January. As
+used throughout this Form 10-K, “fiscal 2003” means Del Monte’s fiscal year ended April 27, 2003; “fiscal
+2002” means Del Monte’s fiscal year ended May 1, 2002; “fiscal 2001” means Del Monte’s fiscal year ended
+May 2, 2001; and “fiscal 2004” means Del Monte’s fiscal year ending May 2, 2004.
+On December 20, 2002, DMFC completed the acquisition of certain businesses from Heinz, including
+Heinz’s U.S. and Canadian pet food and pet snacks, North American tuna, U.S. retail private label soup, and
+U.S. infant feeding businesses (the “Acquired Businesses”). Del Monte acquired these businesses through the
+merger (the “Merger”) of DMC, a subsidiary of DMFC, with and into SKF, previously a wholly-owned
+1
+
+subsidiary of Heinz. The Merger has been accounted for as a reverse acquisition in which SKF is treated as the
+acquirer and DMC the acquiree, primarily because Heinz shareholders owned a majority of DMFC’s common
+stock upon completion of the Merger. As a result, the historical financial statements of SKF, which reflect the
+operations of the Acquired Businesses while under the management of Heinz, became the historical financial
+statements of Del Monte as of the completion of the Merger. Therefore, any financial information and numerical
+data provided for fiscal years 2002 and 2001 reflects the operations of SKF only and does not reflect the pre-
+Merger operations of Del Monte for these periods. Any financial information and numerical data provided for
+fiscal 2003 reflects the operations of SKF for the period from May 2, 2002 to December 20, 2002 and reflects the
+combined operations of SKF and the existing Del Monte businesses for the period from December 21, 2002 to
+April 27, 2003.
+Market Data
+Unless otherwise indicated, all statements presented in this Form 10-K regarding Del Monte’s brands and
+market share are based on data obtained from ACNielsen. ACNielsen is an independent market research firm
+and makes its data available to the public at prescribed rates. We have not independently verified information
+obtained from ACNielsen. References to U.S. market share are based on equivalent case volume sold through
+retail grocery stores (excluding Wal-Mart Stores, Inc (“Wal-Mart”), and some supercenters and club stores
+which are not monitored by ACNielsen) with at least $2.0 million in sales, except references to U.S. market share
+for pet snacks, which are based on dollar share, which we believe is a more appropriate measure for that
+business. References to processed vegetables, fruit and tomato products do not include frozen products. Market
+share data for processed vegetables and solid tomato products include only those categories in which Del Monte
+competes. The data for processed fruit includes major fruit and single-serve categories in which Del Monte
+competes and excludes specialty and pineapple categories. The data for seafood represents the processed tuna
+category which includes both canned and pouch tuna. The data for pet food reflects total U.S. food and mass
+merchandisers (excluding Wal-Mart) which includes the dry dog food, wet dog food, dry cat food, wet cat food,
+chewy dog snacks, biscuit crunchy dog snacks, and cat treat categories. The data for soup and infant feeding
+products includes the canned soup, total broth and total baby food categories. References to fiscal 2003 market
+share refer to the 52-week period ended April 26, 2003.
+Trademarks
+Del Monte, Contadina, StarKist, S&W, SunFresh, Fruit Cup, Fruit Naturals, Orchard Select, Tropical
+Select, Kibbles ‘n Bits, 9Lives, Pup-Peroni and College Inn, among others, are registered or unregistered
+trademarks of Del Monte.
+2
+
+PART I
+Item 1.
+Business
+Overview
+Del Monte Foods Company (“DMFC”) is one of the country’s largest and most well known producers,
+distributors and marketers of premium quality, branded and private label food and pet products for the U.S. retail
+market, generating approximately $2.2 billion in net sales in fiscal 2003. Our leading food brands include Del
+Monte, StarKist, Contadina, S&W and College Inn and other brand names, and our pet food and pet snacks
+brands include 9Lives, Kibbles ‘n Bits, Pup-Peroni and Pounce. Our products are sold nationwide, in all channels
+serving retail markets, as well as to the U.S. military, certain export markets, the foodservice industry and other
+food processors. We utilize 16 production facilities and 18 distribution centers in the United States and have
+additional operating facilities in Ecuador, American Samoa, Canada and Venezuela. Through strategic
+acquisitions, we have expanded our product offerings; further penetrated grocery chains, club stores, supercenters
+and mass merchandisers; improved market share; and leveraged our manufacturing capabilities.
+We believe our diversified, multi-category product line provides us with a competitive advantage in selling
+to the retail grocery industry. We sell our products in the U.S. retail dry grocery market primarily through
+grocery chains, club stores, supercenters and mass merchandisers. Our long-term relationships with our
+customers allow them to rely on our continuity of supply and our value-added services, such as our category and
+inventory management programs, which enable our customers to more effectively manage their inventory and
+business.
+History of Del Monte Foods Company
+Our predecessor was originally incorporated in 1916 and remained a publicly traded company until its
+acquisition in 1979 by the predecessor of RJR Nabisco, Inc. (“RJR Nabisco”). In December 1989, RJR Nabisco
+sold Del Monte’s fresh produce operations to Polly Peck International PLC. In January 1990, an investor group
+led by Merrill Lynch & Co. purchased Del Monte and certain of its subsidiaries from RJR Nabisco. Following
+this sale, we divested several of our non-core businesses and all of our foreign operations. In April 1997, we were
+recapitalized with an equity infusion from Texas Pacific Group and other investors. In February 1999, we again
+became a publicly traded company and are currently listed on the New York Stock Exchange and the Pacific
+Exchange under the symbol “DLM”.
+From 1997 to 2001, we completed several acquisitions including: in 1997, the acquisition of assets
+comprising Nestle USA, Inc.’s U.S. business of manufacturing and marketing certain processed tomato products
+and the rights to Contadina processed tomato products; in 1998, the rights to the Del Monte brand in South
+America from Nabisco, Inc. and Nabisco’s processed vegetable and tomato business in Venezuela; in 2000, the
+rights to the SunFresh brand citrus and tropical fruits line of the UniMark Group. Inc. (“UniMark”); and in 2001,
+the inventory and rights to the brand name of the S&W business from Tri Valley Growers, an agricultural
+cooperative association, which included processed fruits, tomatoes, vegetables, beans and specialty sauces.
+The Merger with the Acquired Businesses
+On December 20, 2002, we completed the acquisition of certain businesses of H.J. Heinz Company
+(“Heinz”), including Heinz’s U.S. and Canadian pet food and pet snacks, North American tuna, U.S. retail
+private label soup, and U.S. infant feeding businesses (the “Acquired Businesses”). The Acquired Businesses
+include brand names, such as StarKist, College Inn, 9Lives, Kibbles ‘n Bits, Pounce and Pup-Peroni.
+The acquisition was completed pursuant to a Separation Agreement (the “Separation Agreement”), dated as
+of June 12, 2002, between Heinz and SKF Foods Inc., then a wholly-owned direct subsidiary of Heinz (“SKF”),
+and an Agreement and Plan of Merger (the “Merger Agreement”), dated as of June 12, 2002, by and among
+3
+
+Del Monte Foods Company, Heinz, SKF and Del Monte Corporation (“DMC”), a wholly-owned direct
+subsidiary of DMFC. Under the terms of the Merger Agreement and Separation Agreement, (i) Heinz transferred
+the Acquired Businesses to SKF and distributed all of the issued and outstanding shares of SKF common stock
+on a pro rata basis (the “Spin-off”) to the holders of record of the outstanding common stock of Heinz on
+December 19, 2002, and (ii) DMC merged with and into SKF, with SKF being the surviving corporation and
+becoming a new wholly-owned subsidiary of DMFC (the “Merger”). In connection with the Merger, each share
+of SKF common stock was converted into 0.4466 shares of DMFC common stock. DMFC issued 156.9 million
+shares of DMFC common stock as a result of the Merger. Immediately following the Merger, SKF, as the new
+wholly-owned subsidiary of DMFC, changed its name to “Del Monte Corporation” (with respect to periods after
+the Merger, “DMC”).
+The Merger has been accounted for as a reverse acquisition in which SKF is treated as the acquirer and
+DMC the acquiree, primarily because Heinz shareholders owned a majority, approximately 74.5 percent, of
+DMFC’s common stock upon completion of the Merger. As a result, the historical financial statements of SKF,
+which reflect the operations of the Acquired Businesses while under the management of Heinz; became the
+historical financial statements of Del Monte as of the completion of the Merger. For the current reporting period,
+our financial statements reflect the combined operations of SKF and the existing Del Monte business for periods
+after December 20, 2002, and reflect solely the operations of SKF for periods prior to December 20, 2002.
+On December 20, 2002, in connection with the Merger, we borrowed under the following new senior
+secured credit facilities:
+•
+Term A Loan—$195.0 million under a six-year floating-rate term loan obligation with interest generally
+payable on the last day of each applicable interest period. Scheduled principal payments of the Term A
+Loan begin on April 30, 2004 and end on the maturity date.
+•
+Term B Loan—$705.0 million and €44.0 million ($45.0 million U.S. Dollar equivalent on December 20,
+2002) under an eight-year floating-rate term loan obligation with interest generally payable on the last
+day of each applicable interest period. Scheduled principal payments of the Term B Loan began on
+April 25, 2003 and end on the maturity date.
+In addition, in connection with the Spin-off and Merger, SKF issued $450.0 million ($300.0 million of
+which was issued directly to Heinz in connection with the Spin-off and subsequently sold by Heinz) of 8.625%
+senior subordinated notes due December 15, 2012 (“the 2012 Notes”). Also in connection with the Merger, we
+established a $300.0 million six-year floating rate revolving credit facility (the “Revolver”) with several lending
+participants, under which we initially borrowed $93.0 million. See “Item 7—Management’s Discussion and
+Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources” for a further
+description of the financing for the Spin-off and Merger.
+DMFC, then known as DMPF Holdings Corp., was incorporated under the laws of the State of Maryland in
+1989, renamed DMFC in December 1991, and was reincorporated under the laws of the State of Delaware in
+1998. DMC, the new wholly-owned subsidiary of DMFC, was incorporated in Delaware in June 2002 under the
+name SKF Foods, Inc. Each of DMFC and Del Monte Corporation maintains its principal executive office at One
+Market @ The Landmark, San Francisco, CA 94105. Del Monte’s telephone number is (415) 247-3000 and its
+website is www.delmonte.com. Periodic and current reports, including our annual report on Form 10-K, quarterly
+reports on Form 10-Q, current reports on Form 8-K and all amendments to such reports filed or furnished
+pursuant to Section 13(a) or 15(d) of the Exchange Act, are available free of charge on this website as soon as
+reasonably practicable, after such material is electronically filed with, or furnished to, the Securities and
+Exchange Commission.
+Company Products
+We have the following reportable segments:
+•
+The Consumer Products segment includes the seafood and Del Monte Brands operating segments, which
+manufacture, market and sell branded shelf-stable seafood, fruit, vegetable, and tomato products;
+4
+
+•
+The Pet Products segment includes the pet food and veterinary pet operating segments, which
+manufacture, market and sell dry and wet pet food, pet snacks and veterinary products.; and
+•
+The Soup and Infant Feeding Products segment includes the soup and infant feeding operating segment,
+which manufactures, markets and sells soup, broth, infant feeding and pureed products.
+The following table sets forth our total net sales by segment, expressed in dollar amounts and as percentages
+of our total net sales, for the fiscal years indicated (see Note 16 to our consolidated financial statements for fiscal
+2003 for operating income/loss by segment and for a discussion of changes in our reportable segments in fiscal
+2003):
+Fiscal Year
+2003
+2002
+2001
+(In millions)
+Net Sales:
+Consumer Products . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+$1,031.8
+$ 569.9
+$ 557.4
+Pet Products . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+837.3
+935.3
+965.6
+Soup and Infant Feeding Products . . . . . . . . . . . . . . . . .
+302.0
+311.8
+310.2
+Total Company . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+$2,171.1
+$1,817.0
+$1,833.2
+As a Percentage of Net Sales:
+Consumer Products . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+47.5%
+31.4%
+30.4%
+Pet Products . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+38.6%
+51.5%
+52.7%
+Soup and Infant Feeding Products . . . . . . . . . . . . . . . . .
+13.9%
+17.1%
+16.9%
+Total Company . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+100.0%
+100.0%
+100.0%
+The Industry
+Overall.
+The United States processed food industry is generally characterized by relatively stable growth
+based on modest price and population increases. We believe that fundamentals for the overall packaged food
+industry are favorable since these products are generally considered to be staple items for consumers to purchase.
+While consumption growth is predicted to be modest in the United States, we believe that certain product
+segments that address changing consumer needs, such as healthy snacking and packaged produce, offer
+opportunities for faster growth.
+We face substantial competition throughout our product lines from numerous well-established businesses
+operating nationally or regionally with single or multiple branded product lines, as well as from private label
+manufacturers, that compete for consumer preference, distribution, shelf space and merchandising support. In
+general, we compete on the basis of quality, breadth of product line, brand awareness, price, taste, nutrition,
+variety, value-added services such as inventory management services and convenience. A number of our
+competitors have broader product lines and substantially greater financial and other resources available to them.
+Food producers have been impacted by two key trends affecting their retail customers: consolidation and
+increased competitive pressures. Retailers are rationalizing costs in an effort to improve profitability, including
+efforts to reduce inventory levels, increase supply-chain efficiency and decrease working capital requirements. In
+addition, more traditional grocers have experienced increasing competition from rapidly growing club stores,
+supercenters and mass merchandisers, which offer every-day low prices. Retailer customers generally offer a
+private label store brand in addition to offering the number one and number two national or regional brands in
+different product categories. Sustaining strong relationships with retailers has become a critical success factor for
+food companies and is driving initiatives such as category and inventory management. Food companies that offer
+such value-added services have been able to increase shelf space, maximize distribution efficiencies, further
+strengthen their relationships with retailers and maintain their leadership positions.
+5
+
+Consumer Products.
+Branded food manufacturers typically establish pricing and lead innovation in the
+processed food categories in which our products compete. In the canned tuna market, private label sales
+accounted for only 13.4% of the total canned tuna market in fiscal 2003, while the top 3 branded competitors, led
+by our StarKist brand, accounted for over 80% of the canned tuna market. However, private label products
+collectively have the largest market shares in the vegetable and solid tomato categories and the second largest
+market share in the major fruit category. Private label products as a group represented 44.8%, 41.4%, and 32.3%
+of processed vegetable, major fruit and solid tomato sales, respectively, in fiscal 2003. The aggregate market
+share of the private label segment has remained relatively stable over the past several years in each of our
+principal product categories.
+Pet Products.
+The Pet Products categories in which we compete made up a multi-billion dollar market for
+fiscal 2003, growing at an average of 4% over the last three years. The markets in which we compete are dry and
+wet dog food, dry and wet cat food, and pet snacks. We believe category growth has been fueled by steadily
+increasing pet ownership and an increasing pet population, as over half of all American households own pets.
+Private label products accounted for approximately 15% of the total market share in the Pet Products categories
+in which we compete, with the rest of the market divided between a small number of branded manufacturers.
+Soup and Infant Feeding Products.
+The soup and infant feeding categories in which we compete include
+private label and branded soup and broth, gravy, and infant feeding products. Competitors in these markets
+include a small number of branded and private label manufacturers. Our private label soup and College Inn broth
+products compete in a market comprised of approximately 83% soup products and 17% broth products. This
+market’s retail sales include Campbell Soup’s Swanson broth brand, Campbell Soup’s Campbell’s brand, General
+Mills’ Progresso brand, and our products. Smaller regional brands and other private label manufacturers make up
+the rest of the market. While the overall market has experienced only modest 1% retail sales growth, the Ready-
+to-Serve segment continues to show growth, and has grown at a rate of 5.3% from fiscal year 2002 to 2003. Total
+private label retail sales make up approximately 13% of the market.
+The vast majority of products in the infant feeding categories are sold through the retail grocery channel as
+well as mass merchandisers. Overall, the grocery channel is currently declining in retail sales, due to both a shift
+in sales away from the traditional grocery channel towards mass merchandisers and declining birth rates.
+Novartis’ Gerber, Milnot’s Beech-Nut, and Del Monte’s Nature’s Goodness brands make up over 90% of the
+market. Private label is a relatively new entry in this market and has only limited retail distribution.
+Consumer Products
+The Consumer Products segment is made up of the following categories:
+•
+Del Monte Brands: fruit, vegetable, and tomato products; and
+•
+Seafood products: pouch tuna and canned tuna.
+We are one of the largest marketers of processed vegetables, fruit, solid tomatoes and tuna in the United
+States, with 23.2%, 42.3%, 20.5% and 41.8% market share in fiscal 2003, respectively. Our seafood business,
+consisting of StarKist branded seafood products, had nearly double the market share of its nearest competitor.
+Our Del Monte Brands products are in mature categories, characterized by high household penetration. We
+sell our Del Monte Brands products under the Del Monte, S&W, SunFresh, Fruit Naturals, Orchard Select, and
+Contadina brands, as well as private label to key customers. Due to our strong brand awareness and our
+value-added products, we are able to price our vegetable, fruit and solid tomato products at a premium compared
+to private label products, which enables us to realize higher margins.
+While almost half of our tuna case sales are of chunk light tuna in cans, we are expanding our focus on new
+innovative products in order to shift the product mix away from commodity-like products and towards products
+6
+
+with higher retail prices and higher profit margins. New product launches such as the StarKist Flavor Fresh
+Pouch introduced in October 2000, and Lunch-To-Go and Tuna Creations introduced in 2002, reflect this
+objective. In fiscal 2003, our StarKist brand had the highest market share of pouch tuna.
+Our Del Monte Brands category includes vegetable, fruit and tomato products, such as: vegetables,
+including cut green beans, French-style green beans, whole kernel and cream-style corn, peas, mixed vegetables,
+spinach, carrots, potatoes, asparagus, zucchini, lima beans and wax beans; fruit, including cling peaches, pears,
+fruit cocktail/mixed fruits, apricots, freestone and spiced peaches, mandarin oranges, cherries, grapefruits,
+pineapple, and tropical mixed fruit; tomato products, including stewed, crushed, diced, chunky, wedges, and
+puree products, as well as ketchup, tomato sauce, tomato paste, and spaghetti and pizza sauces. Our seafood
+category products include canned and pouch tuna, including solid white albacore tuna, chunk white albacore
+tuna, chunk light tuna, tuna fillets, and low-sodium and low-fat tuna.
+Competitors in Del Monte Brands products include branded and private label vegetable, fruit, and tomato
+processors. Private label products taken as a whole command the largest share of the processed vegetable market,
+but their market share has remained relatively stable over the past decade. Our primary competitors in the
+vegetable market are Green Giant and private label; in the fruit market, competitors include Signature Fruit
+Company’s Libby’s and private label, Pacific Coast Producers’ private label and Dole; and in the tomato market,
+competitors include Con Agra’s Hunts, Heinz’s Classico and Heinz brands, Campbell’s Prego, Unilever’s Ragu
+and private label.
+Our seafood products compete based on their price, brand recognition, taste and convenience. Competitors
+include a small number of large branded and private label producers. The StarKist brand primarily competes with
+Centre Partner’s Bumble Bee and Chicken of the Sea brands in the branded tuna market. These top three brands,
+combined, account for over 80% of the tuna market.
+Pet Products
+The Pet Products segment is made up of the following categories:
+•
+Pet Food: pet food and pet snacks; and
+•
+Veterinary Pet: veterinary products.
+Our pet products represent some of the leading pet food and pet snacks in the United States, with a strong
+presence in most major product categories. Our pet products portfolio includes well-recognized national brands,
+as well as strong regional brands. We compete in the dry and wet dog food categories, with market shares of
+7.5% and 12.1%% in fiscal 2003, respectively; the dry and wet cat food categories, with market shares of 4.4%
+and 21.0% respectively; and the chewy dog snack, biscuit crunchy dog snack, and cat treats pet snacks
+categories, with market shares of 38.8%, 11.1%, and 36.3%, respectively, in fiscal 2003. The products in the pet
+foods categories are primarily marketed under nationally recognized, industry leading brands. 9Lives wet cat
+food is associated by consumers with the widely recognizable icon Morris the Cat. Kibbles ‘n Bits dog food is
+comprised of crunchy, moist and meaty pieces and has historically been supported by ad campaigns featuring the
+familiar “Kibbles ‘n Bits” jingle.
+Our pet snacks business enjoys strong brand equity in the fastest growing and highest margin category of the
+pet food industry. We have a diverse and expanding pet snack product portfolio, including brands such as Pounce
+and Pup-Peroni, which have leading market shares in the cat snacks and soft and chewy dog snacks categories,
+respectively, in fiscal 2003. Pounce cat snacks include both crunchy and chewy snacks. Pup-Peroni dog snacks
+include the traditional soft and chewy snack and the new Pup-Peroni Nawsomes! product. Our pet snacks
+businesses also include the well-established brands Snausages, Jerky Treats, Canine Carry-Out and Meaty Bone.
+We are focused on expanding our sales in the pet snacks category through continued product and packaging
+innovation and the targeting of new consumer segments, as illustrated by the recent introduction of the
+7
+
+Snausages Scooby Snacks crunchy dog snacks, targeted to children who own pets, and the innovative, braided
+Pup-Peroni Nawsomes! dog snack packaged in a tennis ball can. We are also expanding our reach by placing
+products in new distribution channels and in non-traditional locations such as check-out aisles of retailers.
+Our veterinary pet products category consists of pet food and pet snacks that are formulated to address
+specific pet health issues and dietary needs. We offer veterinary pet food and pet snack products in the United
+States and Canada under the brands IVD and MediCal. The veterinary pet products business has a different target
+customer, research and development process and distributor base than the general pet products business and is
+priced at a premium compared to the general pet products business.
+The mass market pet food and pet snacks products are distributed in most channels serving retail markets,
+and the veterinary pet food and pet snacks products are distributed primarily through veterinarians. We also
+manufacture private label pet food for a select number of retailers.
+Competition in the pet food and pet snacks categories in grocery and pet store outlets is primarily based on
+taste, brand recognition, nutrition, variety and price. In the veterinary channel, it is based on efficacy and
+veterinarian recommendations. We face competition from branded and private-label pet food and pet snack
+products manufactured by companies such as Nestle-Purina, Mars, Colgate, Kraft, Doane Pet Care, Procter &
+Gamble’s Iams division, and Menu.
+Soup and Infant Feeding Products
+The Soup and Infant Feeding Products segment can be separated by two distinct product categories:
+•
+Soup and broth products; and
+•
+Infant feeding and pureed products.
+Our soup and broth products include private label soup and College Inn broth. Our private label soup
+products accounted for well over half of the private label soup market, while our College Inn broth products
+accounted for 15.1% of the total broth market in fiscal 2003. In fiscal 2003, we were the second largest marketer
+of non-formula, infant feeding products in the United States, with 11.7% of the retail grocery market. We market
+prepared and dried infant foods under the Nature’s Goodness brand.
+We market and produce a broad array of private label soup products, including ready-to-serve, homestyle,
+chunky, condensed and broth. We market College Inn chicken, beef and vegetable broths and specialty broths.
+Since fiscal 2000, our private label soup business has exhibited strong sales growth partially through private label
+soup gaining share within the soup category, but principally as a result of an increase in the number of retailers
+using our private label soup. We established our industry-leading position in the private label soup market by
+providing branded expertise to grow the business through product formulation and merchandising support. We
+market broth products under the brand College Inn. College Inn is a regional brand focused primarily in the
+northeastern United States. In fiscal 2003, while it has approximately 15.1% of the overall U.S. broth market and
+was the second largest branded broth product in the U.S., it had approximately 43% market share in its core
+markets in the northeastern United States, which make up 86% of its total case volume. Specialty broth products,
+such as fat-free, low-sodium and flavored chicken and beef broths, are priced at a premium compared to other
+broth products and carry higher margins. We recently began selling broth products in resealable cartons,
+reflecting our continued commitment to innovation and convenience for the consumer. Our soup and broth
+products compete on the basis of taste, variety and price. Competitors in soup include a small number of branded
+and private label manufacturers. Our soup products compete primarily with Campbell Soup’s Campbell’s and
+General Mills’ Progresso brands, and our College Inn broth competes primarily with Campbell Soup’s Swanson
+brand.
+Our Nature’s Goodness baby food is aimed at three different stages of infant development: beginner foods,
+combination-ingredient foods and toddler meals. Our products in the beginner stage include a wide variety of
+8
+
+single-ingredient processed baby cereals, fruits, vegetables and juices marketed under our Nature’s Goodness
+Step One brand. The combination-ingredient stage includes meats, dinners and desserts, in addition to those
+foods offered in our Step One line. These products are marketed under our Nature’s Goodness Step Two and
+Nature’s Goodness Step Three brands, which are formulated for infants between the ages of 6 to 12 months. The
+toddler meals stage offers infant feeding products that resemble adult-style meals. These products are marketed
+under our Nature’s Goodness Step Four brand and are targeted for toddlers from the age of one year. The U.S.
+infant feeding market is led by Gerber, which has over 70% share of the market. Retailers typically choose to
+stock two brands of infant feeding products, typically Gerber and one of the two other large national brands,
+Nature’s Goodness or Beech-Nut.
+Sales, Marketing and Value-Added Services
+Sales and Marketing
+We use both independent retail brokers and a direct sales force to sell our products to our customers in
+different channels. We use retail brokers for the retail grocery channel and most of our drug store customers. A
+direct sales force is used for most of our club store, supercenter and mass merchandiser customers. We use a
+combination of retail brokers and a direct sales force for channels such as pet specialty, foodservice, food
+ingredients, private label and military.
+In January 2003, we appointed one primary national retail grocery broker to represent us for a broad range
+of grocery retailers as well as certain other channels. We also use this broker to handle the bulk of account calls
+and to supplement customer management for our sales teams. We pay commissions to this broker based on a
+percentage of sales or on a case rate for some products.
+We believe that a focused and consistent marketing strategy is critical to the successful merchandising and
+growth of our brands. Our marketing function includes new product development, pricing strategy, consumer
+promotion, advertising, publicity and package design. We use consumer advertising to support awareness of new
+items and initial trial by consumers and to build recognition of our brand names, and use trade spending to
+deliver merchandising and price promotion to our customers.
+Value-Added Services
+Our category management software is designed to assist customers in managing an entire product category,
+including other branded and private label products in the same category. Customers using our category
+management services are able to more rapidly identify optimal shelving and merchandising strategies for our
+various product categories so as to achieve an optimal product mix and overall category performance. We believe
+that utilization of these category management tools has contributed to increased shelf presence for our products
+relative to those of our competitors.
+We also offer vendor-managed inventory services which enable our customers to optimize their inventory
+requirements while maintaining their ability to service consumers. We manage the inventory of our products for
+customers who account for approximately 25% of our retail sales. For these customers, we provide inventory
+management software that analyzes market trends to determine optimal inventory and service levels, as well as
+the human resources necessary to implement the software. We believe providing these value-added services will
+continue to enhance our relationships with our retail customers, help drive our long-term sales growth, and
+strengthen our competitive position.
+9
+
+Foreign Sales and Operations
+Revenues from Foreign Countries
+The following table sets forth foreign and export sales, by geographic region:
+Fiscal Year
+2003
+2002
+2001
+(In millions)
+Canada . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+$
+71.2
+$
+72.9
+$
+70.6
+South America . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+14.4
+5.4
+13.6
+Asia . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11.4
+2.4
+4.1
+Mexico, Central America, the Caribbean and other countries . . . .
+4.6
+2.5
+5.7
+Net sales—foreign and export
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+101.6
+83.2
+94.0
+Net sales—United States . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2,069.5
+1,733.8
+1,739.2
+Total net sales . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+$2,171.1
+$1,817.0
+$1,833.2
+We sell our products in Canada through either a broker or our direct sales force. Sales to South America
+relate to sales to U.S. exporters for distribution in South America, as well as sales from local operations in South
+America. We sell our products in Asia to U.S. exporters for distribution in Asia, as well as to Asian-based
+distributors, licensees and Del Monte Philippines, an unaffiliated company. Sales to Mexico, Central America,
+the Caribbean and other countries are made to licensees and U.S. exporters.
+Foreign Operations
+In South America, we have subsidiaries in Venezuela, Colombia, Ecuador and Peru. We operate a food
+processing plant in Venezuela. We purchase raw product, primarily vegetables, from approximately 12 growers
+in Venezuela. Our products in Venezuela are sold through twelve local distributors. In Colombia, Ecuador and
+Peru, our products are sold through one national distributor in each country. We also have pet food production
+and distribution facilities in Canada and a tuna production facility in American Samoa. We co-manage two tuna
+processing facilities in Ecuador. We utilize co-packers in the Philippines, Canada, Mexico, China, Thailand,
+Chile, Costa Rica and Spain, and we have a contractual relationship with Del Monte Philippines, an unaffiliated
+company, for pineapple supply.
+Geographic Location of Fixed Assets
+Our fixed assets are primarily located in the United States, with $83.0 million, or 9.5% of our total net fixed
+assets located in foreign countries, including American Samoa.
+Customers
+Our products are carried by most food retailers in the U.S. and we have developed strong, long-term
+relationships with all major participants in the retail grocery trade. In recent years, there has been significant
+consolidation in the grocery industry through acquisitions. We have sought to establish and strengthen our
+alliances with key customers by offering them sophisticated software applications to, among other things, assist
+in managing their inventories. These customers increasingly rely on sophisticated manufacturers, such as
+Del Monte, as they become more diverse through consolidations.
+On a consolidated basis, sales to one customer, Wal-Mart, represented approximately 24% of sales for fiscal
+2003. Wal-Mart, which includes Wal-Mart’s stores and supercenters as well as SAM’S CLUB, is also the most
+significant customer of each of our reportable segments, with sales to Wal-Mart representing in excess of 10% of
+sales in each segment. Kroger is also a significant customer of our Soup and Infant Feeding reportable segment,
+10
+
+with sales to Kroger representing approximately 10% of this segment’s sales. We believe our sales to these
+customers tend to reflect the overall U.S. retail grocery market share held by these customers.
+Supply
+The cost of raw materials may fluctuate due to weather conditions, government regulations, growers’
+pricing, fish pricing, economic climate, seasonal factors or other unforeseen circumstances. We maintain long-
+term relationships with growers to help ensure a consistent supply of raw product. We also manage exposure to
+changes in commodities markets as considered necessary by hedging certain ingredient requirements such as
+soybean meal, soybean oil, corn, or wheat. We own virtually no agricultural land.
+Consumer Products
+We manufacture our products from a wide variety of raw materials. For the Del Monte Brands business,
+each year, we buy over one million tons of fresh vegetables, fruit and tomatoes from individual growers, farmers,
+and cooperatives located primarily in the United States. Our vegetable supply contracts are generally for a one-
+year term and require delivery from contracted acreage with specified quality. Prices are negotiated annually. We
+purchase raw product from approximately 700 vegetable growers located primarily in Wisconsin, Illinois,
+Minnesota, Washington and Texas. Our fruit supply contracts range from one to ten years. Prices are generally
+negotiated with grower associations and are reset each year. We purchase raw fruit product from approximately
+500 fruit growers located in California, Oregon and Washington. Contracts for other fruits require delivery of
+specified quantities each year. We purchase raw tomato product from approximately 25 tomato growers located
+in California, where approximately 94% of domestic tomatoes for processing are grown. We actively participate
+in agricultural management, agricultural practices, quality control and compliance with all pesticide/herbicide
+regulations. Dairy products, proteins, sugar, spices, grains, flour, and certain other fruits and vegetables are
+generally purchased on the open market.
+Our tuna supply is obtained through spot and term contracts directly with tuna vessel owners and
+cooperatives in both the western tropical Pacific and eastern tropical Pacific and by global brokered transactions.
+In April 2001, Heinz entered into a supply agreement to purchase certain quantities of raw tuna from Tri-Marine
+International, Inc. Total annual purchases to be made under this 10-year agreement are approximately $40.0
+million. We assumed this supply agreement in connection with the Merger.
+In conjunction with the acquisition of the rights to the SunFresh brand citrus and tropical fruits line from
+UniMark in fiscal 2001, we executed a five-year supply agreement under which a UniMark affiliate produces
+certain chilled, jarred and canned fruit products for us at its facility in Mexico. We purchase products under this
+supply agreement at market prices.
+We have a supply agreement to source the majority of our pineapple requirements from Del Monte
+Philippines. The agreement has an indefinite term subject to termination on three years’ notice.
+Pet Products
+Generally we purchase meat, meat by-products, other proteins, and other materials on the open market. Our
+other ingredient purchases include corn, soy meal, wheat, and related by-products. For these commodities, we
+maintain a hedging program designed to limit our financial exposure to price fluctuations. Average coverage of
+hedges ranges from 3 to 12 months of projected production requirements.
+Soup and Infant Feeding Products
+We source the majority of our raw materials on the open market, except for raw materials for co-packed
+products, which we primarily purchase directly from the co-packers. We require fruits and vegetables in order to
+manufacture our infant foods and soup products which are purchased and stored for year-round availability.
+11
+
+Cans and Ends
+We have long-term supply agreements with two suppliers covering the purchase of metal cans and ends. Our
+agreement with Impress Holdings, B.V. (“Impress”) grants Impress the exclusive right, subject to certain
+specified exceptions, to supply metal cans and ends for our pet and seafood businesses. Total annual purchases
+made under this 10-year agreement, which expires on August 13, 2010, are currently approximately
+$137.0 million. The agreement includes certain minimum volume purchase requirements and guarantees a certain
+minimum financial return to Impress. Our principal agreement with Silgan Containers Corporation (“Silgan”) is a
+ten-year supply agreement for metal cans and ends used by our Del Monte Brands business. The base term of this
+supply agreement extends to December 21, 2006. Under the agreement and subject to certain specified
+exceptions, we must purchase all of our Del Monte Brands business requirements for metal food and beverage
+containers in the United States from Silgan. Annual purchases under this agreement currently total approximately
+$205.0 million. We have a second agreement with Silgan pursuant to which Silgan supplies cans and ends for our
+soup and broth business. Current annual purchases under this agreement are approximately $29.0 million. Pricing
+under the Impress and Silgan agreements is adjusted to reflect changes in metal costs and annually to reflect
+changes in the costs of manufacturing.
+Production and Distribution
+Production
+Consumer Products.
+We operate fourteen production facilities for our Consumer Products segment in the
+United States, American Samoa and Venezuela. See “Item 2. Properties” for a listing of our production facilities.
+Our Del Monte Brands operating segment has a seasonal production cycle and produces the majority of our
+products between the months of June and October. Most of our seasonal plants operate at close to full capacity
+during the packing season. Seafood production occurs throughout the year.
+The Del Monte Brands operating segment uses approximately 30 co-packers and several repackers, located
+in the U.S. and foreign locations. Co-packers are used for pineapple, tropical fruit salad, citrus fruits, mandarin
+oranges, pickles and certain other products, including several products sold under the S&W brand. From time to
+time, we also use co-packers to supplement supplies of certain processed vegetables, fruit, tomato and specialty
+products.
+The seafood operating segment also uses co-packers and repackagers to supplement production capacity and
+package certain products. The seafood business uses third-party co-packers in the U.S., Thailand and Ecuador for
+canned and pouched products.
+Pet Products.
+Our pet products are manufactured in four of our production facilities, strategically located
+in the U.S. and Canada. We also use a limited number of third party co-packers and repackers located within the
+U.S. and Canada to supplement production capacity. Our facility in Bloomsburg, PA, packs all of our wet pet
+product requirements. In Lawrence, KS, we pack all of our Kibbles ‘n Bits products in a variety of sizes and
+package types. Our Topeka, KS and Elmira, Ontario facilities produce a wide variety of dry dog and cat products
+for both the U.S. and Canadian markets. In addition, our Topeka factory produces a wide variety of pet snacks in
+a whole range of packages.
+Soup and Infant Feeding Products.
+Our Soup and Infant Feeding Products production is currently
+performed at one production facility, and is supplemented by six co-packers and one repacker. Our plant, in
+Pittsburgh, PA, produces private label soup, College Inn broth, and Nature’s Goodness infant feeding products.
+This plant has benefited from capital investment over the years to allow a highly automated process for making
+quality products. In the fall of 2003, we plan to commence soup and broth production at our Mendota, IL facility,
+increasing the capacity and capabilities of our production matrix. Previously, soup was produced for us at a third-
+party plant in Muscatine, IA, which provided product to us as a co-packer for a period after the Merger. We also
+use co-packers to provide additional capacity and packaging capabilities for our infant feeding product portfolio.
+All of our co-packers are located in North America.
+12
+
+Distribution
+See “Item 2. Properties” for a listing of our distribution centers, by segment. Customers can order products
+to be delivered via third party trucking, on a customer pickup basis or by rail. Our distribution centers provide,
+among other services, casing, labeling and special packaging. We have three separate distribution networks: the
+seafood and Pet Products network, the Soup and Infant Feeding Products network and the Del Monte Brands
+network. As part of our integration process, we are evaluating our distribution center networks.
+Information Services
+We entered into a ten-year agreement with Electronic Data Systems Corporation (“EDS”) to provide service
+and administration in support of information services functions for the pre-Merger Del Monte’s U.S. operations,
+beginning in November 2002. Monthly payments are based on scheduled costs for services, a portion of which
+are subject to an inflation adjustment. See Note 13 to the consolidated financial statements for a further
+discussion of this agreement.
+As a result of the Merger, we also acquired an internal information systems staff, located in our Pittsburgh,
+PA. office, which had provided services to the Acquired Businesses prior to the Merger.
+In connection with our efforts to integrate the Acquired Businesses into Del Monte, we have selected
+common platforms for our enterprise resource planning (“ERP”), supply chain planning, and trade spending
+management and financial planning and reporting systems. As part of our evaluation of different platforms, we
+considered various effects of the integration, including disruption to our business, cost effectiveness (short and
+long term), time required to integrate and deliver synergies and ability to evolve our operational model.
+The system integration processes are underway and are currently ahead of schedule. Business process
+prototypes are presently being evaluated to confirm that the systems for our combined operations will support our
+internal requirements as well as the requirements of our external customers. We are scheduled to substantially
+complete the implementation of the new financial support systems prior to the end of fiscal year 2004, with final
+completion in fiscal 2005.
+In April 2003, the Board approved the “Information Technology Integration Project,” consisting of $5.0
+million of expense and $15.0 million of capital expenditures. This project will implement this single corporate
+systems platform throughout Del Monte.
+Research and Development
+Our research and development organization provides product, packaging and process development,
+analytical and microbiological services, as well as agricultural research and seed production. In fiscal 2003, 2002
+and 2001, research and development expenditures were $18.9 million, $15.1 million and $8.9 million,
+respectively. We maintain a research and development facility in Walnut Creek, CA, where we develop product
+line extensions and conduct research in a number of areas related to our Del Monte Brands businesses, including
+seed production, packaging, pest management, food science and plant breeding. We operate a research and
+development facility in Terminal Island, CA where we develop product lines and research existing products
+related to the pet food and pet snack products. We also operate a research and development facility in Pittsburgh,
+PA where we develop products and packaging related to our soup, infant feeding and tuna products. These
+technology facilities employ scientists, engineers and researchers and are equipped with pilot shops and test
+kitchens. We regularly test our products with consumers as part of our effort to ensure that we are providing tasty
+and satisfying, high quality products.
+13
+
+Intellectual Property
+We own a number of registered and unregistered trademarks for use in connection with various food
+products, including:
+•
+Consumer Products: Del Monte, Contadina, StarKist, S&W, SunFresh, Fruit Cup, Fruit Naturals,
+Orchard Select, Tropical Select
+•
+Pet Products: Kibbles ‘n Bits, 9Lives, Pup-Peroni, Pounce; and
+•
+Soup and Infant Feeding Products: College Inn, Nature’s Goodness.
+Brand name recognition and the product quality associated with our brands are key factors in the success of
+our products. The current registrations of these trademarks in the United States and foreign countries are
+effective for varying periods of time, and may be renewed periodically, provided that we, as the registered owner,
+or our licensees where applicable, comply with all applicable renewal requirements including, where necessary,
+the continued use of the trademarks in connection with similar goods. We are not aware of any material
+challenge to our ownership of our major trademarks.
+We own 25 issued U.S. patents covering food production and preservation methods, methods for
+manufacturing cans and ends, methods for sealing cans, animal foods, and food processing equipment. These
+patents expire between 2003 and 2018 and cannot be renewed. Patents are generally not material to our business
+as a whole.
+We have developed a number of proprietary vegetable seed varieties, which we protect by restricting access
+and/or by the use of non-disclosure agreements. We cannot guarantee that these methods will be sufficient to
+protect the secrecy of our seed varieties. In addition, other companies may independently develop similar seed
+varieties. We have obtained U.S. plant variety protection certificates under the Plant Variety Protection Act on
+some of our proprietary seed varieties. Under a protection certificate, the breeder has the right, among other
+rights, to exclude others from offering or selling the variety or reproducing it in the United States. The protection
+afforded by a protection certificate generally runs for 20 years from the date of its filing and is not renewable.
+We have granted various perpetual, exclusive, royalty-free licenses for use of the Del Monte name and
+trademark, along with certain other trademarks, patents, copyrights and trade secrets, generally outside of the
+United States to other companies or their affiliates. In particular, Kraft Foods Inc. holds the rights to use the Del
+Monte trademark in Canada; Kikkoman Corporation holds the rights to use Del Monte trademarks in Asia and the
+South Pacific (excluding the Philippines); Cirio Del Monte Foods International and its affiliates hold the rights in
+Europe, Africa and the Middle East; ConAgra Foods Inc. holds the right to use the Del Monte trademarks with
+respect to processed food and beverage products in Mexico; Del Monte Pan American of Panama holds similar
+rights in Central America and the Caribbean; Del Monte Pacific Resources Limited controls the rights in the
+Philippines and the Indian Subcontinent to the Del Monte brand name; Fresh Del Monte Produce Inc. holds the
+rights to use the Del Monte name and trademark with respect to fresh fruit, vegetables and produce throughout
+the world; and PVF Operating Co., LLC holds the rights to use Del Monte trademarks in the United States,
+Mexico, Central America and the Caribbean, with respect to dried fruit, nuts, and dried fruit and nut mixes.
+We retain the right to review the quality of the licensee’s products under each of our license agreements. We
+generally may inspect the licensees’ facilities for quality and the licensees must periodically submit samples to us
+for inspection. Licensees may grant sublicenses but all sublicensees are bound by these quality control standards
+and other terms of the license.
+Our registered and unregistered trademarks associated with the acquired seafood business relate primarily to
+North America. Our trademarks associated with the acquired Pet Products business relate primarily to North
+America but also to portions of Europe and Africa. With respect to our soup business, our trademarks relate
+primarily to the United States, Canada and Australia. Our trademarks associated with our Infant Feeding business
+primarily relate to the United States.
+14
+
+We license, for use on pet snacks, the Scooby trademark from Warner Bros. Consumer Products, a division
+of Time Warner Entertainment Company, L.P.
+Under the terms of the Separation Agreement and a Trademark License Agreement with Heinz, the
+Acquired Businesses received, in the Merger, an eighteen-month transitional license to use the Heinz brand name
+on acquired products and a twelve-month transitional license to use the Heinz trade-name and domain name on
+acquired products; provided however the Acquired Businesses may be restricted from printing new packaging
+with the Heinz trade or domain name after the date six months from the effective time of the Merger and with the
+Heinz brand name after the date nine months from the effective time of the Merger.
+We have also granted various security and tangible interests in our trademarks and related trade names,
+copyrights, patents, trade secrets and other intellectual property to our creditors, in connection with our senior
+credit facilities, and to our licensees, to secure certain obligations of Del Monte under the license agreements.
+Governmental Regulation; Environmental Compliance
+As a manufacturer and marketer of food products, our operations are subject to extensive regulation by
+various federal government agencies, including the Food and Drug Administration, the United States Department
+of Agriculture and the Federal Trade Commission (“FTC”), as well as state and local agencies, with respect to
+production processes, product attributes, packaging, labeling, storage and distribution. Under various statutes and
+regulations, these agencies prescribe requirements and establish standards for safety, purity and labeling. Our
+products must comply with all applicable laws and regulations, including food and drug laws, of the jurisdictions
+in which they are manufactured and marketed, such as the Federal Food, Drug and Cosmetic Act of 1938, as
+amended and the Federal Fair Packaging and Labeling Act of 1966, as amended. In addition, advertising of our
+products is subject to regulation by the FTC, and our operations are subject to certain health and safety
+regulations, including those issued under the Occupational Safety and Health Act. Our manufacturing facilities
+and products are subject to periodic inspection by federal, state and local authorities. We seek to comply at all
+times with all such laws and regulations and to obtain any necessary permits and licenses, and we are not aware
+of any instances of material non-compliance. We believe our facilities and practices are sufficient to maintain
+compliance with current applicable governmental laws, regulations, permits and licenses. Nevertheless, we
+cannot guarantee that we will be able to comply with any future laws and regulations or requirements for
+necessary permits and licenses. Our failure to comply with applicable laws and regulations or obtain any
+necessary permits and licenses could subject us to civil remedies including fines, injunctions, recalls or seizures
+as well as potential criminal sanctions.
+As a result of our agricultural, food processing and canning activities, we are subject to numerous
+environmental laws and regulations. These laws and regulations govern the treatment, handling, storage and
+disposal of materials and waste and the remediation of contaminated properties. Violations or non-compliance
+with these laws and regulations could result in the imposition of fines or civil liability against us by governmental
+entities or private parties. We seek to comply at all times with all of these laws and regulations and are not aware
+of any instances of material non-compliance. Outside the United States, we are also subject to applicable multi-
+national, national and local environmental laws and regulations in the host countries where we do business. We
+have specific programs across our international business units designed to meet compliance with requirements in
+the environmental area. However, we cannot predict the extent to which the enforcement of any existing or future
+environmental law or regulation may affect our operations. Among the environmental matters currently affecting
+us are the following:
+•
+We are conducting groundwater remediation at our Stockton, CA property associated with petroleum
+hydrocarbon contamination that resulted from the operations of a prior owner of the property. After
+consultation with governmental authorities, we have selected and begun implementation of a remedial
+alternative. At the present time, we are unable to predict the total cost for the remediation. Further,
+investigation and remediation of environmental conditions may be required in the future at other
+properties currently or formerly owned or operated by us. Nonetheless, based on current information, we
+15
+
+do not expect that the costs associated with the Stockton, CA remediation or any other potential future
+remediation will have a material adverse effect on our financial condition.
+•
+Governmental authorities and private claimants have notified us that we may be liable for environmental
+investigation and remediation costs at certain contaminated sites, including certain third-party sites at
+which we disposed of wastes. We may be liable for remediation costs at these sites as a result of alleged
+leaks, spills, releases or disposal of certain wastes or other substances at these sites. With respect to a
+majority of these sites, we have settled our liability. Based upon the information currently available, we
+do not expect that our liability for the remaining sites will be material. We may receive additional
+claims that we are potentially liable for environmental investigation and remediation costs at other sites
+in the future.
+•
+We expect to perform soil and groundwater investigation and remediation at our Terminal Island, CA
+property as part of the closure and demolition of a facility which was operated by a joint venture to
+which StarKist was a party. We assumed this liability pursuant to the Merger Agreement. We are in an
+early stage of consultation with the Port of Los Angeles, which owns the property on which this facility
+was located, regarding the nature and scope of the investigation and remediation to be performed. At the
+present time, we are unable to predict the total cost for the investigation and remediation. Nonetheless,
+based on current information, we do not expect that the costs associated with this investigation and
+remediation will have a material adverse effect on our financial condition.
+Our environmental expenditures in recent years’ have related to wastewater treatment systems, settlement of
+environmental litigation and underground storage tank (“UST”) remediation activities. We project that we will
+spend approximately $3.4 million in fiscal 2004 on capital projects and other expenditures in connection with
+environmental compliance, primarily for boiler upgrades, compliance costs related to the consolidation of our
+fruit and tomato processing operations and continued UST remediation activities. We believe that our
+environmental liabilities will not have a material adverse effect on our financial position or results of operations.
+The Marine Mammal Protection Act of 1972 and the regulations under this act regulate the incidental taking
+of dolphin in the course of fishing for yellowfin tuna in the eastern tropical Pacific Ocean, where a portion of our
+light-meat tuna is caught. In 1990, the StarKist Seafood business, under the Heinz organization, voluntarily
+adopted a worldwide policy not to purchase tuna caught in the eastern tropical Pacific Ocean through the
+intentional encirclement of dolphin by purse seine nets and reaffirmed its policy not to purchase tuna caught
+anywhere using gill nets or drift nets. Also in 1990, the Dolphin Protection Consumer Information Act was
+enacted regulating the labeling of tuna products as “dolphin safe” and bans the importation of tuna caught using
+high seas drift nets. The Marine Mammal Protection Act was amended in 1992 to further regulate tuna fishing
+methods that involve marine mammals. Compliance with these laws and regulations and StarKist Seafood’s
+voluntary policy has not had, and is not expected to have, a material adverse effect on our operations or financial
+condition. In 1997, Congress passed the International Dolphin Conservation Program Act, which modified the
+regulation of the incidental taking of dolphins in the course of fishing for yellowfin tuna in the eastern tropical
+Pacific Ocean and revised the definition of “dolphin safe”. Despite the passage of the less-restrictive
+International Dolphin Conservation Program Act, we remain committed to the more dolphin-friendly standards
+of the Marine Mammal Protection Act. Revision of the definition of “dolphin safe” and modification of the
+regulation of the incidental taking of dolphins in the course of fishing for yellowfin tuna in the eastern tropical
+Pacific Ocean have not had, and management does not expect them to have, a material adverse effect on our
+operations or financial condition.
+Working Capital
+We maintain a revolving line of credit to fund our working capital needs. Our quarterly operating results
+have varied in the past and are likely to vary in the future based upon a number of factors. Our working capital
+requirements are seasonally affected by the growing cycle of some of the products we process. Our inventory
+16
+
+position for these products is also seasonally affected by this growing cycle. The vast majority of Del Monte
+Brands’ inventories are produced during the harvesting and packing months of June through October and
+depleted through the remaining seven months. Seafood, pet, and soup and infant feeding products are produced
+throughout the year. Accordingly, our working capital requirements can fluctuate significantly throughout the
+year.
+Prior to the Merger, Heinz performed the cash management function for the Acquired Businesses, including
+sweeps of available cash held in excess of obligations. These transactions are shown as “net parent settlements”
+in our statements of cash flows.
+Employees
+We employ approximately 8,400 full-time employees in the U.S. and abroad. In addition, temporary
+seasonal workers are hired during the Del Monte Brands pack season, typically June through October, adding
+approximately 8,800 seasonal employees to our workforce during those months. We consider our relationship
+with our employees to be good.
+We have 17 collective bargaining agreements with 16 union locals covering approximately 58% of our
+hourly full time and seasonal employees. Of these employees, approximately 2% are covered under a collective
+bargaining agreement scheduled to expire in September of 2003, and approximately 2% are covered under four
+collective bargaining agreements scheduled to expire in calendar year 2004. These agreements are subject to
+negotiation and renewal. Failure to renew any of these collective bargaining agreements may result in a strike or
+work stoppage that could materially adversely affect our operations.
+17
+
+Executive Officers of Del Monte Foods Company
+The following table sets forth the name, age and position of individuals who currently hold positions as
+executive officers of DMFC. To our knowledge, there are no family relationships between any director or
+executive officer and any other director or executive officer of DMFC. These individuals hold the same positions
+with DMC. Executive officers serve at the discretion of DMFC’s Board of Directors. Additionally, executive
+officers may be elected to DMFC’s Board. Mr. Wolford currently serves as the Chairman of the DMFC Board of
+Directors.
+Name
+Age
+Positions
+Richard G. Wolford . . . . . . . .
+58
+Chairman of the Board, President and Chief Executive Officer; Director
+Wesley J. Smith . . . . . . . . . .
+56
+Chief Operating Officer
+David L. Meyers . . . . . . . . . .
+57
+Executive Vice President, Administration and Chief Financial Officer
+Nils Lommerin . . . . . . . . . . .
+38
+Executive Vice President, Human Resources
+Robert P. Magrann . . . . . . . .
+59
+Executive Vice President, Sales
+Donald J. Binotto . . . . . . . . .
+48
+Managing Director, StarKist Seafood
+Marc D. Haberman . . . . . . . .
+40
+Managing Director, Del Monte Brands
+Todd R. Lachman . . . . . . . . .
+40
+Managing Director, Del Monte Pet Products
+Dale A. Miller . . . . . . . . . . . .
+56
+Managing Director, Veterinary Products
+Richard L. French . . . . . . . . .
+46
+Senior Vice President, Chief Accounting Officer and Controller
+Thomas E. Gibbons . . . . . . . .
+55
+Senior Vice President and Treasurer
+Steven C. Morelli . . . . . . . . .
+52
+Senior Vice President, Strategic Planning, Business Development and
+Information Technology
+James Potter . . . . . . . . . . . . .
+45
+Senior Vice President, General Counsel and Secretary
+Richard G. Wolford, Chairman of the Board, President and Chief Executive Officer; Director.
+Mr.
+Wolford joined Del Monte as Chief Executive Officer and a Director in April 1997. He was elected President of
+Del Monte in February 1998 and was elected Chairman of the Board in May 2000. From 1967 to 1987, he held a
+variety of positions at Dole Foods, including President of Dole Packaged Foods from 1982 to 1987. From 1988
+to 1996, he was Chief Executive Officer of HK Acquisition Corp. where he developed food industry investments
+with venture capital investors.
+Wesley J. Smith, Chief Operating Officer.
+Mr. Smith joined Del Monte as Chief Operating Officer and a
+Director in April 1997. From 1972 to 1995, he was employed by Dole Foods in a variety of positions, including
+senior positions in finance, marketing, operations and general management in California, Hawaii and Honduras.
+David L. Meyers, Executive Vice President, Administration and Chief Financial Officer.
+Mr. Meyers
+joined Del Monte in 1989. He was elected Chief Financial Officer of Del Monte in December 1992 and served as
+a member of the Board of Directors of Del Monte from January 1994 until consummation of Del Monte’s
+recapitalization. Prior to joining Del Monte, Mr. Meyers held a variety of financial and accounting positions with
+RJR Nabisco (1987 to 1989), Nabisco Brands USA (1983 to 1987) and Standard Brands, Inc. (1973 to 1983).
+Nils Lommerin, Executive Vice President, Human Resources.
+Mr. Lommerin joined Del Monte in March
+2003. From March 1999 to July 2002, he was with Oxford Health Plans, Inc., where he most recently served as
+Executive Vice President, Operations and Corporate Services. From November 1991 to February 1999, Mr.
+Lommerin held a variety of senior Human Resources positions with Pepsico, Inc.
+Robert P. Magrann, Executive Vice President, Sales.
+Mr. Magrann joined Del Monte in April 2001 as
+Senior Vice President, Sales and was elected to his current position in December 2002. Prior to joining Del
+Monte, he was with The Couponbasket, Inc. where he was President and Chief Executive Officer from July 2000.
+From March 2000, Mr. Magrann was Executive Vice President, Worldwide Sales for Kenosia Marketing
+Corporation. He was Senior Vice President, Sales and Marketing at Tetley USA from 1996 until March 2000.
+18
+
+Donald J. Binotto, Managing Director, StarKist Seafood.
+Mr. Binotto joined Del Monte from Heinz in
+December 2002. Mr. Binotto has been Managing Director, StarKist Foods, Inc., since May 2000. Since he joined
+Heinz in 1981, Mr. Binotto has worked at Heinz World Headquarters, StarKist Foods, Inc. and Heinz Pet
+Products in a variety of roles.
+Marc D. Haberman, Managing Director, Del Monte Brands.
+Mr. Haberman joined Del Monte in January
+1999 and was elected to his current position in December 2002. Prior to assuming his current position, Mr.
+Haberman served as Senior Vice President, Marketing, from August 2001. From February 2000 until July 2001,
+Mr. Haberman was Senior Vice President, Strategic Planning and Business Development. From January 1999
+until February 2000, Mr. Haberman was Vice President, Strategic Planning and Business Development. He was
+with Sunbeam Corporation from 1996 until 1998 where he was Category Leader for Sunbeam’s appliance
+business. From 1992 to 1996, Mr. Haberman was a consultant with McKinsey & Co.
+Todd R. Lachman, Managing Director, Del Monte Pet Products.
+Mr. Lachman joined Del Monte from
+Heinz in December 2002. Mr. Lachman joined Heinz in April 2000, where he most recently served as its
+Managing Director, Pet Products. Prior to joining Heinz, Mr. Lachman was with Procter & Gamble in brand
+management from 1991 to 2000.
+Dale A. Miller, Managing Director, Veterinary Products.
+Mr. Miller joined Del Monte from Heinz in
+December 2002. Mr. Miller had been with Heinz since February 2002, where he most recently served as
+Managing Director, Specialty Pet. Mr. Miller was President and Chief Executive Officer of Novartis Animal
+Health, Inc. from July 1996 to November 2000. From 1992 to 1996, Mr. Miller served as President and Chief
+Executive Officer of Sandoz Agro Ltd.
+Richard L. French, Senior Vice President, Chief Accounting Officer and Controller.
+Mr. French joined
+Del Monte in 1980 and was elected to his current position in May 1998. Mr. French was Vice President and
+Chief Accounting Officer of Del Monte from August 1993 through May 1998 and has held a variety of positions
+within Del Monte’s financial organization.
+Thomas E. Gibbons, Senior Vice President and Treasurer.
+Mr. Gibbons joined Del Monte in 1969 and
+was elected to his current position in February 1995. He was elected Vice President and Treasurer of Del Monte
+in January 1990. Mr. Gibbons’ prior experience also includes a variety of positions within Del Monte’s and RJR
+Nabisco’s tax and financial organizations.
+Steven C. Morelli, Senior Vice President, Strategic Planning, Business Development and Information
+Technology.
+Mr. Morelli joined Del Monte in December 2002. From 1979 to 2002, Mr. Morelli worked for
+Heinz in a variety of senior positions in finance, business and financial planning, management information
+systems and supply chain. He began his career at Heinz’s World Headquarters and has worked at such
+subsidiaries as Heinz USA, Heinz Pet Products and Star-Kist Foods, Inc. More recently, Mr. Morelli was the
+Vice President and Chief Financial Officer of StarKist Foods, Inc. from June 2001 to December 2002 and was
+Chief Information Officer of Heinz from August 1998 to May 2001.
+James Potter, Senior Vice President, General Counsel and Secretary.
+Mr. Potter joined Del Monte in
+October 2001 and was elected to his current position in September 2002. From December 1997 to December
+2000, he was Executive Vice President, General Counsel and Secretary of Provident Mutual Life Insurance
+Company. From 1989 to November 1997, Mr. Potter was the Chief Legal Officer of The Prudential Bank and
+Trust Company and The Prudential Savings Bank, subsidiaries of The Prudential Insurance Company
+of America.
+19
+
+Factors that May Affect Our Future Results and Stock Price
+Our business and our stock price are subject to many risks and uncertainties that may affect our future
+financial performance. Some of the risks and uncertainties that may cause our operating results to vary or that
+may materially or adversely affect our operating results or stock price are discussed below.
+If we do not successfully integrate our businesses, we may not realize the expected benefits of the Merger.
+There is a significant degree of difficulty and management distraction inherent in the process of integrating
+the Acquired Businesses with our existing businesses. These difficulties include:
+•
+the challenge of accomplishing this integration while managing the ongoing operations of each business;
+•
+the necessity of coordinating geographically separate organizations;
+•
+the challenge of integrating the business cultures of each company, which may prove to be
+incompatible; and
+•
+the need to retain key officers and personnel of our existing businesses and the Acquired Businesses.
+We cannot assure you that we will successfully or cost-effectively integrate the Acquired Businesses and
+our existing businesses. The failure to do so could have a material adverse effect on our business, financial
+condition and results of operation.
+The process of integrating operations could cause an interruption of, or loss of momentum in, the activities
+of one or more of the Acquired Businesses and our existing businesses. Members of our senior management may
+be required to devote considerable amounts of time to this integration process, which will decrease the time they
+will have to manage our businesses, service existing customers, attract new customers and develop new products.
+If our senior management is not able to effectively manage the integration process, or if any significant business
+activities are interrupted as a result of the integration process, our business could suffer.
+Our failure to successfully, or cost-effectively, implement uniform controls, systems and procedures could have
+a material adverse effect on our business, financial condition and operating results.
+As a result of the Merger, we have more than twice the sales (on a pro forma basis assuming the Merger
+occurred at the beginning of fiscal 2003), assets, employees and market capitalization as before the Merger. In
+addition, our range of products, customers and competitors has significantly expanded from those before the
+Merger. As part of the integration process, we must significantly expand the scope of our operational and
+financial systems, which will increase our operating complexity. Implementation of uniform controls, systems
+and procedures may be costly and time-consuming. Our failure to implement uniform controls, systems and
+procedures in a cost-effective manner or at all could have a material adverse effect on our business, financial
+condition and operating results.
+We are dependent on Heinz to provide certain transitional services to the Acquired Businesses and any failure
+by Heinz to fulfill its obligations could have a material adverse effect on our business, financial ability and
+results of operations.
+We presently receive the following transitional services from Heinz:
+•
+Payroll and employee benefits administration for hourly and salaried employees of the Acquired
+Businesses. We anticipate that we will utilize these services through at least the end of calendar
+year 2003.
+•
+Financial, administrative and sales services for our Pet Products and Veterinary Pet businesses in
+Canada. The agreement to provide these services is subject to annual renewal and can be terminated
+with six months notice.
+20
+
+•
+Brokerage services for our seafood and soup and infant feeding foodservice sales. These services will be
+terminated by the end of calendar year 2003.
+We cannot assure you that, at the end of the periods during which Heinz will provide the transitional
+services listed above, we will be able to perform these services in a cost-effective manner or that we will be able
+to obtain these services from third parties on favorable terms or at all. Heinz’s failure to provide these services
+for us or obtain these services from a third party, could have a material adverse effect on our business, financial
+condition and results of operation.
+Additionally, under the Separation Agreement and Trademark License Agreement we have the right to use
+the Heinz brand name, tradename and domain name for a limited transitional period. We cannot assure you that
+at the end of the periods covered by these agreements we will be able to comply with such restrictions or obtain
+appropriate labels and packaging. Any failure to do so could adversely affect our business.
+We may not realize the expected cost savings and other benefits from the Merger.
+We expect to realize cost savings and other financial and operating benefits as a result of the Merger.
+However, we cannot predict with certainty when these cost savings and benefits will occur, or the extent to which
+they actually will be achieved. Realization of any benefits and savings could be affected by a number of factors
+beyond our control, including, without limitation, general economic conditions, increased operating costs, the
+response of competitors and regulatory developments. In addition, we expect that the realization of certain
+benefits as a result of the Merger will depend on our taking actions that will result in charges or expenses.
+We expect to incur significant costs related to the integration of the Acquired Businesses that could have a
+material adverse effect on our operating results.
+We have incurred and we anticipate that we will continue to incur significant costs in connection with the
+integration of the Acquired Businesses with our existing businesses. These expenses may have a material adverse
+effect on our operating results in the period in which they are recorded. We cannot assure you that any benefits or
+cost-savings we expect to realize as a result of the integration of the Acquired Businesses will offset these
+expenses.
+Our substantial indebtedness could adversely affect our operations and financial condition. Our ability to
+generate cash depends on many factors beyond our control.
+We have a significant amount of indebtedness, causing us to be highly leveraged. As of April 27, 2003, we had
+a total of $1,647.4 million of indebtedness. Our indebtedness could have important consequences, such as:
+•
+limiting our ability to obtain additional financing to fund growth, working capital, capital expenditures,
+debt service requirements or other cash requirements;
+•
+limiting our operational flexibility due to the covenants contained in our debt agreements;
+•
+limiting our ability to invest operating cash flow in our business due to debt service requirements;
+•
+limiting our ability to compete with companies that are not as highly leveraged and that may be better
+positioned to withstand economic downturns;
+•
+increasing our vulnerability to economic downturns and changing market conditions; and
+•
+to the extent that our debt is subject to floating interest rates, increasing our vulnerability to fluctuations
+in market interest rates.
+21
+
+We expect to generate the funds necessary to pay our expenses and to pay the principal and interest on our
+outstanding debt from our operations. Because portions of our business are highly seasonal, our borrowings
+fluctuate significantly during the year, generally peaking in September and October. Our ability to meet our
+expenses and debt service obligations will depend on our future performance, which will be affected by financial,
+business, economic, legislative, regulatory and other factors, including potential changes in consumer
+preferences, the success of product and marketing innovation and pressure from competitors. If we do not have
+enough money to pay our debt service obligations, we may be required to refinance all or part of our existing
+debt, sell assets, borrow more money or raise equity. We cannot assure you that we will be able, at any given
+time, to refinance our debt, sell assets, borrow more money or raise equity on terms acceptable to us or at all.
+Despite our significant indebtedness, we may still be able to incur substantially more debt through additional
+borrowings. This could further exacerbate the risks described above.
+While our credit agreement generally restricts additional borrowing outside the existing facilities, it permits
+additional indebtedness pursuant to specified exceptions, including a general exception for additional
+indebtedness in an amount up to $25.0 million at any time outstanding. In addition, if we obtain the approval of
+our senior lenders and satisfy debt incurrence tests contained in our two senior subordinated note indentures, we
+could incur substantial additional senior or subordinated indebtedness, for example, in connection with an
+acquisition. If our current debt level is increased, the related risks that we currently face could intensify.
+We are subject to restrictive debt covenants, which may restrict our operational flexibility. Our ability to
+comply with these restrictions depends on many factors beyond our control.
+Our credit facilities contain covenants that restrict our ability and the ability of our subsidiaries to incur
+additional indebtedness, issue capital stock; pay dividends on and redeem our capital stock; make other restricted
+payments, including investments; sell our assets; incur liens; transfer all or substantially all of our assets and
+enter into consolidations or mergers. Our credit facilities also require us to maintain specified financial ratios.
+Our ability to meet those financial ratios may be affected by events beyond our control and we cannot assure you
+that we will meet those ratios. A breach of any of the covenants, ratios, or restrictions under our credit facilities
+could result in an event of default under the credit facilities, in which case, the lenders thereunder could elect to
+declare all amounts outstanding under the facilities to be immediately due and payable. If the lenders under the
+credit facilities accelerate the payment of the indebtedness thereunder, we cannot assure you that our assets
+would be sufficient to repay in full that indebtedness and any other indebtedness that would become due as a
+result of any acceleration (which, upon such an acceleration, would include the indebtedness pursuant to the
+senior subordinated notes). We have pledged substantially all of our assets to secure our bank debt. In addition,
+our existing indentures contain covenants that restrict our ability and the ability of our subsidiaries to, among
+other things, incur additional indebtedness, issue capital stock, pay dividends on and redeem capital stock, make
+other restricted payments, including investments, sell our assets, transfer all or substantially all of our assets and
+enter into consolidations, or mergers. A breach of any of these covenants could result in an event of default under
+our existing indentures, in which case all amounts outstanding under the indentures and credit facilities could be
+declared immediately due and payable. If the payment of this indebtedness is accelerated, we cannot assure you
+that our assets would be sufficient to repay in full that indebtedness and any other indebtedness, including
+indebtedness under the credit facilities, that would become due as a result of any acceleration.
+We may be prevented from taking certain corporate actions in order to avoid significant tax-related liabilities.
+Even if the Spin-off otherwise qualifies as a tax-free reorganization, the distribution may not qualify as a
+transaction that is tax-free to Heinz if 50% or more of the stock of Heinz or Del Monte Foods Company is
+acquired as part of a “plan” that includes the Spin-off.
+We entered into a tax separation agreement with Heinz and SKF Foods in connection with the Spin-off that
+provides that, for a two-year period following the Spin-off, we will avoid taking certain corporate actions that
+22
+
+might cause the distribution to be treated as part of a plan pursuant to which 50% or more of DMFC’s stock is
+acquired. Corporate actions subject to the restrictions include:
+•
+our liquidation, merger or consolidation with or into any other corporation;
+•
+the sale, exchange, distribution or disposition of (other than in the ordinary course of business) all or a
+substantial part of the Acquired Businesses;
+•
+the redemption, purchase or acquisition by us of our capital stock;
+•
+the issuance by us of our capital stock;
+•
+the discontinuance of the operations of the Acquired Businesses; or
+•
+any negotiations, agreements or arrangements with respect to any of the foregoing.
+The tax separation agreement also obligates us to indemnify Heinz for any taxes resulting from the violation
+of these restrictions or from disqualification of the Spin-off attributable to any actions taken by Del Monte.
+If the operating results for the Acquired Businesses after the Merger do not improve, we may not be able to
+realize the full anticipated benefits of the Merger.
+We expect to derive a significant portion of our net sales and net income from the operations of the
+Acquired Businesses. In recent years, including fiscal 2003, sales from the Acquired Businesses have decreased
+and the Acquired Businesses have lost market share in several of their product lines, including pet food and
+infant feeding. To reverse this trend, we expect to expend significant effort and resources on product
+improvement and sales and marketing efforts relating to the Acquired Businesses. These efforts to improve the
+results of operations of the Acquired Businesses and to increase the market share of their product lines may not
+be successful. If these efforts are not successful, our business, operating results and our projected performance
+may be adversely impacted.
+We entered into new lines of business through the Merger with which some of our management may not be
+familiar and which may require substantial management resources.
+Our range of products and services, scope of operations, competitors and suppliers is significantly different
+from those before the Merger. Accordingly, our results of operations and prospects, as well as our stock price,
+may be affected by factors that are different from those that have historically affected us. In particular, the
+Acquired Businesses have risks that are different from those we have encountered in the past and our
+management may not be able to manage these risks effectively. For example, the procurement process and
+regulatory structure of our tuna business differ significantly from those applicable to our fruit, vegetable and
+tomato businesses. In addition, we have acceded to many supply and production arrangements in market
+segments and with counterparties with which we are not familiar. Some of these relationships may be informal,
+and, without an obligation to do so, the counterparties may not choose to continue the supply or production
+relationship with us. Effective management of these new supply chains and new production relationships in new
+markets may require substantial time and resources. If we fail to effectively manage these new challenges, our
+results of operation and stock price may be materially adversely affected.
+Consumers may not react favorably to the re-branding of our primary infant feeding product.
+In connection with the Merger, we received an eighteen-month license to continue using the Heinz brand
+name on our line of Nature’s Goodness infant feeding products. We cannot assure you that we will successfully
+re-brand this product without adverse consumer reaction and without a decline in sales. We are currently
+conducting research to develop our rebranding strategy.
+23
+
+Because we are dependent upon a limited number of customers, the loss of a significant customer could
+adversely affect our operating results.
+A relatively limited number of customers account for a large percentage of our total net sales, including the
+sales of the Acquired Businesses. During fiscal 2003, our top customer, Wal-Mart, represented approximately
+24% of sales, and our ten largest customers represented approximately 54% of sales. These percentages may
+increase if the recent trends of consolidation among food retailers and the growth of mass merchandisers
+continue. We expect that a significant portion of our revenues will continue to be derived from a small number of
+customers. These customers do not typically enter into long-term contracts and generally purchase our products
+as the customer’s current inventory levels are depleted. These customers make purchase decisions based on a
+combination of price, product quality and customer service performance. If our sales of products to one or more
+of these customers are reduced, this reduction may have a material adverse effect on our business, results of
+operations and financial condition. Loss of a significant customer could also adversely affect our reputation.
+As the consolidation trend among food retailers continues and our retail customers, including mass
+merchandisers, grow larger and become more sophisticated, these food retailers may demand lower pricing and
+increased promotional programs from product suppliers. If we are not selected by these food retailers for most of
+our products or if we fail to effectively respond to their demands, our sales and profitability could be adversely
+affected.
+Our business could be affected adversely by the bankruptcy of Fleming Companies, Inc.
+On April 1, 2003, Fleming Companies, Inc., et al (“Fleming”) filed for Chapter 11 bankruptcy protection in
+the U.S. Bankruptcy Court for the District of Delaware. Fleming is one of our top 10 customers, by sales, for
+fiscal year 2003. We have established a reserve of $5.6 million, which is the portion of pre-petition amount
+Fleming owes to us that we estimate we may not recover.
+As is customary during a bankruptcy proceeding, payments made by Fleming during the period 90 days
+prior to the date of the bankruptcy filing may be subject to challenge by Fleming, its creditors or others acting on
+behalf of Fleming’s bankruptcy estate, asserting that all or part of such payments are “preferential” under federal
+bankruptcy law. Although no complaint to recover the transfers as alleged preferences has been filed or
+threatened, if such a suit were filed, it could result in additional exposure. We continue to do business with
+Fleming while they are in bankruptcy on a cash-in-advance basis. Although we are not now evaluating whether
+or not to resume extending credit to Fleming, we may in the future undertake such an evaluation. We cannot
+assure amounts, if any, we advance to Fleming in the future will be repaid. Any potential future write-off of
+amounts owed to us by Fleming could adversely affect our operating results.
+Our operating results will depend, in part, on the effectiveness of our marketing and advertising programs.
+We expect to expend significant marketing and advertising resources on a number of our businesses,
+including pet products and tuna pouch products, which we believe are in product categories that are very
+responsive to marketing and advertising. Accordingly, the effectiveness of our marketing practices and
+advertising campaigns will be important to our ability to retain and expand our market share. If our marketing
+and advertising campaigns are not successful, our business, results of operations and financial condition may be
+adversely affected.
+We may be unable to anticipate changes in consumer preferences, which may result in decreased demand for
+our products.
+Our success will depend in part on our ability to anticipate and offer products that appeal to the changing
+tastes, dietary habits and product packaging preferences of consumers in the market categories in which we
+compete. If we are not able to anticipate, identify or develop and market products that respond to these changes
+in consumer preferences, demand for our products may decline and our operating results may be adversely
+affected.
+24
+
+The insurance industry has become more selective in offering certain types of insurance coverage and we may
+not be able to obtain insurance coverage in the future.
+The insurance industry has become more selective in offering certain types of insurance coverage, such as
+property, product liability, product recall and directors and officers’ liability. We were able to obtain these
+insurance coverages for fiscal 2004, and our fiscal 2004 insurance program is consistent with both our past level
+of coverage and our risk management policies. However, we cannot assure you that we will be able to obtain
+comparable insurance coverage at favorable terms, or at all, in the future.
+We use a single national broker to represent our branded products to the retail grocery trade and any failure
+by the broker to effectively represent us would adversely affect our business.
+We use a single national broker to represent our branded products to the retail grocery trade. We believe that
+a single broker is able to more effectively represent our branded products to the increasingly consolidated retail
+grocery trade. However, our business would suffer substantial disruption if our broker were to default in the
+performance of its obligations to perform brokerage services. Our business would be adversely affected if our
+broker fails to effectively represent us to the retail grocery trade.
+If we do not compete successfully and maintain the market shares of our products, our business and revenues
+may be adversely affected.
+Our businesses are highly competitive. There are numerous brands and products that compete for shelf
+space and sales, with competition based primarily on brand recognition, price, product quality, taste, variety and
+convenience. We compete with a significant number of companies of varying sizes, including divisions or
+subsidiaries of larger companies. Our products also face strong competition from imports, regional brands,
+private label products and fresh alternatives. A number of our competitors have broader product lines,
+substantially greater financial and other resources, lower fixed costs and/or longer operating histories than we do.
+Our competitors may succeed in developing new or enhanced products that are more attractive to consumers than
+ours. These competitors may also prove to be more successful in marketing and selling their products than we
+are. We cannot assure you that we can compete successfully with these other companies. We cannot predict the
+pricing or promotional activities of our competitors or whether they will have a negative effect on us. There are
+competitive pressures and other factors which could cause our products to lose market share or result in
+significant price erosion, and thus have a material adverse effect on our business, financial condition and results
+of operations.
+We may not be able to successfully complete or implement future acquisitions, which may have an adverse
+effect on our business and results of operations.
+Our acquisition strategy to take advantage of opportunities to acquire companies in our categories or other
+branded categories depends on the availability of suitable acquisition candidates, and we may be unable to
+identify suitable opportunistic targets for acquisition. If we identify a suitable acquisition candidate, our ability to
+successfully implement the acquisition would depend on a variety of factors including our ability to obtain
+financing on acceptable terms and to comply with the restrictions contained in our debt agreements. If we need to
+obtain our lenders consent to an acquisition, they may condition their consent on our compliance with additional
+restrictive covenants that limit our operating flexibility. Acquisitions involve risks, including those associated
+with integrating the operations, disparate technologies and personnel of acquired companies; managing
+geographically dispersed operations; and the potential loss of key employees, customers and strategic partners of
+acquired companies. We may not successfully integrate any businesses or technologies we may acquire in the
+future and may not achieve anticipated revenue and cost benefits. Acquisitions may be expensive, time
+consuming and may strain our resources. Acquisitions may not initially be accretive to our earnings and may
+negatively impact our operating results. Additionally, because we already face a number of integration hurdles in
+connection with the acquisition of the Acquired Businesses, investors may react unfavorably to any future
+announced acquisitions.
+25
+
+We may not be able to successfully implement our business strategies to reduce costs and increase product
+distribution to high volume club stores and mass merchandisers.
+The success of our business strategy depends in part on our ability to reduce costs. If we are not able to
+complete projects designed to reduce costs and increase operating efficiency on time or within budget, if at all,
+our operating results could be adversely impacted. The success of our business strategy also depends on our
+ability to increase sales of our products, and to increase product distribution through high volume club stores,
+such as SAM’S CLUB and Costco, supercenters and mass merchandisers, such as Wal-Mart Supercenters. If we
+are unable to increase sales and product distribution through these channels our operating results could be
+adversely impacted.
+The commodity raw materials that we require are subject to price increases that could adversely affect our
+profitability.
+The primary raw materials that we use, such as fruits, vegetables, tomatoes, tuna, grain, sugar, spice, steel,
+meat and dairy products, are commodities that may experience price volatility caused by external conditions,
+commodity market fluctuations, availability, currency fluctuations and changes in governmental regulations and
+agricultural programs. Severe and prolonged weather conditions and natural disasters, such as floods, droughts,
+frosts, disease, earthquakes and El Nino, may affect the cost and supply of our raw materials. Similarly, prices
+for commodities such as steel and meat by-products are subject to factors outside our control, such as import
+restrictions. Additionally, some scientists believe that the population of larger more mature fish, particularly
+among the larger fish species, have been dramatically depleted due to overfishing, potentially affecting the
+current and future supply of tuna and other seafood. These events can result in reduced supplies of raw materials,
+higher supply costs or interruptions in our production schedules. If prices of these raw materials increase, but we
+are not able to effectively pass such price increases along to our customers, our operating income will decrease.
+If we are subject to product liability claims, we may incur significant and unexpected costs and our business
+reputation could be adversely affected.
+We may be exposed to product liability claims and adverse public relations if consumption of our products
+is alleged to cause injury or illness. If a product liability claim is successful, our insurance may not be adequate
+to cover all liabilities we may incur and we may not be able to continue to maintain our existing insurance or
+obtain comparable insurance at a reasonable cost, if at all. A product liability judgment against us could also
+result in substantial and unexpected expenditures which would reduce operating profit and cash flow. In addition,
+even if product liability claims against us are not successful or are not fully pursued, these claims would likely be
+costly and time-consuming and may require management to spend time defending the claims rather than
+operating our business. Product liability claims, or any other events that cause consumers to no longer associate
+our brands with high quality and safe products, may hurt the value of our brands and lead to decreased demand
+for our products. Product liability claims may also lead to increased scrutiny by federal and state regulatory
+agencies of our operations and could have a material adverse effect on our brands, business, results of operations
+and financial condition.
+Our operating results are negatively impacted by the current trend of our customers to reduce their levels of
+inventory.
+Our trade customers have been reducing their inventory levels significantly during the past several fiscal
+years. As a result, our sales to trade customers are less than the volume of purchases of our products by
+consumers. The effect of this trend was significant in the fourth quarter of fiscal 2000, as trade customers
+reduced the inventory levels they had built in preparation for possible “Year 2000” shortages. The inventory
+reduction continued through 2002 and is expected to continue by varying degrees into the future. The reduction
+of retailer inventory levels decreased our shipments and adversely affected our growth, gross margin and
+working capital requirements. If the trend of reducing trade inventory levels continues, it could adversely affect
+our operating results.
+26
+
+Severe weather conditions and natural disasters can affect crop supplies and reduce our operating results.
+Severe weather conditions and natural disasters, such as floods, droughts, frosts, earthquakes or pestilence,
+may affect the supply of our products. Irregular weather patterns may persist over a long period and further
+impact the supply of our products. These events can result in reduced supplies of raw materials, lower recoveries
+of usable raw materials, higher costs of cold storage if harvests are accelerated and processing capacity is
+unavailable or interruptions in our production schedules if harvests are delayed. Competing manufacturers can be
+affected differently by weather conditions and natural disasters depending on the location of their supplies. If our
+supplies of raw materials are reduced, we may not be able to find enough supplemental supply sources on
+favorable terms, which could adversely affect our business, operating results and financial condition.
+Our Del Monte Brands operating segment’s operating results are highly seasonal. Interference with our
+production schedule during peak months could negatively impact our operating results.
+We do not manufacture the majority of our Del Monte Brands products continuously throughout the year,
+but instead have a seasonal production period that is limited to approximately three to four months primarily
+during the summer each year. Our working capital requirements related to these businesses are also seasonal and
+are highest in the first and second fiscal quarters. An unexpected plant shutdown or any other material
+interference with our production schedule could adversely affect our operating results.
+Our Del Monte Brands sales tend to peak in the third and fourth quarters of each fiscal year, mainly as a
+result of the holiday period in November and December and the Easter holiday. By contrast, in the first fiscal
+quarter of each year, sales are generally lower, mainly due to less promotional activity and the availability of
+fresh produce. We believe that the main trends in our operating results are relatively predictable and that we have
+adequate sources of liquidity to fund operations during periods of low sales. If these trends were to change or be
+disrupted, however, our operating results could be adversely affected, and we could require additional sources of
+liquidity to fund our working capital and other cash requirements.
+We rely upon co-packers to provide our supply of certain products and any failure by co-packers to fulfill their
+obligations could adversely affect our financial performance.
+We have a number of supply agreements with co-packers that require them to provide us with certain
+finished products. The failure of any such co-packer to fulfill their obligations under the applicable agreements
+could result in disruptions to our supply of finished goods and have an adverse effect on our financial
+performance.
+The terms in our supply agreement with Impress could adversely affect the profitability of our products.
+Impress supplies metal cans and ends for our pet and seafood businesses. Our agreement with Impress
+includes certain minimum volume purchase requirements and guarantees a certain minimum financial return to
+Impress. These terms may result in increases in the unit costs of our pet and seafood products if we reduce our
+production levels.
+Our ability to competitively serve our customers depends on the availability of reliable and low cost
+transportation. Disruption of the supply of these services and/or significant increases in the cost of these
+services could impact our operating results.
+We use multiple forms of transportation to bring our products to market. They include ocean, truck,
+intermodal, and railcar. Disruption to the timely supply of these services or significant increases in the cost of
+these services for any reason including availability of fuel, could have an adverse effect on our ability to serve
+our customers, and consumers and could have an adverse effect on our financial performance.
+27
+
+We are subject to environmental regulation and environmental risks, which may adversely affect our business.
+As a result of our agricultural, food processing and canning activities, we are subject to numerous
+environmental laws and regulations. Many of these laws and regulations are becoming increasingly stringent and
+compliance with them is becoming increasingly expensive. We cannot predict the extent to which any
+environmental law or regulation that may be enacted or enforced in the future may affect our operations. We
+have been named as a potentially responsible party (“PRP”) and may be liable for environmental investigation
+and remediation costs at certain designated “Superfund Sites” under the Comprehensive Environmental
+Response, Compensation and Liability Act of 1980, as amended (“CERCLA”), or under similar state laws. We
+are defending ourselves in these actions as we believe appropriate. However, we cannot assure you that none of
+these matters will adversely impact our financial position or results of operations. We may in the future be named
+as a PRP at other currently or previously owned or operated sites, and additional remediation requirements could
+be imposed on us. Other properties where we conduct or have conducted operations could be identified for
+investigation or proposed for listing under CERCLA or similar state laws. Also, under the Federal Food, Drug
+and Cosmetic Act and the Food Quality Protection Act of 1996, the U.S. Environmental Protection Agency is
+involved in a series of regulatory actions relating to the evaluation and use of pesticides in the food industry. The
+effect of such actions and future actions on the availability and use of pesticides could adversely impact our
+financial position or results of operations. If the cost of compliance with applicable environmental laws or
+regulations increases, our business and results of operations could be negatively impacted.
+Government regulation could increase our costs of production and increase legal and regulatory expenses.
+The manufacture, processing, packaging, storage, distribution and labeling of food products are subject to
+extensive federal, state and local regulation. These aspects of our operations are regulated by the Food and Drug
+Administration (“FDA”), the United States Department of Agriculture and various local and state health and
+agricultural agencies. In addition, some of our facilities are subject to continuous on-site inspections. Failure to
+comply with all applicable laws and regulations, including among others California’s Proposition 65, could
+subject us to civil remedies, including fines, injunctions, recalls or seizures, as well as potential criminal
+sanctions, which could have a material adverse effect on our business, financial condition and results of
+operations. Our business is also affected by import and export controls and similar laws and regulations. Issues
+such as national security or “mad cow” disease which slow or otherwise restrict imports could adversely affect
+our business. In addition, the modification of existing laws or regulations could require us to make material
+expenditures or otherwise adversely affect the way that we have historically operated our business.
+Concerns, well-founded or not, regarding methyl mercury in seafood products, including tuna, could adversely
+affect our business.
+According to the FDA and other government health agencies, trace amounts of methyl mercury are not
+harmful to humans but methyl mercury may damage the human nervous system if consumed in quantities in
+excess of certain proscribed limits. Noting that a fetus may be more susceptible than its mother to the potential
+adverse effects of methyl mercury, the FDA has established lower consumption limits for certain foods
+containing methyl mercury, such as shark and swordfish, for pregnant women and women of childbearing age.
+Due to mercury in the world’s oceans, tuna may contain methyl mercury, with higher concentrations found in
+bigger fish. Accordingly, blue fin tuna tends to have a higher level of methyl mercury than albacore or “white”
+tuna, which in turn tends to have a higher level than “light” tuna which is predominantly made up of smaller tuna
+such as skipjack. To date, given average levels of consumption, the FDA has not issued consumption advice
+regarding canned tuna. Warnings regarding mercury levels in seafood, including tuna, however appear in the
+popular press. Consumer perceptions that consumption of canned tuna should be limited may adversely affect our
+business and results of operations. Additionally, California has statutes commonly referred to as “Proposition 65”
+requiring that “clear and reasonable” warnings be given to persons who are exposed to chemicals known to the
+State of California to cause cancer or reproductive toxicity, including methyl mercury. Although we have sought
+to comply with Proposition 65 requirements, there can be no assurance that we will not be adversely affected by
+litigation relating to Proposition 65.
+28
+
+If we are not successful in protecting our intellectual property rights, we may harm our ability to compete.
+Our brand names and trademarks, including the marks “Del Monte”, “StarKist”, “9Lives” and “Kibbles ‘n
+Bits”, are important to our business. We rely on copyright, trademark, trade secret, patent and other intellectual
+property laws, as well as nondisclosure and confidentiality agreements and other methods, to protect our
+proprietary information, technologies and processes. We also have obligations with respect to the non-use and
+non-disclosure of third-party intellectual property. We may need to engage in litigation or similar activities to
+enforce our intellectual property rights, to protect our trade secrets or to determine the validity and scope of
+proprietary rights of others. Any such litigation could require us to expend significant resources and divert the
+efforts and attention of our management and other personnel from our business operations. We cannot assure you
+that the steps we will take to prevent misappropriation, infringement or other violation of our intellectual
+property or the intellectual property of others will be successful. In addition, effective patent, copyright,
+trademark and trade secret protection may be unavailable or limited for some of our trademarks and patents in
+some foreign countries. Failure to protect our intellectual property could harm our business and results of
+operations.
+Our Del Monte brand name could be confused with names of other companies who, by their act or omission,
+could adversely affect the value of the Del Monte brand name.
+We have licensed the Del Monte brand name to various unaffiliated companies internationally and, for some
+products, in the United States. The common stock of one licensee, Fresh Del Monte Produce Inc., is publicly
+traded in the United States. Acts or omissions by these unaffiliated companies may adversely affect the value of
+the Del Monte brand name, the trading prices for our common stock and demand for our products. Third-party
+announcements or rumors about these licensees could also have these negative effects. In addition, in connection
+with the Merger, Heinz retained its ownership of some of the brand names used by the Acquired Businesses in
+countries in which we do not compete. Acts or omissions by Heinz or its licensees that adversely affect the value
+of these brand names may also adversely affect demand for our products.
+We acquired the StarKist brand name in North America only and activities by other companies could
+adversely affect, by their act or omission, the value of the StarKist brand name.
+Acts or omissions by unaffiliated companies who hold the StarKist brand name outside North America may
+adversely affect the value of the StarKist brand name and demand for our products. Third-party announcements
+or rumors about these companies or their products could also have these negative effects.
+Our business may be significantly disrupted if our new systems platform is not integrated successfully.
+In April 2003, a decision was made by Management to implement a new single systems platform for
+Del Monte following the Merger. The new platform will combine certain systems previously implemented under
+Del Monte’s Capability Improvement Program and other systems acquired from Heinz in the Merger.
+We have approved the ‘Information Technology Integration Project’ which will implement the single
+systems platform throughout the Company. This project has a budget of $20.0 million, including $5.0 million of
+expense and $15.0 million of capital expenditures, and is scheduled to be substantially completed by the end of
+fiscal year 2004, with final completion in fiscal 2005. Significant disruptions to our business may result if the
+project does not work as expected, if implementation is delayed or if our personnel are unable to effectively
+adapt to new programs and processes.
+Our success will depend on our ability to attract and retain qualified personnel.
+Our success will depend on our ability to attract, retain and motivate qualified personnel, including
+executive officers and other key management personnel. We cannot assure you that we will be able to attract and
+retain qualified management and other personnel necessary for the development, manufacture and sale of our
+29
+
+products or that key employees will remain with Del Monte. If those employees are not retained by us, we may
+experience substantial disruption in our business. The loss of key management personnel or other key employees
+or our inability to attract such personnel may adversely affect our ability to manage our overall operations and
+successfully implement our business strategy.
+Our business could be harmed by strikes or work stoppages by Del Monte employees.
+We have 17 collective bargaining agreements with 16 union locals covering approximately 58%, of our
+hourly full time and seasonal employees. Of these employees, approximately 2% are covered under a collective
+bargaining agreement scheduled to expire in September of 2003, and approximately 2% are covered under four
+collective bargaining agreements that are scheduled to expire in calendar year 2004. If a strike or work stoppage
+were to occur in connection with negotiations of new collective bargaining agreements, or as a result of disputes
+under our collective bargaining agreements with labor unions, our business could be substantially adversely
+affected.
+Item 2.
+Properties
+As of April 27, 2003, we utilized 16 production facilities and 18 distribution centers in the United States, as
+well as three production facilities and two distribution centers in foreign locations. We own our production
+facilities and we lease or own our distribution centers. We also have various warehousing and storage facilities,
+which are primarily leased facilities. Our leases are generally long-term. Virtually all of our properties, whether
+owned or leased, are subject to liens or security interests. Our combined production facilities total approximately
+7.3 million square feet of owned property and approximately 2.7 million square feet of leased property, while our
+distribution centers total approximately 1.6 million square feet of owned property and approximately 2.9 million
+square feet of leased property.
+The following table lists our production facilities and distribution centers:
+Location
+Reportable Segment
+Production Facilities
+United States:
+Hanford, CA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Kingsburg, CA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Modesto, CA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Mendota, IL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Plymouth, IN . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Topeka, KS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Pet Products
+Lawrence, KS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Pet Products
+Sleepy Eye, MN . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Pittsburgh, PA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Soup and Infant
+Feeding Products
+Bloomsburg, PA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Pet Products
+Crystal City, TX . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Toppenish, WA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Yakima, WA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Cambria, WI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Markesan, WI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Plover, WI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Foreign Locations:
+Pago Pago, American Samoa . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Elmira, Ontario, Canada . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Pet Products
+Turmero, Venezuela . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+30
+
+Location
+Reportable Segment
+Distribution Centers
+United States:
+Birmingham, AL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Fontana, CA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products and Pet Products
+Stockton, CA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Terminal Island, CA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products and Pet Products
+Castroville, CA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Tracy, CA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Jacksonville, FL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products and Pet Products
+Kankakee, IL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products and Pet Products
+Rochelle, IL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Independence, MO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products and Pet Products
+Swedesboro, NJ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Bloomsburg, PA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Pet Products
+Pittsburgh, PA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Soup and Infant Feeding Products
+Pittsburgh, PA (Commonwealth) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Soup and Infant Feeding Products
+Carrollton, TX . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products and Pet Products
+Dallas, TX . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+McAllen, TX (Refrigerated) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Clearfield, UT . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Consumer Products
+Foreign Locations:
+Cambridge, Ontario, Canada . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Pet Products
+Elmira, Ontario, Canada . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Pet Products
+Our principal administrative headquarters are located in leased office space in San Francisco, CA. We own
+our primary research and development facilities in Walnut Creek, CA, Terminal Island, CA, and Pittsburgh, PA.
+We also own an additional administrative facility in Pittsburgh, PA.
+We have two non-operating production facilities currently held for sale in San Jose and Stockton, CA. Other
+than properties held for sale or land or facilities no longer required for our operations, all properties are currently
+utilized.
+We believe our facilities are suitable and adequate for our business and have sufficient production capacity
+for the purposes for which they are currently intended.
+Item 3.
+Legal Proceedings
+We assumed the defense of an action brought by Kal Kan Foods, Inc., in the U.S. District Court for the
+Central District of California on December 19, 2001 pursuant to the Separation Agreement. The plaintiff alleged
+infringement of U.S. Patent No. 6,312,746 (the “746 Patent”). Specifically, the plaintiff alleged that the
+technology used in the production of Pounce Purr-fections, Pounce Delectables, Snausages Scooby Snack
+Stuffers, Meaty Bones Savory Bites and other pet treats infringes the 746 Patent. The complaint seeks unspecified
+damages and a permanent injunction against further infringement. Specifically, the plaintiff seeks a permanent
+injunction against further use of the allegedly infringing technology. The court issued an order on construction of
+the asserted claims of the patent-in-suit (a “Markman” order) on February 5, 2003. We filed a motion for
+summary judgment on March 4, 2003. The plaintiff filed a motion for reconsideration of the court’s Markman
+order on March 4, 2003 and filed a cross-motion for summary judgment. On July 21, 2003, the court granted our
+motion for summary judgment and denied the plaintiff’s motion. We expect the plaintiff will appeal this decision.
+We assumed the defense of an action brought by Purebred Company, Inc., in the U.S. District Court for the
+District of Colorado on March 30, 2000 pursuant to the Separation Agreement. The plaintiff alleged trademark
+31
+
+infringement, false advertising, unfair competition and violation of Colorado’s Consumer Protection Act.
+Specifically, plaintiff alleged that use of the term “Purebred” in conjunction with certain Nature’s Recipe dog
+food products violated plaintiff’s trademark of the term “Purebred.” On September 18, 2002, a jury awarded a
+judgment in favor of the plaintiff in the amount of $2.9 million. On March 14, 2003, the court ruled on post-
+judgment motions filed by Heinz and the plaintiff. The court increased the damage award to plaintiff to $3.4
+million and ordered the defendants to pay plaintiff’s attorneys fees in the amount of $1.9 million. Prejudgment
+interest on the damage award is approximately $0.7 million. We are considering filing an appeal of one or more
+decisions of the court and/or the jury relating to the award or calculation of damages and attorneys fees.
+However, we believe that we have adequately provided for the potential exposure related to this matter.
+We assumed the defense of an action brought by the Public Media Center in the Superior Court in San
+Francisco, CA, on December 31, 2001 pursuant to the Separation Agreement. The plaintiff alleged violations of
+California Health & Safety Code sections 25249.5, et seq (commonly known as “Proposition 65”) for alleged
+failure to properly warn consumers of the presence of methylmercury in canned tuna. The plaintiff filed this suit
+against the three major producers of canned tuna in the U.S. The plaintiff seeks civil penalties of two thousand
+five hundred dollars per day and a permanent injunction against the defendants from offering canned tuna for
+sale in California without providing clear and reasonable warnings of the presence of methylmercury. We cannot
+at this time reasonably estimate a range of exposure, if any, of our potential liability. We are defending this
+proceeding vigorously.
+We assumed the defense of an action brought by PPI Enterprises (U.S.), Inc. in the U.S. District Court for
+the Southern District of New York on May 25, 1999 pursuant to the Merger Agreement. The plaintiff alleged that
+Del Monte breached certain purported contractual and fiduciary duties, made misrepresentations and failed to
+disclose material information to the plaintiff about our value and our prospects for sale. The plaintiff also alleges
+that it relied on our alleged statements when the plaintiff sold its shares of Del Monte preferred and common
+stock to a third party at a price lower than that which the plaintiff asserts it could have received absent our
+alleged conduct. The complaint seeks compensatory damages of at least $22.0 million, plus punitive damages.
+The discovery phase of the case has been completed and we have filed a motion for summary judgment of the
+plaintiff’s claims. We cannot at this time reasonably estimate a range of exposure, if any, of our potential
+liability. Nevertheless, we believe that we have adequate insurance coverage to cover any material liability, fees
+and cost that we may incur with respect to this litigation. We are defending this proceeding vigorously.
+We are also involved from time to time in various legal proceedings incidental to our business, including
+proceedings involving product liability claims, worker’s compensation and other employee claims, tort and other
+general liability claims, for which we carry insurance, as well as trademark, copyright, patent infringement and
+related litigation. While it is not feasible to predict or determine the ultimate outcome of these matters, we
+believe that none of these legal proceedings will have a material adverse effect on our financial position. See
+“Item 1. Business—Governmental Regulation; Environmental Compliance” for a description of certain
+environmental matters in which we are involved.
+Item 4.
+Submission of Matters to a Vote of Security Holders
+None.
+32
+
+PART II
+Item 5.
+Market for Registrant’s Common Equity and Related Stockholder Matters
+Common stock prices
+Del Monte Foods Company common stock trades on the New York Stock Exchange (the “NYSE”) and the
+Pacific Exchange under the symbol “DLM.”
+The following table sets forth the high and the low sale prices for Del Monte Foods Company common
+stock as reported by the NYSE for the periods indicated.
+High
+Low
+Fiscal 2003
+First Quarter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+$12.20
+$8.52
+Second Quarter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11.30
+6.95
+Third Quarter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9.18
+7.38
+Fourth Quarter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8.54
+7.23
+Fiscal 2002
+First Quarter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+$ 9.24
+$8.02
+Second Quarter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9.30
+7.45
+Third Quarter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8.81
+7.75
+Fourth Quarter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+10.89
+8.17
+At April 27, 2003, the closing price per share for our common stock, as reported by the NYSE was $7.82.
+Dividend policy
+We have not declared or paid a cash dividend on our common stock since our initial public offering in 1999.
+Our current dividend policy is to retain all available funds to finance the development and growth of our business
+and to repay debt. Our credit agreements generally limit the ability of DMC to make cash payments to DMFC,
+which limits DMFC’s ability to pay cash dividends. The payment of cash dividends in the future will depend
+upon our earnings and will be subject to the satisfaction of certain financial ratios as prescribed in our credit
+agreements.
+Stockholders
+As of June 30, 2003, we had 43,099 stockholders of record, excluding stockholders whose shares were held
+by brokerage firms, depositories and other institutional firms in “street name” for their customers.
+Item 6.
+Selected Financial Data
+The following tables set forth our selected historical combined financial data as of and for the periods
+indicated and reflects the results of operations of the Acquired Businesses while under the management of Heinz
+for the periods prior to December 20, 2002, and the results of the Acquired Businesses and Del Monte Brands
+businesses on a combined basis post December 20, 2002. The selected historical combined financial data for each
+of the three fiscal years in the period ended May 1, 2002 was derived from the audited combined balance sheets
+of the Acquired Businesses as of May 1, 2002, May 2, 2001, and May 3, 2000 and the audited combined
+statements of operations of the Acquired Businesses for each of the three fiscal years in the period ended May 1,
+2002, as audited by PricewaterhouseCoopers LLP. The selected historical combined financial data for the fiscal
+year ended April 27, 2003 was derived from the audited balance sheet of the Acquired Businesses and Del Monte
+Brands businesses on a combined basis following the Merger, as of April 27, 2003 and the audited combined
+statement of operations of the Acquired Businesses and Del Monte Brands businesses on a combined basis for
+33
+
+the fiscal year ended April 27, 2003, as audited by KPMG LLP. Our financial statements for fiscal years 2001
+and 2002 contain no debt or interest expense, and therefore are not indicative of the results of operations that
+would have existed if the Acquired Businesses had been operated as an independent company during these
+periods. The Acquired Businesses were not historically managed as a standalone entity but as part of the
+operations of Heinz. As such, separate financial statements were not historically prepared for the Acquired
+Businesses, and it would not be practicable to retroactively prepare such statements. Accordingly, financial data
+for fiscal year 1999 has not been presented. The following information is qualified by reference to, and should be
+read in conjunction with, “Item 7. Management Discussion and Analysis of Financial Condition and Results of
+Operations,” and “

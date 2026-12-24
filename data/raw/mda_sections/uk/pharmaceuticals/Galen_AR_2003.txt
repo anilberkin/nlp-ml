@@ -1,0 +1,4064 @@
+directors’ report is not consistent with the financial statements, if the
+Company has not kept proper accounting records, if we have not received all the information and explanations we require for our audit,
+or if information specified by law regarding directors’ remuneration and transactions is not disclosed.
+We read the other information contained in the annual report and consider the implications for our report if we become aware of
+any apparent misstatements or material inconsistencies with the financial statements. The other information comprises the financial
+highlights, the directors’ report, the letter to shareholders, the operational review, the unaudited part of the directors’ remuneration
+report and the statement on corporate governance.
+We review whether the corporate governance statement reflects the Company’s compliance with the seven provisions of the Combined
+Code issued in June 1998 specified for our review by the Listing Rules of the Financial Services Authority, and we report if it does not.
+We are not required to consider whether the board’s statements on internal control cover all risks and controls, or to form an opinion 
+on the effectiveness of the Company’s or Group’s corporate governance procedures or its risk and control procedures.
+Basis of audit opinion
+We conducted our audit in accordance with auditing standards issued by the Auditing Practices Board. An audit includes examination, 
+on a test basis, of evidence relevant to the amounts and disclosures in the financial statements and the auditable part of the directors’
+remuneration report. It also includes an assessment of the significant estimates and judgements made by the directors in the preparation
+of the financial statements, and of whether the accounting policies are appropriate to the Company’s circumstances, consistently applied
+and adequately disclosed.
+We planned and performed our audit so as to obtain all the information and explanations which we considered necessary in order to
+provide us with sufficient evidence to give reasonable assurance that the financial statements and the auditable part of the directors’
+remuneration report are free from material misstatement, whether caused by fraud or other irregularity or error. In forming our opinion
+we also evaluated the overall adequacy of the presentation of information in the financial statements.
+
+33
+Opinion
+In our opinion:
+• the financial statements give a true and fair view of the state of affairs of the Company and the Group at 30 September 2003 
+and of the profit and cash flows of the Group for the year then ended; and
+• the financial statements have been properly prepared in accordance with the Companies (Northern Ireland) Order 1986; and
+• those parts of the directors’ remuneration report required to be audited have been properly prepared in accordance with the
+Companies (Northern Ireland) Order 1986.
+PricewaterhouseCoopers LLP
+Chartered Accountants and Registered Auditors
+Belfast
+22 December 2003
+
+34
+ C o n s o l i d a t e d  p r o f i t  a n d  l o s s  a c c o u n t
+for the year ended 30 September 2003
+2003
+2002
+2001
+Notes
+$’000
+$’000
+$’000
+Turnover
+2
+—Continuing operations
+432,262
+235,221
+183,822
+—Discontinued operations
+—
+61,325
+79,735
+Total turnover
+432,262
+296,546
+263,557
+Cost of sales
+2
+77,152
+89,983
+92,603
+Gross profit
+2
+355,110
+206,563
+170,954
+Net operating expenses
+3
+230,165
+142,450
+127,184
+Operating profit before amortisation of goodwill and intangibles
+186,954
+104,565
+79,263
+Goodwill and intangibles amortisation
+62,009
+40,452
+35,493
+Operating profit
+—Continuing operations
+124,945
+55,584
+29,451
+—Discontinued operations
+—
+8,529
+14,319
+Total operating profit
+124,945
+64,113
+43,770
+Gain on sale of discontinued operations
+2
+—
+104,984
+—
+Investment income
+4
+3,188
+10,894
+6,427
+Profit on ordinary activities before interest payable
+128,133
+179,991
+50,197
+Interest payable and similar charges
+5
+11,752
+30,592
+25,749
+Profit on ordinary activities before taxation
+6
+116,381
+149,399
+24,448
+Tax on profit on ordinary activities
+7
+22,345
+13,461
+5,185
+Profit on ordinary activities after taxation
+94,036
+135,938
+19,263
+Minority interests
+23
+—
+46
+176
+Profit for the financial year
+8
+94,036
+135,892
+19,087
+Dividends
+9
+10,804
+8,353
+6,367
+Retained profit for the financial year
+22
+83,232
+127,539
+12,720
+Earnings per share (cents)
+10
+51.2
+73.4
+11.8
+Adjusted earnings per share (cents)
+10
+85.2
+47.8
+33.8
+Diluted earnings per share (cents)
+10
+51.0
+72.9
+11.6
+Adjusted diluted earnings per share (cents)
+10
+84.8
+47.5
+33.2
+There is no difference between the profit on ordinary activities before taxation and the profit for the year stated above and their 
+historical cost equivalents.
+
+35
+ R e c o n c i l i a t i o n  o f  m o v e m e n t s  i n  s h a r e h o l d e r s ’  f u n d s
+for the year ended 30 September 2003
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Opening shareholders’ funds
+1,058,268
+888,081
+597,274
+Share issues including premium (net of costs)
+536
+4,052
+273,485
+Purchase of own shares
+—
+(12,478)
+—
+Profit for the financial year
+94,036
+135,892
+19,087
+Dividends
+(10,804)
+(8,353)
+(6,367)
+Translation differences on foreign currency net investments
+(20,134)
+51,074
+4,602
+Closing shareholders’ funds
+1,121,902
+1,058,268
+888,081
+ C o n s o l i d a t e d  s t a t e m e n t  o f  t o t a l  r e c o g n i s e d  g a i n s  a n d  l o s s e s
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Profit for the financial year
+94,036
+135,892
+19,087
+Translation differences on foreign currency net investments
+(20,134)
+51,074
+4,602
+Total recognised gains and losses relating to the year
+73,902
+186,966
+23,689
+ C u m u l a t i v e  f o r e i g n  c u r r e n c y  t r a n s l a t i o n  d i f f e r e n c e s
+$’000
+At 1 October 2000
+1,144
+Difference arising in the year
+4,602
+At 1 October 2001
+5,746
+Difference arising in the year
+51,074
+At 1 October 2002
+56,820
+Difference arising in the year
+(20,134)
+At 30 September 2003
+36,686
+
+36
+ C o n s o l i d a t e d  b a l a n c e  s h e e t
+at 30 September 2003
+2003
+2002
+Notes
+$’000
+$’000
+Fixed assets
+Intangible assets
+12
+1,450,586
+756,672
+Tangible assets
+13
+62,094
+60,840
+1,512,680
+817,512
+Current assets
+Stocks
+15
+32,808
+26,902
+Debtors
+16
+48,866
+37,260
+Cash at bank and in hand
+89,073
+313,012
+170,747
+377,174
+Creditors: amounts falling due within one year
+17
+221,027
+75,866
+Net current (liabilities)/assets
+(50,280)
+301,308
+Total assets less current liabilities
+1,462,400
+1,118,820
+Creditors: amounts falling due after more than one year
+18
+(334,567)
+(50,953)
+Provisions for liabilities and charges
+19
+—
+(3,410)
+Deferred income
+20
+(5,931)
+(6,189)
+Net assets
+1,121,902
+1,058,268
+Capital and reserves
+Called up share capital
+21
+29,644
+29,578
+Share premium account
+22
+383,219
+382,749
+Capital redemption reserve
+22
+323
+323
+Merger reserve
+22
+457,800
+457,800
+Profit and loss account
+22
+250,916
+187,818
+Equity shareholders’ funds
+1,121,902
+1,058,268
+The financial statements on pages 34 to 70 were approved by the board on 22 December 2003 and were signed on its behalf by:
+R G Elliott
+J A King
+Directors
+
+37
+ C o m p a n y  b a l a n c e  s h e e t
+at 30 September 2003
+2003
+2002
+Notes
+$’000
+$’000
+Fixed assets
+Investments
+14
+537,828
+537,828
+Current assets
+Debtors:
+Amounts falling due after more than one year
+16
+479,423
+253,694
+Amounts falling due within one year
+16
+—
+902
+479,423
+254,596
+Cash at bank and in hand
+30,395
+283,747
+509,818
+538,343
+Creditors: amounts falling due within one year
+17
+12,526
+14,402
+Net current assets
+497,292
+523,941
+Net assets
+1,035,120
+1,061,769
+Capital and reserves
+Called up share capital
+21
+29,644
+29,578
+Share premium account
+22
+383,219
+382,749
+Capital redemption reserve
+22
+323
+323
+Merger reserve
+22
+457,800
+457,800
+Profit and loss account
+22
+164,134
+191,319
+Equity shareholders’ funds
+1,035,120
+1,061,769
+The financial statements on pages 34 to 70 were approved by the board on 22 December 2003 and were signed on its behalf by:
+R G Elliott
+J A King
+Directors
+
+38
+ C o n s o l i d a t e d  c a s h  f l o w  s t a t e m e n t
+for the year ended 30 September 2003
+2003
+2002
+2001
+Notes
+$’000
+$’000
+$’000
+Net cash inflow from operating activities
+24
+202,822
+93,354
+77,697
+Returns on investments and servicing of finance
+Interest paid on bank borrowings and loan notes
+(11,472)
+(35,096)
+(25,671)
+Interest paid on hire purchase agreements
+(30)
+(78)
+(78)
+Interest received
+4,091
+10,815
+6,427
+(7,411)
+(24,359)
+(19,322)
+Taxation
+United Kingdom corporation tax paid
+(6,434)
+(3,601)
+(682)
+Overseas tax paid
+(24,810)
+(3,033)
+(926)
+(31,244)
+(6,634)
+(1,608)
+Capital expenditure
+Purchase of tangible fixed assets
+(6,164)
+(17,086)
+(23,408)
+Sale of tangible fixed assets
+40
+—
+361
+Purchase of intangible fixed assets
+(664,229)
+(43,694)
+(101,294)
+Government grants received
+530
+2,161
+655
+(669,823)
+(58,619)
+(123,686)
+Acquisitions and disposals
+Sale of businesses
+(324)
+230,789
+—
+Purchase of subsidiary undertakings (including costs of acquisition and 
+deferred consideration payments)
+—
+(9,118)
+(23,225)
+(324)
+221,671
+(23,225)
+Equity dividends paid
+(9,241)
+(7,352)
+(4,998)
+Net cash flow before management of liquid resources and financing
+(515,221)
+218,061
+(95,142)
+Management of liquid resources
+Decrease/(increase) in short-term deposits
+215,400
+27,523
+(232,275)
+Financing
+Issue of ordinary share capital (net of expenses)
+536
+247
+271,604
+Purchase of own shares
+—
+(11,813)
+—
+Loans notes repaid
+(2,925)
+(112,623)
+(39,419)
+Loans obtained/(repaid) (net)
+294,085
+(132,126)
+71,776
+Principal repayment under hire purchase agreements
+(414)
+(549)
+(577)
+291,282
+(256,864)
+303,384
+Decrease in cash in the year
+25
+(8,539)
+(11,280)
+(24,033)
+
+39
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+1 Accounting policies
+These financial statements are prepared on the going concern basis under the historical cost convention and in accordance with the
+Companies (Northern Ireland) Order 1986 and applicable accounting standards. The significant accounting policies adopted are set 
+out below.
+Basis of consolidation and presentation of financial information
+The consolidated financial statements incorporate the financial statements of the Company and each of its subsidiaries for the year
+ended 30 September 2003. The results of subsidiaries sold or acquired are included in the consolidated profit and loss account up to, 
+or from, the date control passes. Intra-Group transactions are eliminated fully on consolidation.
+The US dollar is now considered to be the primary currency in which the Group conducts its business, as it currently derives over 80%
+of its revenues from the US. As a result, these and all subsequent financial statements are and will be presented in US dollars. Where 
+the functional currency of a subsidiary is not the US dollar, the results, assets and liabilities of that subsidiary are consolidated by the 
+net investment method. In such cases, profit and loss items are translated into US dollars at average exchange rates, except material
+exceptional items which are translated at the exchange rate at the date of the transaction.
+The principal US dollar exchange rates used are as follows:
+2003
+2002
+2001
+Average exchange rates
+Pounds sterling
+1.6113
+1.4765
+1.4427
+Closing exchange rates
+Pounds sterling
+1.6633
+1.5749
+1.4688
+Goodwill
+Goodwill arising on consolidation, representing the excess of the fair value of the purchase consideration over the fair value of the 
+identifiable net assets acquired, is accounted for as an asset and amortised over its useful economic life. This has been assessed as 
+20 years in relation to goodwill arising on the Group’s individual acquisitions.
+Turnover
+Turnover represents the invoiced value of goods and services supplied by the Group exclusive of VAT, and is net of sales returns, trade
+discounts and rebates. Revenue is recognised upon shipment of product, which is when title to the product is transferred to the customer,
+or upon the completion of services for the customer.
+Stocks
+Stocks are valued at the lower of cost and net realisable value. Cost is determined on a first in, first out basis and includes transport and
+handling costs. In the case of manufactured product, cost includes all direct expenditure and overheads, based on the normal level of
+activity. Where necessary, provision is made for obsolete, slow moving and defective stocks.
+Research and development
+Expenditure on research and development is written off in the year in which it is incurred.
+Intangible assets
+Product licences and rights acquired are capitalised and amortised over their estimated useful economic lives, not exceeding 20 years.
+Contingent consideration payable is included in creditors at its discounted amount, and finance costs are charged to profit and loss
+account over the period the liability is outstanding.
+
+40
+1 Accounting policies (continued)
+Deferred taxation
+Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the balance sheet date where
+transactions or events that result in an obligation to pay more tax in the future or a right to pay less tax in the future have occurred at
+the balance sheet date. Timing differences are differences between the Company’s taxable profit and its results as stated in the financial
+statements. Deferred tax assets and liabilities recognised have not been discounted.
+Pension costs
+Retirement benefits are provided for employees by a defined contribution pension scheme whereby the assets of the scheme are held sep-
+arately from those of the Group in an independently administered scheme. Contributions are charged against profits as they become due.
+Revenue grants
+Revenue grants relating to research and development expenditure and employment grants are credited to profit and loss account as a
+reduction of net operating expenses in the period in which the related expenditure is incurred.
+Capital grants
+Capital grants are treated as deferred income and then credited to revenue over the expected useful lives of the related assets.
+Tangible fixed assets
+The cost of tangible fixed assets is their purchase cost together with any incidental expenses of acquisition.
+No depreciation is charged on land. For all other tangible assets, depreciation is calculated on a straight line basis to write off the cost
+over their useful lives. The rates used are:
+Buildings
+2%
+Plant and machinery
+10%
+Motor vehicles
+25%
+Fixtures and fittings
+10%–20%
+Hire purchase and finance leases
+Assets acquired under hire purchase contracts and finance lease agreements are recorded in the balance sheet as tangible fixed assets
+and depreciated over the shorter of their estimated useful lives and hire term. Future instalments under such contracts, net of finance
+charges, are included within creditors. Rentals payable are apportioned between the finance element, which is charged to the profit and
+loss account as interest, and the capital element, which reduces the outstanding obligations for future instalments.
+Operating leases
+Costs in respect of operating leases are charged on a straight line basis over the lease term.
+Financial instruments
+The Group did not have derivative financial instruments at any time during the financial year; the disclosure is limited therefore to 
+primary financial instruments.
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+41
+1 Accounting policies (continued)
+Foreign currencies
+Assets, liabilities, revenues and costs denominated in foreign currencies are recorded at the rate of exchange ruling at the date of the
+transactions and monetary assets and liabilities at the balance sheet date are translated at the year end rate of exchange. All exchange
+differences thus arising are reported as part of the results for the year. The results of overseas subsidiaries whose functional currency is
+not the US dollar are translated at the average exchange rate ruling during the year with the difference between average and year end
+rates being taken to reserves. Differences on exchange arising from the retranslation of the opening net investment in those subsidiary
+companies and relevant foreign currency loans are taken to reserves.
+2 Segmental analysis
+Geographical analysis of the Group’s turnover:
+2003
+2002
+2001
+Sales by destination
+$’000
+$’000
+$’000
+United Kingdom
+38,799
+40,459
+48,701
+North America
+377,673
+228,149
+184,777
+Rest of the World
+15,790
+27,938
+30,079
+432,262
+296,546
+263,557
+2003
+2002
+2001
+Sales by origin
+$’000
+$’000
+$’000
+United Kingdom
+64,893
+86,513
+100,926
+North America
+359,228
+208,336
+159,029
+Rest of the World
+8,141
+1,697
+3,602
+432,262
+296,546
+263,557
+Geographical analysis of profit before taxation, by territory of origin:
+2003
+2002
+2001
+$’000
+$’000
+$’000
+United Kingdom
+6,302
+120,521
+10,383
+North America
+66,532
+46,683
+31,689
+Rest of the World
+55,299
+12,787
+8,125
+Profit before interest
+128,133
+179,991
+50,197
+Interest payable
+11,752
+30,592
+25,749
+Profit before taxation
+116,381
+149,399
+24,448
+
+42
+2 Segmental analysis (continued)
+Geographical analysis of net assets:
+2003
+2002
+$’000
+$’000
+United Kingdom
+516,567
+535,030
+North America
+555,829
+499,454
+Rest of the World
+49,506
+23,784
+Net operating assets
+1,121,902
+1,058,268
+Geographical analysis of total assets:
+2003
+2002
+$’000
+$’000
+United Kingdom
+125,858
+367,097
+North America
+708,264
+657,283
+Rest of the World
+849,305
+170,306
+Total assets
+1,683,427
+1,194,686
+For internal financial reporting purposes, until the disposal of the pharmaceutical services business during 2002, operating results were
+analysed into two segments, pharmaceutical products and pharmaceutical services. Pharmaceutical products comprise prescription and
+sterile products businesses. Pharmaceutical services comprised the clinical trials services and chemical synthesis services businesses. Details
+of the businesses are summarised as follows:
+Pharmaceutical products
+The pharmaceutical products business develops, manufactures, supplies and markets prescription medicines to healthcare professionals 
+in several key therapeutic areas. It also manufactures and supplies intravenous and other sterile solutions, primarily for human use.
+Research and development is focused on the development of new products (including line extensions) in the Group’s core therapeutic
+areas, that complement the existing product portfolio.
+Pharmaceutical services
+The clinical trial services business designed, manufactured, compiled and distributed patient packs for use in clinical trials, and provided
+interactive voice response systems for clinical trial management. The chemical synthesis services business provided a chemical synthesis
+service to pilot plant scale for the pharmaceutical and related chemicals industry together with a complementary laboratory scale
+research service.
+The whole of the pharmaceutical services segment was disposed of during the year ended 30 September 2002.
+Analysis of the Group’s turnover by class of business:
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Pharmaceutical products
+432,262
+235,221
+183,822
+Pharmaceutical services—discontinued
+—
+61,325
+79,735
+432,262
+296,546
+263,557
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+43
+2 Segmental analysis (continued)
+Analysis of the Group’s profit before taxation by class of business:
+The Group had only one class of business in the year to 30 September 2003.
+Pharmaceutical
+Pharmaceutical
+services
+products
+(discontinued)
+Total
+Year to 30 September 2002
+$’000
+$’000
+$’000
+Turnover
+235,221
+61,325
+296,546
+Cost of sales
+53,800
+36,183
+89,983
+Gross profit
+181,421
+25,142
+206,563
+Net operating expenses
+125,837
+16,613
+142,450
+Operating profit
+55,584
+8,529
+64,113
+Gain on sale of discontinued operations
+104,984
+Investment income
+10,894
+Profit before interest
+179,991
+Interest payable
+30,592
+Profit before taxation
+149,399
+Pharmaceutical
+Pharmaceutical
+services
+products
+(discontinued)
+Total
+Year to 30 September 2001
+$’000
+$’000
+$’000
+Turnover
+183,822
+79,735
+263,557
+Cost of sales
+45,945
+46,658
+92,603
+Gross profit
+137,877
+33,077
+170,954
+Net operating expenses
+108,426
+18,758
+127,184
+Operating profit
+29,451
+14,319
+43,770
+Investment income
+6,427
+Profit before interest
+50,197
+Interest payable
+25,749
+Profit before taxation
+24,448
+Analysis of the Group’s net assets and total assets by class of business
+At 30 September 2003 and 2002, the whole of the Group’s net assets and total assets were comprised of the assets of the pharmaceutical
+products segment.
+Reliance on major customers (10% or more of revenue)
+In the year ended 30 September 2003, 24.6%, 15.1% and 11.1%, respectively, of consolidated turnover was derived from the Group’s
+three largest customers. In the year ended 30 September 2002, 11% of turnover was derived from one customer. In the year ended 
+30 September 2001, no single customer exceeded 10% of consolidated revenue.
+
+44
+2 Segmental analysis (continued)
+Reliance on major products
+Sales of the pharmaceutical products, Sarafem, Ovcon, Doryx and Estrace cream, in the year ended 30 September 2003 represented
+13.9%, 13.6%, 12.5% and 10.4% of consolidated turnover, respectively.
+Sales of Ovcon, Doryx and Estrace cream in the year ended 30 September 2002 represented 16%, 15% and 13% of consolidated
+turnover, respectively. Sales of Ovcon and Estrace cream in the year ended 30 September 2001 represented 14.7% and 11.1% of 
+consolidated turnover, respectively.
+3 Net operating expenses
+2003
+Continuing
+operations
+Continuing
+Discontinued
+2002
+Continuing
+Discontinued
+2001
+and total
+operations
+operations
+Total
+operations
+operations
+Total
+$’000
+$’000
+$’000
+$’000
+$’000
+$’000
+$’000
+Distribution costs
+100,669
+58,251
+6,142
+64,393
+47,177
+5,872
+53,049
+Administrative expenses before 
+exceptional items and goodwill 
+and intangibles amortisation
+68,107
+30,046
+8,814
+38,860
+28,261
+10,673
+38,934
+Goodwill and intangibles amortisation
+62,009
+38,775
+1,677
+40,452
+33,216
+2,277
+35,493
+Total administrative expenses
+130,116
+68,821
+10,491
+79,312
+61,477
+12,950
+74,427
+Other operating income
+(620)
+(1,235)
+(20)
+(1,255)
+(228)
+(64)
+(292)
+Net operating expenses
+230,165
+125,837
+16,613
+142,450
+108,426
+18,758
+127,184
+4 Investment income
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Interest on bank deposits
+3,188
+10,894
+6,427
+5 Interest payable and similar charges
+2003
+2002
+2001
+$’000
+$’000
+$’000
+On bank loans and overdrafts
+10,865
+17,363
+25,671
+On hire purchase agreements
+30
+78
+78
+Exceptional costs of loan notes redemption
+357
+13,151
+—
+11,252
+30,592
+25,749
+Unwinding of discount on contingent consideration
+500
+—
+—
+11,752
+30,592
+25,749
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+45
+6 Profit on ordinary activities before taxation
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Profit on ordinary activities before taxation is stated after charging:
+Staff costs (note 11)
+59,465
+73,818
+70,296
+Amortisation—goodwill
+23,749
+23,279
+23,395
+—intangibles
+38,260
+17,173
+12,098
+Depreciation of tangible fixed assets
+—owned assets
+6,535
+8,522
+8,613
+—under hire purchase contracts
+256
+247
+239
+Research and development expenditure
+28,685
+20,565
+13,338
+Hire of plant and machinery—operating leases
+647
+740
+691
+Other operating lease rentals
+979
+897
+1,088
+And after crediting:
+Amortisation of government capital grants
+1,135
+1,576
+2,002
+Revenue grants
+620
+102
+291
+Exchange gain on foreign currency deposits/loans
+54
+1,878
+1,757
+Services provided by the Group’s auditor and network firms
+During the year the Group (including its overseas subsidiaries) obtained the following services from the Group’s auditor at costs as
+detailed below:
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Audit services
+—statutory
+322
+281
+202
+—audit-related regulatory reporting
+105
+89
+101
+Further assurance services
+242
+359
+594
+Tax services
+—compliance services
+132
+199
+56
+—advisory services
+161
+196
+58
+Other services not covered above
+—
+—
+—
+962
+1,124
+1,011
+Included in the analysis above are Group audit fees and expenses paid to the Group’s auditor of $287,000 (2002: $235,000, 
+2001: $173,000) of which $16,000 (2002: $15,000, 2001: $14,000) was paid in respect of the parent company.
+Also included above are fees paid to the Group’s auditor in respect of non-audit services in the UK of $241,000 (2002: $286,000, 
+2001: $83,000).
+In addition to the above services, the Group’s auditor acted as auditor to the Galen Limited (No. 2) Retirement Benefit Scheme. 
+The appointment of auditors to the Group’s pension schemes and the fees paid in respect of those audits are agreed by the trustees 
+of each scheme, who act independently from the management of the Group.
+
+46
+7 Tax on profit on ordinary activities
+2003
+2002
+2001
+Taxation on the profit for the year
+$’000
+$’000
+$’000
+Current tax
+UK corporation tax at 30%
+4,457
+10,739
+938
+UK corporation tax—adjustment to previous years
+(1,704)
+(359)
+(1,114)
+Overseas tax
+27,077
+3,335
+1,505
+Total current tax
+29,830
+13,715
+1,329
+Deferred tax
+UK corporation tax—origination and reversal of timing differences
+1,239
+(382)
+2,305
+UK corporation tax—adjustment to previous years
+1,256
+12
+1,281
+Overseas tax
+(9,980)
+116
+270
+Total deferred tax
+(7,485)
+(254)
+3,856
+Tax on profit on ordinary activities
+22,345
+13,461
+5,185
+The current tax charge for the year is lower than that derived from the standard rate of Corporation Tax in the UK of 30%. The 
+differences are explained below:
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Profit on ordinary activities before taxation
+116,381
+149,399
+24,448
+Tax charge at the UK statutory rate of 30%
+34,914
+44,820
+7,334
+Non-taxable disposals of discontinued operations
+—
+(28,990)
+—
+Disallowed expenses
+4,543
+189
+211
+Losses of a subsidiary not previously recognised and share option deductions 
+against overseas taxes
+(24,422)
+(7,271)
+(6,804)
+Non-taxable grant transfers
+(341)
+(473)
+(600)
+Amortisation of goodwill and intangible fixed assets not allowable
+10,908
+9,147
+6,828
+Net effect of lower rates and eligible costs in overseas tax jurisdictions
+(2,809)
+(3,614)
+(1,951)
+Adjustment to previous years
+(1,704)
+(359)
+(1,114)
+Accelerated capital allowances and other timing differences
+8,741
+266
+(2,575)
+Current tax charge
+29,830
+13,715
+1,329
+In 2002, taxation in relation to the gain on disposal of discontinued operations amounted to $3,893,000. The factors that may affect
+the Group’s future tax charges are detailed at note 19.
+8 Profit for the financial year
+As permitted by the Companies (Northern Ireland) Order 1986, the parent company’s profit and loss account has not been included 
+in these financial statements. The parent company’s result for the financial year was $15,592,000 loss (2002: $200,243,000 profit, 
+2001: $7,196,000 profit).
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+47
+9 Dividends
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Interim paid of 1.2p per share (2002: 1p, 2001: 0.83p)
+3,562
+2,879
+1,949
+Final proposed of 2.4p per share (2002: 2p, 2001: 1.66p)
+7,330
+5,544
+4,535
+Adjustment to previous period
+144
+142
+52
+Total ordinary dividends on equity shares
+11,036
+8,565
+6,536
+Less amount relating to shares held by the Galen Employee Benefit Trust
+(232)
+(212)
+(169)
+10,804
+8,353
+6,367
+10 Earnings per share
+Earnings per ordinary share is based on profit for the financial year of $94,036,000 (2002: $135,892,000, 2001: $19,087,000) and on
+183,574,057 ordinary shares (2002: 185,244,963, 2001: 161,354,740), the weighted average number of ordinary shares in issue during the
+year excluding those held in the employee share trust which are treated as cancelled.
+FRS 14 “Earnings per share” recognises that there may be instances where a company would wish to disclose additional EPS calculated
+on other levels of earnings. Two common instances where such additional figures are shown are where earnings have been materially
+affected by exceptional items or by items of a capital nature (including goodwill amortisation). The FRS permits the inclusion of such
+additional EPS but requires that the calculation use the weighted average number of ordinary shares as determined for the basic calcu-
+lation. The FRS also requires that the additional EPS is reconciled to the basic EPS required by the Standard and that the reasons for 
+calculating the additional EPS are explained.
+Adjusted earnings per share figures, reflecting the results before the impact of exceptional items and goodwill and intangibles amorti-
+sation, have been calculated in addition to the earnings per share required by FRS 14 since in the opinion of the directors this will allow
+the shareholders to gain a clearer understanding of underlying trading performance of the Group.
+2003
+2002
+2001
+Cents
+Cents
+Cents
+per share
+per share
+per share
+Earnings per ordinary share
+51.2
+73.4
+11.8
+Exceptional items—disposals and acquisitions
+—
+(54.5)
+—
+Goodwill and intangibles amortisation
+33.8
+21.8
+22.0
+Exceptional costs of notes redemption (note 5)
+0.2
+7.1
+—
+Adjusted earnings per share
+85.2
+47.8
+33.8
+Diluted earnings per share is calculated on the profit for the financial year and on an adjusted number of shares reflecting the number
+of dilutive shares under option.
+Earnings
+Number
+EPS
+2003
+$’000
+of shares
+Cents
+Basic EPS
+94,036
+183,574,057
+51.2
+Effect of dilutive securities—options
+930,183
+Diluted EPS
+94,036
+184,504,240
+51.0
+
+48
+10 Earnings per share (continued)
+Earnings
+Number
+EPS
+2002
+$’000
+of shares
+Cents
+Basic EPS
+135,892
+185,244,963
+73.4
+Effect of dilutive securities—options
+1,085,671
+Diluted EPS
+135,892
+186,330,634
+72.9
+Earnings
+Number
+EPS
+2001
+$’000
+of shares
+Cents
+Basic EPS
+19,087
+161,354,740
+11.8
+Effect of dilutive securities—options
+2,805,536
+Diluted EPS
+19,087
+164,160,276
+11.6
+Adjusted diluted earnings per share adjusts diluted earnings per share to reflect the impact of exceptional items and amortisation of
+goodwill and intangibles.
+2003
+2002
+2001
+Cents
+Cents
+Cents
+per share
+per share
+per share
+Diluted EPS
+51.0
+72.9
+11.6
+Exceptional items—disposals and acquisitions
+—
+(54.1)
+—
+Goodwill and intangibles amortisation
+33.6
+21.7
+21.6
+Exceptional costs of notes redemption
+0.2
+7.0
+—
+Adjusted diluted earnings per share
+84.8
+47.5
+33.2
+11 Employee information and directors’ emoluments
+2003
+2002
+2001
+Staff costs
+$’000
+$’000
+$’000
+Wages and salaries
+51,883
+64,536
+62,431
+Social security costs
+6,374
+7,698
+6,916
+Other pension costs
+1,208
+1,584
+949
+59,465
+73,818
+70,296
+The average monthly number of persons employed by the Group 
+(including executive directors) during the year was:
+2003
+2002
+2001
+Administration staff
+121
+191
+191
+Other staff
+924
+1,389
+1,501
+1,045
+1,580
+1,692
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+49
+11 Employee information and directors’ emoluments (continued)
+2003
+2002
+2001
+Directors’ emoluments (total salary and benefits)
+’000
+$’000
+$’000
+Aggregate emoluments
+3,082
+1,798
+2,073
+Gains made on the exercise of share options
+—
+1
+114
+Company pension contributions to defined contribution (money purchase) schemes
+171
+160
+191
+Retirement benefits are accruing to three directors (2002: three, 2001: three) under the Group’s defined contribution schemes.
+Remuneration report
+The remuneration report is set out on pages 21 to 27.
+12 Intangible fixed assets
+Product
+licences
+Goodwill
+and rights
+Total
+$’000
+$’000
+$’000
+Cost
+At 1 October 2001
+471,978
+317,773
+789,751
+Currency adjustment
+32,425
+10,399
+42,824
+Additions
+591
+43,103
+43,694
+Deferred consideration adjustment
+(4,339)
+—
+(4,339)
+Disposals
+(37,616)
+—
+(37,616)
+At 1 October 2002
+463,039
+371,275
+834,314
+Currency adjustment
+—
+(21,730)
+(21,730)
+Additions
+—
+672,664
+672,664
+Contingent consideration
+—
+105,000
+105,000
+At 30 September 2003
+463,039
+1,127,209
+1,590,248
+Aggregate amortisation
+At 1 October 2001
+27,727
+11,847
+39,574
+Currency adjustment
+3,465
+1,229
+4,694
+Charge for the year
+23,279
+17,173
+40,452
+Deferred consideration adjustment
+(545)
+—
+(545)
+Disposals
+(6,533)
+—
+(6,533)
+At 1 October 2002
+47,393
+30,249
+77,642
+Currency adjustment
+—
+11
+11
+Charge for the year
+23,749
+38,260
+62,009
+At 30 September 2003
+71,142
+68,520
+139,662
+Net book value
+At 30 September 2003
+391,897
+1,058,689
+1,450,586
+At 30 September 2002
+415,646
+341,026
+756,672
+At 30 September 2001
+444,251
+305,926
+750,177
+
+50
+13 Tangible fixed assets
+Land and
+Plant and
+Fixtures
+Motor
+buildings
+machinery
+and fittings
+vehicles
+Total
+$’000
+$’000
+$’000
+$’000
+$’000
+Cost
+At 1 October 2001
+82,808
+56,705
+22,405
+1,000
+162,918
+Currency adjustment
+6,607
+4,523
+1,690
+71
+12,891
+Additions
+7,542
+5,154
+4,321
+69
+17,086
+Disposals
+(61,563)
+(25,510)
+(16,489)
+(556)
+(104,118)
+At 1 October 2002
+35,394
+40,872
+11,927
+584
+88,777
+Currency adjustment
+1,842
+2,282
+453
+25
+4,602
+Additions
+2,560
+2,191
+1,286
+127
+6,164
+Disposals
+(335)
+(1,745)
+(324)
+(176)
+(2,580)
+At 30 September 2003
+39,461
+43,600
+13,342
+560
+96,963
+Depreciation
+At 1 October 2001
+4,390
+18,270
+8,697
+573
+31,930
+Currency adjustment
+424
+1,626
+846
+54
+2,950
+Charge for the year
+1,205
+4,710
+2,705
+149
+8,769
+Eliminated on disposal
+(3,394)
+(5,499)
+(6,485)
+(334)
+(15,712)
+At 1 October 2002
+2,625
+19,107
+5,763
+442
+27,937
+Currency adjustment
+185
+1,200
+323
+24
+1,732
+Charge for the year
+717
+4,518
+1,460
+96
+6,791
+Eliminated on disposal
+(5)
+(1,240)
+(174)
+(172)
+(1,591)
+At 30 September 2003
+3,522
+23,585
+7,372
+390
+34,869
+Net book value
+At 30 September 2003
+35,939
+20,015
+5,970
+170
+62,094
+At 30 September 2002
+32,769
+21,765
+6,164
+142
+60,840
+At 30 September 2001
+78,418
+38,435
+13,708
+427
+130,988
+The net book value of tangible fixed assets includes an amount of $1,497,000 (2002: $1,992,000, 2001: $2,103,000) in respect of assets
+held under hire purchase agreements.
+The net book value of land and buildings comprises:
+2003
+2002
+$’000
+$’000
+Freehold property
+11,785
+9,454
+Long leasehold property
+24,154
+23,315
+35,939
+32,769
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+51
+14 Fixed asset investments
+Interest in
+Group
+undertakings
+Company
+$’000
+Cost
+At 1 October 2002 and 30 September 2003
+537,828
+Amounts written off
+At 1 October 2002 and 30 September 2003
+—
+Net book value
+At 30 September 2003
+537,828
+At 30 September 2002
+537,828
+Subsidiary undertakings whose results or financial position, in the opinion of the directors, principally affected the figures of the
+Group are as follows:
+Proportion of issued
+shares held by
+Subsidiary
+Country of incorporation
+Class of share
+Group
+Company
+Galen Limited
+Northern Ireland
+Ordinary £1 shares
+100%
+—
+Galen (Chemicals) Limited
+Republic of Ireland
+Ordinary €1.3 shares
+—
+100%
+Warner Chilcott, Inc.
+United States of America
+Common $1 stock
+100%
+—
+The nature of the above subsidiaries’ businesses is detailed in the Letter to Shareholders.
+15 Stocks
+Group
+Group
+Company
+Company
+2003
+2002
+2003
+2002
+$’000
+$’000
+$’000
+$’000
+Raw materials and consumables
+12,208
+12,445
+—
+—
+Finished goods and goods for resale
+20,600
+14,457
+—
+—
+32,808
+26,902
+—
+—
+There is no material difference between the replacement cost of stocks and their balance sheet values.
+
+52
+16 Debtors
+Group
+Group
+Company
+Company
+2003
+2002
+2003
+2002
+$’000
+$’000
+$’000
+$’000
+Amounts falling due after more than one year:
+Amounts owed by subsidiary undertakings
+—
+—
+479,423
+253,694
+Amounts falling due within one year:
+Trade debtors
+38,753
+34,531
+—
+—
+Less amounts provided for doubtful debts
+(711)
+(1,662)
+—
+—
+38,042
+32,869
+—
+—
+Other debtors
+196
+1,380
+—
+—
+Deferred tax asset (note 19)
+4,022
+—
+—
+—
+Prepayments and accrued income
+6,606
+3,011
+—
+902
+48,866
+37,260
+—
+902
+Total debtors
+48,866
+37,260
+479,423
+254,596
+2003
+2002
+2001
+Provision for doubtful debts—Group
+$’000
+$’000
+$’000
+At the beginning of the year
+1,662
+2,431
+435
+Foreign exchange movement
+—
+176
+1
+Profit and loss account (credit)/charge
+(951)
+(460)
+1,710
+Amounts utilised and other movements
+—
+(485)
+285
+At the end of the year
+711
+1,662
+2,431
+17 Creditors: amounts falling due within one year
+Group
+Group
+Company
+Company
+2003
+2002
+2003
+2002
+$’000
+$’000
+$’000
+$’000
+Bank loans and overdrafts (note 18)
+103,088
+616
+—
+—
+Obligations under hire purchase agreements (note 18)
+233
+392
+—
+—
+Trade creditors
+19,592
+14,008
+—
+—
+Corporation tax
+9,936
+11,081
+790
+2,997
+Other taxation and social security
+1,286
+1,127
+—
+—
+Other creditors
+34,547
+7,211
+—
+—
+Accruals and deferred income
+35,015
+35,664
+4,637
+5,638
+Proposed dividend
+7,330
+5,767
+7,099
+5,767
+Contingent acquisition consideration (note 18)
+10,000
+—
+—
+—
+221,027
+75,866
+12,526
+14,402
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+53
+18 Creditors: amounts falling due after more than one year
+Group
+Group
+Company
+Company
+2003
+2002
+2003
+2002
+$’000
+$’000
+$’000
+$’000
+Bank loans
+192,480
+955
+—
+—
+Loan notes
+46,585
+49,774
+—
+—
+Obligations under hire purchase agreements
+3
+224
+—
+—
+Contingent acquisition consideration
+95,499
+—
+—
+—
+334,567
+50,953
+—
+—
+The contingent acquisition consideration relates to product rights and licences acquired during the year. Payments totalling $55 mil-
+lion in relation to Estrostep will fall due on a quarterly basis between 2004 and 2008 and payments totalling $70 million in relation to
+femhrt will fall due on a quarterly basis between 2004 and 2010, provided that the Group secures market exclusivity for the products
+over these periods. The provision made represents the discounted total of the amounts that are reasonably expected to become payable.
+Group
+Group
+Company
+Company
+2003
+2002
+2003
+2002
+Bank loans
+$’000
+$’000
+$’000
+$’000
+Repayable as follows:
+In one year or less
+103,088
+616
+—
+—
+Between one and two years
+102,947
+616
+—
+—
+Between two and five years
+89,533
+339
+—
+—
+295,568
+1,571
+—
+—
+Circular and cross guarantees and indemnities are in place in relation to certain Group banking facilities.
+$200 million of 125⁄8% Warner Chilcott, Inc. senior loan notes, repayable in 2008, were issued by that subsidiary in February 2000 at 
+a discount to yield 13%. Interest is payable semi-annually. The acquisition of Warner Chilcott, Inc. gave the note holders the right to
+require it to repurchase the notes at 101% of the principal amount, by giving notice to the Company by 1 December 2000. On that date,
+repayment was requested in relation to $40.3 million principal amount of the loan notes. During the prior year, an additional $111.3 mil-
+lion of loan notes were retired, with a further $2.9 million of loans retired in the current year. The remaining loan notes are redeemable
+at the Company’s option on or after 15 February 2004 at redemption prices that decrease annually from 106.3125% to 100% of their
+principal value.
+Group
+Group
+Company
+Company
+2003
+2002
+2003
+2002
+Hire purchase agreements
+$’000
+$’000
+$’000
+$’000
+The net hire purchase obligations to which the Group is committed are:
+In one year or less
+235
+420
+—
+—
+Between one and two years
+3
+227
+—
+—
+Less interest element
+(2)
+(31)
+—
+—
+236
+616
+—
+—
+
+54
+18 Creditors: amounts falling due after more than one year (continued)
+Financial instruments
+The Group’s financial instruments comprise borrowings, its cash and liquid resources, and other current assets and liabilities that arise
+directly from its operations. The Group has not entered into derivative arrangements during the year as interest rate and currency risks
+arising from the Group’s operations and its sources of finance have not been significant to date.
+Group policy
+The main risks arising from the Group’s financial instruments are interest rate risk, liquidity risk and foreign currency risk. The board
+reviews and agrees policies for managing each of these risks on an ongoing basis, taking account of the impact of the acquisitions 
+during the year, and they are summarised below:
+Interest rate risk
+The Group finances its operations through a mixture of retained profits and bank and other borrowings, and borrows in the desired 
+currencies at both fixed and floating rates of interest. At the year end, 86% (2002: 2%) of its total financial liabilities on which interest 
+is payable were at variable rates, and the Group has not used interest rate swaps or other derivative instruments to manage the risk.
+Liquidity risk
+As regards liquidity, the Group’s policy is to maintain an appropriate spread of maturity to ensure continuity of funding. At 30 September
+2003, 45% (2002: 1%) of its total financial liabilities were due to mature between 2 and 5 years. Short-term flexibility is achieved by the
+availability of overdraft facilities.
+Foreign currency risk
+The greater part of the Group’s revenues and expenses are denominated in US dollars, although substantially all sales of its UK businesses
+are denominated in sterling. Against the background of the adoption of US dollars as the Group’s functional currency, no financial
+instruments have been used to hedge its sterling assets and revenues, although its exposure will continue to be monitored.
+Interest rate risk profile of financial assets and financial liabilities
+Short-term debtors and creditors have been excluded from each of the following disclosures.
+Financial assets
+The Group’s financial assets, other than short-term debtors, consist of sterling cash deposits and cash at bank. At 30 September 2003, 
+US dollar cash deposits amounted to $89,073,000 (2002: $313,012,000). These comprise deposits placed on money markets at three-
+month rolling rates. The amount of cash held in bank current accounts is not of significance.
+Financial liabilities
+The interest rate profile of the Group’s financial liabilities at 30 September 2003 was:
+Financial
+Floating rate
+Fixed rate
+liabilities
+financial
+financial
+on which no
+Total
+liabilities
+liabilities
+interest is paid
+Currency
+$’000
+$’000
+$’000
+$’000
+Sterling
+1,312
+499
+813
+—
+US dollar
+446,576
+294,492
+46,585
+105,499
+Total
+447,888
+294,991
+47,398
+105,499
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+55
+18 Creditors: amounts falling due after more than one year (continued)
+The interest rate profile of the Group’s financial liabilities at 30 September 2002 was:
+Financial
+Floating rate
+Fixed rate
+liabilities
+financial
+financial
+on which no
+Total
+liabilities
+liabilities
+interest is paid
+Currency
+$’000
+$’000
+$’000
+$’000
+Sterling
+2,187
+786
+1,401
+—
+US dollar
+49,774
+—
+49,774
+—
+Total
+51,961
+786
+51,175
+—
+Fixed rate financial liabilities—
+Financial liabilities on which no
+Fixed rate financial liabilities—
+weighted average period for
+interest is paid—weighted
+weighted average interest rate
+which rate is fixed
+average period until maturity
+2003
+2002
+2003
+2002
+2003
+2002
+Currency
+%
+%
+Years
+Years
+Years
+Years
+Sterling
+8
+8
+2
+3
+—
+—
+US dollar
+125⁄8
+125⁄8
+5
+6
+3
+—
+The floating rate financial liabilities comprise US dollar and sterling denominated bank borrowings and overdrafts that bear interest
+at rates based on LIBOR.
+Maturity of financial liabilities
+The maturity profile of the Group’s financial liabilities at 30 September 2003, other than short-term creditors and accruals, was as follows:
+Finance
+Other
+Loan
+leases/hire
+financial
+notes
+Bank debt
+purchase
+liabilities
+Total
+$’000
+$’000
+$’000
+$’000
+$’000
+In one year or less, or on demand
+—
+103,088
+233
+10,000
+113,321
+In more than one year but not more than two years
+—
+102,947
+3
+28,100
+131,050
+In more than two years but not more than five years
+46,585
+89,533
+—
+67,399
+203,517
+46,585
+295,568
+236
+105,499
+447,888
+The other financial liabilities at 30 September 2003 relate to contingent acquisition consideration.
+The maturity profile of the Group’s financial liabilities, other than short-term creditors and accruals, at 30 September 2002, was 
+as follows:
+Finance
+Other
+Loan
+leases/hire
+financial
+notes
+Bank debt
+purchase
+liabilities
+Total
+$’000
+$’000
+$’000
+$’000
+$’000
+In one year or less, or on demand
+—
+616
+392
+—
+1,008
+In more than one year but not more than two years
+—
+616
+221
+—
+837
+In more than two years but not more than five years
+—
+339
+3
+—
+342
+In more than five years
+49,774
+—
+—
+—
+49,774
+49,774
+1,571
+616
+—
+51,961
+
+56
+18 Creditors: amounts falling due after more than one year (continued)
+Bank and loan note debt maturities at 30 September 2003 were as follows:
+Unsecured
+Unsecured
+Unsecured
+Unsecured
+sterling
+US dollar
+sterling
+US dollar
+bank debt
+bank debt
+bank debt
+loan notes
+(variable
+(variable
+(fixed
+(fixed
+rate)
+rate)
+rate)
+rate)
+Total
+$’000
+$’000
+$’000
+$’000
+$’000
+Due within one year
+333
+102,479
+276
+—
+103,088
+From one to two years
+166
+102,480
+301
+—
+102,947
+From two to three years
+—
+60,813
+—
+—
+60,813
+From three to four years
+—
+19,146
+—
+—
+19,146
+From four to five years
+—
+9,574
+—
+46,585
+56,159
+499
+294,492
+577
+46,585
+342,153
+Bank and loan note debt maturities at 30 September 2002 were as follows:
+Unsecured
+Unsecured
+Unsecured
+Unsecured
+sterling
+US dollar
+sterling
+US dollar
+bank debt
+bank debt
+bank debt
+loan notes
+(variable
+(variable
+(fixed
+(fixed
+rate)
+rate)
+rate)
+rate)
+Total
+$’000
+$’000
+$’000
+$’000
+$’000
+Due within one year
+315
+—
+301
+—
+616
+From one to two years
+315
+—
+301
+—
+616
+From two to three years
+157
+—
+182
+—
+339
+After five years
+—
+—
+—
+49,774
+49,774
+787
+—
+784
+49,774
+51,345
+Borrowing facilities
+The Group has undrawn committed borrowing facilities. The facilities available, but undrawn, at 30 September 2003 in respect of which
+all conditions precedent had been met were as follows:
+2003
+2002
+$’000
+$’000
+Expiring in one year or less
+100,000
+—
+Expiring in more than one year but not more than two years
+—
+250,000
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+57
+18 Creditors: amounts falling due after more than one year (continued)
+Fair values of financial assets and financial liabilities
+Set out below is a comparison by category of book values and fair values of the Group’s financial assets and liabilities as at 30 September
+2003. Fair value is the amount at which a financial instrument could be exchanged in an arm’s length transaction between informed and
+willing parties, other than a forced or liquidation sale and excludes accrued interest. The fair values shown below have been assessed by
+calculating discounted cash flows that would arise if the commitments at 30 September 2003 had been entered into at market rates at
+that time.
+Book value
+Book value
+Fair value
+Fair value
+2003
+2002
+2003
+2002
+Primary financial instruments held or issued to finance the Group’s operations
+$’000
+$’000
+$’000
+$’000
+Short-term borrowings
+103,321
+1,008
+103,321
+1,008
+Long-term borrowings
+239,068
+50,953
+240,854
+58,391
+Contingent acquisition consideration
+105,499
+—
+105,499
+—
+Financial assets
+89,073
+313,012
+89,073
+313,012
+Summary of main methods and assumptions:
+Short-term deposits and borrowings
+The fair value of short-term deposits and loans approximates to the carrying amount because of
+the short maturity of these instruments.
+Long-term borrowings
+The fair value of the US senior loan notes has been estimated on the basis of their redemption
+price in 2004, and other long-term borrowings are on the basis of variable rates.
+Other financial liabilities
+Contingent acquisition consideration has been discounted at current market rates, and its fair
+value approximates to the carrying amount.
+Currency exposures
+The tables below show the extent to which Group companies have monetary assets and liabilities in currencies other than their local 
+currency. Foreign exchange differences on retranslation of these assets and liabilities are taken to the profit and loss account of the
+Group companies and the Group.
+Net foreign currency monetary assets/(liabilities)
+Sterling
+US dollar
+EU currencies
+Canadian dollar
+Total
+2003
+$’000
+$’000
+$’000
+$’000
+$’000
+Functional currency of Group operation:
+Sterling
+—
+(764)
+(1,622)
+—
+(2,386)
+US dollar
+1,043
+—
+685
+864
+2,592
+Total
+1,043
+(764)
+(937)
+864
+206
+Net foreign currency monetary assets/(liabilities)
+Sterling
+US dollar
+EU currencies
+Canadian dollar
+Total
+2002
+$’000
+$’000
+$’000
+$’000
+$’000
+Functional currency of Group operation:
+Sterling
+—
+295
+(962)
+—
+(667)
+US dollar
+—
+—
+391
+—
+391
+Total
+—
+295
+(571)
+—
+(276)
+
+58
+19 Provisions for liabilities and charges
+Deferred taxation
+$’000
+At 1 October 2001
+12,297
+Currency adjustment
+794
+Profit and loss account
+(254)
+On disposals
+(9,427)
+At 1 October 2002
+3,410
+Currency adjustment
+53
+Profit and loss account
+(7,485)
+At 30 September 2003—Deferred tax asset (note 16)
+(4,022)
+Deferred taxation provided in the financial statements is as follows:
+2003
+2002
+Group
+$’000
+$’000
+Excess of tax allowances over depreciation
+6,010
+5,725
+Short-term timing differences
+(10,032)
+(2,315)
+Net deferred tax (asset)/liability
+(4,022)
+3,410
+The parent company has no deferred tax liability and the Group has no residual tax losses arising in an overseas subsidiary 
+(2002: $59 million).
+20 Deferred income
+Government grants
+$’000
+At 1 October 2001
+8,425
+Currency adjustment
+649
+Receivable in the year
+2,161
+Disposal
+(3,470)
+Released to profit and loss account
+(1,576)
+At 1 October 2002
+6,189
+Foreign exchange movement
+347
+Receivable in the year
+530
+Released to profit and loss account
+(1,135)
+At 30 September 2003
+5,931
+21 Called up share capital
+2003
+2002
+$’000
+$’000
+Authorised
+250,000,000 (2002: 250,000,000) ordinary shares of 10p each
+39,372
+39,372
+Allotted and fully paid
+188,209,895 (2002: 187,805,260) ordinary shares of 10p each
+29,644
+29,578
+404,635 (2002: 455,962) shares of 10p each were issued in the year as a result of the exercise of share options (nominal value £40,464,
+2002: £45,596). Consideration received was $536,000 (2002: $4,216,000).
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+59
+22 Share premium account and reserves
+Share
+Capital
+premium
+redemption
+Merger
+Profit and
+account
+reserve
+reserve
+loss account
+Group
+$’000
+$’000
+$’000
+$’000
+At 1 October 2000
+80,549
+—
+425,476
+67,982
+Arising on share issues
+269,081
+—
+—
+—
+Retained profit for the year
+—
+—
+—
+12,720
+Exchange differences arising on consolidation
+3,261
+—
+1,482
+(276)
+At 1 October 2001
+352,891
+—
+426,958
+80,426
+Arising on share issues
+3,973
+—
+—
+—
+Purchase of own shares
+—
+323
+—
+(12,478)
+Retained profit for the year
+—
+—
+—
+127,539
+Exchange differences arising on consolidation
+25,885
+—
+30,842
+(7,669)
+At 1 October 2002
+382,749
+323
+457,800
+187,818
+Arising on share issues
+470
+—
+—
+—
+Retained profit for the year
+—
+—
+—
+83,232
+Exchange differences arising on consolidation
+—
+—
+—
+(20,134)
+At 30 September 2003
+383,219
+323
+457,800
+250,916
+Share
+Capital
+premium
+redemption
+Merger
+Profit and
+account
+reserve
+reserve
+loss account
+Company
+$’000
+$’000
+$’000
+$’000
+At 1 October 2002
+382,749
+323
+457,800
+191,319
+Arising on share issues
+470
+—
+—
+—
+Loss for the year
+—
+—
+—
+(15,592)
+Exchange difference
+—
+—
+—
+(11,593)
+At 30 September 2003
+383,219
+323
+457,800
+164,134
+Share option schemes
+The following share option schemes were established in 1996:
+The Galen Approved Executive Share Option Scheme
+The Galen Unapproved Executive Share Option Scheme
+The Galen Savings Related Share Option Scheme
+The Galen 2000 US Option Scheme was established in 2000. The Galen Inc Employee Stock Purchase Plan, established in 1998, was 
+terminated upon disposal of our Clinical Trial Services business in May 2002.
+A summary of the main terms of the schemes is set out below.
+
+60
+22 Share premium account and reserves (continued)
+The Galen Approved Executive Share Option Scheme and the Galen Unapproved Executive Share Scheme (“the Executive Schemes”)
+These are discretionary share schemes, one of which has been approved by the Inland Revenue. The terms of these schemes are similar
+unless indicated to the contrary. Both schemes provide for options to be granted over unissued shares or shares held in a trust. Options
+are granted at the discretion of the remuneration committee of the Company to any full-time employee of any Group company.
+Options may be exercised between the third and tenth anniversaries of their date of grant. The exercise price is not less than the
+higher of the nominal value of the share and the middle market quotation for the last dealing day before the date of grant.
+The number of options that may be issued is subject to overall scheme limits and individual limits. No further options may be granted
+if, as a result:
+(i)
+the aggregate number of shares issued, or remaining issuable, under any of the Company’s schemes in the previous 10 years would
+exceed 10% of the Company’s issued share capital on the day preceding the proposed grant date; or
+(ii)
+the aggregate number of shares issued, or remaining issuable, under any of the Company’s schemes (other than the Savings-Related
+Scheme) in the previous 10 years would exceed 5% of the Company’s issued share capital on the day preceding the proposed grant
+date; or
+(iii) the aggregate number of shares issued, or remaining issuable, under any of the Company’s schemes in the previous 3 years would
+exceed 3% of the Company’s issued share capital at that time.
+No further options may be granted to an individual if, as a result:
+(i)
+the aggregate market value of shares which have been issued to him or for which he may subscribe under any Company scheme
+(other than the Savings-Related Scheme) pursuant to options granted to him during the previous 10 years would exceed 4 times 
+his annual earnings; or
+(ii)
+in the case of the Approved Scheme, the aggregate market value of shares which he may acquire under this scheme would 
+exceed £30,000.
+The Galen Savings-Related Share Option Scheme (“the SAYE Scheme”)
+The SAYE Scheme permits the grant of options over unissued shares or shares held in a trust. All eligible employees are invited to apply
+for options and it is a condition of application that employees enter into a savings contract with an approved savings institution. The
+number of shares over which an option can be granted will be determined by the level of contributions which an employee commits to
+under the savings contract. Any employee of a Group company with more than 1 year continuous employment is eligible to participate.
+The exercise price is not less than the higher of the nominal value of the share and 80% of the average middle market quotation on the
+day following the Company’s release to the public of its fiscal year financial results. An option may be exercised 3 or 5 years after the
+date of grant depending on the type of savings contract taken out.
+No further options may be granted if, as a result:
+(i)
+the aggregate number of shares issued, or remaining issuable, pursuant to options granted under this scheme and any other share
+option scheme established by the Company and shares issued under any of the other employees’ share schemes of the Company in
+the previous 10 years would exceed 10% of the Company’s issued share capital; or
+(ii)
+the aggregate number of shares issued, or remaining issuable, pursuant to options granted in the previous 5 years under this scheme
+and any other share options schemes established by the Company and shares issued under any other employees’ share scheme of
+the Company in the previous 5 years would exceed 5% of the Company’s issued share capital.
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+61
+22 Share premium account and reserves (continued)
+The Galen 2000 US Option Scheme (“the US Share Scheme”)
+Pursuant to the terms of the US Share Scheme, both incentive stock options and non-qualified stock options may be granted to any 
+eligible employee of or consultant to the Company’s US subsidiaries.
+On any date, no option may be granted under the US Share Scheme if, as a result, any of the following limits would be exceeded:
+(i)
+the aggregate number of ordinary shares issued, or remaining issuable, pursuant to options granted during the previous 10 years
+under this scheme, the Executive Schemes, the SAYE Scheme and all other employees’ share schemes established by the Company
+would exceed 10% of the issued ordinary share capital of the Company on the day preceding that date;
+(ii)
+the aggregate number of ordinary shares issued, or remaining issuable, during the previous 10 years under this scheme, the
+Executive Schemes and all other discretionary share option schemes (other than a savings-related share option scheme) established
+by the Company would exceed 5% of the issued ordinary share capital of the Company on the day preceding that date; or
+(iii) the aggregate number of ordinary shares issued, or remaining issuable, pursuant to options granted in the previous three years
+under this scheme, the Executive Schemes, the SAYE Scheme and all other employees’ share schemes established by the Company
+would exceed 3% of the issued ordinary share capital of the Company on the day preceding that date.
+The maximum number of ordinary shares that may be granted in ADS form as incentive stock options under the US Share Scheme is
+6,363,332 ordinary shares.
+There are no limits on the maximum number of ADSs which may be the subject of an option granted under the US Share Scheme to
+an eligible employee. The exercise price of an option shall not be less than 100% of the fair market value of an ADS on the date the
+option is granted. The period during which options may become exercisable shall be set by the remuneration committee. All options
+shall cease to be exercisable on the earliest of the tenth anniversary of the date of grant or after a specified period following the 
+participant’s separation from the Company.
+Details of option/warrants movements during the year are set out below:
+Options
+At
+Options
+cancelled/
+Options
+At
+Exercise
+1 October
+granted
+(lapsed)
+exercised
+30 September
+Price
+Exercise
+2002
+in year
+in year
+in year
+2003
+£
+period
+Unapproved scheme
+6,668
+—
+—
+(3,334)
+3,334
+3.600
+2001–2008
+42,077
+—
+(6,562)
+(22,777)
+12,738
+3.925
+2001–2008
+132,526
+—
+—
+—
+132,526
+4.475
+2002–2009
+123,641
+—
+(25,124)
+(12,872)
+85,645
+5.050
+2002–2009
+309,238
+—
+(99,369)
+—
+209,869
+8.225
+2003–2010
+593,079
+—
+(149,263)
+—
+443,816
+7.225
+2004–2011
+—
+666,942
+—
+—
+666,942
+4.525
+2005–2012
+Approved scheme
+33,332
+—
+—
+(16,666)
+16,666
+3.600
+2001–2008
+9,488
+—
+(4,394)
+(2,547)
+2,547
+3.925
+2001–2008
+6,703
+—
+—
+—
+6,703
+4.475
+2002–2009
+18,429
+—
+(10,631)
+—
+7,798
+5.050
+2002–2009
+69,762
+—
+(29,631)
+—
+40,131
+8.225
+2003–2010
+737
+—
+(737)
+—
+—
+7.225
+2004–2011
+—
+16,629
+—
+—
+16,629
+4.525
+2005–2012
+
+62
+22 Share premium account and reserves (continued)
+The following options were outstanding under the Galen Savings-Related Share Option Scheme at 30 September 2003.
+Exercise
+Earliest
+price
+exercise
+Number of options
+£
+date
+25,655
+3.38
+2004
+19,574
+6.80
+2004
+7,008
+5.10
+2005
+4,663
+6.80
+2006
+20,255
+5.88
+2005
+4,498
+5.88
+2007
+204,550
+3.62
+2006
+64,233
+3.62
+2008
+Galen options/warrants outstanding in substitution for options/warrants previously issued by Warner Chilcott and options granted
+under the Galen 2000 US Options Schemes are as follows:
+Exercise price per ADS
+ADSs subject
+Weighted
+to option
+Range
+average
+Balance at 1 October 2002
+1,652,492
+$ 1.60–$49.35
+$33.39
+Granted
+692,791
+$22.89–$35.00
+$28.97
+Exercised
+(161,727)
+$10.80–$41.20
+$15.65
+Lapsed
+(146,866)
+$22.89–$49.35
+$45.56
+Balance at 30 September 2003
+2,036,690
+$ 1.60–$49.35
+$32.41
+Exercisable at 30 September 2003
+1,222,259
+$ 1.60–$49.35
+$32.07
+The following option and warrant data at 30 September 2003 is grouped by exercise price range:
+Range of exercise price
+$1.60 to
+$16.00 to
+$30.00 to
+$42.00 to
+$15.99
+$29.99
+$41.99
+$49.35
+Total
+Number of ADSs subject to options/warrants
+279,427
+732,561
+657,256
+367,446
+2,036,690
+Weighted average exercise price
+$12.93
+$28.35
+$36.90
+$47.32
+$32.41
+Weighted average remaining contractual life (years)
+3.9
+8.7
+6.5
+5.4
+6.7
+Number of exercisable options/warrants
+279,427
+195,768
+448,719
+298,345
+1,222,259
+Weighted average exercise price for 
+exercisable options/warrants
+$12.93
+$27.11
+$35.77
+$47.70
+$32.07
+The Galen Employee Benefit Trust
+The Galen Holdings PLC Employee Benefit Trust was established in June 1997. The trustee is Galen Trustees Limited, a subsidiary of Galen
+Holdings PLC. It is a discretionary trust for the benefit of employees and former employees of the Group, including directors, and may 
+be used inter alia, to meet obligations under the Executive Share Option Schemes, the Savings-Related Share Option Scheme, or any
+other share scheme established by any Group company. Dividends have not been waived by the Trust. Dividend income is included in 
+the Group’s profit and loss account by way of reduction of the total dividend charge. Dr McClay, who cannot be a beneficiary of the 
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+63
+22 Share premium account and reserves (continued)
+Trust, gifted 5,000,262 ordinary shares to the Trust on its establishment. At the year end the 4,592,720 (2002: 4,721,241) shares held by
+the Trust were valued at $52,785,982 (2002: $27,362,576). Other income and costs of the Trust are incorporated into the financial state-
+ments where applicable. Cash held by the Trust totalled $1,016,312 and $431,631 at 30 September 2003 and 2002, respectively.
+The Group continues to take advantage of the dispensation in the Urgent Issues Task Force’s Abstract 17 “Employee Share Schemes”
+not to apply that Abstract to the Group’s Inland Revenue approved SAYE schemes.
+23 Minority interests
+$’000
+At 1 October 2001
+381
+Profit and loss account
+46
+Disposals
+(427)
+At 1 October 2002
+—
+Profit and loss account
+—
+At 30 September 2003
+—
+24 Reconciliation of operating profit to net cash inflow from operating activities
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Continuing operations
+Operating profit
+124,945
+55,584
+29,451
+Depreciation of tangible fixed assets
+6,791
+5,339
+4,291
+Amortisation of intangible fixed assets
+62,009
+38,775
+33,217
+Capital grants release
+(1,135)
+(137)
+(1,529)
+Loss on sale of tangible fixed assets
+240
+—
+36
+Increase in stocks
+(5,906)
+(1,526)
+(3,321)
+(Increase)/decrease in debtors
+(8,399)
+(14,829)
+2,404
+Increase/(decrease) in creditors
+24,897
+60
+(2,287)
+Exchange difference
+(620)
+(1,899)
+(2,080)
+Net cash inflow from continuing operations
+202,822
+81,367
+60,182
+Discontinued operations
+Operating profit
+—
+8,529
+14,319
+Depreciation of tangible fixed assets
+—
+3,430
+4,562
+Amortisation of intangible fixed assets
+—
+1,677
+2,276
+Capital grants release
+—
+(1,439)
+(473)
+Decrease/(increase) in stocks
+—
+340
+(78)
+Decrease/(increase) in debtors
+—
+4,749
+(4,155)
+Increase in creditors
+—
+29
+1,100
+Exchange difference
+—
+(5,328)
+(36)
+Net cash inflow from discontinued activities
+—
+11,987
+17,515
+Total net cash inflow from operating activities
+202,822
+93,354
+77,697
+
+64
+25 Reconciliation of net cash flow to movement in net funds/(debt)
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Decrease in cash in the year
+(8,539)
+(11,280)
+(24,033)
+Cash (inflow)/outflow from movement in liquid resources
+(215,400)
+(27,523)
+232,275
+Cash (inflow)/outflow from movement in debt and hire purchase financing
+(290,746)
+245,298
+(31,779)
+Change in net funds resulting from cash flows
+(514,685)
+206,495
+176,463
+Exchange movement
+54
+18,324
+4,431
+Non-cash movement
+264
+3,462
+(721)
+Loans eliminated on disposal
+—
+6,618
+—
+Movement in net (debt)/funds in the year
+(514,367)
+234,899
+180,173
+Net funds/(debt) at beginning of year
+261,051
+26,152
+(154,021)
+Net (debt)/funds at end of year
+(253,316)
+261,051
+26,152
+Analysis of net funds/(debt)
+Loan
+Loans
+Loan
+notes
+Loans
+greater
+Hire
+notes
+greater
+Net
+Cash at
+Bank
+Liquid
+less than
+than
+purchase
+less than
+than
+funds/
+bank
+overdrafts
+resources
+one year
+one year
+obligations
+one year
+one year
+(debt)
+$’000
+$’000
+$’000
+$’000
+$’000
+$’000
+$’000
+$’000
+$’000
+At 1 October 2000
+8,284
+—
+105,386
+(6,443)
+(54,278)
+(970)
+(40,703)
+(165,297)
+(154,021)
+Cash flow
+(24,033)
+—
+232,275
+(11,032)
+(60,743)
+577
+39,419
+—
+176,463
+Exchange movement
+—
+—
+—
+—
+—
+—
+700
+1,057
+1,757
+Functional currency adjustment
+(65)
+—
+4,230
+(223)
+(1,289)
+(7)
+584
+(556)
+2,674
+Transfers
+18,755
+—
+(18,755)
+—
+—
+—
+—
+—
+—
+Other non-cash movement
+—
+—
+—
+—
+—
+(721)
+—
+—
+(721)
+At 1 October 2001
+2,941
+—
+323,136
+(17,698)
+(116,310)
+(1,121)
+—
+(164,796)
+26,152
+Cash flow
+(11,280)
+—
+(27,523)
+17,602
+114,524
+549
+—
+112,623
+206,495
+Transfers
+8,326
+—
+(1,318)
+(7,008)
+—
+—
+—
+—
+—
+Exchange movement
+—
+—
+(2,534)
+—
+1,502
+—
+—
+2,910
+1,878
+Functional currency adjustment
+14
+—
+21,250
+(130)
+(671)
+(44)
+—
+(3,973)
+16,446
+Disposal
+—
+—
+—
+6,618
+—
+—
+—
+—
+6,618
+Other non-cash movement
+—
+—
+—
+—
+—
+—
+—
+3,462
+3,462
+At 1 October 2002
+1
+—
+313,011
+(616)
+(955)
+(616)
+—
+(49,774)
+261,051
+Cash flow
+(1)
+(8,538)
+(215,400)
+(102,472)
+(191,613)
+414
+—
+2,925
+(514,685)
+Exchange movement
+—
+—
+—
+—
+88
+(34)
+—
+—
+54
+Other non-cash movements
+—
+—
+—
+—
+—
+—
+—
+264
+264
+At 30 September 2003
+—
+(8,538)
+97,611
+(103,088)
+(192,480)
+(236)
+—
+(46,585)
+(253,316)
+Liquid resources comprise short-term deposits with banks which mature within 12 months of the date of inception.
+Other non-cash movements relate to new hire purchase agreements incepted in 2001 and to a release of loan note mark-up in 2002
+and 2003.
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+65
+26 Capital commitments
+Group
+Group
+Company
+Company
+2003
+2002
+2003
+2002
+$’000
+$’000
+$’000
+$’000
+Capital expenditure that has been contracted for but has 
+not been provided for in the financial statements
+—
+1,455
+—
+—
+27 Financial commitments
+At 30 September 2003, the Group had annual commitments under non-cancellable operating leases as follows:
+Land and
+Land and
+buildings
+Others
+buildings
+Others
+2003
+2003
+2002
+2002
+$’000
+$’000
+$’000
+$’000
+Expiring within one year
+__
+650
+—
+90
+Expiring between one and five years
+933
+__
+1,195
+428
+Expiring in over five years
+__
+__
+—
+—
+933
+650
+1,195
+518
+28 Related parties
+The Company has taken advantage of the exemption under Financial Reporting Standard 8 “Related party disclosures” (FRS 8) not to 
+disclose related party transactions between wholly owned Group undertakings which are eliminated on consolidation.
+During the year ended 30 September 2003, Galen had business dealings with Elan Corporation plc (“Elan”). At 30 September 2003,
+Elan and its subsidiaries held 3.8% of the Company’s share capital. In March 1999, Warner Chilcott reached a binding agreement with
+Elan under which Elan agreed to acquire Warner Chilcott’s marketing rights to an extended-release nifedipine product. Under the agree-
+ment, Warner Chilcott was entitled to receive royalties based upon United States sales of the product. In the year ended 30 September
+2003, royalties receivable totalled $0.5 million.
+29 Post balance sheet event
+In December 2003, the Company sold its Pharmaceutical Development and Manufacturing Services business (“PDMS”), which formed 
+part of Galen’s contract manufacturing business, to a company controlled by Dr Allen McClay, a founder, former President and Director
+of Galen. As part of the agreement, the acquiring company has entered into a supply agreement with Galen to manufacture, supply and
+distribute a number of Galen products for the UK and Irish markets. Galen received a cash consideration of $34 million (£20 million) for
+the sale of this business.
+
+66
+30 Summary of differences between UK and US generally accepted accounting principles (“GAAP”)
+(1) Profit for the financial year and shareholders’ funds
+The Group financial statements are prepared in accordance with UK GAAP which differs in certain significant respects from US GAAP.
+The effect of the US GAAP adjustments to profit for the financial year and to equity shareholders’ funds are set out in the tables below:
+2003
+2002
+2001
+Notes
+$’000
+$’000
+$’000
+(a) Reconciliation of profit for the financial year to US GAAP
+Profit for the financial year under UK GAAP
+94,036
+135,892
+19,087
+US GAAP adjustments:
+Amortisation of goodwill and intangibles
+(i)(c)
+19,686
+20,955
+8,263
+Unwinding of discount on contingent consideration
+(i)(b)
+500
+—
+—
+Depreciation on capitalisation of interest
+(ii)
+(53)
+(53)
+(53)
+Inventory step up release
+(i)(a)
+—
+—
+(1,423)
+Deferred taxation
+(iii)
+(19,754)
+(11,735)
+1,220
+Compensation expense
+(iv)
+1,301
+(322)
+(4,912)
+Deferred tax effect of US GAAP adjustments
+439
+439
+(5,756)
+US GAAP adjustments total
+2,119
+9,284
+(2,661)
+Profit for the financial period under US GAAP
+96,155
+145,176
+16,426
+Basic earnings per share under US GAAP
+(vi)
+$0.52
+$0.78
+$0.10
+Diluted earnings per share under US GAAP
+(vi)
+$0.52
+$0.78
+$0.10
+2003
+2002
+2001
+Notes
+$’000
+$’000
+$’000
+(b) Effect on equity shareholders’ funds of differences between UK GAAP and US GAAP
+Equity shareholders’ funds under UK GAAP
+1,121,902
+1,058,268
+888,081
+US GAAP adjustments:
+Acquisition accounting
+(i)(a)
+(114,896)
+(133,382)
+(146,284)
+Functional currency adjustment
+(i)(d)
+21,906
+—
+—
+Impact of discounted contingent consideration
+(i)(b)
+1,700
+—
+—
+Capitalisation of interest
+(ii)
+2,501
+2,554
+2,434
+Deferred taxation
+(iii)
+(43,318)
+(24,200)
+(10,664)
+Employee benefit trust
+(v)
+(11,459)
+(11,153)
+(10,376)
+Share premium account
+(v)
+11,459
+11,153
+10,376
+Dividends
+(viii)
+7,330
+5,767
+4,616
+US GAAP adjustments total
+(124,777)
+(149,261)
+(149,898)
+Equity shareholders’ funds under US GAAP
+997,125
+909,007
+738,183
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+67
+30 Summary of differences between UK and US generally accepted accounting principles (“GAAP”) (continued)
+(i) Business combinations
+(a) Acquisition accounting
+This amount relates to the acquisition of Warner Chilcott on 29 September 2000 and reflects differences in acquisition accounting between US GAAP and 
+UK GAAP.
+1
+Share consideration
+Under UK GAAP, shares issued in consideration for the acquisition of shares in a subsidiary company are valued at the market price ruling on the date
+of consummation of the transaction. Under US GAAP, shares are valued at the average market price for the 5 trading days before and after the date
+of announcement of the proposed transaction. Under US GAAP, goodwill and the related credits to share capital and share premium would have
+been less than on the UK GAAP basis.
+2
+Substitute options
+Under US GAAP, the fair value of an acquiring company’s share options or warrants substituted for options or warrants of the acquiree is calculated
+using the Black-Scholes option-pricing model, which values the options at the date of announcement. Under UK GAAP, the intrinsic value method is
+used, the value reflecting the difference between the market price of the related shares on acquisition date and the proceeds due on exercise of the
+options or warrants. Under US GAAP, goodwill and the related merger reserve credit would have been less than on the UK GAAP basis.
+3
+Deferred compensation
+Under US GAAP, any amounts attributed to deferred compensation in relation to specific unvested options is shown as a debit balance within share-
+holders’ equity. No such amount is recorded under UK GAAP.
+4
+Inventory step up release
+Under US GAAP, stocks (“inventory”) acquired on takeover are restated to reflect their selling price less a margin for selling. Under UK GAAP, stocks
+acquired are valued at the lower of acquired cost and net realisable value. Under US GAAP, the amount of inventory step up is charged to cost of
+sales as the inventory is sold.
+5
+Workforce
+Under US GAAP accounting, valuations are attributed to the assembled workforce of the company being acquired and this value, which again reduces
+goodwill by a similar amount, is amortised over a relevant period, deemed to be 7 years in this instance. No such workforce values are attributed
+under UK GAAP.
+6
+Other intangibles
+Under US GAAP, value is attributed to intangibles which under UK GAAP might not be separately identifiable from goodwill, for example, amounts
+attributed to core development technologies in Warner Chilcott. Such amounts are amortised over the estimated lives of these assets.
+7
+In-process research and development
+As part of the acquisitions of Bartholomew Rhodes in 1999 and of Warner Chilcott in 2000, values were assigned to in-process research and devel-
+opment for drugs under development at the dates of acquisition. Under US GAAP, the amount of purchase consideration allocated to in-process
+research and development is written off immediately to profit and loss account. Under UK GAAP these amounts, which are allocated to in-process
+research and development under US GAAP, would be included within goodwill.
+8
+Deferred tax asset
+Under US GAAP, where tax law allows the use of an acquired company’s brought forward tax losses in a restructured Group situation against future
+combined taxable income, a deferred tax asset may be recognised at acquisition based on an assessment of the combined enterprise’s past and antici-
+pated future results of operations. Such an asset net of valuation allowance was recognised as a deferred tax asset in relation to Warner Chilcott’s
+brought forward tax losses and goodwill was correspondingly reduced. No such asset was recognised under UK GAAP.
+(b) Contingent consideration
+Under UK GAAP, amounts are included within creditors representing estimated contingent consideration payable in relation to product acquisitions during
+2003. Under US GAAP, amounts related to contingent consideration are only included when the contingency is resolved.
+Under UK GAAP, the estimated contingent consideration is recorded at a discounted amount with the discount released to profit and loss account over
+the period of contingency. No such charge arises under US GAAP. The intangible asset amount relating to the contingent consideration is amortised under
+UK GAAP. Again under US GAAP, no charge arises.
+
+68
+30 Summary of differences between UK and US generally accepted accounting principles (“GAAP”) (continued)
+(c) Amortisation of goodwill and intangibles
+This amount reflects the difference in the goodwill and intangibles amortisation charge for the three years ended 30 September 2003 between US GAAP
+and UK GAAP as a result of the different accounting treatments impacting on goodwill and intangibles as detailed in (i)(a) and (i)(b). In the years ended 
+30 September 2002 and 2003, there has been no goodwill amortisation charge under US GAAP following the adoption of SFAS 142 (see (3) below).
+(d) Functional currency adjustment
+On adoption of the US dollar as the Group’s functional currency from 1 October 2002, a once off currency revaluation adjustment was made under UK GAAP
+in relation to non-monetary assets held by Galen’s Republic of Ireland subsidiary. No such adjustment was appropriate under US GAAP.
+(ii) Capitalisation of interest
+Under UK GAAP, companies may choose whether or not to capitalise finance costs on fixed assets that take a substantial period of time to bring into service.
+US GAAP requires interest incurred as part of the cost of constructing fixed assets to be capitalised and amortised over the life of the asset.
+(iii) Deferred taxation
+In connection with the Warner Chilcott transaction, the Company acquired US federal income tax net operating loss carryforwards of approximately $62.0
+million. At 30 September 2003, the whole of these losses had been utilised. Under UK GAAP, no deferred tax asset was recognised at acquisition and no
+related tax charge was subsequently recorded. Under US GAAP, taxation charges have been recorded in each of the three years ending 30 September 2003.
+(iv) Share compensation expense
+Under UK GAAP, no cost has been accrued in relation to share options awarded to employees since the exercise price is equivalent to the market value at
+the date of grant.
+Under US GAAP, the Company has elected to follow APB 25. Under APB 25, compensation cost on variable option awards in which the number of options
+exercisable is not known at the date of grant is calculated as the difference between the option price and the market price at the end of the reporting
+period. This cost is amortised over the period from the date the options are granted to the date they are first exercisable, that is, the vesting date. Included
+in the compensation expense reconciling item for 2001 above is an amount of $3.88 million relating to the intrinsic value of share options, the terms of
+which were modified on the cessation of employment of a director.
+(v) Employee benefit trust
+Under UK GAAP, shares held by the employee benefit trust are recorded as fixed asset investments with zero costs. Under US GAAP, those shares are
+regarded as treasury stock and recorded as a contra equity account within equity shareholders’ funds at the date of contribution.
+(vi) Earnings per share
+Earnings per share is based on profit for the financial year under US GAAP as calculated above and on 183,574,057 ordinary shares (2002: 185,244,963, 2001:
+161,354,740), the weighted average number of ordinary shares in issue during the year excluding those held in the employee trust. Diluted earnings per
+share is calculated on profit for the financial year under US GAAP as calculated above and on an adjusted number of shares of 184,504,240 (2002: 186,330,634,
+2001: 164,160,276) reflecting the number of dilutive shares under option.
+(vii) Presentation of exceptional items
+Under UK GAAP, exceptional items are items which derive from events or transactions that fall within the ordinary activities of the reporting entity and
+which individually or, if of a similar type, in aggregate, need to be disclosed by virtue of their size or incidence. Under US GAAP, only items which are
+deemed unusual in nature and infrequent in occurrence (not reasonably expected to recur in the foreseeable future) qualify for presentation as “extraor-
+dinary” items. They are presented below income before extraordinary items in the profit and loss account. Under US GAAP, none of the items classed as
+exceptional under UK GAAP meet the criteria for presentation as an extraordinary item.
+(viii) Dividends
+Under UK GAAP, final ordinary dividends are recognised in the financial year in respect of which they are recommended by the board of directors for
+approval by shareholders. Under US GAAP, such dividends are not recognised until they are formally declared by the board of directors.
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+69
+30 Summary of differences between UK and US generally accepted accounting principles (“GAAP”) (continued)
+(2) Consolidated cash flow statement
+The Group Consolidated Cash Flow Statement is prepared in accordance with United Kingdom Financial Reporting Standard 1 “FRS 1
+(Revised 1996),” whose objective and principles are similar to those set out in Statement of Financial Accounting Standards No. 95,
+Statement of Cash Flows (“SFAS 95”). The principal differences between the Standards relate to classification. Under FRS 1 (Revised
+1996), the Company presents its cash flows for (a) operating activities, (b) returns on investments and servicing of finance, (c) taxation,
+(d) capital expenditure and financial investment, (e) acquisitions, (f) dividends paid, (g) management of liquid resources and (h) financ-
+ing. SFAS 95 requires only three categories of cash flow activity being (a) operating, (b) investing and (c) financing.
+Cash flows from taxation and returns on investments and servicing of finance under FRS 1 (Revised 1996) would be included as oper-
+ating activities under SFAS 95, capital expenditure and financial investment and acquisitions and disposals would be included as investing
+activities, and dividends paid would be included as a financing activity under SFAS 95. Under FRS 1 (Revised 1996), cash comprises cash in
+hand and deposits repayable on demand, less overdrafts repayable on demand, and liquid resources comprise current asset investments
+held as readily disposable stores of value. Under SFAS 95, cash equivalents, comprising short-term highly liquid investments, generally
+with original maturities of three months or less, are grouped together with cash. Short-term borrowings repayable on demand would
+not be included within cash and cash equivalents and movements on those borrowings would be included in financing activities.
+Set out below, for illustrative purposes, is a summary consolidated cash flow statement under US GAAP:
+2003
+2002
+2001
+$’000
+$’000
+$’000
+Net cash provided by operating activities
+164,167
+62,361
+56,767
+Net cash (used in)/provided by investing activities
+(670,147)
+163,052
+(146,911)
+Net cash provided by/(used in)financing activities
+282,041
+(257,207)
+298,386
+Net (decrease)/increase in cash and cash equivalents
+(223,939)
+(31,794)
+208,242
+Cash and cash equivalents at beginning of period
+313,012
+326,076
+113,671
+Foreign exchange adjustment on cash and cash equivalents
+—
+18,730
+4,163
+Cash and cash equivalents at end of period
+89,073
+313,012
+326,076
+(3) Recently issued accounting pronouncements
+Effective 1 October 2001, the Company adopted the provisions of Statement of Financial Accounting Standards No. 141, Business
+Combinations (“SFAS 141”), and Statement of Financial Accounting Standards No. 142, Goodwill and Other intangible Assets (“SFAS
+142”). SFAS 141 eliminates the pooling-of-interest method of accounting for business combinations initiated after 1 July 2001, and
+changes the criteria for recognizing intangible assets apart from goodwill. SFAS 141 also requires that any business combination initiated
+after 30 June 2001 be accounted for by the purchase method. SFAS 142 provides that goodwill no longer be amortized and that the
+value of identifiable intangible assets be amortized over their useful life, unless the asset is determined to have an indefinite useful 
+life. The Company has determined that none of its intangible assets are deemed to have an indefinite life. In accordance with these
+accounting statements and upon adoption, the Company reclassified a total of $2,914,000 to goodwill from intangible assets (net), 
+representing the assembled workforce associated with the Company’s acquisition of Warner Chilcott.
+Galen also adopted Statement of Financial Accounting Standards No. 144, Accounting for the Impairment or Disposal of Long-Lived
+Assets (“SFAS 144”), effective 1 October 2001. The objectives of SFAS 144 are to address significant issues relating to the implementation
+of Statement of Financial Accounting Standards No. 121, Accounting for Impairment of Long-Lived Assets and for Long-Lived Assets to
+be Disposed of (“SFAS 121”), and to develop a single accounting model based on the framework established in SFAS 121, for long-lived
+assets to be disposed of by sale. SFAS 144 requires that long-lived assets that are to be disposed of by sale be measured at the lower of
+book value or fair value less cost to sell. Additionally, SFAS 144 expands the scope of discontinued operations to include all components
+of an entity with operations that can be distinguished from the rest of the entity in a disposal transaction. The results for the Company’s
+services operations disposed of during the year ended 30 September 2002 have been treated as “discontinued operations.”
+
+70
+30 Summary of differences between UK and US generally accepted accounting principles (“GAAP”) (continued)
+On 30 April 2002, the FASB issued Statement of Financial Accounting Standards No. 145, Rescission of FASB Statements No. 4, 44 and
+64, Amendment of FASB Statement No. 13, and Technical Corrections (“SFAS 145”). Among other amendments and rescissions, SFAS 145
+eliminates the requirement that gains and losses from the extinguishment of debt be aggregated and, if material, classified as an extra-
+ordinary item, net of the related income tax effect, unless such gains and losses meet the criteria in paragraph 20 of Accounting Principles
+Board Opinion No. 30, Reporting the Results of Operations, Reporting the Effects of Disposal of a Segment of a Business, and Extraordi-
+nary, Unusual and Infrequently Occurring Events and Transactions. Generally, SFAS 145 is effective for fiscal years beginning after 15 May
+2002. Upon adoption of SFAS 145, the Company reclassified the losses on extinguishments of debt that were classified as extraordinary
+items in the year ended 30 September 2002 since they did not meet the criteria in Opinion 30 for classification as extraordinary items.
+In July 2002, the FASB issued Statement of Financial Accounting Standards No. 146, Accounting for Exit or Disposal Activities (“SFAS
+146”). SFAS 146 addresses the recognition, measurement and reporting of costs that are associated with exit and disposal activities,
+including costs related to terminating a contract that is not a capital lease and termination benefits that employees who are involun-
+tarily terminated receive under the terms of a one-time benefit arrangement that is not an ongoing benefit arrangement or an indi-
+vidual deferred-compensation contract. SFAS 146 supersedes Emerging Issues Task Force Issue No. 94-3, Liability Recognition for Certain
+Employee Termination Benefits and Other Costs to Exit an Activity (including Certain Costs Incurred in a Restructuring). SFAS 146 is 
+effective for exit or disposal activities of the Company that are initiated after 31 December 2002. No such activities have occurred since
+that date.
+In December 2002, the FASB issued Statement of Financial Accounting Standards No. 148, Accounting for Stock-Based Compensation—
+Transition and Disclosure, an amendment of FASB Statement No. 123 (“SFAS 148”). SFAS 148 provides alternative methods of transition
+for voluntary change to the fair value method of accounting for stock-based employee compensation. Such methods for transition can be
+voluntarily implemented in a fiscal year beginning before 16 December 2003. In addition, SFAS 148 amends SFAS 123 to require certain
+disclosures in both annual and interim financial statements about the method of accounting for stock-based employee compensation
+and the effect of the method used on reported results. The effective date for the disclosure requirement is interim periods beginning
+after 15 December 2002. Early adoption was encouraged. Galen has adopted the disclosure requirement effective 1 October 2002.
+In November 2002, the FASB issued Interpretation No. 45, Guarantor’s Accounting and Disclosure Requirements for Guarantees,
+Including Indirect Guarantees and Indebtedness of Others (“FIN 45”). FIN 45 elaborates on the disclosures to be made by a guarantor in
+its interim and annual financial statements about its obligations under certain guarantees that it has issued. It also requires the guaran-
+tor to recognise, at the inception of the guarantee, a liability for the fair value of obligation undertaken in issuing the guarantee. The
+disclosure requirements are effective for quarters ending after 15 December 2002 and the liability recognition is in effect for guarantees
+initiated after 31 December 2002. The Company adopted FIN 45 effective 1 October 2002, and has determined that it does not have a
+material impact on the Company’s reported results of operations, financial positions or cash flows.
+In January 2003, the FASB issued Interpretation No. 46, Consolidation of Variable Interest Entities (“FIN 46”). In general, a variable
+interest entity is a corporation, partnership, trust, or any other legal structure used for business purposes that either (a) does not have
+equity investors with voting rights or (b) has equity investors that do not provide sufficient financial resources for the entity to support
+its activities. FIN 46 requires a variable interest entity to be consolidated by a company if that company is subject to a majority of the 
+risk of loss from the variable interest entity’s activities or entitled to receive a majority of the entity’s residual returns or both. The
+consolidation requirements of FIN 46 apply immediately to variable interest entities created after 31 January 2003. The consolidation
+requirements apply to older entities in the first fiscal year or interim period beginning after 15 June 2003. Certain of the disclosure
+requirements apply in all financial statements issued after 31 January 2003, regardless of when the variable interest entity was estab-
+lished. The Company does not have any variable interest entities and FIN 46 does not therefore apply.
+In May 2003, the FASB issued Statement No. 150, Accounting for Certain Financial Instruments with Characteristics of both Liabilities
+and Equity (“SFAS 150”). SFAS 150 establishes standards for how an issuer classifies and measures certain financial instruments with 
+characteristics of both liabilities and equity. It requires that an issuer classify a financial instrument that is within its scope as a liability 
+(or an asset in some circumstances). SFAS 150 is effective for financial instruments entered into or modified after 31 May 2003, and other-
+wise effective at the beginning of the first interim period beginning after 15 June 2003. The adoption of SFAS 150 had no material impact 
+on the results of operations and financial position of the Company.
+ N o t e s  t o  t h e  f i n a n c i a l  s t a t e m e n t s
+for the year ended 30 September 2003
+
+71
+2003
+2002
+2001
+2000
+1999
+$’000
+$’000
+$’000
+$’000
+$’000
+Turnover
+432,262
+296,546
+263,557
+134,389
+109,193
+Gross profit
+355,110
+206,563
+170,954
+65,301
+56,140
+Operating profit before exceptional items and 
+amortisation of goodwill and intangibles
+186,954
+104,565
+79,263
+37,687
+31,607
+Exceptional items
+—
+—
+—
+(5,173)
+—
+Goodwill and intangibles amortisation
+(62,009)
+(40,452)
+(35,493)
+(3,231)
+(1,152)
+Operating profit
+124,945
+64,113
+43,770
+29,284
+30,455
+Gain on sale of businesses
+—
+104,984
+—
+—
+—
+Profit before taxation
+116,381
+149,399
+24,448
+29,798
+111,055
+Net assets
+1,121,902
+1,058,268
+888,081
+597,450
+112,241
+Earnings per share
+51.2 cents
+73.4 cents
+11.8 cents
+17.7 cents
+19.6 cents
+Adjusted earnings per share (note 10)
+85.2 cents
+47.8 cents
+33.8 cents
+23.4 cents
+20.5 cents
+ F i v e  y e a r  s u m m a r y
+
+72
+Annual General Meeting
+To be held at 10 am, Malone House, Barnett Demesne, Belfast
+17 February 2004
+Reports
+Interim report
+May 2004
+Dividends
+Proposed final 2003
+• Announced
+11 November 2003
+• Payable
+26 February 2004
+Interim 2004
+• To be announced
+May 2004
+• Payable
+August 2004
+ F i n a n c i a l  c a l e n d a r
+
+Board of Directors
+Dr John A King
+Executive Chairman
+Roger M Boissonneault
+Chief Executive Officer
+R Geoffrey Elliott
+Chief Financial Officer
+Non-Executive Directors
+Dr Michael G Carter (1, 2)
+Dr Harold A Ennis, OBE (1, 2)
+David Gibbons, MBE (1, 2)
+(1) Audit Committee
+(2) Remuneration Committee
+Management
+Galen Holdings PLC
+Dr John A King
+Executive Chairman
+Roger M Boissonneault
+Chief Executive Officer
+R Geoffrey Elliott
+Chief Financial Officer
+Anthony D Bruno
+Executive Vice President,
+Corporate Development & General
+Counsel
+Izumi Hara
+Senior Vice President & 
+Deputy General Counsel
+David G Kelly
+Senior Vice President, 
+Finance and Planning
+William J Poll
+Senior Vice President, Finance and
+Trade Relations
+Pharmaceuticals
+W Carlton Reichel
+President, Pharmaceuticals
+Technical Operations
+Leland H Cross
+Senior Vice President,Technical
+Operations
+Research & Development
+Dr Herman Ellman
+Senior Vice President, 
+Clinical Development
+Regulatory Affairs
+Alvin D Howard
+Vice President, Regulatory Affairs
+Shareholder Services
+Registrar for 
+Ordinary Shares
+Computershare Investor 
+Services PLC 
+P.O. Box 82, The Pavilions 
+Bridgewater Road 
+Bristol BS99 7NH
+Stock Information
+Ordinary Shares 
+London Stock Exchange: GAL.L 
+Irish Stock Exchange: GAL 
+American Depositary Shares 
+Nasdaq: GALN
+Depositary for ADS/Notes
+Bank of New York 
+101 Barclay Street 
+22nd Floor 
+New York, NY 10286
+Investor Inquiries
+Galen Holdings PLC 
+Seagoe Industrial Estate 
+Craigavon, Northern Ireland 
+BT63 5UA 
+Tel: +44 283 833 4974 
+Email: 
+investorrelations@galenplc.com
+USA
+Warner Chilcott, Inc. 
+100 Enterprise Drive 
+Rockaway, NJ 07866 
+Tel: 973-442-3200 or 
+800-521-8813 
+investorrelations@galenplc.com
+Registered Office
+Seagoe Industrial Estate 
+Craigavon, Northern Ireland 
+BT63 5UA
+Registered Number
+NI25836
+Secretary
+A D Bruno
+Website
+www.galenplc.com
+Stockbrokers
+ABN AMRO Equities Limited 
+Hoare Govett Limited 
+250 Bishopsgate 
+London EC2M 4AA
+Credit Suisse First Boston 
+One Cabot Square 
+London E14 4QJ
+Merrill Lynch International 
+2 King Edward Street 
+London EC1A 1HQ
+Goodbody Stockbrokers 
+Ballsbridge Park 
+Dublin 4
+Registered Auditors
+PricewaterhouseCoopers LLP
+Waterfront Plaza 
+8 Laganbank Road 
+Belfast BT1 3LR
+Solicitors
+Ashurst Morris Crisp 
+Broadwalk House 
+5 Appold Street 
+London EC2A 2HA
+US Legal Advisors
+Simpson Thacher & Bartlett 
+425 Lexington Avenue 
+New York, NY 10017
+Financial Advisors
+Merrill Lynch International 
+2 King Edward Street 
+London EC1A 1HQ
+Principal Bankers
+Bank of Ireland 
+Donegall House 
+7 Donegall Square North 
+Belfast BT1 5LU
+Designed by Curran & Connors, Inc. / www.curran-connors.com
+ M a n a g e m e n t  a n d  C o r p o r a t e  I n f o r m a t i o n
+
+Seagoe Industrial Estate, Craigavon, Northern Ireland BT63 5UA
+Tel: +44 (0) 28 3833 4974

@@ -1,0 +1,246 @@
+management discussion and analysis of the financial results. There were no material impairment
+losses in fiscal years 2003 and 2002.
+        As described in Note 38 of the financial statements, prior to adoption of Australian Accounting Standard AASB 1041
+"Revaluation of Non-Current Assets" by the Rinker group from April 1, 2001, Australian GAAP allowed non-current assets
+to be revalued upwards through an asset revaluation reserve. Such revaluations of assets were not allowed under US GAAP
+and so were reversed in presenting the US GAAP reconciliation. The depreciation charge on the revaluation increment of
+revalued assets was also reversed for US GAAP reconciliation purposes. Since adoption of AASB 1041 on April 1, 2001, the
+Rinker group has elected to apply the cost basis of recording property, plant and equipment, discontinue the practice of
+revaluing property, plant and equipment upwards and deemed all revalued property, plant and equipment carrying amounts as
+at March 31, 2001 to be their cost going forward. This means that the asset revaluation reserve is fixed as at April 1, 2001,
+and write-downs of assets may no longer be made through the asset revaluation reserve. Assets, which had previously been
+revalued upwards, will still require a US GAAP adjustment for depreciation and profit on disposal.
+42
+
+        Under US GAAP, property, plant and equipment and intangible assets with finite useful lives are tested for impairment
+when an event or change in circumstance indicates that the carrying amount of the asset may not be recoverable.
+Recoverability of such assets is measured by a comparison of the carrying amount of the asset (as adjusted from Australian
+GAAP to US GAAP) to future undiscounted net cash flows expected to be generated from the assets' use at the lowest level
+at which identifiable cash flows are generated. When the cash flow analysis indicates an asset is impaired, the impairment
+loss to be recognized is measured by the amount by which the carrying amount of the asset exceeds the fair value of the asset.
+Fair value is determined by quoted market prices, discounted cash flows or other valuation techniques.
+Amortization of goodwill
+        Under Australian GAAP, Rinker group entities amortize goodwill over a maximum of 20 years on a straight-line basis.
+As at March 31, 2003 the carrying value of goodwill was A$1,455 million. The amortization expense in fiscal year 2003
+amounted to A$83.0 million and amounted to A$70.4 million in fiscal year 2002. Any un-amortized goodwill is included in
+asset values that are tested at least annually for impairment.
+        Management calculates the cash flows utilizing forecasts of how the business is expected to operate based on the current
+performance and business environment but taking into account expected future changes. These include approved strategic
+initiatives by the Rinker group, and any expected external factors such as economic activity levels, degree of competition and
+the relevant Rinker group entity's position in the market for the business under review. Rinker group entities' management
+review these cash flow projections at least annually and any assets with a carrying value not supported by their discounted
+future cash flows are written down to their estimated recoverable amount. Sensitivity analysis is applied to the calculation of
+future cash flows to determine whether the asset carrying value is supported under different assumptions.
+        For US GAAP purposes pursuant to Statement of Financial Accounting Standards ("SFAS") 142, "Goodwill and Other
+Intangible Assets," effective April 1, 2002, the Rinker group does not amortize goodwill but reviews the carrying value for
+impairment on an annual basis and on an interim basis when impairment factors indicate. The identification and measurement
+of goodwill impairment involves the estimation of the fair value of reporting units based on future cash flows.
+        Impairment losses are measured as the amount by which the carrying value of goodwill exceeds their recoverable
+amount as calculated above. Impairment losses are recognized immediately in earnings. There were no material impairment
+losses relating to goodwill under either Australian GAAP or US GAAP in fiscal years 2003, 2002 and 2001.
+Provision for uninsured losses and future claims
+        Rinker group companies retain significant liability for workers compensation, automobile liability, product, and general
+liability claims, as well as certain liabilities for employee medical claims under benefit programs. Rinker group companies
+have insurance coverage above the retained liability for each claim and an aggregate amount for each year.
+        Management believes that adequate provision has been made for all known and for the value of probable future claims
+to the extent such claims can be measured reliably. Measurement is based on the annual report of an independent actuary.
+43
+
+New accounting standards
+Australian Standards
+        Australian Accounting Standard, AASB 1044, "Provisions, Contingent Liabilities and Contingent Assets," was adopted
+by the Rinker group from April 1, 2002. The standard deals with the recognition, measurement and presentation of
+provisions, contingent assets and contingent liabilities. Specifically, the standard results in a tightening of the rules relating to
+the recognition of provisions, especially restructuring provisions, and will only allow recognition of provisions for final
+dividends if the dividend is declared prior to the balance sheet date. Additionally, the standard contains extensive disclosure
+requirements, including the disclosure of movements during the reporting period for each class of provision. The adoption of
+AASB 1044 did not have a material impact on the financial position, financial performance or cash flows of the Rinker group
+for fiscal year 2003.
+        Also in fiscal year 2003, the Rinker group adopted the following Australian Accounting Standards—AASB 1005
+"Segment Reporting"; AASB 1012 "Foreign Currency Translations"; AASB 1027 "Earnings per Share"; and AASB 1042
+"Discontinuing Operations". These standards required additional disclosure, which, where appropriate, have been added to
+the financial statements appearing elsewhere in this registration statement. The introduction of the standards had no impact
+on the reported results of the Rinker group for fiscal year 2003.
+        During fiscal year 2004, the Rinker group will be required to adopt revised Australian Accounting Standard, AASB
+1028 "Employee Benefits". This standard requires additional disclosure and changes the requirements for recognition of
+liabilities and expenses relating to termination benefits such that liabilities are less likely to meet the criteria for recognition.
+This standard is not expected to have any impact on the reported results of the Rinker group under Australian GAAP.
+        The revised Australian Accounting Standard AASB 1020, "Income Taxes", is applicable to financial years ending on or
+after December 31, 2005 (fiscal year 2006 for the Rinker group) and has the following key implications:
+•
+For assets that have previously been revalued upwards, the Rinker group will recognize the equivalent deferred tax
+liability. When these assets are subsequently depreciated, the additional depreciation will be tax effected and will
+result in an increased profit after tax compared to the existing standard. 
+•
+For acquisitions, assets and liabilities acquired are initially recorded by the Rinker group at fair value (which may
+be above their tax bases). Under the new standard, the Rinker group will have to record a deferred tax liability for
+this increased value. This will cause differences in deferred tax balances and goodwill recorded in accounting for
+the Rinker group's recent and past acquisitions. When the net fair values are greater than the tax bases, a deferred
+tax liability will be recorded causing goodwill to be increased.
+        A project is being undertaken by the Rinker group to consider both the ongoing impact of AASB 1020 to the Rinker
+group and the impact on initial adoption. The transitional provisions require all previous acquisitions to be revisited where
+practicable.
+        On July 3, 2002, the Australian Financial Reporting Council announced that Australia would adopt International
+Financial Reporting Standards ("IFRS"), formerly known as International Accounting Standards, for financial years
+beginning on or after January 1, 2005 (fiscal year 2006 for Rinker). The adoption of IFRS is expected to have a significant
+impact, however Rinker has not yet completed an assessment of the impact of IFRS on its financial position or financial
+performance.
+44
+
+US Standards
+        Effective July 1, 2001, the Rinker group adopted SFAS No. 141, "Business Combinations" ("SFAS 141"). SFAS 141
+requires that the purchase method of accounting be used for all business combinations initiated after June 30, 2001. The
+adoption of SFAS 141 did not have a material impact on the financial position, or financial performance of the Rinker group
+for fiscal years 2002 and 2003.
+        As discussed above the Rinker group adopted Statement of Financial Accounting Standards, or SFAS No. 142,
+Goodwill and Other Intangible Assets, in fiscal year 2003. Under this standard, for US GAAP purposes, the Rinker group
+does not amortize goodwill but reviews the carrying value for impairment on an annual basis and on an interim basis when
+impairment factors indicate. The identification and measurement of goodwill impairment involves the estimation of the fair
+value of reporting units based on future cash flows. As a result of the introduction of the standard, Rinker made an
+adjustment of A$83.0 million in its reconciliation of net profit reported under Australian GAAP and that reported under US
+GAAP, included in Note 38 to the financial statements.
+        Effective January 1, 2003, the Rinker group adopted SFAS No. 146, "Accounting for Costs Associated with Exit or
+Disposal Activities" ("SFAS 146"). SFAS 146 requires costs associated with exit or disposal activities to be recognized when
+the costs are incurred, rather than at a date of commitment to an exit or disposal plan. Specific requirements must be met
+before an accrual is made. The provisions of SFAS. 146 are effective for exit or disposal activities initiated after
+December 31, 2002. The adoption of SFAS 146 did not have a material impact on Rinker group's financial position or
+financial performance.
+        Effective January 1, 2003, the Rinker group adopted FASB Interpretation ("FIN") No. 45, "Guarantor's Accounting and
+Disclosure Requirements for Guarantees, Including Indirect Guarantees of Indebtedness of Others" ("FIN 45"). FIN 45
+requires that upon issuance of a guarantee, the guarantor must recognize a liability for the fair value of the obligation it
+assumes under that guarantee. The adoption of FIN 45 did not have a material impact on the Rinker group financial position
+or financial performance.
+        Effective March 31, 2003, The Rinker group adopted SFAS No. 148, "Accounting for Stock-Based
+Compensation—Transition and Disclosure" ("SFAS 148") which amends SFAS No. 123, "Accounting for Stock-Based
+Compensation." SFAS 148 provides alternative methods of transition for a voluntary change to the fair value based method
+of accounting for stock-based employee compensation. The Rinker group currently accounts for stock-based compensation in
+accordance with Accounting Principles Board Opinion ("APB") No. 25, "Accounting for Stock Issued to Employees" and
+therefore, the adoption of SFAS 148 did not have a material impact on the Rinker group financial position or financial
+performance.
+        On August 16, 2001, the Financial Accounting Standards Board ("FASB") issued SFAS No. 143, "Accounting for Asset
+Retirement Obligations" which is effective for financial statements issued for fiscal years beginning after June 15, 2002
+(fiscal year 2004 for the Rinker group). The pronouncement addresses the recognition and re-measurement of obligations
+associated with the retirement of a tangible long-lived asset. The Rinker group is currently reviewing SFAS 143, and has not
+yet determined its likely impact on the Rinker group financial position or financial performance.
+        On April 30, 2002, the FASB issued SFAS No. 145, "Rescission of FASB Statements No. 4, 44 and 64, Amendment of
+FASB Statement No. 13, and Technical Corrections" ("SFAS 145"). The pronouncement rescinds SFAS No. 4, "Reporting
+Gains and Losses from Extinguishment of Debt" ("SFAS 4") and an amendment to that statement, SFAS No. 64,
+"Extinguishments of Debt Made to Satisfy Sinking-Fund Requirements" ("SFAS 64") so that all gains and losses from the
+extinguishment of debt are aggregated and will now be classified as extraordinary only if they meet the criteria set forth in
+APB Opinion No. 30, "Reporting the Results of Operations—Reporting the Effects of Disposal
+45
+
+of a Segment of a Business, and Extraordinary, Unusual and Infrequently Occurring Events and Transactions; rescinds SFAS
+No. 44, "Accounting for Intangible Assets of Motor Carriers"; and amends SFAS No. 13, "Accounting for Leases" to require
+that certain lease modifications that have economic effects similar to sale-leaseback transactions be accounted for in the same
+manner. The provisions relating to the rescission of SFAS 4 and SFAS 64 are effective for fiscal years beginning after
+May 15, 2002 (fiscal year 2004 for the Rinker group). The provisions relating to the amendment of SFAS 13 are effective for
+transactions occurring after May 15, 2002. All other provisions of SFAS 145 are effective for financial statements issued on
+or after May 15, 2002. SFAS 145 is not expected to have a material impact on the Rinker group financial position or financial
+performance.
+        On January 17, 2003, the FASB issued FIN No. 46, "Consolidation of Variable Interest Entities—an interpretation of
+ARB No. 51" ("FIN 46"). The interpretation addresses consolidation by business enterprises of Variable Interest Entities
+("VIEs") that either: (1) do not have sufficient equity investment at risk to permit the entity to finance its activities without
+additional subordinated financial support, or (2) the equity investors lack an essential characteristic of a controlling financial
+interest. FIN 46 requires disclosure of VIEs in financial statements issued after January 31, 2003, if it is reasonably possible
+that as of the transition date: (1) the enterprise will be the primary beneficiary of an existing VIE that will require
+consolidation or, (2) the enterprise will hold a significant variable interest in, or have significant involvement with, an
+existing VIE. Pursuant to the transitional requirements of FIN 46, the Rinker group will adopt the consolidation guidance
+applicable to any existing VIEs on April 1, 2004. Any VIEs created after January 31, 2003, are immediately subject to the
+consolidation guidance in FIN 46. The Rinker group is currently reviewing its major commercial relationships and its overall
+economic interests with other companies, including those in which it has an equity position, to determine the extent of its
+variable economic interest in these parties, and has not yet identified any material entities that would be judged to be VIEs of
+the Rinker group.
+        On April 30, 2003, the FASB issued SFAS No. 149, "Amendment of SFAS No. 133 on Derivative Instruments and
+Hedging Activities" ("SFAS 149"). The pronouncement amends and clarifies accounting for derivative instruments, including
+certain derivative instruments embedded in other contracts, and for hedging activities under SFAS No. 133, "Accounting for
+Derivative Instruments and Hedging Activities." SFAS 149 is effective for contracts entered into or modified after June 30,
+2003, with certain exceptions, and for hedging relationships designated after June 30, 2003. The Rinker group has not yet
+determined the impact of the adoption of SFAS 149 on the Rinker group financial position or financial performance.
+        On May 15, 2003, the FASB issued SFAS No. 150, "Accounting for Certain Financial Instruments with Characteristics
+of both Liabilities and Equity" ("SFAS 150"). The pronouncement modifies the accounting for certain financial instruments
+that, under previous guidance, issuers could account for as equity. SFAS 150 requires that those instruments be classified as
+liabilities in statements of financial position. The Rinker group has not yet determined the impact of the adoption of
+SFAS 150 on the Rinker group financial position or financial performance.
+46
+
+A. Management discussion and analysis of the financial results
+        The following discussion of the Rinker group's operating results uses financial data prepared under Australian GAAP.
+See Note 38 to the financial statements included elsewhere in this registration statement for a description of the principal
+differences between Australian GAAP and US GAAP as they relate to the Rinker group and a reconciliation of net profit and
+shareholders' equity for the years and as of the dates therein indicated.
+General factors affecting the financial results of the Rinker group
+Overview
+        Rinker group entities are manufacturers and suppliers of heavy building materials primarily in the US and Australia. In
+the US, Rinker's subsidiary, Rinker Materials, has five reporting segments: Aggregates; Cement; Concrete, concrete block
+and asphalt; Concrete pipe and products; and Other, which includes gypsum supply, pre-stressed concrete, polyethylene pipe
+and Rinker Materials' corporate overheads.
+        In Australia, Rinker's subsidiary, Readymix, produces aggregate, concrete, concrete pipe and other concrete products.
+Readymix also holds substantial joint venture interests in cement and asphalt operations and owns a 99% interest in a
+concrete business in China.
+Rinker Materials
+        Rinker Materials' operating results are primarily impacted by the level of construction activity in the residential,
+commercial and civil segments of the construction materials industry. For the year ended March 31, 2003, approximately
+45% of Rinker Materials' trading revenue was estimated by Rinker Materials' management to have been derived from
+residential construction, 30% from commercial construction, and 25% from the civil construction.
+        Economic and population growth, coupled with rising personal incomes and low mortgage rates, have resulted in
+substantial growth in US residential construction over the last four years. Residential housing starts in the US in calendar
+years 2002, 2001, 2000 and 1999 were estimated by the US Department of Commerce to have been 1.71, 1.60, 1.57 and
+1.64 million respectively, which compares to an average annual rate of 1.49 million starts between calendar years 1992 and
+2002.
+        In Florida, which accounted for about 45% of Rinker Materials' trading revenues for the year ended March 31, 2003, the
+residential construction market has outperformed the US national average. Between calendar years 1999 and 2002, Dodge
+estimated an average annual growth of 14.2% in Florida residential construction and building spending, compared to a US
+average of 7.9%.
+        Growth in the US economy and falling interest rates resulted in strong growth in commercial construction between 1999
+and 2001. Dodge estimates that total commercial construction and building spending increased from US$132.5 billion in
+calendar year 1999 to US$140.1 billion in calendar year 2001. In calendar year 2002, commercial construction activity
+softened due to a number of factors principally related to the weaker economic climate.
+        The commercial construction sector in Florida outperformed the US national average between calendar years 1999 and
+2001, with Dodge estimating an average annual growth rate of 3.9% in Florida commercial construction and building
+spending, compared to a US national average of 2.8%. However, in calendar year 2002 commercial construction fell 6.9% in
+Florida compared to 4.6% for the US.
+        Rinker Materials' exposure to the civil construction sector primarily relates to the construction of roads, highways and
+bridges. Civil construction activity in the US has increased over the last four years with spending as estimated by Dodge,
+increasing from US$74.6 billion in calendar year 1999 to US$103.1 billion in calendar year 2002. This was primarily due to
+TEA 21, the legislated federal
+47
+
+government infrastructure spending program. In 2002, civil construction activity has continued to be positively impacted by
+federal and state infrastructure funding.
+        Between the fiscal years ended 2001 and 2003, Rinker Materials' volumes have increased. This was primarily as a result
+of acquisitions, such as Kiewit, and underlying growth in key markets, particularly Florida. Volumes for the year ended
+March 31, 2003 have been positively impacted by a full year contribution from prior year acquisitions and continued growth
+in the Florida market. In other markets, growth in residential construction was offset by a decline in the commercial and civil
+sectors.
+        Rinker Materials' financial performance is impacted by changes in prices for its products. Pricing is determined by the
+level of demand and supply and the competitive environment in the various geographic and product markets in which Rinker
+Materials operates. In Florida, over the last three fiscal years, Rinker Materials has achieved price growth in excess of
+inflation for the majority of its products. In other regions, price increases have been broadly in line with inflation.
+Readymix
+        For the fiscal year ended March 31, 2003, Readymix's trading revenue was estimated to have been derived
+approximately 40% from residential construction, 30% from civil construction and the remaining 30% from commercial
+construction.
+        Over the last three fiscal years activity in the residential segment has been influenced by taxation and government
+housing initiatives. GST introduced in July 2000 had a significant impact on activity prior to its introduction (supplemented
+in the Sydney market by the 2000 Olympic Games) but resulted in an oversupply and a weaker residential market for the
+subsequent year. Since June 30, 2001, falling interest rates and the introduction of the Australian Federal Government's First
+Home Owners Grant led to an increase in residential commencements in the latter half of fiscal year 2002 and in fiscal year
+2003.
+        The commercial segment of the construction market has strengthened over the last year. According to the Australian
+Bureau of Statistics total spending in the commercial segment has grown from A$12.6 billion in the year ended
+December 31, 2001 to A$14.1 billion in the year ended December 31, 2002. Spending in the year to December 2000 was
+estimated at $13.6 billion.
+        Civil construction in Australia is largely dependent on government infrastructure programs. According to the Australian
+Bureau of Statistics spending in the civil segment has risen from A$18.3 billion in the year ended December 31, 2001 to
+A$22.1 billion in the year ended December 31, 2002. Spending in the year to December 2000 was estimated at $19.2 billion.
+        For the year ended March 31, 2003, increased expenditure in the residential segment and a recovery in the commercial
+and civil segments positively impacted the Australian construction market. The recovery in the civil segment over the next
+two to four years will principally depend on a number of y approved public and private infrastructure projects. These projects
+include the Chatswood to Parramatta train line in Sydney, the Sydney Cross City Tunnel and the Western Sydney Orbital
+motorway already started, and others not yet in progress, including the Lane Cove Tunnel in Sydney and the
+Mitcham-Frankston freeway in Victoria.
+Major acquisitions
+        As discussed in "Item 4—Information on the Rinker group" Rinker Materials acquired Kiewit for US$540 million (net
+of cash dividends) on September 26, 2002. See the Unaudited Pro-Forma Combined Statement of Performance commencing
+on page P-1 for a presentation of the pro-forma impact on the on the statement of financial performance assuming the acquisition ofKiewit had been completed on April 1, 2002. Since the date of acquisition, the results of Kiewit are included in the results ofRinker Materials as discussed below.

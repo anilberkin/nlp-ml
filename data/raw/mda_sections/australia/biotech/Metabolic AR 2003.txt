@@ -1,0 +1,1898 @@
+Directors’ Report
+ 16 
+Director’s Declaration
+ 18 
+Statement of Financial 
+Position as at June 30 2003
+ 19 
+Statement of Financial 
+Performance for the year 
+ended 30 June 2003
+ 20 
+Statement of Cash Flows
+ 21 
+Notes to and forming part 
+of the Financial Statements
+ 38 
+Independent Audit Report
+ 39 
+Other Information
+ 
+Directors 
+Dr Arthur Emmett MB, BS (Chairman)
+ 
+ 
+ 
+Dr Chris Belyea BSc(Hons), PhD, FIPAA (Managing Director)
+ 
+ 
+ 
+Dr Evert Vos BSc(Hons), BMedSci, PhD, MD, MFPM
+ 
+ 
+ 
+Associate Prof. Frank Ng BSc, PhD
+ 
+ 
+ 
+Dr Roland Scollay, BSc, PhD
+Company Secretary 
+David Kenley BEc, MEI, CPA
+Company 
+Metabolic Pharmaceuticals Limited
+ 
+ACN 083 866 862
+Registered Office 
+Level 3, 509 St Kilda Road
+ 
+Melbourne, Victoria 3004
+ 
+Phone +61 3 9860 5700
+Bankers 
+Australia and New Zealand Banking Group Limited
+ 
+Melbourne, Victoria 3000
+Auditors 
+Ernst & Young
+ 
+120 Collins Street
+ 
+Melbourne, Victoria 3000
+Solicitors 
+Minter Ellison
+ 
+Rialto Towers, 525 Collins Street 
+ 
+Melbourne, Victoria 3000
+Share Register 
+Computershare Investor Services Pty Ltd
+ 
+Level 12, 565 Bourke Street 
+ 
+Melbourne, Victoria 3000
+ 
+Phone+613 9611 5711
+Stock Exchange  
+Metabolic Pharmaceuticals Limited shares
+Listing 
+are quoted on the Australian Stock Exchange 
+ 
+ 
+(ASX code: MBP)
+Website 
+www.metabolic.com.au
+
+PRINCIPAL ACTIVITIES
+The principal activities of the Company during 
+and since the period under review were to:
+• 
+ advance the clinical development of  
+obesity drug AOD9604 by completing a 
+series of Phase 2A human clinical trials, 
+preparing for the commencement of 
+a 300-patient multi-centre Phase 2B 
+clinical trial, ongoing toxicology studies 
+and manufacturing development  
+• 
+ continue the evaluation of the AOD 
+technology for veterinary 
+applications
+• 
+ continue preclinical evaluation of other 
+compounds in three separate therapeutic 
+areas – type 2 diabetes, osteoporosis 
+and iron overload
+• 
+ evaluate other potential compounds for 
+possible in-licensing. 
+Metabolic is building a development pipeline 
+of pharmaceutical compounds with the 
+strategic aim of providing new drugs for 
+world markets. Our primary focus is to 
+develop our most advanced compound, 
+AOD9604, through clinical trials with the aim 
+of providing a new, improved prescription 
+obesity drug. 
+During the period under review, excellent 
+progress was made in the clinical 
+development of AOD9604, with promising 
+results from the completion of a series of 
+Phase 2A human clinical trials. 
+OVERALL OPERATING STRATEGY
+The Company’s operating strategy is to 
+make optimum use of outsourcing to 
+expert contractors and consultants on a 
+worldwide basis in order to gain access to 
+the best possible expertise in each facet of 
+the Company’s development operations. 
+Metabolic’s contracting and consultancy 
+network is worldwide, concentrated mostly 
+in North America and Europe, covering 
+all aspects of the drug development 
+process including toxicology, manufacture, 
+formulation, clinical trials and regulatory 
+advice.  
+These outsourcing activities are closely 
+controlled by the Company’s management 
+and Board, which has the benefit of 
+substantial skills and experience in 
+the clinical development of drugs, the 
+management of research and high level 
+decision-making in the international 
+pharmaceutical industry. 
+In tandem with these outsourcing activities 
+is the need for a laboratory infrastructure 
+to support some aspects of the preclinical 
+and clinical development, together with 
+scientific research into basic mechanisms of 
+our development compounds. Metabolic has 
+gradually expanded an in-house capability in 
+this respect through a dedicated laboratory 
+at the Baker Institute AMREP site in 
+Melbourne.
+To accommodate the Company’s expansion, 
+in early September 2003 Metabolic’s head 
+office was moved from Toorak to larger 
+premises in St Kilda Rd, Melbourne. This 
+office is next door to the Company’s primary 
+patent attorneys and also a short walk from 
+the Company’s laboratory at the Baker 
+Institute.
+2
+Managing 
+Director’s 
+Report
+Metabolic’s research laboratory located at the Baker Heart Research Institute AMREP site, Melbourne
+
+ADVANCED OBESITY DRUG 
+AOD9604
+Background
+Obesity is a condition now suffered by more 
+than 20 percent of the adult population in 
+developed countries and over 300 million 
+adults worldwide. In addition, 50 percent 
+of  adults in developed countries are 
+overweight and are potential candidates for 
+pharmaceutical intervention.  Obesity is the 
+western world’s most common health problem.
+In recent years, increasing emphasis has 
+been placed by governments throughout the 
+western world on this growing public health 
+concern. One study found that obesity is nearly 
+three times more dangerous than smoking, 
+with the health costs of the obese 77 percent 
+higher than the non-obese, compared with 
+28 percent higher for smokers. 
+The US Food and Drug Administration (FDA) 
+has now publicly signalled its intention to 
+smooth the regulatory path for approval of 
+obesity drugs. In a speech to the Harvard 
+School of Public Health on 1 July 2003, FDA 
+commissioner Mark B McClellan, MD, PhD 
+commented:
+“…. one key part of the FDA’s new medical 
+innovation initiative is to try to facilitate the 
+development of better treatments for obesity 
+and diabetes. These are areas where we 
+think regulatory pathways could be improved 
+or better defined, and where we intend to 
+give priority attention to potentially valuable 
+new products. In the past, the FDA has 
+approved a number of anti-obesity therapies, 
+but we’ve received only two products 
+that demonstrated some effectiveness in 
+achieving long-term weight loss without 
+unacceptable side effects. That’s not enough, 
+and we’re trying to do something about 
+it. So our new working groups are already 
+meeting, and we expect them to issue new 
+regulatory guidance on the most efficient 
+ways to demonstrate that a new product is 
+safe and effective, to reduce the high cost 
+and uncertainty of developing new products 
+in these key areas...”
+Because existing medications for obesity 
+fall well short of satisfying the needs of 
+patients, the development of improved 
+obesity medications is a high opportunity 
+research area. Existing drugs act primarily to 
+suppress food intake either by affecting the 
+brain to reduce appetite or by affecting the 
+gut to reduce absorption of dietary fat. The 
+best results achieved in clinical trials with the 
+existing prescription drugs show that there 
+is considerable room for improvement in 
+both efficacy and side effect profile. 
+Metabolic’s Obesity Technology
+Metabolic’s candidate obesity drug, 
+AOD9604, discovered at Monash University, 
+acts specifically on the body’s fat cells to 
+enhance the breakdown of stored fats and 
+inhibit the synthesis of new fat. This result 
+is biochemically similar to the slimming 
+effects of physical exercise. AOD9604 has 
+proven to be effective in reducing obesity in 
+laboratory animals through once daily oral 
+administration. Animal tests have shown no 
+effect on food intake.
+The drug is modelled on the active fat 
+reducing portion of the human growth 
+hormone molecule. Growth hormone occurs 
+naturally in the body and is involved in 
+promoting growth, particularly in children.  
+However, it also has pronounced effects on 
+body fat. Specifically, previous research has 
+shown that:
+• 
+ Growth hormone administration 
+to obese patients increases energy 
+expenditure and reduces fat mass
+• 
+ Physical exercise increases growth 
+hormone levels
+• 
+ Patients suffering from growth 
+hormone deficiency are typically obese 
+as well as short
+• 
+ Acromegalic patients, who have excess 
+growth hormone, are unusually lean as 
+well as tall
+• 
+ Levels of growth hormone decline with 
+age. Older generally means fatter.
+Scientists at Monash University have shown 
+that, when dosed to animals, AOD9604 has 
+the fat-reducing effects of the intact growth 
+hormone without its other unwanted 
+effects.
+The Directors believe that AOD9604 
+may provide a safer and more effective 
+treatment for obesity than currently 
+available drugs or others currently 
+known to be in clinical development. The 
+anticipated absence of side effects on mood 
+or digestion would lead to a high level of 
+doctor and patient acceptance.
+Clinical Development – Progress 
+and Next Steps
+Obesity treatments capture the public 
+imagination and over the centuries many 
+compounds derived from natural plant or 
+animal extracts have been sold accompanied 
+by extravagant weight reducing claims.  
+Such compounds have rarely, if ever, been 
+subjected to the rigors of proper scientific 
+testing.
+By contrast, the development of a new 
+prescription pharmaceutical such as 
+AOD9604 is a serious, expensive and 
+rigorous process involving several years of 
+testing. The end point of this development 
+is an approved pharmaceutical which 
+doctors can prescribe to their patients with 
+Metabolic
+Obesity is the western 
+world’s most common 
+health problem
+
+informed knowledge that the drug has been 
+shown to have clinically significant effects in 
+treating patients and that the side effects, if 
+any, have been documented and understood.
+Having passed the first phase of clinical 
+development (Phase 1) in 2001, two double-
+blind placebo-controlled single-dose Phase 2A 
+trials in obese male subjects in 2002 showed 
+positive results, establishing that the drug is 
+active on fat metabolism after both intravenous 
+and oral administration, with encouraging 
+trends in weight reduction measured one week 
+after the single dose. 
+Beginning in Q4 of 2002, a double-blind 
+placebo-controlled multiple dose Phase 2A 
+study was then conducted in 36 obese males, 
+involving one week of daily treatment in a 
+hospital setting. The results of the study 
+announced in Q1 2003 further supported the 
+accumulating evidence that the drug is well 
+tolerated and has the expected pharmacological 
+activity. Weight loss trends were again shown 
+in the same dose response pattern as seen in 
+previous trials.
+Following these encouraging results, the 
+decision was taken to design the next study 
+as a definitive weight loss study (Phase 2B) 
+sufficient to support entry into the final stage 
+of clinical development, Phase 3. The double-
+blind placebo-controlled Phase 2B study will 
+involve three months of daily dosing in 300 
+obese males and females and is scheduled to 
+commence in October 2003. 
+In the meantime animal toxicology studies 
+to support the Phase 2B human study have 
+been completed with favourable results, and 
+further studies to support the longer term 
+Phase 3 studies are well-advanced. To ensure 
+supply of sufficient compound for Phase 3 
+studies, contracts have been initiated with 
+three separate synthesis companies, each of 
+which will competitively quote to supply the 
+required trial material.
+Phase 3, the final step in the clinical trial 
+process, is expected to require about 
+1500 patients treated for up to two years, 
+and in tandem there is a requirement for 
+manufacturing plant construction to meet 
+the expected worldwide market demand 
+on obtaining marketing approval. It is 
+common practice for biotech companies 
+such as Metabolic to negotiate an exclusive 
+marketing and distribution deal with a major 
+pharmaceutical company that pays for these 
+more expensive stages, in return for upfront 
+and milestone payments together with 
+royalties on sales.  
+Metabolic expects to follow the partnering 
+path in some form, and will continue to 
+engage in discussions with several potential 
+partners over the next year. The Company’s 
+policy is to assess partnering opportunities 
+on the basis of the maximum long-term 
+value to be gained by shareholders, the 
+importance of exercising control over the 
+further development of projects and the 
+practicalities of further self-financing. Joint 
+venture deal structures which involve cost 
+sharing with the partner in exchange for 
+sharing of the worldwide marketing rights 
+are of particular interest to the Company.
+Market Scale Manufacturing 
+Development
+As the lead time for development of a 
+market scale manufacturing process is 
+several years, and comparable in duration 
+to the continuing clinical trial timescale, it is 
+important to commence the manufacturing 
+development process early.
+Substantial progress was made during 
+the period under review. As indicated in 
+the last report, focus has concentrated on 
+production in E.coli microbial cells, a well-
+established process, as the most economical 
+method at very large scale. 
+A feasibility study with Adelaide-based 
+biotech manufacturing company BresaGen 
+gave positive results, indicating that the 
+BresaGen process was capable of providing 
+AOD9604 from E.coli microbial cells at 
+sufficient yields and having identical chemical 
+and biological characteristics to the current 
+chemically synthesised version. A further 
+study is now under way with BresaGen 
+to define the conditions for large scale 
+manufacture and purification which will form 
+the basis of a future design for the market 
+scale manufacturing plant.
+Government support
+In August 2003 the Industry Research and 
+Development (IR&D) Board approved a grant 
+to Metabolic of up to $2.1 million in dollar-
+for-dollar funding under the Commonwealth 
+Government’s R&D START Program to be 
+used in the conduct of the Company’s Phase 
+2B clinical trial of AOD9604.
+Publications
+The following publications summarise the 
+preclinical and clinical data on AOD9604:
+Clinical abstracts
+Wittert GA, Belyea C, Vos E, Herd C.  Safety 
+and Pharmacodynamic Effects of Anti-Obesity 
+Compound AOD9604 in Obese Male Patients 
+– Results from a Phase IIA, Double-Blind, 
+Placebo-Controlled Study.  Presented at the 
+Australian Health and Medical Research 
+Congress in Melbourne, November 2002.
+Wittert GA, Belyea C, Vos E, Herd C.  Safety 
+and Pharmacodynamic Effects of Anti-Obesity 
+Compound AOD9604 in Obese Men – Results 
+from a Phase IIA, Double-Blind, Placebo-
+Controlled Study.  Presented at the Endocrine 
+Society 85th Annual Meeting in Philadelphia, 
+June 2003.
+Herd C, Wittert G, Belyea C, Vos E.  Safety 
+and Tolerability of Anti-Obesity Compound 
+AOD9604 in Obese Men – Results from a 
+Phase IIA, Double-Blind, Placebo-Controlled 
+Study.  To be presented at the North American 
+Association for the Study of Obesity Meeting 
+to be held in Fort Lauderdale, October 2003.
+Clinical Publications
+Wittert GA, Belyea C, Vos E, Herd C.  A Phase 
+IIA study to assess the safety, tolerability and 
+pharmacodynamic effects of single intravenous 
+doses of AOD9604 in adult male obese subjects. 
+To be submitted.
+Managing 
+Director’s 
+Report
+C O N T I N U E D
+4
+
+Wittert GA, Belyea C, Vos E, Herd C.  Phase 
+IIA studies assessing the safety, tolerability and 
+pharmacodynamic effects of single and multiple 
+oral doses of AOD9604 in adult male obese 
+subjects.  To be submitted.
+Pre clinical Publications
+Heffernan MA, Summers RJ, Thorburn A, 
+Ogru E, Gianello R, Jiang WJ, Ng FM. 
+The effects of human GH and its lipolytic 
+fragment (AOD9604) on lipid metabolism 
+following chronic treatment in obese mice and 
+beta(3)-AR knock-out mice. Endocrinology. 
+2001 Dec;142(12):5182-9.
+Heffernan MA, Thorburn AW, Fam B, 
+Summers R, Conway-Campbell B, Waters MJ, 
+Ng FM. Increase of fat oxidation and weight 
+loss in obese mice caused by chronic treatment 
+with human growth hormone or a modified 
+C-terminal fragment. International Journal of 
+Obesity & Related Metabolic Disorders. 2001 
+Oct;25(10):1442-9.
+Ng FM, Jiang WJ, Gianello R, Pitt S, 
+Roupas P. Molecular and cellular actions of a 
+structural domain of human growth hormone 
+(AOD9401) on lipid metabolism in Zucker fatty 
+rats. J Mol Endocrinol. 2000 Dec;25(3):
+287-298.
+Ogru E, Wilson J, Heffernan M, Jiang WJ, 
+Chalmers DK, Libinaki R, Ng FM. The 
+conformational and biological analysis of a cyclic 
+anti-obesity peptide from the C-terminal domain 
+of human growth hormone. J Pept Res. 2000 
+Dec;56(6):388-97.
+Ng FM, Sun J, Libinaki R, Jiang WJ, 
+Gianello R. Metabolic studies of a synthetic 
+lipolytic domain (AOD9604) of human growth 
+hormone.  Horm Res. 2000 Nov;53(6):
+274-278.
+Heffernan MA, Jiang WJ, Thorburn AW, Ng 
+FM. Effects of oral administration of a synthetic 
+fragment of human growth hormone on lipid 
+metabolism. Am J Physiol Endocrinol Metab. 
+2000 Sep;279(3):E501-7.
+Natera SH, Jiang WJ, Ng FM. Reduction of 
+cumulative body weight gain and adipose 
+tissue mass in obese mice: response to chronic 
+treatment with synthetic hGH 177-191 peptide.  
+Biochem Mol Biol Int. 1994 Aug;33(5):
+1011-21.
+Wijaya E, Ng FM. Effect of an antilipogenic 
+fragment of human growth hormone on glucose 
+transport in rat adipocytes. Biochem Mol Biol Int. 
+1993 Nov;31(3):543-52. 
+Wu Z, Ng FM. Antilipogenic action of synthetic 
+C-terminal sequence 177-191 of human 
+growth hormone. Biochem Mol Biol Int. 1993 
+May;30(1):187-96.
+Patents
+Over the last five years, Metabolic’s original 
+patents have matured to grant in the US and 
+other key regions.  Several patent families 
+have been generated in relation to the AOD 
+technology - all intended to continually extend 
+the wall of patent protection: 
+• 
+ The original patent filed in 1994 has  
+already been granted in two separate US 
+patents, Australia and New Zealand and is 
+awaiting examination in Canada and Japan.  
+It covers the use of compounds derived 
+from a fragment of growth hormone for 
+treatment of obesity, and encompasses the 
+use of AOD9604 for obesity. 
+• 
+ A patent family filed in 1998 covers 
+AOD9604 as a product, regardless of use.  
+This patent is now granted in Australia and 
+is under national examination in the US, 
+Europe and other key markets. 
+• 
+ A patent application filed in 2000 broadly 
+claims the idea of a GM food engineered to 
+contain AOD9604 or similar compounds.  
+It has cleared the international stage 
+of examination and is awaiting national 
+examination in the US and Europe.
+• 
+ An international patent application filed 
+in May 2003 broadly claims the use of 
+AOD9604 and similar compounds to treat 
+mood disorders. Our clinical trials show 
+short-term treatment using AOD9604 
+delivers a slightly improved sense of physical 
+and mental wellbeing.  Growth hormone 
+– from which AOD9604 has been designed 
+– is already recognised for delivering 
+positive changes in perceived wellbeing.
+Veterinary Applications of 
+AOD9604
+There are quantifiable economic benefits 
+to pig farmers in reducing the amount of 
+back fat on their pigs, as the price paid to 
+the farmer for the carcass is dependent on 
+back fat.  It is anticipated that AOD9604 
+may be able to be manufactured at very 
+low marginal cost in the form of an animal 
+food additive. The potential total market 
+for a pig product is about A$500 million 
+a year, based on pig populations in the US 
+and Europe and industry standard pricing 
+assumptions. Actual revenues would 
+depend upon market penetration.  Growth 
+hormone is already sold into this market as 
+a once-a-day injectable, and it is anticipated 
+that an AOD9604 food additive would 
+offer similar back fat reduction without the 
+disadvantages of the injections.
+It has previously been established that 
+AOD9604 after a single administration 
+in obese pigs shows fat metabolic 
+changes after either intravenous or oral 
+administration. This is a necessary condition 
+for an AOD9604-containing food to be 
+effective in pigs.
+Metabolic has been working with 
+SemBioSys Genetics Inc. of Canada to 
+assess the feasibility of producing a 
+genetically modified (GM) food containing 
+AOD9604.
+In a study during the period under review, 
+Metabolic measured blood levels of the drug 
+in pigs after feeding them small amounts 
+of crushed prototype GM AOD9604 seed 
+developed and supplied by SemBioSys. The 
+outcome was successful, indicating efficient 
+absorption of drug from the gut. From this 
+result, we believe it is feasible that a small 
+portion of a fat reducing GM food could 
+be successfully fed to pigs or companion 
+animals as part of their daily diet.
+Further work on the veterinary 
+applications, including fat reduction studies, 
+will be conducted once a genetically-
+modified foodstuff is produced. 
+Metabolic
+Levels of growth hormone 
+decline with age. Older 
+generally means fatter.
+
+In coming months, we expect to choose a 
+technology partner for GM seed production 
+from among several candidate companies 
+operating in the field of seed transgenesis.
+ADD9918/ADD9922 FOR 
+TYPE 2 DIABETES 
+Background
+Metabolic’s second area of focus is type 2 
+diabetes.
+Type 2 diabetes is expected to grow to 
+epidemic proportions in the 21st century 
+due to the ageing baby boomer population, 
+greater prevalence of obesity and sedentary 
+lifestyles. Type 2 diabetes is characterised 
+by an impairment in the body’s ability to 
+efficiently manufacture or properly use the 
+hormone insulin which helps regulate the 
+body’s blood sugar levels. While the first 
+line of disease management includes diet 
+modification, weight loss and exercise, many 
+patients eventually require daily insulin to 
+control their blood sugar levels.
+It is estimated that 20 percent of the US 
+population have some degree of insulin 
+resistance, including 11 percent with impaired 
+glucose tolerance and 6 percent with type 2 
+diabetes.
+Diabetes, if left untreated, or if poorly 
+treated, can lead to a variety of life 
+threatening complications such as blindness, 
+kidney disease, heart disease and stroke. In 
+the US, total costs, including those related 
+to diabetes treatments as well as lost 
+productivity, exceed US$100 billion a year.
+The total US diabetes medication market in 
+1997 was US$2.1 billion and this is expected 
+to experience steady growth as a result of 
+an increasing diabetic population, higher 
+levels of patient education and awareness, 
+increased diagnoses and higher compliance to 
+monitoring guidelines.
+There are two principal established 
+treatments for type 2 diabetes 
+– sulfonylureas such as glibenclamide, and 
+metformin.  The sulfonylureas, the most 
+widely used, act by increasing the amount of 
+insulin provided by the pancreas.  Metformin 
+acts mainly by lowering the amount of 
+glucose produced by the liver.  At least 20-40 
+percent of patients on these drugs are unable 
+to achieve the appropriate control over blood 
+glucose. Each year, a further 5 -10 percent 
+of patients who initially do achieve control 
+over blood glucose lose that control after 
+continued treatment.
+Opportunities exist for new drugs for type 2 
+diabetes with better efficacy and safety, 
+particularly for safer and more powerful oral 
+insulin sensitizing compounds which have 
+the effect of lowering blood glucose without 
+increasing circulating levels of insulin. Several 
+new insulin sensitising drugs of the class 
+known as thiazolidinediones were introduced 
+into the market in 1998 and 1999. The first 
+of this class, troglitazone, was withdrawn 
+from the market this year due to unacceptable 
+liver toxicity. The next generation of type 2 
+diabetes drugs is likely to involve new 
+classes of drug acting by improved and safer 
+mechanisms of insulin sensitization.
+Laboratory research by Assoc. Prof. Ng and 
+his co-workers at Monash University have 
+identified a class of compounds which alleviate 
+diabetic conditions in animal experiments by 
+a novel insulin sensitizing mechanism. The 
+compounds are analogs (slight modifications) 
+of a  functional region of the human insulin 
+molecule.
+Managing 
+Director’s 
+Report
+C O N T I N U E D
+6
+Researcher at Metabolic’s laboratory culturing adipose cells for analysis of AOD9604 activity
+
+Progress
+During the period under review, scientists at 
+the Metabolic laboratory made progress on 
+identifying the likely cause of inconsistent 
+results from some experiments performed 
+in the previous year. The cause appears to 
+relate to manufacturing specifications, and 
+further in vivo experiments will commence 
+soon on new batches of compound.
+Next Steps
+Once the previous in vivo results are 
+reproduced, the process of selection of a 
+lead candidiate will resume.
+Patents
+An international patent application filed 
+in March 2001 has passed preliminary 
+examination and has entered national phase.
+MBP0201 FOR IRON OVERLOAD
+Background
+MBP0201 is an iron chelator compound for 
+the treatment of iron overload conditions. 
+The project was licensed from Sydney’s 
+Heart Research Institute in March 2002.
+At present, the chelator used to treat iron 
+overload, desferrioxamine (DFO), suffers 
+from a number of serious disadvantages, 
+including: 
+• 
+ DFO is not orally effective and requires 
+long subcutaneous infusions of 12-24 
+h/day, five-six days a week, which 
+results in very poor compliance 
+• 
+ DFO is expensive to manufacture and 
+cannot be used in poorer countries 
+where the Fe overload disease beta-
+thalassemia predominates e.g. South 
+East Asia, India, and parts of Asia 
+(many markets are therefore ignored)
+• 
+ DFO is hydrophilic and does not 
+effectively penetrate cell membranes to 
+bind intracellular Fe pools.
+A safe and effective orally administered iron 
+chelator could:
+• 
+ Compete very favourably with the 
+existing treatments, and become the 
+treatment of choice for controlling iron 
+overload in the treatment of beta-
+thalassemia and sickle cell anemia 
+• 
+ Expand the market by becoming 
+more often used in the treatment 
+of patients with more common iron 
+overload conditions, such as hereditary 
+hemochromatosis (0.5 percent 
+of the US population).
+Since 1984 world-leading expert in iron 
+metabolism, Dr Des Richardson, and 
+others, have extensively studied a class of 
+compounds based on the chelator Pyridoxal 
+Isonicotinoyl Hydrazone (PIH). These ligands 
+effectively overcome the disadvantages of 
+DFO therapy. In particular, the PIH group 
+of chelators are non-toxic, orally effective 
+and more efficient than DFO in terms of 
+inducing Fe excretion and are very simple 
+and economical to prepare. These chelators 
+were not patented prior to publication and 
+were never developed.
+Dr Richardson has used the knowledge 
+derived from his previous studies on the 
+PIH class of compounds to investigate a new 
+group of iron chelators. These ligands are 
+known as the PCIH analogues and patents 
+have been applied for.  Some of these chelators 
+show higher activity than PIH or DFO in vitro and 
+are non-toxic. 
+Progress
+In the previous period the Company reported 
+that confirmation was obtained on the oral 
+activity of MBP0201 in rodents. 
+In August 2002 the Industry Research and 
+Development (IR&D) Board approved a grant to 
+Metabolic under the Biotechnology Innovation 
+Fund for this project, providing up to $234,700 
+in dollar-for-dollar funding over two years.
+Testing of the efficacy and tolerability of 
+MBP0201 in animal models of iron overload is 
+currently in progress. These tests are expected 
+to be complete in late 2003. 
+Next Steps
+A decision on whether to proceed with clinical 
+development of MBP0201 will be made 
+following completion of the animal tests in 
+models of iron overload in late 2003. If a 
+decision is made to proceed, formal preclinical 
+toxicity tests will commence. 
+Publications
+The following are the key publications of Prof 
+Richardson and co-workers in this technology:
+Becker E and Richardson DR. Development of 
+novel Aroylhydrazone ligands for iron chelation 
+therapy: 2-Pyridylcarboxaldehyde isonicotinoyl 
+hydrazone analogs. J Lab Clin Med 1999;134:
+510-21
+Richardson DR, Mouralian C, Ponka P, 
+Becker E.  Development of potential iron chelators 
+for the treatment of Friedreich’s ataxia: ligands 
+that mobilize mitochondrial iron. Biochimica et 
+Biophysica Acta 62029 (2001) 1-8.
+Patents
+International application PCT/AU00/01050, 
+covering MBP0201 and its uses, has been 
+exclusively licensed to Metabolic. The application 
+is now in the national phase of examination in 
+key world markets. 
+Metabolic
+
+MBP0250 AND MBP0260 FOR 
+OSTEOPOROSIS
+Background
+MBP0250 and MBP0260 are Amylin 
+1-8 amide and Adrenomedullin 27-25 
+amide respectively, invented by Prof. Ian 
+Reid and Assoc. Prof. Jillian Cornish at 
+the Auckland University Bone Research 
+Group. They are being developed primarily 
+for the treatment of osteoporosis and in 
+March 2002 were exclusively licensed to 
+Metabolic from Auckland Uniservices Ltd.
+The hormone amylin has been known 
+for many years to have stimulatory 
+effects on osteoblasts, the bone-building 
+cells, but it also has profound effects on 
+sugar metabolism and vascular effects 
+which prevent its use in patients to 
+build new bone. The Auckland scientists 
+discovered that a small fragment of 
+amylin (MBP0250) retains the osteoblast 
+enhancing properties of amylin but does 
+not have amylin’s other unwanted effects. 
+They also made an analogous discovery in 
+relation to the hormone adrenomedullin, 
+inventing the fragment of adrenomedullin 
+now codenamed MBP0260. 
+Both compounds can be dosed to high 
+levels in rodents without apparent ill 
+effect and show bone building effects on 
+one daily subcutaneous dosing of a similar 
+magnitude to PTH, the major competing 
+class of bone anabolic compounds in 
+research. It is anticipated that MBP0250 
+and MBP0260 will be superior to PTH-
+based therapies for osteoporosis in these 
+respects:
+• 
+ No vascular effects – headache is a 
+major dose-limiting side effect of PTH
+• 
+ More even bone growth – PTH causes 
+uneven bone growth, and even reduces 
+bone in some areas
+• 
+ No hypercalcemia – PTH causes raised 
+levels of calcium in the blood due to its 
+uneven effects on bone.
+Progress
+Since activating our project in March 2002, 
+the company has embarked on a program of 
+further preclinical assessment of MBP0250 
+and MBP0260 in animal models of 
+osteoporosis and other bone models.  These 
+studies have so far identified the likely dose 
+range over which bone building activity 
+is observed, and further experiments are 
+being performed to provide confirmation. 
+Next Steps
+Sufficient animal efficacy data may be 
+obtained by early 2004 to provide a 
+decision point on whether to advance one 
+of MBP0250 and MBP0260 to preclinical 
+safety studies in preparation for clinical 
+trials.
+Publications
+The following key publications describe the 
+work of the Auckland group:
+Naot D, Callon K, Grey A, Cooper G, 
+Reid I and Cornish J. A potential role for 
+Adrenomedullin as a local regulator of bone 
+growth. Endocrinology 142: 1849-1857, 
+2001
+Cornish J,  Naot D, Callon K, Bava U, Coy D, 
+Mulvey T, Murray M, Cooper G, and Reid I. 
+Systemic administration of Adrenomedullin(27-
+52) increases bone volume and strength in male 
+mice. Journal of Endocrinology  (2001) 170, 
+251-257. 
+Cornish J, Callon KE, Coy DH, Jiang NY, 
+Xiao L, Cooper GJ, Reid IR. Adrenomedullin 
+is a potent stimulator of osteoblastic activity in 
+vitro and in vivo. Am J Physiol. 1997 273(6 Pt 
+1):E1113-20.
+Cornish J, Callon KE, Gasser JA, Bava U, 
+Gardiner EM, Coy DH, Cooper GJ, Reid IR. 
+Systemic administration of a novel octapeptide, 
+amylin-(1-8), increases bone volume in male 
+mice. Am J Physiol Endocrinol Metab. 2000 
+279(4):E730-5.
+Cornish J, Callon KE, King AR, Cooper GJ, 
+Reid IR. Systemic administration of amylin 
+increases bone mass, linear growth, and 
+adiposity in adult male mice. Am J Physiol. 
+1998 275(4 Pt 1):E694-9.
+Cornish J, Callon KE, Lin CQ, Xiao CL, 
+Mulvey TB, Coy DH, Cooper GJ, Reid IR. 
+Dissociation of the effects of amylin on 
+osteoblast proliferation and bone resorption. 
+Am J Physiol. 1998 274(5 Pt 1):E827-33
+Patents
+Metabolic is the exclusive licensee of patents 
+of the Auckland group in relation to these 
+compounds.
+Patents are granted in the US  in relation to 
+MBP0250 and are pending in Europe, Canada, 
+Japan and Australia. US and Australian patents 
+are granted in relation to MBP0260 and are 
+pending in Europe, Japan, and Canada. 
+Managing 
+Director’s 
+Report
+C O N T I N U E D
+8
+
+ACV1 FOR PAIN
+Background
+Immediately prior to the finalisation of this 
+Managing Director’s report, the Company 
+announced the in-licensing of an exciting 
+new compound from Associate Prof Bruce 
+Livett at Melbourne University and co-
+inventors.
+ACV1 is a peptide compound discovered in 
+the venom of the Australian marine cone 
+snail Conus Victoriae which has been found 
+to have profound analgesic properties. Cone 
+shells have evolved a rich cocktail of peptides 
+in their venom, which together act by a 
+variety of mechanisms in the nervous system 
+to quickly immobilize or kill their prey. The 
+potential of cone snail venoms as a source 
+of new therapies has been recognised for 
+many years, and the first such compound to 
+be commercialised is the analgesic Ziconotide 
+from Elan Pharmaceuticals. Ziconotide acts 
+by blocking a component of the central 
+nervous system called the N-type calcium 
+channel, and while it produces substantial 
+relief from pain, also causes substantial 
+side effects at the same dose levels, and 
+must be injected directly into the spine to 
+reduce adverse reductions in blood pressure. 
+ACV1 acts by an entirely novel mechanism, 
+specifically blocking a subtype of a class of 
+receptors in the peripheral nervous system 
+called neuronal nicotinic acetylcholine 
+receptors (nAChR). It can be administered 
+by convenient routes such as subcutaneous 
+injections without apparent adverse effect, 
+providing substantial pain relief in models of 
+nerve injury, with this area of pain control 
+having the greatest need for improved 
+drugs. An additional unique feature is 
+that ACV1 also appears to accelerate the 
+functional recovery of injured nerves.
+The precise mechanisms for neuropathic 
+(nerve) pain are not well understood. In 
+contrast to acute and inflammatory pain, the 
+mechanisms of neuropathic pain cannot be 
+described in terms of tissue injury; instead, 
+they are thought to result from abberant 
+activity of damaged nerves. There are 
+still no therapies approved specifically for 
+the treatment of neuropathic pain, which 
+typically responds poorly to conventional 
+opioids such as morphine and anti-
+inflammatory analgesics. Current therapy for 
+neuropathic pain relies largely on the ‘off-
+label’ use of anticonvulsants, antidepressants 
+and local anaesthetics, which have well-
+documented side-effects and only limited 
+efficacy for this indication. 
+Analysts predict that a safe and effective 
+therapy for this condition would gain 
+immediate acceptance by doctors, and 
+with the annual market for analgesics to 
+treat neuropathic pain estimated at several 
+billion dollars, could potentially reap similar 
+rewards to the blockbuster COX-2-selective 
+anti-inflammatory analgesics serving the 
+arthritis pain market such as Celebrex.
+Progress
+The inventors of ACV1 have amassed a large 
+amount of efficacy data on the compound 
+in animal models, and independent tests 
+are consistent with their findings. The 
+company has therefore decided to progress 
+the compound immediately into preclinical 
+toxicity studies, taking second place behind 
+AOD9604. Manufacturing of batches of 
+ACV1 and preliminary testing is already 
+underway.
+Next Steps
+Formal preclinical toxicity studies are 
+expected to commence in early 2004. The 
+first clinical indication for which ACV1 is 
+likely to be targeted is neuropathic pain 
+associated with diabetes, a market with 
+billion dollar potential each year.
+Publications
+A paper detailing ACV1 has recently been 
+published:
+Sandall et al (2003). A novel alpha-
+conotoxin identified by gene sequencing is 
+active in suppressing the vascular response 
+to selective stimulation of sensory nerves in 
+vivo.  Biochemistry (2003 Jun10; 42(22):
+6904-11)  
+Patents
+International Patent Application No. PCT/
+AU02/00411 covers the ACV1 compound 
+and the analgesic uses of a broad class 
+of compounds blocking the neuronal 
+nAChR, and has been exclusively licensed 
+to Metabolic. The application is entering 
+national phase in key markets.
+NEW COMMERCIAL 
+OPPORTUNITIES
+Despite already having a rich resource of 
+potential development compounds in our 
+portfolio, the Company will continue to 
+expend substantial energy seeking out 
+and evaluating new opportunities, as the 
+addition of the best of these inventions, such 
+as ACV1, will help ensure the expansion, 
+diversification and prosperity of Metabolic.
+The Company’s approach is to concentrate 
+on compounds close to readiness for formal 
+preclinical development rather than basic 
+early-stage research. 
+OUTLOOK
+Metabolic continues to achieve important 
+clinical milestones on obesity drug AOD9604, 
+and looks forward to an exciting 2004 which 
+may well be a company-transforming year.
+The Company is in a strong financial position 
+with $14 million cash on hand, sufficient 
+to reach the key milestone of completion of 
+Phase 2B trials on AOD9604.
+Metabolic
+
+The Board of Directors of Metabolic 
+Pharmaceuticals Limited (Metabolic) resolved 
+to submit the following report together with 
+the accounts for the financial year ended 
+30 June 2003.
+DIRECTORS
+The names of the Directors of the Company 
+in office at the date of this report, their 
+qualifications, experience and special 
+responsibilities are:
+Dr Arthur Emmett (Chairman), MB, BS
+Dr Chris Belyea (Managing Director), 
+BSc(Hons), PhD, FIPAA
+Dr Evert Vos, BSc(Hons), BMedSc, PhD, MD, 
+MFPM
+Associate Prof Frank Ng, BSc, MS, PhD
+Dr Roland Scollay, BSc, PhD
+All Directors held their position as a director 
+throughout the entire financial year and up 
+to the date of this report with the exception 
+of Dr Roland Scollay who was appointed on 
+19 November 2002. Professor Peter Darvall 
+retired from the board on 19 November 
+2002.
+Dr Arthur Emmett
+Dr Arthur Emmett, who is Non-Executive 
+Chairman of the Board, received a medical 
+degree at Sydney University in 1959.  For 
+seven years from 1971 he was Medical 
+Director of the Australian Affiliates of G.D. 
+Searle, Parke Davis and W.S. Merrell.  
+Dr Emmett spent the next 20 years with 
+Ciba Geigy (now Novartis). In 1983 he was 
+appointed Business Head North America, UK 
+and the Nordic area based in Switzerland 
+and in 1988 was made Head of Worldwide 
+Medical Affairs. In 1989 he was appointed 
+Senior Vice-President, Medical and Public 
+Affairs based in the US. In 1994 he was 
+appointed President and Vice-Chairman of 
+the Board of Beijing Ciba Geigy Pharma Ltd.  
+Since 1997 Dr Emmett has periodically acted 
+as a health care consultant in China.
+Dr Chris Belyea
+Dr Chris Belyea, who is the Managing 
+Director of the Company, received his PhD 
+in physics from the University of Melbourne 
+and is a registered patent attorney. From 
+1991 Dr. Belyea was a patent attorney with 
+Griffith Hack & Co. and in 1996 joined 
+Circadian Technologies Limited as Licensing 
+and Projects Manager.  In 1998 he became 
+the founding Managing Director of Metabolic 
+and occupied dual roles with Metabolic and 
+Circadian until devoting his activities full-
+time to Metabolic in 2001. He was also the 
+founding Managing Director of Antisense 
+Therapeutics Limited in 2000, which listed 
+on the ASX in 2001, and remains on its 
+Board as a non-executive Director.
+Associate Professor 
+Frank Man-Woon Ng
+Associate Professor Frank Ng, a Non-
+Executive Director of the Company, 
+received his PhD in biochemistry and 
+molecular biology at the University of 
+Hull, England in 1966.  He is the principal 
+inventor of the Company’s obesity drug 
+and insulin sensitising compounds.  He 
+is widely known for his work over three 
+decades on the metabolic actions of human 
+growth hormone. He is a member of 
+the Australasian Society for the Study of 
+Obesity, the Australian Diabetes Society, 
+Endocrine Society of Australia and the 
+President of the Chinese Australian Academic 
+Society (Vic).  He has been in research and 
+education on endocrinology and human 
+nutrition at Monash University since 1967.  
+As a former member of the University 
+Academic Board and the Medical Faculty 
+Board, Associate Professor Ng remains at 
+Monash University and is a consultant to 
+Metabolic on scientific issues.
+Dr Evert Vos
+Dr Evert Vos, a Non-Executive Director of 
+the Company, received an honours degree 
+in physiology and a PhD in pharmacology 
+from the University of Alberta in Canada.  
+He also has a medical degree from Memorial 
+University of Newfoundland. Over the past 
+20 years he has gained extensive experience 
+in the pharmaceutical industry, working 
+initially with Smith Kline & French (now 
+Glaxo Smith Kline), and subsequently 
+with Ciba Geigy Canada (now Novartis) as 
+Director of Clinical Investigation. For 11 
+Director’s 
+Report
+1­
+Dr Arthur Emmett MB, BS (Chairman)
+Dr Chris Belyea Bsc(Hons), PhD. FIPAA 
+(Managing Director)
+
+years until 1997 he was a member of the 
+management committee as Vice-President 
+for Medical Affairs and Research and 
+Development for Ciba Pharmaceuticals. 
+He has served on the Boards of several 
+scientific societies, as well as on national 
+committees including the Medical Research 
+Council of Canada. Until 2002, Dr Vos held 
+the full-time position of Director of Medical 
+Regulatory Affairs. He has since moved to 
+the US and continues to contribute as a 
+consultant to Metabolic as Medical Director.
+Dr Roland Scollay
+Dr Roland Scollay, a Non-Executive Director 
+of the Company since November 2002, 
+graduated in science at Australian National 
+University in 1968 and gained his PhD 
+in immunology at John Curtin School of 
+Medical Research in 1972.  He is currently 
+the Director of Commercialisation within 
+the Faculty of Medicine, Nursing & Health 
+Sciences at Monash University.  After 
+more than 14 years’ experience with the 
+prestigious Walter and Eliza Hall Institute 
+in Melbourne and serving as the Deputy 
+Director and Senior Principal Research 
+Fellow at the Centenary Institute of Cancer 
+Medicine and Cell Biology at the University 
+of Sydney, Dr Scollay moved to the US in 
+1996 and worked initially with SyStemix 
+Inc and Genetic Therapy Inc. (now owned 
+by Novartis) and subsequently Genteric 
+Inc. a small, San Francisco-based start-
+up company as its President and Chief 
+Executive Officer. He is also currently a 
+director of ViaCell, a private Boston based 
+biotech company.
+COMPANY SECRETARY
+Mr David Kenley, BEc, MEI, CPA
+Mr David Kenley, CFO and Company 
+Secretary, holds a Masters degree in 
+Entrepreneurship and Innovation, a degree 
+in economics and is a CPA. In his career 
+he has gained substantial experience 
+in the commercialisation of Australia’s 
+research efforts. He has previously held the 
+positions of Finance Manager at Sirotech, 
+the commercial arm of CSIRO, where he 
+managed the largest licence portfolio in the 
+southern hemisphere and CSIRO’s equity 
+portfolio.  He was also Business Manager of 
+the Austin Research Institute where he was 
+responsible for licensing and commercialising 
+the institute’s intellectual property. He is also 
+the Company Secretary of Axon Instruments 
+Inc. and was intimately involved in the 
+Initial Public Offerings for Optiscan Imaging 
+Limited, Metabolic and Axon Instruments, Inc.
+PRINCIPAL ACTIVITIES
+The Company’s mission is to develop 
+therapies for diseases that have application 
+to large and poorly served markets 
+worldwide.
+The principal activities of the Company 
+during the financial year were to:
+• 
+ Conduct two Phase 2A human clinical 
+trials on obesity drug AOD9604, and 
+commence preparations for a multi-
+centre Phase 2B clinical trial
+• 
+ Continue preclinical evaluation of 
+several compounds as potential 
+therapies for Type 2 diabetes, 
+osteoporosis and iron overload 
+diseases
+• 
+ Evaluate other potential compounds 
+for possible in-licensing.
+REVIEW OF OPERATIONS
+During the period under review, excellent 
+progress was made on the Company’s main 
+project, obesity drug AOD9604. 
+Following receipt of successful results 
+from Phase 2A trials of AOD9604 by 
+intravenous injection, a similar trial by 
+oral administration in 2002 confirmed 
+viability of the oral route of administration, 
+demonstrating the expected changes in fat 
+metabolism after a single dose compared to 
+placebo. A further trial reported in March 
+2003 established safety and tolerability in 
+obese subjects after one week of daily oral 
+doses in a hospital setting, and also showed 
+trends of the expected magnitude in body 
+weight reduction compared to placebo, at 
+the anticipated dose levels. 
+Dr Evert Vos BSc(Hons), BmedSci, PhD, MD, MFPM
+Associate Prof Frank Ng BSc, Phd
+Dr Roland Scollay, BSc, PhD
+David Kenley BEc, MEI, CPA
+
+1­
+REVIEW OF OPERATIONS (cont.)
+By the end of the period under review, 
+preparations were well advanced for a 
+300-patient Phase 2B clinical trial at five 
+Australian centres to study effects on weight 
+from three months of daily oral dosing of 
+AOD9604 at five different dose levels and 
+placebo.
+A feasibility study for recombinant market 
+scale manufacturing of AOD9604 conducted 
+at BresaGen Limited confirmed that efficient 
+production of AOD9604 by this route was in 
+principle achievable, and a further study with 
+BresaGen to define the process conditions for 
+market scale manufacture was commenced. 
+Three competitor contractors were also 
+engaged to develop large scale means of 
+manufacture of AOD9604 by chemical 
+synthesis suitable for Phase 3 clinical studies.
+A further significant finding during the year 
+was that useful levels of drug were absorbed 
+by pigs fed a crushed GM seed containing 
+AOD9604 grown by Canadian partner 
+SemBioSys, and preliminary discussions were 
+held with SemBioSys and other potential 
+partners for the development of a GM crop 
+for veterinary use.
+Preclinical evaluation continued on the 
+Company’s three other projects, in Type 2 
+diabetes, osteoporosis and iron overload. 
+A government BIF grant was awarded to 
+the Company in relation to the iron overload 
+project.
+LIKELY DEVELOPMENTS AND 
+FUTURE RESULTS
+In the next financial year the Company 
+expects to:
+• 
+ Commence and complete Phase 2B 
+clinical trials on AOD9604
+• 
+ Progress the development of the 
+Company’s pipeline of other projects
+• 
+ Continue to evaluate new in-licensing 
+opportunities.
+In the opinion of the Directors it would 
+prejudice the interests of the Company to 
+provide additional information, except as 
+contained in this report, relating to likely 
+developments in the operations of the 
+Company.
+RESULTS
+The loss of the Company for the year 
+ended 30 June 2003 after provision for 
+income tax of nil was $8,570,079 ($2002: 
+$5,731,276). This result has been achieved 
+after fully expensing all research and 
+development and patent costs totalling 
+$8,013,887. Income for the period totalled 
+$585,050 representing interest and grant 
+income. The Company has no borrowings 
+and at 30 June 2003 cash reserves of 
+$6,850,000.
+DIRECTORS’ SHAREHOLDINGS 
+AND DECLARED INTERESTS
+As at the date of this report the interests 
+of the Directors in the shares and employee 
+options of the Company are:
+Director 
+Ordinary 
+Employee
+ 
+Shares 
+Options
+A Emmett 
+136,500 
+500,000
+C Belyea 
+141,000 
+1,000,000
+E Vos 
+50,000 
+1,000,000
+F Ng 
+– 
+1,000,000
+P Darvall 
+– 
+250,000
+As at 30 June 2003 and as at the date of 
+this report no Director has an interest in any 
+contract or proposed contract with Metabolic 
+other than as disclosed in this report.
+DIRECTORS’ ATTENDANCE AT 
+MEETINGS
+The number of meetings of the Board of 
+Directors and of Board Committees during 
+the year was:
+Board or Committee   
+No. of Meetings
+Full Board 
+5
+Audit Committee 
+2
+Remuneration Committee 
+1
+The attendances of Directors at meetings of 
+the Board and its Committees were:
+ 
+Full Board Audit Remuneration
+Arthur Emmett 
+5 
+2 
+1
+Chris Belyea 
+5 
+– 
+–
+Evert Vos 
+4 (5) 
+– 
+–
+Frank Ng 
+5 
+– 
+–
+Peter Darvall 
+2 (2) 
+1 (1) 
+–
+Roland Scollay 
+3 (3) 
+1 (1) 
+1
+Where a Director did not attend all meetings 
+of the Board or relevant Committee, the 
+number of meetings for which the Director 
+was eligible to attend is shown in brackets.  
+Peter Darvall retired as a Director of the 
+Board and as a member of the Audit and 
+Remuneration Committees on 19 November 
+2002.  Roland Scollay was appointed 
+to the Board and as a member of the 
+Audit and Remuneration Committees on 
+19 November 2002.
+DIVIDENDS
+No amounts have been recommended by 
+the Directors that should be paid by way of 
+dividend by the Company during the period 
+under review.
+No cash dividends have been paid or declared 
+since the beginning of the financial year by 
+the Company.
+Director’s 
+Report
+C O N T I N U E D
+1­
+
+SHARE OPTIONS
+During the period under review the following 
+options were issued pursuant to the Metabolic 
+Employee Share Option Plan:
+Issue Date: 
+22 November 2002
+No. of Options: 
+250,000  
+Expiry Date: 
+22 October 2007 
+Exercise Price: 
+90¢
+Issue Date: 
+17 January 2003
+No. of Options: 
+280,000 
+Expiry Date: 
+17 December 2007  
+Exercise Price: 
+90¢
+Further details of shares and options issued, 
+acquired or disposed of during the year are 
+set out in note 7 of the notes to the financial 
+statements and form part of this report.
+DIRECTORS’ AND OFFICERS’ 
+REMUNERATION
+Remuneration of Directors and Senior 
+Executives of the Company is established 
+by the Remuneration Committee which is 
+authorised to determine the remuneration 
+of Directors and Senior Executives taking 
+into account market factors and a review of 
+performance. The Remuneration Committee 
+may seek independent remuneration advice.  
+For Executive Directors and Officers, 
+remuneration packages generally comprise 
+salary and superannuation. Directors and 
+Officers were also provided with longer term 
+incentives through the issue to them of Options 
+prior to the initial public offering of the 
+Company and the subsequent issue to them of 
+Options pursuant to the Metabolic Employee 
+Share Option Plan. These Options act to align 
+the actions of Directors and Officers with the 
+interests of shareholders.
+The Board is responsible for reviewing its own 
+performance. The Non-Executive Directors are 
+responsible for evaluating the performance of 
+the Managing Director, who in turn evaluates 
+the performance of all other Senior Executives. 
+The evaluation process is intended to assess 
+the Company’s business performance, whether 
+long-term strategic objectives are being 
+achieved and the achievement of individual 
+performance objectives.
+Details of remuneration provided to Directors are shown in the table below.
+Metabolic
+ 
+D. Kenley 
+M. Saleh 
+C. Herd 
+M. Heffernan 
+Salary ($) 
+75,000 
+42,282 
+130,000 
+75,016
+Superannuation ($) 
+6,750 
+3,805 
+11,700 
+6,751
+Options – amortised cost ($) (a) 
+22,838 
+5,949 
+6,881 
+14,041
+% of remuneration 
+21.8% 
+11.4% 
+4.6% 
+14.7%
+Total ($) 
+104,588 
+52,036 
+148,581 
+95,808
+Details of remuneration provided to the four most highly paid executive officers of the company are shown 
+in the table below.
+From 1 July 2002, options granted as part of 
+director and executive emoluments have been 
+valued using the Black Scholes option pricing 
+model, which takes account of factors including 
+the option exercise price, the current level and 
+volatility of the underlying share price, the 
+risk-free interest rate, expected dividends on 
+the underlying share, current market price of 
+the underlying share and the expected life of the 
+option.  For further details, refer to Note 13 to 
+the financial statements.
+INDEMNIFICATION AND INSURANCE 
+OF DIRECTORS AND OFFICERS
+During the period under review, the Company 
+indemnified its Directors, the Company Secretary 
+and Executive Officers in respect of any acts or 
+omissions giving rise to a liability to another 
+person (other than the Company or a related 
+party) unless the liability arose out of conduct 
+involving a lack of good faith.  In addition, 
+the Company indemnified the Directors and 
+the Company Secretary against any liability 
+incurred by them in their capacity as directors 
+or company secretary in successfully defending 
+civil or criminal proceedings in relation to the 
+Company.  No monetary restriction was placed 
+on this indemnity.
+ 
+A. Emmett C. Belyea 
+E. Vos 
+F. Ng 
+P. Darvall 
+R. Scollay
+Directors fees 
+38,500 
+– 
+30,000 
+15,000 
+5,747 
+9,253
+Salary ($) 
+– 
+200,016 
+– 
+– 
+– 
+–
+Superannuation ($) 
+3,465 
+18,001 
+– 
+1,350 
+– 
+–
+Consulting ($) 
+– 
+– 
+97,261 
+50,000 
+– 
+–
+Options–amortised cost ($) (a) 
+10,520 
+30,450 
+30,450 
+30,450 
+7,612 
+–
+% of remuneration 
+20.0% 
+12.3% 
+19.3% 
+31.5% 
+57.0% 
+–
+Total ($) 
+52,485 
+248,467 
+157,711 
+96,800 
+13,359 
+9,253
+ (a)  The Company has adopted the fair value 
+measurement provisions of ED 108 
+‘Share-based Payment’ prospectively for all 
+options granted to directors and relevant 
+executives, which have not vested as at  
+1July 2002. The fair value of such grants 
+is being amortised and disclosed as part of 
+director and executive emoluments on a 
+straight-line basis over the vesting period.  
+No adjustments have been or will be made 
+to reverse amounts previously disclosed 
+in relation to options that never vest (i.e. 
+forfeitures). Prior to 1 July 2002, the 
+Company disclosed the fair value of option 
+grants using the Black Scholes option pricing 
+model but did not allocate those values over 
+the vesting period.  Rather, the full fair value 
+of the grant was disclosed as an emolument 
+in the year of grant.  As a result, included 
+in the amounts disclosed above as option 
+emoluments in relation to the 2003 financial 
+year, are amounts related to unexpired 
+options that were granted and therefore 
+also disclosed as part of emoluments in prior 
+years.  This is a transition to allocate such 
+amounts over the vesting period rather than 
+disclosure of the full amount as emoluments 
+in the year of the grant.
+
+14
+The Company has insured its Directors, the 
+Company Secretary and Executive Officers 
+for the period under review.  Under the 
+Company’s Directors’ and Officers’ Liabilities 
+Insurance Policy, the Company shall not 
+release to any third party or otherwise 
+publish details of the nature of the liabilities 
+insured by the policy or the amount of the 
+premium.  Accordingly, the Company relies on 
+section 300(9) of the Corporations Act 2001 
+to exempt it from the requirement to disclose 
+the nature of the liability insured against and 
+the premium amount of the relevant policy.
+STATEMENT OF CORPORATE 
+GOVERNANCE PRACTICES
+The Board of Directors of Metabolic 
+Pharmaceuticals Limited is responsible for the 
+corporate governance of the Company and 
+guides and monitors the business and affairs 
+of the Company on behalf of its shareholders.
+To ensure the Board is well equipped to 
+discharge its responsibilities it has guidelines 
+for the nomination and selection of directors 
+and for the operation of the Board.
+Composition of the Board
+The composition of the Board is determined in 
+accordance with the following principles and 
+guidelines:
+• 
+ the Board should comprise at least three 
+directors and should maintain a majority 
+of non-executive directors
+• 
+ the chairperson must be a non-executive 
+director
+• 
+ the Board should comprise directors with 
+an appropriate range of qualifications and 
+expertise.
+Remuneration Committee
+The Remuneration Committee, comprising non-
+executive directors, is responsible for regularly 
+determining and reviewing performance and 
+compensation arrangements for the directors 
+and senior executives.  The members of the 
+Remuneration Committee during the year were 
+Dr Arthur Emmett and Professor Peter Darvall 
+(retired 19 November 2002) and Dr. Roland 
+Scollay who was appointed on 19 November 
+2002.
+Audit Committee
+The Board has established an Audit Committee. 
+It is the Audit Committee’s responsibility to 
+ensure that an effective control framework 
+exists within the entity. This includes ensuring 
+that there are internal controls to deal with 
+both the effectiveness and efficiency of 
+significant business processes.  This includes 
+the safeguarding of assets, the maintenance of 
+proper accounting records and the reliability of 
+financial information as well as non-financial 
+considerations.  The Board has delegated 
+the responsibility for the establishment and 
+maintenance of a framework of internal control 
+and ethical standards for the management of 
+the Company to the Audit Committee.
+The Audit Committee also provides the Board 
+with additional assurance regarding the 
+reliability of financial information for inclusion 
+in the financial statements. All members of the 
+Audit Committee are Non-Executive Directors.  
+The members of the Audit Committee during 
+the year were Dr Arthur Emmett and Professor 
+Peter Darvall (retired 19  November 2002) and 
+Dr. Roland Scollay who was appointed on 
+19 November 2002.
+The Audit Committee is also responsible 
+for nomination of the external auditor and 
+reviewing the adequacy of the scope and 
+quality of the annual statutory audit and half 
+year statutory review.
+Board Responsibilities
+As the Board acts on behalf of and is 
+accountable to the shareholders, the Board 
+seeks to identify the expectations of the 
+shareholders, as well as other regulatory 
+and ethical expectations and obligations.  
+In addition, the Board is responsible for 
+identifying areas of significant business risk 
+and ensuring arrangements are in place for an 
+effective risk management system.
+The responsibility for the operation and 
+administration of the Company is delegated 
+by the Board to the Managing Director and 
+executive team. The Board ensures that this 
+team is appropriately qualified and experienced 
+to discharge their responsibilities and has in 
+place procedures to assess the performance of 
+the Managing Director and executive team.
+The Board will also ensure that management’s 
+objectives and activities are aligned with 
+the expectations and risks identified by the 
+Board. The Board has procedures to allow 
+directors, in the furtherances of their duties, 
+to seek independent professional advice at the 
+Company’s expense.
+Monitoring of the Board’s 
+Performance
+Policies and procedures in place with respect 
+to monitoring the performance of the Board 
+are set out in the section of this report headed 
+’Directors’ and Officers’ Remuneration’.
+Board’s Communication to 
+Shareholders
+The Board of Directors aims to ensure that com-
+munication to shareholders is provided through:
+• 
+ regular progress reports distributed to all 
+shareholders
+• 
+ the annual report which is distributed to all 
+shareholders
+• 
+ the half yearly report provided to the 
+Australian Stock Exchange
+• 
+ the annual general meeting and other 
+meetings so called to obtain approval for 
+Board actions as appropriate.
+A policy has also been adopted where the 
+communications described above and relevant 
+announcements made by the Company to 
+the Australian Stock Exchange are posted to 
+Metabolic’s website (www.metabolic.com.au).
+Policy Concerning Trading in 
+Company Securities
+The Company has a formal policy in place 
+governing trading practices in Metabolic’s shares 
+by directors, officers and employees. This 
+policy complements the requirements of the 
+law in this area and the requirements under the 
+Corporations Act and the ASX Listing Rules to 
+disclose any trading undertaken by directors or 
+their related entities in the Company’s securities.
+Director’s 
+Report
+C O N T I N U E D
+1­
+
+ASX Corporate Governance Council 
+– Principles of Good Corporate 
+Governance and Best Practice 
+Recommendations
+The Company has addressed the best practice 
+recommendations made by the ASX (as issued 
+by the ASX in March 2003) and has posted its 
+corporate governance policies (effective 1 July 
+2003) to Metabolic’s website.
+ENVIRONMENTAL REGULATIONS
+The Company is not subject to significant 
+environmental regulations.
+INHERENT RISKS OF INVESTMENT 
+IN BIOTECHNOLOGY COMPANIES
+Some of the risks inherent in the development 
+of a pharmaceutical product to a marketable 
+stage include the uncertainty of patent 
+protection and proprietary rights, whether 
+patent applications and issued patents will 
+offer adequate protection to enable product 
+development, the obtaining of the necessary 
+drug regulatory authority approvals and 
+difficulties caused by the rapid advancements 
+in technology. Also a particular compound 
+may fail the clinical development process 
+through lack of efficacy or safety. Companies 
+such as Metabolic Pharmaceuticals Limited are 
+dependent on the success of their research 
+projects and on the ability to attract funding 
+to support these activities. Investment in 
+research and development projects cannot 
+be assessed on the same fundamentals as 
+trading and manufacturing enterprises. Thus 
+investment in these areas must be regarded as 
+speculative.
+This annual report may contain forward-
+looking statements regarding the potential of 
+the Company’s projects and the development 
+and therapeutic potential of the Company’s 
+research and development.  Any statement 
+describing a goal, expectation, intention or 
+belief of the Company is a forward-looking 
+statement and should be considered an 
+at-risk statement. Such statements are 
+subject to certain risks and uncertainties, 
+particularly those inherent in the process of 
+discovering, developing and commercialising 
+pharmaceutical compounds that are safe 
+and effective for use as human therapeutics 
+and the financing of such activities.  There 
+is no guarantee that the Company’s research 
+and development projects will be successful 
+or receive regulatory approvals or prove to be 
+commercially successful in the future. Actual 
+results of further research could differ from 
+those projected or detailed in this report. 
+ As a result, you are cautioned not to rely on 
+forward-looking statements. Consideration 
+should be given to these and other risks 
+concerning the Company’s research and 
+development program referred to in this annual 
+report for the period ended 30 June 2003.
+SIGNIFICANT CHANGES IN THE STATE 
+OF AFFAIRS
+Except as otherwise set out in this report, the 
+Directors are unaware of any significant changes 
+in the state of affairs or principal activities of 
+the Company that occurred during the period 
+under review.
+SIGNIFICANT EVENTS AFTER 
+BALANCE DATE
+(a)  On 15 May 2003, the Company obtained 
+a waiver from Australian Stock Exchange 
+Limited (ASX) from listing rule 6.23.3 
+to the extent necessary to permit the 
+Company to seek shareholder approval to 
+cancel 1,200,000 of the Original Options 
+granted to officers and executives issued 
+prior to the Company’s float on ASX under 
+the Company’s Prospectus dated 17 August 
+1998 and Supplementary Prospectus dated 
+21 October 1998. These Original Options 
+were held by Directors Christopher Belyea, 
+Frank Ng, Evert Vos and Arthur Emmett, 
+Company Secretary David Kenley and 
+former Director Peter Darvall (as trustee 
+on behalf of Monash University) and had 
+an exercise price of 43.33¢ per option and 
+expiry date of 31 July 2003.
+ 
+ At a General Meeting on 27 July 2003 
+shareholders ratified the cancellation of 
+1,200,000 of the Original Options and 
+the issue of the same number of options 
+to the relevant option holders with an 
+exercise price of 55¢ and expiry date of 
+31 July 2005.
+(b)  Prior to 30 June 2003 the sum of 
+$294,718.20 was received in relation to 
+the exercise of 1,473,591 options expiring 
+31 July 2003 and the shares relating 
+to the exercise of these options were 
+issued subsequent to the period under 
+review
+(c)  Subsequent to the period under review 
+$8,852,850.40 was received from 
+the exercise of 44,264,252 options 
+expiring on 31 July 2003 with an 
+exercise price of 20¢ per option.
+(d)  Subsequent to the period under review 
+the Industry Research and Development 
+Board approved a grant to the 
+Company under the Commonwealth 
+Government’s R&D START Program 
+to be used in the conduct of the 
+Phase 2B clinical trial of obesity drug 
+AOD9604. Following completion of 
+funding agreement documentation, the 
+Company will be granted up to $2.1 
+million in dollar-for-dollar funding in 
+the financial year 2003/2004.
+QUOTATION OF THE COMPANY’S 
+SHARES
+The Company has been granted official 
+quotation for its shares and options on the 
+ASX.
+CORPORATE INFORMATION
+Metabolic Pharmaceuticals Limited is a 
+company limited by shares, incorporated and 
+domiciled in Australia. 
+EMPLOYEES
+The number of full time equivalents 
+employed by the Company as at 30 June 
+2003 was 10 (2002: 9).
+This report has been signed in accordance 
+with a Resolution of the Directors made on 
+26 August 2003.
+For and on behalf of the Board.
+CHRIS BELYEA
+DIRECTOR
+MELBOURNE,
+26 AUGUST, 2003
+Metabolic
+
+16

@@ -1,0 +1,373 @@
+Management’s Discussion and Analysis of Financial Condition and Results of Operations, the
+Notes to the Consolidated Financial Statements and in the Company's most recent annual report on Form 10-K
+under the headings "Business - Risk Factors" and "Legal Proceedings".
+OVERVIEW
+The Company is a global bio-pharmaceutical company dedicated to the discovery, development and
+commercialization  of innovative therapies to treat eye diseases, cancer and dermatological conditions.  The Company
+is a pioneer in the field of photodynamic therapy ("PDT").  PDT is a minimally invasive medical procedure utilizing
+photosensitizers (light-activated drugs) to treat a range of diseases associated with rapidly growing tissue.
+Visudyne, the Company’s commercial product, is a photosensitizer for the treatment of the wet form of age-related
+macular degeneration ("AMD").  Wet AMD is the leading cause of severe vision loss in people over the age of 50 in
+North America and Europe.  Visudyne is marketed through our alliance with Novartis Ophthalmics and together we are
+currently investigating the use of Visudyne in additional ophthalmologic indications to expand the existing label.  The
+Company is also pursuing the development of other clinical candidates in the treatment of benign prostatic hyperplasia
+("BPH"), a progressive condition that results from the excessive benign growth of prostatic tissue, and androgenetic
+alopecia (male pattern baldness).
+In addition to the Company’s own research and development programs, the Company is actively exploring
+opportunities to expand its product pipeline by identifying, evaluating and acquiring rights to potential products and
+technologies developed by third parties, beyond PDT and the field of ophthalmology. The Company also intends to
+continue to explore strategic collaborations or acquisitions to facilitate its development and commercialization
+efforts.
+The Company operates as a single reportable segment.  The Company’s profitability depends upon the
+commercial success of Visudyne in major markets world-wide and the achievement of product development
+objectives.  Key performance indicators as viewed by the Company’s management include Visudyne sales by
+Novartis Ophthalmics, a division of Novartis Pharma AG (“Novartis Ophthalmics”), the Company’s percentage
+profit share of Visudyne sales by Novartis Ophthalmics, achievement of research and development objectives, and
+net income per common share.  These performance indicators are discussed in the “Comparison of Years Ended
+December 31, 2003 and 2002” and “Comparison of Years Ended December 31, 2002 and 2001” sections below.  As
+
+4
+of December 31, 2003, the Company had an accumulated deficit of $7.6 million and total shareholders’ equity of
+$464.4 million.
+RECENT DEVELOPMENTS
+On January 19th, 2004, the Company’s alliance partner, Novartis Ophthalmics, announced a temporary price
+discount on Visudyne to physician customers, in response to a reduction in the Medicare reimbursement rate of
+Visudyne resulting from implementation of the Medicare Prescription Drug, Improvement, and Modernization Act
+of 2003. The Company and Novartis Ophthalmics have made a request to the Centers for Medicare and Medicaid
+Services (“CMS”) for an exception from the reimbursement reduction for Visudyne, in respect of which a response
+is expected by April 1, 2004.
+On January 29th, 2004, CMS announced their intention to expand the national coverage policy for Visudyne
+therapy to include reimbursement for patients with occult only subfoveal choroidal neovascularization (“CNV”) and
+minimally classic CNV secondary to AMD, with lesion sizes of up to 4 disc areas and which have shown evidence
+of progression, after determining that the evidence presented to the Medicare Coverage Advisory Committee in
+September of 2003 supported reimbursement of Visudyne therapy for such patients.
+On February 11th, 2004, the Company announced its decision to discontinue the Phase III multiple basal cell
+carcinoma (“MBCC”) study that had been enrolling patients since October 2002. The Company had previously
+announced that enrollment in this study had been slow; the Company decided to halt the MBCC trial study due to
+the length of time which would have been  required to complete the study  and the relatively small market potential
+for this indication.
+CRITICAL ACCOUNTING POLICIES AND ESTIMATES
+In preparing the Company’s consolidated financial statements, management is required to make certain
+estimates, judgements and assumptions that the Company believes are reasonable based upon the information
+available.  These estimates and assumptions affect the reported amounts of assets and liabilities at the date of the
+financial statements and the reported amounts of revenues and expenses during the periods presented.  Significant
+estimates are used for, but not limited to, provisions for non-completion of inventory, assessment of the net
+realizable value of long-lived assets, accruals for contract manufacturing and research and development agreements,
+allocation of costs to manufacturing under a standard costing system, taxes and contingencies.  The significant
+accounting policies which the Company believes are the most critical to aid in fully understanding and evaluating its
+reported financial results include those which follow:
+Reporting Currency and Foreign Currency Translation
+Effective December 31, 2002 the Company changed its reporting currency to the U.S. dollar from the Canadian
+dollar.  The consolidated financial statements of the Company are translated into U.S. dollars using the current rate
+method.  Assets and liabilities are translated at the rate of exchange prevailing at the balance sheet date.
+Shareholders’ equity is translated at the applicable historical rates.  Revenues and expenses are translated at
+weighted average rates of exchange for the respective years.  Translation gains and losses are included as part of the
+cumulative foreign currency translation adjustment which is reported as a component of shareholders’ equity.
+The financial information for the year ended December 31, 2001 is presented in U.S. dollars as if the U.S. dollar
+had been used as the reporting currency during that period.
+The Company adopted the U.S. dollar as its reporting currency in order to provide information on a more
+comparable basis with the majority of the companies in the Company’s peer group.  The Company retained the
+Canadian dollar as its functional currency.   Fluctuations in the exchange rate between the Canadian and U.S dollars
+can affect the reported value of Canadian dollar denominated assets and liabilities on the balance sheet.  The
+strengthening of the Canadian dollar in relation to the U.S. dollar during 2003 resulted in a higher reported value for
+the Company’s Canadian dollar denominated assets and liabilities as compared to 2002.  The impact on the
+Company’s Canadian dollar denominated cash and short-term investments’ reported value was approximately $55.0
+million higher, and the impact on inventory was approximately $4.7 million higher.
+
+5
+Revenue Recognition
+Under the terms of the Company’s collaborative agreement with Novartis Ophthalmics, the Company is
+responsible for manufacturing and product supply and Novartis Ophthalmics is responsible for marketing and
+distribution of Visudyne.  Our agreement with Novartis Ophthalmics provides that the calculation of total revenue
+for the sale of Visudyne be composed of three components:  (1) an advance on the cost of inventory sold to Novartis
+Ophthalmics, (2) an amount equal to 50% of the profit that Novartis Ophthalmics derives from the sale of Visudyne
+to end-users, and (3) the reimbursement of other specified costs incurred and paid for by the Company. The
+Company recognizes revenue from the sale of Visudyne when persuasive evidence of an arrangement exists,
+delivery to Novartis Ophthalmics has occurred, the end selling price of Visudyne is fixed or determinable, and
+collectibility is reasonably assured.   The Company is able to determine the final pricing of Visudyne only upon sell
+through by Novartis Ophthalmics to the end users.  The Company’s revenue from Visudyne is impacted by the cost
+of producing Visudyne, the selling price of Visudyne to end users, Visudyne related costs incurred by Novartis
+Ophthalmics, and reimburseable costs incurred by the Company.
+The Company does not offer rebates or discounts and has not experienced any material product returns;
+accordingly, the Company does not provide an allowance for rebates, discounts and returns.
+Cost of Sales
+Cost of sales, consisting of expenses related to the production of bulk Visudyne sold to Novartis Ophthalmics,
+and royalties on Visudyne sales, are charged against earnings in the period of the related product sale by Novartis
+Ophthalmics to third parties. The Company utilizes a standard costing system, which includes a reasonable
+allocation of overhead expenses, to account for inventory and cost of sales, with adjustments being made
+periodically to reflect current conditions. Overhead expenses comprise direct and indirect support activities related
+to the manufacture of bulk Visudyne and involve costs associated with activities such as quality inspection, quality
+assurance, supply chain management, safety and regulatory.  Overhead expenses are allocated to inventory during
+each stage of the manufacturing process under a standard costing system, and eventually to cost of sales as the
+related products are sold by Novartis Ophthalmics to third parties.  Variances from standard can occur due to
+changes in actual pricing and production volumes.  While the Company believes its standards are reliable, actual
+production costs and volume changes may impact inventory, cost of sales, and the absorption of production
+overheads.  The Company records a provision for the non-completion of product inventory based on its history of
+batch completion to provide for the potential failure of inventory batches to pass quality inspection.  The provision is
+calculated at each stage of the manufacturing process.  The Company estimates its non-completion rate based on
+past production and adjusts its provision quarterly based on actual production volume.  A batch failure may utilize a
+significant portion of the provision as a single completed batch currently costs between $1.0 million and $1.7
+million, depending on the stage of production.
+Stock-Based Compensation
+The Company has adopted the initial recommendations of the CICA Handbook Section 3870, Stock-Based
+Compensation and Other Stock-Based Payments, (“Section 3870”) effective January 1, 2002.  This Section
+establishes standards for the recognition, measurement and disclosure of stock-based compensation and other stock-
+based payments made in exchange for goods and services. The standard requires that all stock-based awards made to
+non-employees be measured and recognized using a fair value based method.  Initially the standard encouraged the
+use of a fair value based method for all awards granted to employees, but only required the use of a fair value based
+method for direct awards of stock, stock appreciation rights, and awards that call for settlement in cash or other
+assets.  Awards that a company has the ability to settle in stock are recorded as equity, whereas awards that the
+entity is required to or has a practice of settling in cash are recorded as liabilities.  The Company has adopted the
+disclosure only provision for stock options granted to employees and directors, as permitted by Section 3870.
+In November 2003, Section 3870 was amended to require that all stock-based compensation be expensed when
+granted, using a fair value based method of accounting for all rewards outstanding at the start of the first fiscal year
+beginning on or after January 1, 2002.  The Company has adopted the new recommendations effective January 1,
+2004.
+Research and Development
+Research and development costs consist of direct and indirect expenditures, including a reasonable allocation of
+overhead expenses, associated with the Company’s various research and development programs. Overhead expenses
+
+6
+comprise general and administrative support provided to the research and development programs and involve costs
+associated with support activities such as facility maintenance, utilities, office services, information technology,
+legal, accounting and human resources.  Research and development costs are expensed as incurred, net of related tax
+credits, unless they meet generally accepted accounting criteria for deferral and amortization.  Patent application,
+filing and defense costs are expensed as incurred and included in general and administrative expenses.
+Income Taxes
+Income taxes are reported using the asset and liability method, whereby future tax assets and liabilities are
+recognized for the future tax consequences attributable to differences between the financial statement carrying
+amounts of existing assets and liabilities and their respective tax bases, and operating loss and tax credit carry
+forwards using applicable enacted or substantially enacted tax rates.  An increase or decrease in these tax rates will
+increase or decrease the carrying value of future net tax assets resulting in an increase or decrease to net income.
+The realization of the Company’s future tax assets is primarily dependent on generating sufficient taxable
+income prior to expiration of any loss carry forward balance.  Based on the Company’s current development,
+operations and anticipated results (see “Outlook for 2004”), the Company believes it is more likely than not to
+realize its deferred tax assets.  A valuation allowance is provided when it is more likely than not that a deferred tax
+asset may not be realized.
+Legal Proceedings
+The Company is involved in a number of legal actions, the outcomes of which are not within the Company’s
+complete control and may not be known for prolonged periods of time. In these legal actions, the claimants seek
+damages, as well as other relief, which, if granted, would require significant expenditures. The Company records a
+liability in the consolidated financial statements for these actions when a loss is known or considered probable and
+the amount can be reasonably estimated.  If the loss is not probable or cannot be reasonably estimated, a liability is
+not recorded in the consolidated financial statements. The Company’s potentially material legal proceedings are
+discussed in Note 23 to the consolidated financial statements. As of December 31, 2003, no reserve has been
+established related to these proceedings.
+COMPARISON OF YEARS ENDED DECEMBER 31, 2003 AND 2002
+For the year ended December 31, 2003 the Company recorded net income of $34.7 million, or $0.50 per common
+share.  These results compare with net income of $12.4 million, or $0.18 per common share for the year ended
+December 31, 2002. During the fourth quarter of 2002, the Company recorded a write-down of $6.2 million related
+to the impairment of the Company's equity investment in Kinetek Pharmaceuticals, Inc. ("Kinetek"), and a
+restructuring charge of $2.9 million related to a reduction in work force.  These two charges negatively impacted
+2002 earnings per share by approximately $0.12.
+Revenues
+Revenue from Visudyne®
+The Company’s Revenue from Visudyne was determined as follows:
+
+7
+(In thousands of United States dollars)
+For the year
+ended
+December 31,
+2003
+For the year
+ended
+December 31,
+2002
+Visudyne® sales by Novartis Ophthalmics
+$      356,948
+$
+287,098
+Less:  Marketing and distribution costs
+(110,958)
+(107,293)
+Less:  Inventory costs
+(22,624)
+(16,424)
+Less: Royalties
+(8,082)
+(6,604)
+$      215,284
+$
+156,777
+QLT share of remaining revenue on  final sales
+(50%)
+$      107,642
+$
+78,388
+Add:
+Inventory costs reimbursed to QLT
+19,757
+13,574
+Add:  Royalties reimbursed to QLT
+8,082
+6,604
+Add:
+Other costs reimbursed to QLT
+6,644
+5,521
+Revenue from Visudyne® as reported by QLT
+$     142,125
+$
+104,087
+For the year ended December 31, 2003 approximately 51% of total Visudyne sales by Novartis Ophthalmics
+were in the United States, compared to approximately 59% in 2001.
+For the year ended December 31, 2003 revenue from Visudyne increased by 37% over the year ended December
+31, 2002.  This increase was primarily due to a 24% increase in Visudyne sales, which resulted primarily from
+higher market penetration in markets outside the U.S. and favorable exchange rates.  Sales outside the U.S. are
+primarily denominated in Euros, and the strengthening of the Euro relative to the Company's U.S. dollar reporting
+currency contributed to approximately 9% of the 24% growth in sales.  Marketing and distribution costs were up
+$3.7 million over 2002, as reductions in advertising and promotion were more than offset by increases in charges for
+sales force and other expenses.
+Contract Research and Development Revenue
+The Company receives non-refundable research and development funding from Novartis Ophthalmics and other
+strategic partners which is recorded as contract research and development revenue.  For the year ended
+December 31, 2003 contract research and development revenue decreased 28% to $4.6 million. The decrease is due
+primarily to the Company’s reacquisition of rights to the multiple basal cell carcinoma ("MBCC") program from
+Novartis Ophthalmics during the year after which Novartis Ophthalmics was no longer required to contribute to the
+funding of this program.
+Costs and Expenses
+Cost of Sales
+For the year ended December 31, 2003 cost of sales increased 28% to $24.3 million compared to $19.1 million
+for the year ended December 31, 2002. The increase is due primarily to an increase in Visudyne sales in 2003 and a
+$1.3 million reduction in the provision related to non-completion of product inventory in 2002.  During the fourth
+quarter of 2003, the Company experienced non-completion of product inventory at two of its contract
+manufacturers.  The impact of this non-completion of product inventory was partly offset by the provision for non-
+completion of product inventory and reimbursement from one of the contract manufacturers.  The resulting impact
+to cost of sales was $0.9 million.  The Company’s Revenue from Visudyne contained reimbursement by its alliance
+partner, Novartis Ophthalmics, related to inventory costs which serve to further reduce the impact of the non-
+completion of product inventory on the Company’s net income to nil.
+Research and Development
+Research and development (“R&D”) expenditures increased 6% to $42.7 million for the year ended December
+31, 2003, compared to $40.4 million for the year ended December 31,2002. The increase was primarily due to the
+foreign exchange impact of the strengthening of the Canadian dollar relative to the U.S. dollar ($3.4 million), and
+increased spending on clinical trials related to QLT0074 ($1.5 million) and Visudyne in minimally classic AMD
+($1.5 million).  Partially offsetting these increases were savings from lower tariquidar development costs ($2.0
+
+8
+million) and less spending on research projects ($0.6 million).  During the second quarter of 2003 the Company
+halted its Phase III tariquidar trials and during the fourth quarter of 2003 the Company halted its Phase III (MBCC)
+trials.
+Novartis Ophthalmics – Visudyne®
+Under the terms of the February 6, 1995 agreement with Novartis Ophthalmics to pursue worldwide joint
+development and commercialization of photodynamic therapy products, including Visudyne, as potential treatments
+for certain eye diseases, the Company is responsible for 40% to 50% of R&D costs for Visudyne and Novartis
+Ophthalmics is responsible for the remaining 50% to 60%. The Company and Novartis Ophthalmics reconcile joint
+R&D costs, on a quarterly basis, and when it results in funding payments to the Company, the Company records
+such non-refundable amounts as contract research and development revenue.
+Xenova Limited – Tariquidar
+In August of 2001 the Company entered into an exclusive development and license agreement for tariquidar, a P-
+gp inhibitor for multi-drug resistance in oncology, with Xenova Limited.  Under the agreement, the Company
+assumed the marketing rights of tariquidar for North America and responsibility for continued development of the
+product in exchange for payment to Xenova Limited of an initial licensing fee of $10.0 million and future milestone
+payments up to a maximum of $50.0 million and royalties in the range of 15% to 22% based on the level of North
+American sales. In May of 2003, the Company halted its Phase III clinical trails evaluating tariquidar in combination
+with chemotherapy in non-small cell lung cancer following a recommendation of the Data Safety and Monitoring
+Committee. The Company has also since halted further enrollment in the Phase II study evaluating tariquidar in
+combination with chemotherapy in refractory breast cancer.  The Company has no plans for further development of
+tariquidar at this time.
+Selling, General and Administrative Expenses
+Selling, general and administrative (“SG&A”) expenses include overhead expenses associated with the
+manufacture of bulk Visudyne. For the year ended December 31, 2003, SG&A expenses increased 5% to $16.8
+million compared to $16.1 million for the year ended December 31, 2002.  Excluding a $0.7 million negative
+foreign exchange impact, SG&A expenses would have been approximately flat year-over-year.  Increases due to an
+endowment to the Wilmer Eye Institute at Johns Hopkins University in Baltimore ($2.0 million) and higher
+directors' & officers' liability insurance premiums ($1.3 million) were somewhat offset by higher inventory
+absorption of production overheads ($1.8 million) and lower consulting fees ($1.2 million).
+Depreciation and Amortization Expense
+Depreciation expense relates mainly to the depreciation of property and equipment and amortization of intangible
+assets.  For the year ended December 31, 2003, depreciation and amortization expense decreased 17% to $ 4.2
+million compared to $ 5.1 million for the same period in 2002. For the year ended December 31, 2003 depreciation
+and amortization expense comprised depreciation of fixed assets of $ 3.1 million and amortization of intangibles of
+$ 1.1 million, compared to $ 3.1 million and $ 2.0 million, respectively, for the same period in 2002.
+Write-down on intangible assets
+During the quarter ended June 30, 2003, the Company discontinued the Phase III tariquidar trials in non-small cell
+lung cancer following the recommendation of the Independent Data Safety Monitoring Committee.  In addition, the
+Company decided not to enroll new patients in the Phase II refractory breast cancer trial and currently has no
+specific plans on the clinical development of tariquidar.  As a result, the Company wrote off the entire remaining
+unamortized balance of $7.0 million, net of amortization of $3.0 million, relating to the $10.0 million licensing fee
+paid to Xenova Limited for the Company's licensing of tariquidar.
+During the quarter ended September 30, 2003, the Company wrote off the entire balance of $1.1 million relating to
+the signal transduction inhibitors development option acquired from Kinetek Pharmaceuticals Inc. ("Kinetek") as a
+result of a prolonged period of inactivity in this program, and redeployment of personnel to other programs both
+within Kinetek and the Company.
+
+9
+Restructuring
+In the fourth quarter of 2002 the Company restructured its operations to reduce operating expenses and
+concentrate its resources on key product development programs and business initiatives.  The Company reduced its
+overall headcount by 62 people or 17%.  The Company provided affected employees with severance and support to
+assist with outplacement.  As a result, the Company recorded a $2.9 million restructuring charge in the fourth
+quarter of 2002 related to severance and termination costs.  During the second quarter of 2003, the Company
+reassessed its restructuring reserve based on expected remaining cash outlays for severance, termination benefits and
+other related costs, and accordingly reduced the reserve by $0.4 million.  As of December 31, 2003, the Company
+has substantially completed all activities associated with the restructuring  The Company estimates that the
+restructuring resulted in annual savings of $4.4 million.
+Investment and Other Income
+Net Foreign Exchange Gains (Losses)
+Net foreign exchange gains comprise gains from the impact of foreign exchange fluctuation on the Company’s
+cash and cash equivalents, short-term investments, derivative financial instruments, foreign currency receivables,
+foreign currency payables and U.S. dollar denominated long term debt.  For the year ended December 31, 2003, the
+Company recorded net foreign exchange gains of $1.4 million versus net foreign exchange losses of $0.3 million in
+2002.  The gains in the year ended December 31, 2003 were from gains on U.S. dollar long term debt and foreign
+exchange contracts offset by losses on cash and foreign currency receivables and payables.  (See Liquidity and
+Capital Resources – Interest and Foreign Exchange Rates)
+Details of the Company’s net foreign exchange gains (losses) are as follows:
+For the year ended
+December 31,
+(In thousands of United States dollars)
+2003
+2002
+Cash and cash equivalents
+$  (12,412)
+$
+(887)
+U.S. dollar long term debt
+8,735
+-
+Foreign exchange contracts
+7,900
+  (620)
+Foreign currency receivables and payables
+(2,858)
+1,229
+Net foreign exchange (losses) gains
+$      1,365
+$
+(278)
+Interest Income
+For the year ended December 31, 2003 interest income increased 78% to $8.6 million compared to $4.8 million
+for the same period in 2002.  This increase was a result of higher cash reserves and higher yield on short-term
+investment in Canadian dollar denominated securities.  The increase in the Company’s cash reserve was the result of
+proceeds from the convertible senior notes, which added $0.7 million to interest income. Foreign exchange gains,
+due to the strengthening of the Canadian dollar relative to the U.S. dollar, also contributed $0.9 million to this
+increase.  The Company’s treasury policy is focused on minimizing risk of loss of principal.
+Interest Expense
+Interest expense comprised the interest accrued on the 3% convertible senior notes issued on August 15, 2003
+amortization of deferred financing expenses related to the above placement and a notional interest amount
+representing the accretion of the carrying value of the above mentioned notes.  For the year ended December 31,
+2003 interest expense increased to $4.9 million from nil.
+
+10
+Write-down of Investment
+During the fourth quarter of 2003 the Company's investment in Diomed Holding Inc. (“Diomed”), a public
+company, was significantly diluted as a result of an equity financing by the investee, resulting in an other than
+temporary impairment of $0.6 million.
+During the fourth quarter of 2002 due to Kinetek's reduced cash position and exhaustion of various strategic
+alternatives, the Company contracted an impairment assessment of Kinetek by an independent valuation consultant.
+Based on this assessment the Company wrote down its $6.2 million investment in Kinetek shares.
+Income taxes
+The provision for income taxes was $22.7 million for the year ended December 31, 2003, compared to a
+provision of $12.7 million in 2002. The effective tax rate reported in 2003 was 39.6%, compared to 50.6% reported
+in 2002.  Adjusting for the Diomed investment and Kinetek intangible asset write-downs in 2003 and the Kinetek
+investment write-down in 2002, the rates would have been 38.4% in 2003 versus 40.6% in 2002.  This decrease
+resulted primarily from the 2 percentage point decrease in the Canadian statutory tax rate.
+As at December 31, 2003 the Company had $1.4 million of R&D expenditures available as deductions for tax
+purposes that have no expiration date.  As at December 31, 2003, the Company also had net investment tax credits
+of $8.6 million available which will expire at various dates through 2013.  The net future tax benefit of these and
+other temporary differences is estimated to be approximately $11.8 million, and is ultimately subject to final
+determination by taxation authorities.
+As of December 31, 2003 the Company has established a valuation allowance of $1.7 million against the tax
+effect of the write-down of its investments in Kinetek and Diomed. The valuation allowance is reviewed periodically
+and if the “more likely than not” criterion changes for accounting purposes then the valuation allowance will be
+adjusted accordingly. (See Note 19 in “
