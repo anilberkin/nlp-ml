@@ -23,7 +23,7 @@ def convert_folder(pdf_dir: Path, out_dir: Path, clean: bool = True) -> list[Pat
     for pdf in sorted(p for p in pdf_dir.rglob("*") if p.suffix.lower() == ".pdf"):
         try:
             text = pdf_to_text(pdf)
-        except Exception as exc:  # pdfminer raises many different errors on broken files
+        except Exception as exc:  # noqa: BLE001 - pdfminer raises many different errors on broken files
             warnings.warn(f"could not read {pdf.name}: {exc}", UserWarning, stacklevel=2)
             continue
         out = out_dir / pdf.relative_to(pdf_dir).with_suffix(".txt")

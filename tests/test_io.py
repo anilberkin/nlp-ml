@@ -3,6 +3,7 @@ import pytest
 
 from mdanlp.io import load_corpus, load_raw_statements, load_training
 
+
 def test_effect_text_is_filled_down_within_an_effect(mini_xlsx):
     df = load_raw_statements(mini_xlsx)
     assert len(df) == 3

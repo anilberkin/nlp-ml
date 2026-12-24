@@ -6,7 +6,7 @@ import pytest
 pytest.importorskip("transformers")
 pytest.importorskip("bertopic")
 
-from mdanlp.modern import run_bertopic, train_transformer  # noqa: E402
+from mdanlp.modern import run_bertopic, train_transformer
 
 pytestmark = pytest.mark.modern
 

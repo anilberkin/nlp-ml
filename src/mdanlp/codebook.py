@@ -119,7 +119,7 @@ SECTIONS = {
 
 def label_for(code: str, value: int | None) -> str:
     """Readable label for a coded value; flags values that the 2010 codebook does not define."""
-    if value is None or (isinstance(value, float) and value != value) or value is pd.NA:
+    if value is None or pd.isna(value):
         return ""
     return DIMENSIONS[code].labels.get(int(value), NOT_IN_CODEBOOK)
 
