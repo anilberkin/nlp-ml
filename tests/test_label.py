@@ -96,3 +96,35 @@ def test_training_uses_no_deprecated_svm_options(tiny_training):
     with warnings.catch_warnings():
         warnings.simplefilter("error", FutureWarning)
         get_models(["performance"], retrain=True, progress=lambda *_: None)
+
+
+def test_near_duplicate_statements_share_a_group():
+    from mdanlp.label import near_duplicate_groups
+
+    base = "Operating profit increased by 17% to 35.1 million, reflecting improved trading"
+    groups = near_duplicate_groups([base + " in ingredients.", base + " and lower costs.",
+                                    "Sales fell."])
+    assert groups[0] == groups[1] != groups[2]
+
+
+def test_unwritable_cache_still_labels(tiny_training, tmp_path, monkeypatch):
+    blocker = tmp_path / "not-a-folder"
+    blocker.write_text("x")
+    monkeypatch.setenv("MDANLP_CACHE_DIR", str(blocker))
+    said = []
+    out = label_statements([PERF], level="1", progress=said.append)
+    assert out.loc[0, "pred_performance"] != ""
+    assert any("could not save" in str(m) for m in said)
+
+
+def test_cache_key_changes_with_settings(tiny_training, monkeypatch):
+    before = cache_dir()
+    monkeypatch.setitem(label.LABEL_SETTINGS, "performance", {**label.DEFAULT_SETTINGS, "C": 99})
+    assert cache_dir() != before
+
+
+def test_cells_without_words_get_no_label(tiny_training):
+    out = label_statements(["12", "-", pd.NA, PERF], level="1", progress=lambda *_: None)
+    assert list(out["pred_performance"][:3]) == ["", "", ""]
+    assert out["pred_performance_confidence"][:3].isna().all()
+    assert out.loc[3, "pred_performance"] != ""

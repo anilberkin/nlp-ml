@@ -13,10 +13,13 @@ and scikit-learn versions and a hash of the training files, so updates retrain a
 from __future__ import annotations
 
 import hashlib
+import json
 import os
+import tempfile
 from collections import Counter
 from pathlib import Path
 
+import imblearn
 import joblib
 import numpy as np
 import pandas as pd
@@ -38,33 +41,42 @@ TASKS: dict[str, int] = {"performance": 1, "attribution": 2,
                          **{slug: 3 for slug in PAPER_TARGETS.values()}}
 LEVEL_PASS = {"performance": "performance", "attribution": "with_attribution"}
 
+# Bump when build_model or the preprocessing changes, so cached models are retrained.
+MODEL_FORMAT = 1
+
 DEFAULT_SETTINGS = {"C": 1, "kernel": "linear", "max_features": None, "ngram_range": (1, 2)}
-# Chosen by scripts/choose_label_settings.py (5-fold CV on all training statements);
+# Chosen by scripts/choose_label_settings.py (5-fold CV, near-duplicates kept in one fold);
 # see docs/results/label_settings.csv.
 LABEL_SETTINGS: dict[str, dict] = {
-    "performance": {"C": 8, "kernel": "rbf", "max_features": None, "ngram_range": (1, 2)},
-    "attribution": {"C": 8, "kernel": "rbf", "max_features": 5000, "ngram_range": (1, 2)},
-    "effect_nature": {"C": 12, "kernel": "linear", "max_features": None, "ngram_range": (1, 2)},
+    "performance": {"C": 1, "kernel": "rbf", "max_features": None, "ngram_range": (1, 2)},
+    "attribution": {"C": 8, "kernel": "rbf", "max_features": None, "ngram_range": (1, 1)},
+    "effect_nature": {"C": 1, "kernel": "linear", "max_features": None, "ngram_range": (1, 2)},
     "effect_valence": {"C": 8, "kernel": "rbf", "max_features": None, "ngram_range": (1, 2)},
-    "effect_expression": {"C": 8, "kernel": "linear", "max_features": None, "ngram_range": (1, 2)},
+    "effect_expression": {"C": 1, "kernel": "linear", "max_features": None, "ngram_range": (1, 2)},
     "effect_level": {"C": 8, "kernel": "rbf", "max_features": None, "ngram_range": (1, 2)},
     "antecedent_direction": {"C": 1, "kernel": "rbf", "max_features": 1500, "ngram_range": (1, 1)},
-    "antecedent_expression": {"C": 8, "kernel": "rbf", "max_features": 5000, "ngram_range": (1, 2)},
-    "explanation_nature": {"C": 64, "kernel": "rbf", "max_features": 5000, "ngram_range": (1, 2)},
-    "locus_of_causality": {"C": 1, "kernel": "linear", "max_features": 5000, "ngram_range": (1, 2)},
+    "antecedent_expression": {"C": 12, "kernel": "rbf", "max_features": 5000, "ngram_range": (1, 2)},
+    "explanation_nature": {"C": 64, "kernel": "rbf", "max_features": None, "ngram_range": (1, 2)},
+    "locus_of_causality": {"C": 8, "kernel": "rbf", "max_features": None, "ngram_range": (1, 1)},
 }
 EXPECTED_ACCURACY: dict[str, float | None] = {
     "performance": 0.86,
-    "attribution": 0.81,
-    "effect_nature": 0.94,
-    "effect_valence": 0.89,
-    "effect_expression": 0.91,
-    "effect_level": 0.9,
-    "antecedent_direction": 0.92,
-    "antecedent_expression": 0.88,
-    "explanation_nature": 0.78,
+    "attribution": 0.8,
+    "effect_nature": 0.92,
+    "effect_valence": 0.82,
+    "effect_expression": 0.86,
+    "effect_level": 0.83,
+    "antecedent_direction": 0.91,
+    "antecedent_expression": 0.85,
+    "explanation_nature": 0.76,
     "locus_of_causality": 0.86,
 }
+
+
+def near_duplicate_groups(texts, prefix: int = 60) -> list[str]:
+    """Group statements that start with the same words (the same effect sentence with a
+    different cause), so cross-validation keeps them on one side of a fold."""
+    return [" ".join(str(t).lower().split())[:prefix] for t in texts]
 
 
 def _silent(*_args) -> None:
@@ -80,6 +92,8 @@ def cache_dir() -> Path:
         path = root / name
         if path.exists():
             digest.update(path.read_bytes())
+    digest.update(json.dumps(LABEL_SETTINGS, sort_keys=True, default=str).encode())
+    digest.update(f"{MODEL_FORMAT}-{imblearn.__version__}-{np.__version__}".encode())
     return base / f"{__version__}-sklearn{sklearn.__version__}-{digest.hexdigest()[:12]}"
 
 
@@ -152,9 +166,26 @@ def get_models(tasks: list[str], retrain: bool = False, progress=print) -> dict[
         progress(f"training the {task} classifier (first use only)...")
         texts, labels = training_data(task)
         models[task] = _fit(texts, labels, LABEL_SETTINGS[task])
-        folder.mkdir(parents=True, exist_ok=True)
-        joblib.dump(models[task], path)
+        try:
+            _save(models[task], path)
+        except OSError as exc:
+            progress(f"could not save the {task} classifier to {folder} ({exc.strerror or exc});"
+                     " it will be retrained next time. Set MDANLP_CACHE_DIR to a writable"
+                     " folder to keep it.")
     return models
+
+
+def _save(model, path: Path) -> None:
+    """Write via a temporary file, so a run that reads the cache never sees half a model."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=path.parent, suffix=".tmp")
+    os.close(fd)
+    try:
+        joblib.dump(model, tmp)
+        os.replace(tmp, path)
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
 
 
 def train_custom(texts, labels) -> Pipeline:
@@ -164,7 +195,9 @@ def train_custom(texts, labels) -> Pipeline:
 
 
 def _blank(text) -> bool:
-    return text is None or (isinstance(text, float) and np.isnan(text)) or not str(text).strip()
+    if text is None or (not isinstance(text, str) and pd.isna(text)):
+        return True
+    return not str(text).strip()
 
 
 def predict(model: Pipeline, texts) -> pd.DataFrame:
@@ -172,8 +205,12 @@ def predict(model: Pipeline, texts) -> pd.DataFrame:
     texts = list(texts)
     out = pd.DataFrame({"label": [""] * len(texts), "confidence": [np.nan] * len(texts)})
     idx = [i for i, t in enumerate(texts) if not _blank(t)]
+    docs = paper_tokenize_many([str(texts[i]) for i in idx]) if idx else []
+    # Cells with no words left after cleaning (numbers, "-", "n/a") are not statements.
+    keep = [(i, d) for i, d in zip(idx, docs) if d.strip()]
+    idx, docs = [i for i, _ in keep], [d for _, d in keep]
     if idx:
-        proba = model.predict_proba(paper_tokenize_many([str(texts[i]) for i in idx]))
+        proba = model.predict_proba(docs)
         best = proba.argmax(axis=1)
         out.loc[idx, "label"] = model.classes_[best]
         out.loc[idx, "confidence"] = proba.max(axis=1).round(3)
