@@ -146,8 +146,20 @@ def run_task(texts: list[str], labels: list[str], models: list[str] | None = Non
     return TaskResult(pd.DataFrame(rows), reports, confusion)
 
 
-def _paper_tasks(levels, settings, training_root):
-    """Yield (level, task label, target, setting, texts, labels) as in the paper's Tables 5-6."""
+@dataclass
+class ClassificationTask:
+    level: int | None
+    task: str
+    target: str
+    setting: str
+    texts: list[str]
+    labels: list[str]
+
+
+def paper_tasks(levels=(1, 2, 3), settings=("intra", "inter"), targets: list[str] | None = None,
+                training_root: Path = TRAINING_DIR):
+    """The paper's classification tasks (Tables 5-6), optionally limited to some level-3 targets
+    (slugs such as ``"locus_of_causality"``)."""
     from mdanlp.preprocess import setting_from_sentences
 
     for level in levels:
@@ -157,13 +169,43 @@ def _paper_tasks(levels, settings, training_root):
             target = "performance" if level == 1 else "attribution"
             for setting in settings:
                 part = df[df["setting"] == setting]
-                yield level, f"Level {level}", target, setting, part["text"], part["label"]
+                yield ClassificationTask(level, f"Level {level}", target, setting,
+                                         part["text"].tolist(), part["label"].tolist())
         elif level == 3:
             for task, slug in PAPER_TARGETS.items():
+                if targets and slug not in targets:
+                    continue
                 for setting in settings:
                     part = load_training(3, slug, setting, root=training_root)
                     labels = part["label"].replace(PAPER_MERGES.get(slug, {}))
-                    yield level, task, slug, setting, part["text"], labels
+                    yield ClassificationTask(level, task, slug, setting, part["text"].tolist(),
+                                             labels.tolist())
+
+
+def write_outputs(out_dir: Path, task: ClassificationTask, res: TaskResult) -> pd.DataFrame:
+    """Write one task's confusion matrices and reports; return its rows for results.csv."""
+    out_dir = Path(out_dir)
+    (out_dir / "confusion").mkdir(parents=True, exist_ok=True)
+    (out_dir / "reports").mkdir(parents=True, exist_ok=True)
+    stem = "_".join(x for x in [task.task.replace(" ", ""), task.target, task.setting] if x)
+    for model in res.results["model"]:
+        res.confusion[model].to_csv(out_dir / "confusion" / f"{stem}_{model}.csv")
+        (out_dir / "reports" / f"{stem}_{model}.txt").write_text(res.reports[model],
+                                                                 encoding="utf-8")
+    return res.results.assign(level=task.level, task=task.task, target=task.target,
+                              setting=task.setting, n=len(task.labels))
+
+
+def finish_outputs(frames: list[pd.DataFrame], out_dir: Path) -> pd.DataFrame:
+    """Combine task rows into results.csv and results_table.md."""
+    if not frames:
+        raise ValueError("no task had at least two classes; nothing to report")
+    results = pd.concat(frames, ignore_index=True)
+    first = ["level", "task", "target", "setting", "n", "model"]
+    results = results[first + [c for c in results.columns if c not in first]]
+    results.to_csv(Path(out_dir) / "results.csv", index=False)
+    _write_table(results, Path(out_dir) / "results_table.md")
+    return results
 
 
 def _write_table(results: pd.DataFrame, path: Path) -> None:
@@ -182,31 +224,18 @@ def _write_table(results: pd.DataFrame, path: Path) -> None:
 
 def run_paper(levels=(1, 2, 3), settings=("intra", "inter"), out_dir: Path = Path("outputs/paper"),
               models: list[str] | None = None, quick: bool = False,
-              training_root: Path = TRAINING_DIR, n_jobs: int = -1,
-              preprocess: bool = True) -> pd.DataFrame:
+              training_root: Path = TRAINING_DIR, n_jobs: int = -1, preprocess: bool = True,
+              targets: list[str] | None = None) -> pd.DataFrame:
     """Run the paper's three-level analysis and write results, reports and confusion matrices."""
     out_dir = Path(out_dir)
-    (out_dir / "confusion").mkdir(parents=True, exist_ok=True)
-    (out_dir / "reports").mkdir(parents=True, exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
     frames = []
-    for level, task, target, setting, texts, labels in _paper_tasks(levels, settings,
-                                                                    training_root):
-        if labels.nunique() < 2:
-            print(f"skip {task} {setting}: fewer than two classes")
+    for task in paper_tasks(levels, settings, targets, training_root):
+        if len(set(task.labels)) < 2:
+            print(f"skip {task.task} {task.setting}: fewer than two classes")
             continue
-        print(f"{task} ({target}, {setting}, n={len(labels)})", flush=True)
-        res = run_task(list(texts), list(labels), models=models, preprocess=preprocess,
+        print(f"{task.task} ({task.target}, {task.setting}, n={len(task.labels)})", flush=True)
+        res = run_task(task.texts, task.labels, models=models, preprocess=preprocess,
                        quick=quick, n_jobs=n_jobs, cv=3 if quick else 10)
-        stem = f"{task.replace(' ', '')}_{target}_{setting}"
-        for model in res.results["model"]:
-            res.confusion[model].to_csv(out_dir / "confusion" / f"{stem}_{model}.csv")
-            (out_dir / "reports" / f"{stem}_{model}.txt").write_text(res.reports[model],
-                                                                     encoding="utf-8")
-        frames.append(res.results.assign(level=level, task=task, target=target,
-                                         setting=setting, n=len(labels)))
-    results = pd.concat(frames, ignore_index=True)
-    first = ["level", "task", "target", "setting", "n", "model"]
-    results = results[first + [c for c in results.columns if c not in first]]
-    results.to_csv(out_dir / "results.csv", index=False)
-    _write_table(results, out_dir / "results_table.md")
-    return results
+        frames.append(write_outputs(out_dir, task, res))
+    return finish_outputs(frames, out_dir)
