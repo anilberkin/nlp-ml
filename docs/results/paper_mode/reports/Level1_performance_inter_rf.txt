@@ -1,0 +1,8 @@
+                 precision    recall  f1-score   support
+
+non_performance       0.79      0.89      0.84        38
+    performance       0.87      0.74      0.80        35
+
+       accuracy                           0.82        73
+      macro avg       0.83      0.82      0.82        73
+   weighted avg       0.83      0.82      0.82        73

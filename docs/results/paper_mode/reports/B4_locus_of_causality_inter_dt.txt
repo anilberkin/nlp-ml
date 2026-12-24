@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+    external       0.63      0.38      0.48        63
+    internal       0.86      0.94      0.90       251
+
+    accuracy                           0.83       314
+   macro avg       0.75      0.66      0.69       314
+weighted avg       0.81      0.83      0.81       314

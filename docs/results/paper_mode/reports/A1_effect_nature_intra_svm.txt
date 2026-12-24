@@ -1,0 +1,9 @@
+                        precision    recall  f1-score   support
+
+              expenses       0.92      0.78      0.84        85
+income_earnings_profit       0.90      0.93      0.91       171
+               revenue       0.89      0.94      0.91       129
+
+              accuracy                           0.90       385
+             macro avg       0.90      0.88      0.89       385
+          weighted avg       0.90      0.90      0.90       385
