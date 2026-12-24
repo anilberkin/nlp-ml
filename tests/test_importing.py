@@ -105,3 +105,8 @@ def test_read_text_falls_back_to_cp1252(tmp_path):
     p = tmp_path / "x.txt"
     p.write_bytes("Profit \xa310m".encode("cp1252"))
     assert "£" in read_text(p)
+
+
+def test_nested_company_folder_name_is_kept_in_the_file_name():
+    assert normalize_mda_path("UK Annual Reports/UK-Biotech/Protherics/financial_review.txt") == (
+        "uk", "biotech", "Protherics_financial_review")

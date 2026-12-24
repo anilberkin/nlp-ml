@@ -49,6 +49,8 @@ def normalize_mda_path(rel: str) -> tuple[str, str, str]:
     industry_dir = re.sub(r"^(uk|us)-", "", parts[1].strip().casefold())
     industry = _INDUSTRY_DIRS[industry_dir]
     company = PurePosixPath(parts[-1]).stem
+    if len(parts) > 3 and not company.casefold().startswith(parts[2].casefold()):
+        company = f"{parts[2]}_{company}"  # keep the company folder name of nested files
     return country, industry, company
 
 
