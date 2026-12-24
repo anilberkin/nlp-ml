@@ -302,9 +302,11 @@ def _blank(text) -> bool:
 
 
 def predict(model: Pipeline, texts) -> pd.DataFrame:
-    """Label and confidence (probability of that label) per text; blank texts stay empty."""
+    """Label, confidence (probability of that label) and the probability of every class
+    (``{class: p}``, in plain wording) per text; blank texts stay empty."""
     texts = list(texts)
-    out = pd.DataFrame({"label": [""] * len(texts), "confidence": [np.nan] * len(texts)})
+    out = pd.DataFrame({"label": [""] * len(texts), "confidence": [np.nan] * len(texts),
+                        "probabilities": [{} for _ in texts]})
     idx = [i for i, t in enumerate(texts) if not _blank(t)]
     docs = paper_tokenize_many([str(texts[i]) for i in idx]) if idx else []
     # Cells with no words left after cleaning (numbers, "-", "n/a") are not statements.
@@ -315,6 +317,9 @@ def predict(model: Pipeline, texts) -> pd.DataFrame:
         best = proba.argmax(axis=1)
         out.loc[idx, "label"] = model.classes_[best]
         out.loc[idx, "confidence"] = proba.max(axis=1).round(3)
+        for i, p in zip(idx, proba):
+            out.at[i, "probabilities"] = {readable(c): round(float(v), 3)
+                                          for c, v in zip(model.classes_, p)}
     return out
 
 
@@ -327,13 +332,15 @@ def tasks_for(level: str = "all", targets: list[str] | None = None) -> list[str]
 
 
 def label_statements(texts, level: str = "all", targets: list[str] | None = None,
-                     retrain: bool = False, progress=print) -> pd.DataFrame:
+                     retrain: bool = False, progress=print,
+                     probabilities: bool = False) -> pd.DataFrame:
     """Predict the paper's codes for statements.
 
     ``level="all"`` runs the paper's chain: Level 2 only for statements Level 1 calls
     performance, Level 3 only for those Level 2 calls attributional. Columns:
     ``predicted_<task>`` (plain wording) and ``confidence_<task>`` (0-1); statements a level
-    skips stay empty.
+    skips stay empty. ``probabilities=True`` adds ``probabilities_<task>``: the probability
+    of every class, ``{class: p}`` (empty for skipped statements).
     """
     texts = list(texts)
     tasks = tasks_for(level, targets)
@@ -345,6 +352,8 @@ def label_statements(texts, level: str = "all", targets: list[str] | None = None
         res = predict(models[task], current)
         columns[f"predicted_{task}"] = [readable(v) for v in res["label"]]
         columns[f"confidence_{task}"] = res["confidence"].tolist()
+        if probabilities:
+            columns[f"probabilities_{task}"] = res["probabilities"].tolist()
         if level == "all" and task in LEVEL_PASS:
             active = active & (res["label"] == LEVEL_PASS[task])
     return pd.DataFrame(columns)
@@ -354,8 +363,13 @@ def statement_table(row: pd.Series) -> pd.DataFrame:
     """One statement's predictions as a readable table: one row per question asked.
 
     ``row`` is a row of :func:`label_statements`' output. Levels the paper's chain did not
-    reach (e.g. Level 2 for a non-performance statement) are shown as ``"not asked"``.
+    reach (e.g. Level 2 for a non-performance statement) are shown as ``"not asked"``. With
+    ``probabilities=True`` output, a ``Probabilities`` column holds ``{class: p}`` per row.
     """
+    columns = ["Code", "Question", "Answer", "Confidence", "Expected accuracy"]
+    with_probs = any(k.startswith("probabilities_") for k in row.index)
+    if with_probs:
+        columns.append("Probabilities")
     rows = []
     for task in TASKS:
         if f"predicted_{task}" not in row.index:
@@ -363,9 +377,12 @@ def statement_table(row: pd.Series) -> pd.DataFrame:
         code, question = TASK_DESCRIPTIONS[task].split(": ", 1)
         answer = row[f"predicted_{task}"]
         asked = not _blank(answer)
-        rows.append({"Code": code, "Question": question[:1].upper() + question[1:],
-                     "Answer": answer if asked else "not asked",
-                     "Confidence": row.get(f"confidence_{task}") if asked else np.nan,
-                     "Expected accuracy": EXPECTED_ACCURACY.get(task)})
-    return pd.DataFrame(rows, columns=["Code", "Question", "Answer", "Confidence",
-                                       "Expected accuracy"])
+        entry = {"Code": code, "Question": question[:1].upper() + question[1:],
+                 "Answer": answer if asked else "not asked",
+                 "Confidence": row.get(f"confidence_{task}") if asked else np.nan,
+                 "Expected accuracy": EXPECTED_ACCURACY.get(task)}
+        if with_probs:
+            probs = row.get(f"probabilities_{task}")
+            entry["Probabilities"] = dict(probs) if asked and isinstance(probs, dict) else {}
+        rows.append(entry)
+    return pd.DataFrame(rows, columns=columns)
