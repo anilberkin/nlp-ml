@@ -19,11 +19,6 @@ def test_missing_user_data_is_a_one_line_error(capsys, tmp_path):
     assert "not found" in err and "Traceback" not in err
 
 
-def test_missing_corpus_folder_is_a_one_line_error(capsys, tmp_path):
-    assert main(["topics", "--corpus", str(tmp_path / "nope")]) == 2
-    assert "not found" in capsys.readouterr().err
-
-
 def test_modern_method_without_extra_explains_install(capsys, monkeypatch, tmp_path):
     monkeypatch.setitem(sys.modules, "transformers", None)
     assert main(["classify", "--models", "transformer", "--out", str(tmp_path)]) == 2
@@ -107,7 +102,6 @@ def _tiny_training(tmp_path):
     (["classify", "--models", "nb,transformer"], "on its own"),
     (["classify", "--level", "3", "--target", "locus"], "unknown target 'locus'"),
     (["classify", "--level", "1", "--target", "locus_of_causality"], "--target only applies"),
-    (["topics", "--k-grid", "2,x"], "--k-grid"),
 ])
 def test_mistyped_arguments_are_one_line_errors(capsys, monkeypatch, tmp_path, argv, needle):
     monkeypatch.setenv("MDANLP_TRAINING_DIR", str(_tiny_training(tmp_path)))
@@ -118,23 +112,7 @@ def test_mistyped_arguments_are_one_line_errors(capsys, monkeypatch, tmp_path, a
         assert needle in capsys.readouterr().err
 
 
-def test_topics_on_a_tiny_corpus_runs(tmp_path):
-    corpus = tmp_path / "c"
-    corpus.mkdir()
-    (corpus / "one.txt").write_text("Sales grew in our retail stores.", encoding="utf-8")
-    assert main(["topics", "--corpus", str(corpus), "--k-grid", "2,3",
-                 "--out", str(tmp_path / "o")]) == 0
-
-
-def test_topics_on_empty_documents_is_a_one_line_error(capsys, tmp_path):
-    corpus = tmp_path / "c"
-    corpus.mkdir()
-    (corpus / "empty.txt").write_text("", encoding="utf-8")
-    _one_line_error(capsys, ["topics", "--corpus", str(corpus), "--out", str(tmp_path / "o")],
-                    "no usable words")
-
-
-@pytest.mark.parametrize("argv", [["classify"], ["topics"], ["build-data"]])
+@pytest.mark.parametrize("argv", [["classify"], ["build-data"]])
 def test_missing_bundled_data_explains_how_to_get_it(capsys, monkeypatch, tmp_path, argv):
     monkeypatch.setenv("MDANLP_DATA_DIR", str(tmp_path / "no-data"))
     monkeypatch.delenv("MDANLP_TRAINING_DIR", raising=False)

@@ -1,9 +1,7 @@
 """Optional modern methods (``pip install "mdanlp[modern]"``).
 
-* ``train_transformer`` fine-tunes a pretrained transformer on the same 85/15 split as paper
-  mode, so its accuracy and F1 sit next to the paper's classifiers.
-* ``run_bertopic`` is an embedding-based alternative to LDA, reported with the same C_v
-  coherence measure.
+``train_transformer`` fine-tunes a pretrained transformer on the same 85/15 split as paper
+mode, so its accuracy and F1 sit next to the paper's classifiers.
 """
 
 from __future__ import annotations
@@ -88,50 +86,3 @@ def train_transformer(texts: list[str], labels: list[str], model_name: str = DEF
     return TaskResult(pd.DataFrame([row]),
                       {"transformer": classification_report(y_test, pred, zero_division=0)},
                       {"transformer": conf})
-
-
-def run_bertopic(corpus: pd.DataFrame, out_dir: Path,
-                 embedding_model: str = DEFAULT_EMBEDDINGS) -> dict[str, Path]:
-    """BERTopic on ``corpus`` (doc_id, country, industry, company, text)."""
-    from bertopic import BERTopic
-    from hdbscan import HDBSCAN
-    from sklearn.feature_extraction.text import CountVectorizer
-    from umap import UMAP
-
-    from mdanlp.topics import _coherence, tokenize_for_topics
-
-    out_dir = Path(out_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    docs = [clean_text(t) for t in corpus["text"]]
-    n = len(docs)
-    topic_model = BERTopic(
-        embedding_model=embedding_model,
-        umap_model=UMAP(n_neighbors=min(15, n - 1), n_components=5, min_dist=0.0,
-                        metric="cosine", random_state=42),
-        hdbscan_model=HDBSCAN(min_cluster_size=max(2, min(10, n // 10)), prediction_data=True),
-        vectorizer_model=CountVectorizer(stop_words="english"),  # applied per topic
-    )
-    topics, _ = topic_model.fit_transform(docs)
-
-    info = topic_model.get_topic_info()
-    words = {t: [w for w, _ in topic_model.get_topic(t)] for t in info["Topic"] if t != -1}
-    paths = {"top_words": out_dir / "top_words.csv", "doc_topics": out_dir / "doc_topics.csv",
-             "coherence": out_dir / "coherence.csv", "html": out_dir / "topics.html"}
-    pd.DataFrame({"topic_id": list(words), "top_words": [" ".join(w) for w in words.values()],
-                  "n_docs": [int(info.set_index("Topic").loc[t, "Count"]) for t in words]}).to_csv(
-        paths["top_words"], index=False)
-    corpus[["doc_id", "country", "industry", "company"]].assign(topic=topics).to_csv(
-        paths["doc_topics"], index=False)
-
-    tokens = [tokenize_for_topics(d) for d in docs]
-    stemmed = [[w for w in tokenize_for_topics(" ".join(ws))][:10] for ws in words.values()]
-    stemmed = [t for t in stemmed if t]
-    umass, cv = _coherence(stemmed, tokens) if stemmed else (float("nan"), float("nan"))
-    pd.DataFrame([{"method": "bertopic", "n_topics": len(words), "coherence_umass": umass,
-                   "coherence_cv": cv}]).to_csv(paths["coherence"], index=False)
-    try:
-        topic_model.visualize_barchart(top_n_topics=min(12, max(1, len(words)))).write_html(
-            str(paths["html"]))
-    except Exception:  # noqa: BLE001 - plotting can fail for degenerate fits; keep the tables
-        paths["html"].write_text("<p>No topics to plot.</p>", encoding="utf-8")
-    return paths

@@ -6,4 +6,5 @@ These notebooks are the original exploratory code from the project. They are kep
 |---|---|---|
 | `ML_Comparison.ipynb` (the paper links to `ML_Comparison.ipynb` in the repo root; that file is now a revised, runnable version) | classifier comparison for the three levels | `mdanlp.classify`, `mdanlp classify` |
 | `Pdf to Text Converter.ipynb`, `pdf_to_text.py` | batch PDF → text with pdfminer | `mdanlp.pdf`, `mdanlp pdf2text` |
-| `Topic Modelling.ipynb` (from the former `TopicModeling` repository) | exploratory LDA on the MD&A corpus (not published) | `mdanlp.topics`, `mdanlp topics` |
+
+Topic modeling of the MD&A texts (exploratory, not part of the paper) lives in its own repository: https://github.com/anilberkin/TopicModeling

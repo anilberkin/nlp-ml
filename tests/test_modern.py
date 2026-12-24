@@ -1,12 +1,10 @@
 import random
 
-import pandas as pd
 import pytest
 
 pytest.importorskip("transformers")
-pytest.importorskip("bertopic")
 
-from mdanlp.modern import run_bertopic, train_transformer
+from mdanlp.modern import train_transformer
 
 pytestmark = pytest.mark.modern
 
@@ -22,17 +20,3 @@ def test_train_transformer_returns_paper_style_result(tmp_path):
     assert list(res.results["model"]) == ["transformer"]
     assert 0 <= res.results["accuracy"].iloc[0] <= 1
     assert res.confusion["transformer"].shape == (2, 2)
-
-
-def test_run_bertopic_writes_outputs(tmp_path):
-    rng = random.Random(0)
-    themes = ["sales revenue customers stores retail growth demand prices",
-              "clinical trial patients drug approval research therapy molecule"]
-    docs = [" ".join(rng.choices(themes[i % 2].split(), k=30)) for i in range(30)]
-    corpus = pd.DataFrame({"doc_id": [f"d{i}" for i in range(30)], "country": "uk",
-                           "industry": "x", "company": [f"c{i}" for i in range(30)],
-                           "text": docs})
-    paths = run_bertopic(corpus, tmp_path)
-    for name in ["top_words.csv", "doc_topics.csv", "coherence.csv", "topics.html"]:
-        assert (tmp_path / name).exists(), name
-    assert set(paths) >= {"top_words", "doc_topics", "coherence"}
