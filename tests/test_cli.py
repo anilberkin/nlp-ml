@@ -143,7 +143,7 @@ def test_label_csv_writes_new_file_and_keeps_user_columns(tiny_training, tmp_pat
     assert src.read_bytes() == before
     res = pd.read_csv(out)
     assert list(res["performance"]) == ["mine", "mine"]
-    assert "pred_performance" in res.columns and "pred_performance_confidence" in res.columns
+    assert "predicted_performance" in res.columns and "confidence_performance" in res.columns
 
 
 def test_label_xlsx_roundtrip(tiny_training, tmp_path):
@@ -152,7 +152,7 @@ def test_label_xlsx_roundtrip(tiny_training, tmp_path):
     out = tmp_path / "o" / "mine_labelled.xlsx"
     assert main(["label", "--data", str(src), "--out", str(out)]) == 0
     res = pd.read_excel(out)
-    assert len(res) == 3 and "pred_locus_of_causality" in res.columns
+    assert len(res) == 3 and "predicted_locus_of_causality" in res.columns
 
 
 @pytest.mark.parametrize("extra", [[], ["--data", "x.csv", "--text", "Sales rose."]])
@@ -181,7 +181,7 @@ def test_label_with_own_training_data(tiny_training, tmp_path):
     out = tmp_path / "out.csv"
     assert main(["label", "--data", str(src), "--train-data", str(train), "--label-col", "code",
                  "--out", str(out)]) == 0
-    assert list(pd.read_csv(out)["pred_code"]) == ["a", "b"]
+    assert list(pd.read_csv(out)["predicted_code"]) == ["a", "b"]
 
 
 def test_label_excel_keeps_numbers_and_dates(tiny_training, tmp_path):
@@ -208,7 +208,7 @@ def test_label_semicolon_csv_is_read(tiny_training, tmp_path):
     src.write_text(f"id;text\n1;{PERF}\n2;headquarters located office\n", encoding="utf-8")
     out = tmp_path / "out.csv"
     assert main(["label", "--data", str(src), "--level", "1", "--out", str(out)]) == 0
-    assert "pred_performance" in out.read_text(encoding="utf-8-sig").splitlines()[0]
+    assert "predicted_performance" in out.read_text(encoding="utf-8-sig").splitlines()[0]
 
 
 def test_label_broken_csv_is_one_line_error(capsys, tiny_training, tmp_path):
@@ -236,3 +236,16 @@ def test_label_old_xls_is_one_line_error(capsys, tiny_training, tmp_path):
     src = tmp_path / "old.xls"
     src.write_bytes(b"\xd0\xcf\x11\xe0 not really an xls")
     _one_line_error(capsys, ["label", "--data", str(src)], ".xlsx")
+
+
+def test_label_excel_output_explains_its_columns(tiny_training, tmp_path):
+    import openpyxl
+
+    src = tmp_path / "mine.xlsx"
+    pd.DataFrame({"text": [PERF]}).to_excel(src, index=False)
+    out = tmp_path / "out.xlsx"
+    assert main(["label", "--data", str(src), "--level", "1", "--out", str(out)]) == 0
+    wb = openpyxl.load_workbook(out)
+    assert wb.sheetnames[0] != "About these columns" and "About these columns" in wb.sheetnames
+    about = pd.read_excel(out, sheet_name="About these columns")
+    assert "predicted_performance" in set(about["column"])

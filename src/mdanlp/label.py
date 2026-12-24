@@ -41,6 +41,29 @@ TASKS: dict[str, int] = {"performance": 1, "attribution": 2,
                          **{slug: 3 for slug in PAPER_TARGETS.values()}}
 LEVEL_PASS = {"performance": "performance", "attribution": "with_attribution"}
 
+# Output wording, as in the Codebook sheet of the public dataset.
+READABLE = {
+    "performance": "Performance", "non_performance": "Non-performance",
+    "with_attribution": "With attribution", "without_attribution": "Without attribution",
+    "income_earnings_profit": "Income/earnings/profit", "negative_or_unchanged":
+    "Negative or unchanged", "company_as_a_whole": "Company as a whole",
+    "accounting_technical": "Accounting/technical",
+}
+
+# What each output column means (shown on the "About these columns" sheet).
+TASK_DESCRIPTIONS = {
+    "performance": "Level 1: is this a statement about the company's performance?",
+    "attribution": "Level 2: does the performance statement give a cause (attribution)?",
+    "effect_nature": "A1: what performance is explained (revenue, expenses, income)?",
+    "effect_valence": "A2: is the performance positive, or negative/unchanged?",
+    "effect_expression": "A3: is the performance stated in numbers (quantitative) or words?",
+    "effect_level": "A4: is it about a segment or the company as a whole?",
+    "antecedent_direction": "B1: does the cause push in the same direction as the effect?",
+    "antecedent_expression": "B2: is the cause stated in numbers (quantitative) or words?",
+    "explanation_nature": "B3: is the cause a real-world cause or an accounting/technical one?",
+    "locus_of_causality": "B4: is the cause inside the company (internal) or outside (external)?",
+}
+
 # Bump when build_model or the preprocessing changes, so cached models are retrained.
 MODEL_FORMAT = 1
 
@@ -77,6 +100,13 @@ def near_duplicate_groups(texts, prefix: int = 60) -> list[str]:
     """Group statements that start with the same words (the same effect sentence with a
     different cause), so cross-validation keeps them on one side of a fold."""
     return [" ".join(str(t).lower().split())[:prefix] for t in texts]
+
+
+def readable(value: str) -> str:
+    """Plain wording for a predicted class, e.g. ``non_performance`` -> ``Non-performance``."""
+    if not value:
+        return value
+    return READABLE.get(value, value.replace("_", " ").capitalize())
 
 
 def _silent(*_args) -> None:
@@ -230,8 +260,9 @@ def label_statements(texts, level: str = "all", targets: list[str] | None = None
     """Predict the paper's codes for statements.
 
     ``level="all"`` runs the paper's chain: Level 2 only for statements Level 1 calls
-    performance, Level 3 only for those Level 2 calls attributional. Columns: ``pred_<task>``
-    and ``pred_<task>_confidence``; statements a level skips stay empty.
+    performance, Level 3 only for those Level 2 calls attributional. Columns:
+    ``predicted_<task>`` (plain wording) and ``confidence_<task>`` (0-1); statements a level
+    skips stay empty.
     """
     texts = list(texts)
     tasks = tasks_for(level, targets)
@@ -241,8 +272,8 @@ def label_statements(texts, level: str = "all", targets: list[str] | None = None
     for task in tasks:
         current = [t if ok else None for t, ok in zip(texts, active)]
         res = predict(models[task], current)
-        columns[f"pred_{task}"] = res["label"].tolist()
-        columns[f"pred_{task}_confidence"] = res["confidence"].tolist()
+        columns[f"predicted_{task}"] = [readable(v) for v in res["label"]]
+        columns[f"confidence_{task}"] = res["confidence"].tolist()
         if level == "all" and task in LEVEL_PASS:
             active = active & (res["label"] == LEVEL_PASS[task])
     return pd.DataFrame(columns)

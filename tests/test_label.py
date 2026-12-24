@@ -15,37 +15,37 @@ def test_tasks_cover_three_levels():
 
 def test_level1_alone_gives_label_and_confidence(tiny_training):
     out = label_statements([PERF], level="1", progress=lambda *_: None)
-    assert list(out.columns) == ["pred_performance", "pred_performance_confidence"]
-    assert out.loc[0, "pred_performance"] in {"performance", "non_performance"}
-    assert 0 <= out.loc[0, "pred_performance_confidence"] <= 1
+    assert list(out.columns) == ["predicted_performance", "confidence_performance"]
+    assert out.loc[0, "predicted_performance"] in {"Performance", "Non-performance"}
+    assert 0 <= out.loc[0, "confidence_performance"] <= 1
 
 
 def test_chain_skips_rows_that_fail_a_level(tiny_training):
     out = label_statements([PERF + " because demand", NONPERF], progress=lambda *_: None)
-    assert out.loc[1, "pred_performance"] == "non_performance"
-    later = [c for c in out.columns if c.startswith("pred_") and not c.endswith("confidence")
-             and c != "pred_performance"]
+    assert out.loc[1, "predicted_performance"] == "Non-performance"
+    later = [c for c in out.columns if c.startswith("predicted_")
+             and c != "predicted_performance"]
     assert all(out.loc[1, c] == "" for c in later)
 
 
 def test_chain_with_no_performance_rows_keeps_empty_columns(tiny_training):
     out = label_statements([NONPERF, NONPERF + " 3"], progress=lambda *_: None)
     assert len(out.columns) == 20
-    assert (out.drop(columns=["pred_performance", "pred_performance_confidence"])
-            .filter(regex="confidence$").isna().all().all())
+    assert (out.drop(columns=["predicted_performance", "confidence_performance"])
+            .filter(regex="^confidence_").isna().all().all())
 
 
 def test_label_statements_blank_rows_get_empty_predictions(tiny_training):
     out = label_statements(["", None, float("nan"), PERF], level="1", progress=lambda *_: None)
-    assert list(out["pred_performance"][:3]) == ["", "", ""]
-    assert out["pred_performance_confidence"][:3].isna().all()
-    assert out.loc[3, "pred_performance"] != ""
+    assert list(out["predicted_performance"][:3]) == ["", "", ""]
+    assert out["confidence_performance"][:3].isna().all()
+    assert out.loc[3, "predicted_performance"] != ""
 
 
 def test_valence_is_merged(tiny_training):
     texts = pd.read_csv(tiny_training / "training_level3_characteristics.csv")["text"].tolist()
     out = label_statements(texts, level="3", targets=["effect_valence"], progress=lambda *_: None)
-    assert set(out["pred_effect_valence"]) <= {"positive", "negative_or_unchanged", ""}
+    assert set(out["predicted_effect_valence"]) <= {"Positive", "Negative or unchanged", ""}
 
 
 def test_models_are_cached_and_reused(tiny_training):
@@ -113,7 +113,7 @@ def test_unwritable_cache_still_labels(tiny_training, tmp_path, monkeypatch):
     monkeypatch.setenv("MDANLP_CACHE_DIR", str(blocker))
     said = []
     out = label_statements([PERF], level="1", progress=said.append)
-    assert out.loc[0, "pred_performance"] != ""
+    assert out.loc[0, "predicted_performance"] != ""
     assert any("could not save" in str(m) for m in said)
 
 
@@ -125,6 +125,15 @@ def test_cache_key_changes_with_settings(tiny_training, monkeypatch):
 
 def test_cells_without_words_get_no_label(tiny_training):
     out = label_statements(["12", "-", pd.NA, PERF], level="1", progress=lambda *_: None)
-    assert list(out["pred_performance"][:3]) == ["", "", ""]
-    assert out["pred_performance_confidence"][:3].isna().all()
-    assert out.loc[3, "pred_performance"] != ""
+    assert list(out["predicted_performance"][:3]) == ["", "", ""]
+    assert out["confidence_performance"][:3].isna().all()
+    assert out.loc[3, "predicted_performance"] != ""
+
+
+def test_readable_values_use_codebook_wording():
+    from mdanlp.label import readable
+
+    assert readable("income_earnings_profit") == "Income/earnings/profit"
+    assert readable("non_performance") == "Non-performance"
+    assert readable("accounting_technical") == "Accounting/technical"
+    assert readable("something_new") == "Something new"
