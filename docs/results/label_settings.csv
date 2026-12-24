@@ -1,0 +1,11 @@
+task,n,cv_accuracy,C,kernel,max_features,ngram_range
+performance,1261,0.8612,8,rbf,,"(1, 2)"
+attribution,1204,0.8073,8,rbf,5000,"(1, 2)"
+effect_nature,4652,0.9422,12,linear,,"(1, 2)"
+effect_valence,4663,0.8947,8,rbf,,"(1, 2)"
+effect_expression,4601,0.9081,8,linear,,"(1, 2)"
+effect_level,4653,0.9035,8,rbf,,"(1, 2)"
+antecedent_direction,4647,0.9152,1,rbf,1500,"(1, 1)"
+antecedent_expression,4234,0.8795,8,rbf,5000,"(1, 2)"
+explanation_nature,4550,0.7774,64,rbf,5000,"(1, 2)"
+locus_of_causality,4655,0.8647,1,linear,5000,"(1, 2)"

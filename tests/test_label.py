@@ -81,3 +81,18 @@ def test_predict_on_custom_model():
     out = label.predict(model, ["sales revenue grew", ""])
     assert list(out.columns) == ["label", "confidence"]
     assert out.loc[1, "label"] == ""
+
+
+def test_settings_are_frozen_for_every_task():
+    for task in TASKS:
+        assert set(label.LABEL_SETTINGS[task]) == {"C", "kernel", "max_features", "ngram_range"}
+        acc = label.EXPECTED_ACCURACY[task]
+        assert isinstance(acc, float) and 0.5 < acc <= 1.0, task
+
+
+def test_training_uses_no_deprecated_svm_options(tiny_training):
+    import warnings
+
+    with warnings.catch_warnings():
+        warnings.simplefilter("error", FutureWarning)
+        get_models(["performance"], retrain=True, progress=lambda *_: None)
