@@ -58,7 +58,7 @@ For people who use Python (3.10 or newer):
 ```bash
 git clone https://github.com/anilberkin/nlp-ml.git
 cd nlp-ml
-pip install -e .
+pip install -e . -r src/mdanlp/pretrained/requirements.txt
 python -m spacy download en_core_web_sm
 
 mdanlp label --text "Revenue increased by 12% thanks to strong demand in Asia."   # one statement
@@ -72,6 +72,10 @@ You get your file back with a `predicted_...` and a `confidence_...` column for 
 3. **Level 3**: if so, eight characteristics of the effect and its cause, such as *internal or external cause*.
 
 The classifiers come ready-trained, so labelling takes seconds. More options, such as one level only or training on your own coding scheme, are in [`docs/USAGE.md`](docs/USAGE.md).
+
+### With an AI assistant (Claude Code)
+
+If you use **Claude Code**, Anthropic's AI assistant, you can simply ask in plain English: *"Code the statements in my_statements.xlsx for performance attributions."* A skill in this repository ([`skills/mdanlp-attributions`](skills/mdanlp-attributions/SKILL.md)) tells Claude how to install and run these classifiers, what the codes mean, which results to check by hand and what to cite. The coding is done by the classifiers, not by Claude's own judgement. Setting it up takes a few minutes: see [`docs/CLAUDE_CODE.md`](docs/CLAUDE_CODE.md).
 
 ### How far to trust the labels
 
@@ -88,7 +92,7 @@ The classifiers come ready-trained, so labelling takes seconds. More options, su
 | Nature of cause (causal vs accounting/technical) | B3 | 0.76 | 0.64 | 61% of *accounting technical* |
 | Locus of causality (internal vs external) | B4 | 0.86 | 0.78 | 53% of *external* |
 
-Expected accuracy is cross-validated on the paper's training statements. Compare it with the accuracy of always guessing the most common class. Where one class is rare (B1, B2, B4), the classifier finds only 30–50% of it, so counts of those statements come out too low.
+Expected accuracy is cross-validated on the paper's training statements. Compare it with the accuracy of always guessing the most common class. Where one class is rare (B1, B2, B4), the classifier finds only a quarter to a half of it (28–53%), so counts of those statements come out too low.
 
 Treat the labels as a first pass, and check statements with a confidence below about 0.7 by hand. The classifiers learned from 2003 reports of English-speaking companies, so on recent reports or other sectors they may be less accurate.
 
