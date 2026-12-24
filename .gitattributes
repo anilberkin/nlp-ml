@@ -3,3 +3,4 @@
 *.xls binary
 *.ipynb text eol=lf
 data/raw/** -text
+*.joblib binary

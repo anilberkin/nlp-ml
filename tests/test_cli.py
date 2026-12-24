@@ -249,3 +249,11 @@ def test_label_excel_output_explains_its_columns(tiny_training, tmp_path):
     assert wb.sheetnames[0] != "About these columns" and "About these columns" in wb.sheetnames
     about = pd.read_excel(out, sheet_name="About these columns")
     assert "predicted_performance" in set(about["column"])
+
+
+def test_label_text_prints_one_readable_table_per_statement(capsys, tiny_training):
+    assert main(["label", "--text", PERF, "--text", "the office is in Brussels"]) == 0
+    out = capsys.readouterr().out
+    assert out.count("Question") == 2
+    assert "Is this a statement about the company's performance?" in out
+    assert "the office is in Brussels" in out

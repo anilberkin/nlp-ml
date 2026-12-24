@@ -67,6 +67,11 @@ TASK_DESCRIPTIONS = {
 # Bump when build_model or the preprocessing changes, so cached models are retrained.
 MODEL_FORMAT = 1
 
+# Ready-trained classifiers shipped with the package (built by scripts/build_pretrained.py).
+PRETRAINED_DIR = Path(__file__).parent / "pretrained"
+PRETRAINED_FILE = "label_models.joblib"
+PRETRAINED_INFO = "label_models.json"
+
 DEFAULT_SETTINGS = {"C": 1, "kernel": "linear", "max_features": None, "ngram_range": (1, 2)}
 # Chosen by scripts/choose_label_settings.py (5-fold CV, near-duplicates kept in one fold);
 # see docs/results/label_settings.csv.
@@ -113,9 +118,8 @@ def _silent(*_args) -> None:
     pass
 
 
-def cache_dir() -> Path:
-    """Where trained models are kept for the current package, library and training data."""
-    base = Path(os.environ.get("MDANLP_CACHE_DIR", Path.home() / ".cache" / "mdanlp"))
+def _data_key() -> str:
+    """Fingerprint of what the classifiers learn from: training files, settings, model format."""
     digest = hashlib.sha256()
     root = training_dir()
     for name in TRAINING_FILES.values():
@@ -123,8 +127,71 @@ def cache_dir() -> Path:
         if path.exists():
             digest.update(path.read_bytes())
     digest.update(json.dumps(LABEL_SETTINGS, sort_keys=True, default=str).encode())
-    digest.update(f"{MODEL_FORMAT}-{imblearn.__version__}-{np.__version__}".encode())
+    digest.update(str(MODEL_FORMAT).encode())
+    return digest.hexdigest()
+
+
+def _library_versions() -> dict[str, str]:
+    """Libraries a saved model depends on (numpy: major version only)."""
+    return {"scikit-learn": sklearn.__version__, "imbalanced-learn": imblearn.__version__,
+            "numpy": np.__version__.split(".")[0]}
+
+
+def cache_dir() -> Path:
+    """Where trained models are kept for the current package, library and training data."""
+    base = Path(os.environ.get("MDANLP_CACHE_DIR", Path.home() / ".cache" / "mdanlp"))
+    digest = hashlib.sha256(f"{_data_key()}-{imblearn.__version__}-{np.__version__}".encode())
     return base / f"{__version__}-sklearn{sklearn.__version__}-{digest.hexdigest()[:12]}"
+
+
+def save_pretrained(folder: Path, tasks: list[str] | None = None, progress=print) -> None:
+    """Train the classifiers and save them as the ready-trained set shipped with the package.
+
+    Writes ``label_models.joblib`` (the models), ``label_models.json`` (what they were built
+    from) and ``requirements.txt`` (the exact library versions needed to load them).
+    """
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    models = {}
+    for task in tasks or list(TASKS):
+        progress(f"training the {task} classifier...")
+        models[task] = _fit(*training_data(task), LABEL_SETTINGS[task])
+    joblib.dump(models, folder / PRETRAINED_FILE, compress=3)
+    versions = _library_versions()
+    info = {**versions, "data_key": _data_key(), "tasks": list(models)}
+    (folder / PRETRAINED_INFO).write_text(json.dumps(info, indent=2) + "\n", encoding="utf-8")
+    (folder / "requirements.txt").write_text(
+        "# Exact versions the ready-trained classifiers were saved with.\n"
+        f"scikit-learn=={versions['scikit-learn']}\n"
+        f"imbalanced-learn=={versions['imbalanced-learn']}\n", encoding="utf-8")
+
+
+_PRETRAINED_MEMO: dict = {}
+
+
+def _pretrained() -> dict:
+    """The shipped ready-trained classifiers, if they fit this installation; else nothing.
+
+    They are used only when the library versions and the training data are the ones they
+    were built with; otherwise the classifiers are trained (and cached) as before.
+    """
+    info_path, model_path = PRETRAINED_DIR / PRETRAINED_INFO, PRETRAINED_DIR / PRETRAINED_FILE
+    try:
+        key = (str(PRETRAINED_DIR), info_path.stat().st_mtime_ns, model_path.stat().st_mtime_ns)
+    except OSError:
+        return {}
+    if key not in _PRETRAINED_MEMO:
+        models = {}
+        try:
+            info = json.loads(info_path.read_text(encoding="utf-8"))
+            fits = (all(info.get(k) == v for k, v in _library_versions().items())
+                    and info.get("data_key") == _data_key())
+            if fits:
+                models = joblib.load(model_path)
+        except Exception:  # noqa: BLE001 - an unreadable file just means: train instead
+            models = {}
+        _PRETRAINED_MEMO[key] = models
+    return _PRETRAINED_MEMO[key]
 
 
 def build_model(labels: list[str], settings: dict, calibrated: bool = True) -> Pipeline:
@@ -186,8 +253,12 @@ def _load(path: Path):
 def get_models(tasks: list[str], retrain: bool = False, progress=print) -> dict[str, Pipeline]:
     """Load the cached model of each task, training (and caching) the ones that are missing."""
     folder = cache_dir()
+    shipped = {} if retrain else _pretrained()
     models = {}
     for task in tasks:
+        if task in shipped:
+            models[task] = shipped[task]
+            continue
         path = folder / f"{task}.joblib"
         cached = None if retrain else _load(path)
         if cached is not None:
@@ -277,3 +348,24 @@ def label_statements(texts, level: str = "all", targets: list[str] | None = None
         if level == "all" and task in LEVEL_PASS:
             active = active & (res["label"] == LEVEL_PASS[task])
     return pd.DataFrame(columns)
+
+
+def statement_table(row: pd.Series) -> pd.DataFrame:
+    """One statement's predictions as a readable table: one row per question asked.
+
+    ``row`` is a row of :func:`label_statements`' output. Levels the paper's chain did not
+    reach (e.g. Level 2 for a non-performance statement) are shown as ``"not asked"``.
+    """
+    rows = []
+    for task in TASKS:
+        if f"predicted_{task}" not in row.index:
+            continue
+        code, question = TASK_DESCRIPTIONS[task].split(": ", 1)
+        answer = row[f"predicted_{task}"]
+        asked = not _blank(answer)
+        rows.append({"Code": code, "Question": question[:1].upper() + question[1:],
+                     "Answer": answer if asked else "not asked",
+                     "Confidence": row.get(f"confidence_{task}") if asked else np.nan,
+                     "Expected accuracy": EXPECTED_ACCURACY.get(task)})
+    return pd.DataFrame(rows, columns=["Code", "Question", "Answer", "Confidence",
+                                       "Expected accuracy"])

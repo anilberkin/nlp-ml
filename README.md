@@ -40,11 +40,12 @@ Ready-trained classifiers code new statements the way the paper did. Give them s
 
 The button opens the classifiers in **Google Colab**, a free Google service that runs the code in your web browser on Google's computers. You only need a Google account; no programming and no installation.
 
-1. **Prepare your file.** Make an Excel file (`.xlsx`) with your statements in a column called `text`, one statement per row. Other columns (company, year, ...) are fine; they are kept.
-2. **Open it.** Click the *Open in Colab* button above and sign in with your Google account.
-3. **Run it.** In the menu, click *Runtime → Run all*. If Colab warns that the notebook is not from Google, click *Run anyway*.
-4. **Upload.** After a few minutes a *Choose files* button appears below the step *Upload your file*. Choose your Excel file.
-5. **Download.** When it is done, your browser downloads the same file with the codes added. The first run takes about 6–8 minutes, because Colab installs the tools and trains the classifiers each time.
+1. **Open it.** Click the *Open in Colab* button above and sign in with your Google account.
+2. **Run it.** In the menu, click *Runtime → Run all*. If Colab warns that the notebook is not from Google, click *Run anyway*. Installing takes about 2 minutes.
+3. **Try a statement.** Under *Try one statement*, type a statement in the box and click ▶ next to it. You see each question the classifiers answer, their answer and how sure they are.
+4. **Classify a file.** Under *Classify a whole file*, click *Choose files* and pick an Excel (`.xlsx`) or CSV file with one statement per row in a column called `text`. Other columns (company, year, ...) are kept. Your browser downloads the file with the codes added.
+
+**Just trying it out?** Tick *USE_EXAMPLE_FILE* in step 4 to use [`examples/my_statements.xlsx`](examples/my_statements.xlsx): ten real MD&A sentences that were not used to train the classifiers.
 
 **Your data:** the uploaded file is processed on Google's servers. Statements from public annual reports are normally no problem; don't upload material your institution keeps off Google services.
 
@@ -59,7 +60,7 @@ pip install -e .
 python -m spacy download en_core_web_sm
 
 mdanlp label --text "Revenue increased by 12% thanks to strong demand in Asia."   # one statement
-mdanlp label --data my_statements.xlsx                                          # a whole file
+mdanlp label --data examples/my_statements.xlsx                                 # a whole file
 ```
 
 You get your file back with a `predicted_...` and a `confidence_...` column for each classifier:
@@ -68,7 +69,7 @@ You get your file back with a `predicted_...` and a `confidence_...` column for 
 2. **Level 2**: if so, does it give a cause (an attribution)?
 3. **Level 3**: if so, eight characteristics of the effect and its cause, such as *internal or external cause*.
 
-The first run trains the classifiers once (about 4 minutes); after that it takes seconds. More options, such as one level only or training on your own coding scheme, are in [`docs/USAGE.md`](docs/USAGE.md).
+The classifiers come ready-trained, so labelling takes seconds. More options, such as one level only or training on your own coding scheme, are in [`docs/USAGE.md`](docs/USAGE.md).
 
 ### How far to trust the labels
 

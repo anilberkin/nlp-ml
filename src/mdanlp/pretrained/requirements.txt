@@ -1,0 +1,3 @@
+# Exact versions the ready-trained classifiers were saved with.
+scikit-learn==1.10.0
+imbalanced-learn==0.14.2
