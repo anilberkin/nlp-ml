@@ -6,7 +6,7 @@ How do companies explain their performance in the management commentary (MD&A) o
 > performance-related attributional statements. *International Journal of Accounting Information
 > Systems*, 48, 100597. https://doi.org/10.1016/j.accinf.2022.100597
 
-The coding scheme and the original corpus come from Aerts, W., & Tarca, A. (2010). Financial performance explanations and institutional setting. *Accounting and Business Research*, 40(5), 421–450. https://doi.org/10.1080/00014788.2010.9995322
+The coding scheme and the original corpus come from Aerts, W., & Tarca, A. (2010). Financial performance explanations and institutional setting. *Accounting and Business Research*, 40(5), 421–450
 
 **What do you want to do?**
 
