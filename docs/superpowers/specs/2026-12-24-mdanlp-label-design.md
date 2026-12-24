@@ -1,6 +1,6 @@
 # `mdanlp label`: ready-trained classifiers for new statements — design
 
-Status: draft for approval · Branch: `toolkit-v2` (before merge)
+Status: approved · Branch: `toolkit-v2` (before merge)
 
 ## Intent
 
@@ -88,6 +88,25 @@ unknown target, own training data with a class of fewer than 2 examples.
 
 **Docs.** README section "Label your own statements"; a short example notebook
 `05_label_statements.ipynb`; data README unchanged.
+
+## Revised `ML_Comparison.ipynb` (user's decision: option A)
+
+The paper (footnote 21) links to `ML_Comparison.ipynb` in the repo root. The original 2020
+notebook is preserved byte-identical in `legacy/ML_Comparison.ipynb` (and in git history),
+so the root notebook is replaced by a revised, runnable version:
+
+1. First cell: "Updated version of the notebook cited in Berkin, Aerts & Van Caneghem (2023).
+   The original 2020 code is in `legacy/ML_Comparison.ipynb`."
+2. The paper's analysis in the original notebook's order (Levels 1-3; NB, LR, SVM, RF, DT;
+   intra and inter) on the bundled data via `mdanlp.classify`; a `QUICK = True` switch that
+   runs in minutes, `QUICK = False` for the full grids.
+3. Side-by-side comparison with the paper's Tables 5-6 (from `docs/results/paper_mode/`,
+   so the comparison shows without re-running the full grids).
+4. Last section: "Use the trained classifiers on your own statements" with `mdanlp.label`.
+
+It is executed once (quick mode) with outputs kept, and tested with nbmake like the other
+notebooks. The README and `legacy/README.md` are updated to say the root notebook is revised
+and where the original is.
 
 ## Left to the builder
 
